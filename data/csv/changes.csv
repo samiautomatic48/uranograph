@@ -1,0 +1,20 @@
+issue,kind,change,url
+2026-12,Price,"Month-end spot was $89.78 for November 2026, down $1.77 from October 2026.",
+2026-12,Price,"The long-term price was $98.50 for November 2026, up $0.50 from October 2026.",
+2026-12,Approved,"EDF's board approved six new reactors in France, the first due in 2038. Four more units join the planned list.",https://www.world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision
+2026-12,New power,San'ao 2 (China) joined the grid.,
+2026-12,Started,Taishan 3 (China) is now under construction.,
+2026-12,Mine,Upper Spring Creek (United States) is now ramping up; it was in development.,
+2026-12,Dropped,Romania's six planned NuScale units at Doicești come off the list; the search for a design starts again.,https://www.world-nuclear-news.org/articles/romania-set-to-restart-technology-search-for-smr-project
+2026-12,No date,Tiris (Mauritania) no longer has a set start year; it was 2028.,https://uranograph.com/mines/tiris/
+2026-12,Guidance,"White Mesa Mill (United States) now guides to 615–769 tU for 2026, from 577–962.",https://uranograph.com/mines/white-mesa-mill/
+2026-12,New date,"Kozloduy 7 (Bulgaria) is now due in 2038, not 2035.",
+2026-12,New date,"Kozloduy 8 (Bulgaria) is now due in 2039, not 2037.",
+2026-12,New date,"San'ao 4 (China) is now due in 2030, not 2032.",
+2026-12,New date,"Whirlwind (United States) now plans first output in 2028, not 2027.",
+2026-12,Correction,"Hanbit 1, Hanbit 2 and Wolsong 2 in South Korea were counted as running. All three stopped when their licences ran out. The running total is now 415.",
+2026-12,Correction,"Kazakhstan's 150,000-tonne uranium reserve is a goal for 2050, not 2027 as our November news item said.",
+2026-12,Correction,"Russia's planned reactors now follow the government's own 2024 plan, which moves several dates.",
+2026-12,Correction,"The mines table left the planned output column blank, and the scale drawing labelled milliwatts as MW. Both are fixed.",
+2026-12,Correction,"Every mine record and every reactor being built, planned or idle was checked again at its source, which led to 584 corrections to dates, capacities, owners, locations and notes.",
+2026-12,Correction,"The balance held today's mines at a flat rate. It now follows owners' own published plans by year where they exist, which lowers mine supply in 2035 by about 11,800 tU (31 million lb).",

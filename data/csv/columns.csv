@@ -1,0 +1,226 @@
+table,column,type,unit,meaning
+reactors,reactor,text,,Name of the unit
+reactors,net_mwe,number,MWe,Electric power it can send to the grid
+reactors,country,text,,Country
+reactors,status,text,,"operating, construction, planned, idle or shutdown"
+reactors,type,text,,Reactor family. PWR and BWR are the common water-cooled kinds
+reactors,construction_year,year,,Year of first concrete
+reactors,grid_year,year,,"Year it first sent power to the grid, or is expected to"
+reactors,shutdown_year,year,,Year it closed
+reactors,uranium_need_tu,number,tU a year,"About how much uranium it needs in a year of running. A model, not a measurement. Blank for closed units. For today’s total, add up only the operating rows"
+reactors,operator,text,,Company that runs it
+reactors,site,text,,Power station it belongs to
+reactors,design,text,,Maker’s model name
+reactors,id,text,,Short fixed name for the reactor. Use it to join tables.
+reactors,iso3,text,,"Three-letter country code. Use it to join tables, since names can differ"
+reactors,world_region,text,,"Part of the world, as grouped on this site"
+reactors,latitude,number,degrees,"Position, north is positive"
+reactors,longitude,number,degrees,"Position, east is positive"
+reactors,idle_since_year,year,,"Year a long stop began, also for units now back in use"
+reactors,restart_year,year,,Year a closed unit is due to run again
+reactors,note,text,,Short remark. PRIS is the IAEA’s reactor list and WNA the World Nuclear Association
+outlook_demand,publisher,text,,Report the figure comes from
+outlook_demand,scenario,text,,Name of the case in that report
+outlook_demand,year,year,,Year the figure is for
+outlook_demand,uranium_need_tu,number,tU a year,Uranium reactors would need
+outlook_demand,published,date,,Date of the report
+outlook_demand,source_url,link,,Where to read it
+contracting_us,year,year,,Calendar year
+contracting_us,new_contracts_max_tu,number,tU,"Uranium in contracts signed that year, if the buyers take the most they may"
+contracting_us,new_contracts_min_tu,number,tU,"The same, if they take the least"
+contracting_us,delivered_tu,number,tU,Uranium delivered that year under all contracts
+contracting_us,loaded_tu,number,tU,Uranium in fuel loaded into reactors that year
+contracting_us,loaded_is_preliminary,yes/no,,true if the loaded figure may still be revised
+contracting_eu,year,year,,"Calendar year. The group of countries grows over time, and leaves out the UK from 2021"
+contracting_eu,new_contracts_tu,number,tU,Uranium in contracts signed that year. The agency stopped publishing it after 2008
+contracting_eu,delivered_tu,number,tU,Uranium delivered that year
+contracting_eu,loaded_tu,number,tU,Uranium in fuel loaded into reactors that year
+contracting_eu,new_long_term_contracts,integer,contracts,Contracts signed for more than 12 months of deliveries
+contracting_eu,new_spot_contracts,integer,contracts,"Contracts signed for one delivery, or up to 12 months of them"
+build_times,reactor,text,,Name of the unit
+build_times,country,text,,Country
+build_times,construction_year,year,,Year of first concrete
+build_times,grid_year,year,,Year it first sent power to the grid
+build_times,years,number,years,Time between the two dates
+build_times,id,text,,Short fixed name for the reactor. Use it to join tables.
+outlook_us_needs,year,year,,Year of delivery
+outlook_us_needs,contracted_tu,number,tU,"Already under contract, if the buyers take the most they may"
+outlook_us_needs,still_to_buy_tu,number,tU,Not yet covered by a contract
+outlook_us_origins,origin,text,,Country the uranium came from. Unknown and fully withheld origins are left out
+outlook_us_origins,year,year,,Year of delivery
+outlook_us_origins,delivered_tu,number,tU,Uranium delivered. Blank means the agency withheld the figure
+outlook_us_stocks,year,year,,At the end of this year
+outlook_us_stocks,utilities_tu,number,tU,Held by power companies
+outlook_us_stocks,suppliers_tu,number,tU,"Held by traders, converters, enrichers, fuel makers and miners"
+outlook_eu_stocks,year,year,,At the end of this year. Includes the UK up to 2020
+outlook_eu_stocks,utilities_tu,number,tU,"Held by power companies, all forms counted as natural uranium"
+mines,mine,text,,Name of the mine or project
+mines,latest_output_tu,number,tU,"Output in the latest year known, which is in latest_output_year. Blank means none, or not published"
+mines,country,text,,Country
+mines,status,text,,"operating, ramp-up, development, proposed, care-maintenance (paused) or closed"
+mines,latest_output_year,year,,"Last year it is known to have made uranium, looking back to 2019"
+mines,capacity_tu,number,tU a year,Licensed or design output in a year. A mine can go over it
+mines,operator,text,,Company that runs it
+mines,owners,text,,Owners and their shares. One row per owner in the Mine owners table
+mines,method,text,,How it is mined. ISR pumps liquid through the ore underground
+mines,area,text,,"State, province or district"
+mines,planned_start_year,year,,Year the owner planned to start or restart
+mines,planned_output_tu,number,tU a year,Output planned once at full speed
+mines,id,text,,Short fixed name for the mine. Use it to join tables.
+mines,iso3,text,,"Three-letter country code. Use it to join tables, since names can differ"
+mines,world_region,text,,"Part of the world, as grouped on this site"
+mines,latitude,number,degrees,"Position, north is positive"
+mines,longitude,number,degrees,"Position, east is positive"
+mines,tickers,text,,Stock tickers of listed owners
+mines,counted_in,text,,"If its output is counted in another row, the id of that row"
+mines,first_output_year,year,,Year it first made uranium
+mines,start_earliest_year,year,,Early end of the start range used on this site
+mines,start_latest_year,year,,Late end of that range
+mines,planned_output_low_tu,number,tU a year,Low case
+mines,planned_output_high_tu,number,tU a year,High case
+mines,ramp_up_years,number,years,Time from first output to full speed
+mines,expected_end_year,year,,Year mining is expected to stop
+mines,guidance_year,year,,Year of the owner’s own output target
+mines,guidance_low_tu,number,tU,Low end of that target
+mines,guidance_high_tu,number,tU,High end of that target
+mines,cash_cost_usd_lb,number,USD per lb U3O8,Cost to mine and process a pound at this mine. See cost_kind before you compare. Blank if the owner gives only a company figure
+mines,all_in_cost_usd_lb,number,USD per lb U3O8,The same with the spending needed to keep going. Some studies also count the cost of building the mine
+mines,cost_kind,text,,"actual: what it cost. target: what the owner aims for. estimate: from a study or a plan, not a result"
+mines,cost_year,year,,Year of the cost figure
+mines,cost_basis,text,,"What the cost figure covers and where it is from, or why there is none. PEA, PFS, FS and DFS are project studies, from rough to detailed"
+mines,permits,text,,Where it stands with permits
+mines,note,text,,Short remark. Mlb is a million pounds of U3O8. ISR and ISL both mean pumping liquid through the ore
+mines,page,link,,"Its page on this site, if it has one"
+mines_output,mine,text,,Name of the mine
+mines_output,year,year,,Calendar year
+mines_output,output_tu,number,tU,Uranium produced. 0 means none that year
+mines_output,country,text,,Country
+mines_output,output_million_lb,number,million lb U3O8,The same in pounds of oxide
+mines_output,id,text,,Same id as in the Mines table
+mines_output,iso3,text,,"Three-letter country code. Use it to join tables, since names can differ"
+mines_output,is_expected,yes/no,,"true if the source gave an expected figure, not a final one"
+mines_owners,mine,text,,Name of the mine or project
+mines_owners,owner,text,,Company or state body
+mines_owners,share_pct,number,%,Share it owns. Blank means not published
+mines_owners,country,text,,Country of the mine
+mines_owners,status,text,,Status of the mine
+mines_owners,id,text,,Same id as in the Mines table
+production_by_country,country,text,,Country
+production_by_country,year,year,,Calendar year
+production_by_country,output_tu,number,tU,Uranium mined
+production_by_country,output_million_lb,number,million lb U3O8,The same in pounds of oxide
+production_by_country,basis,text,,"Red Book, or the sum of the mines listed on this site"
+production_by_country,iso3,text,,"Three-letter country code. Use it to join tables, since names can differ"
+production_world,year,year,,Calendar year
+production_world,output_tu,number,tU,Uranium mined
+production_world,output_million_lb,number,million lb U3O8,The same in pounds of oxide
+production_world,basis,text,,"Red Book, or the sum of the mines listed on this site"
+mining_costs,company,text,,Producer
+mining_costs,measure,text,,"Name of the cost measure. Companies define them differently, so compare with care"
+mining_costs,period,text,,"Year, or part of a year"
+mining_costs,kind,text,,"reported, part year, or company guidance"
+mining_costs,cost_usd_lb,number,USD per lb U3O8,Cost per pound
+mining_costs,guidance_low_usd_lb,number,USD per lb U3O8,Low end of the company’s own target
+mining_costs,guidance_high_usd_lb,number,USD per lb U3O8,High end of that target
+mining_costs,converted_to_usd,yes/no,,true if the company reports in another currency
+mining_costs,definition,text,,What the measure covers
+secondary_supply,year,year,,Calendar year. This site draws a straight line between the two
+secondary_supply,secondary_supply_tu,number,tU a year,Uranium from sources other than mines
+prices_imf,month,month,,Calendar month
+prices_imf,price_usd_lb,number,USD per lb U3O8,"IMF average for that month, in the dollars of the day. Not the spot price: since 2022 it has run about a fifth below the month-end spot price that brokers publish"
+prices_us_paid,year,year,,Year of delivery
+prices_us_paid,price_usd_lb,number,USD per lb U3O8,"Average price paid, spot and long-term contracts together, in the dollars of the day"
+prices_quotes,item,text,,What is priced
+prices_quotes,date,text,,Month or year of the price
+prices_quotes,price,number,see price_unit,Price
+prices_quotes,price_unit,text,,SWU is a unit of enrichment work
+prices_quotes,detail,text,,Kind of price and who published it
+prices_quotes,source_url,link,,Where to check it
+funds_holdings,fund,text,,Name of the fund
+funds_holdings,ticker,text,,Where it trades
+funds_holdings,date,date,,Date of the figure
+funds_holdings,uranium_lb,number,lb U3O8,Uranium held
+funds_latest,fund,text,,Name of the fund
+funds_latest,ticker,text,,Where it trades
+funds_latest,date,date,,Date of the figures
+funds_latest,uranium_lb,number,lb U3O8,Uranium held
+funds_latest,net_assets_usd,number,USD,"Value of everything it owns, less debts"
+funds_latest,share_value,number,see currency,Net assets behind each share
+funds_latest,share_price,number,see currency,Market price of a share
+funds_latest,currency,text,,Currency of the two share figures
+funds_latest,premium_pct,number,%,Share price against share value. Negative means a discount
+funds_latest,shares,integer,shares,Shares in issue
+funds_latest,source_url,link,,Where to check it
+funds_etfs,ticker,text,,Ticker
+funds_etfs,name,text,,Name of the fund
+funds_etfs,assets_usd,number,USD,Assets under management
+funds_etfs,date,date,,Date of the figure
+funds_etfs,source_url,link,,Where to check it
+news,date,date,,Date published
+news,headline,text,,"Headline, as published"
+news,publisher,text,,Who published it
+news,url,link,,The original
+news,topic,text,,"demand, supply, price, policy, fuel-cycle or corporate"
+news,place,text,,Country or region
+news,names,text,,Companies and bodies mentioned
+news,tickers,text,,Stock tickers mentioned
+news,summary,text,,One line in our own words
+filings,date,date,,Date filed
+filings,company,text,,Company
+filings,ticker,text,,Ticker
+filings,form,text,,"Kind of filing. 8-K and 6-K report news, 10-Q is a quarterly report"
+filings,title,text,,Title
+filings,items,text,,Item numbers on US forms
+filings,summary,text,,One line in our own words
+filings,venue,text,,Where it was filed
+filings,url,link,,The filing
+companies,company,text,,Name
+companies,id,text,,Short fixed name for the company. Use it to join tables.
+companies,tickers,text,,Exchanges and tickers
+companies,country,text,,Home country
+companies,segment,text,,Part of the fuel chain it works in
+companies,role,text,,"What it does, in a line"
+companies,main_assets,text,,"Its best-known mines, plants or designs"
+companies,filings_venue,text,,Where it files reports
+companies,filings_url,link,,Its filings
+companies,investor_url,link,,Its investor page
+events,date,date,,Date
+events,title,text,,What happened
+events,detail,text,,A little more
+events,topic,text,,"demand, supply, price, policy or finance"
+events,url,link,,Where to check it
+changes,issue,month,,Month of the issue
+changes,kind,text,,Kind of change. A correction fixes our own earlier mistake
+changes,change,text,,What changed
+changes,url,link,,Where to read more
+scale,name,text,,Name
+scale,id,text,,Short fixed name for the power source. Use it to join tables.
+scale,kind,text,,Family it belongs to
+scale,power_w,number,W,Power used to place it on the scale
+scale,power_basis,text,,"What that power is: electric, heat or shaft"
+scale,electric_w,number,W,Electric power
+scale,heat_w,number,W,Heat it makes
+scale,year,year,,Year it first ran or was announced
+scale,fuel,text,,Fuel
+scale,about,text,,One line about it
+scale,about_as_much_as,text,,A familiar comparison
+scale,confidence,text,,How sure we are: high or medium
+scale,source_urls,text,,Where to check it
+facts,statement,text,,The fact in a sentence
+facts,value,number,see unit,The number
+facts,unit,text,,Unit of the number
+facts,topic,text,,Group
+facts,id,text,,Short fixed name for the fact. Use it to join tables.
+facts,detail,text,,A little more
+facts,working,text,,How the number was worked out
+facts,confidence,text,,How sure we are: high or medium
+facts,source_urls,text,,Where to check it
+sources,name,text,,Name
+sources,publisher,text,,Who runs it
+sources,url,link,,Address
+sources,offers,text,,What you can get there
+sources,format,text,,Format
+sources,updated,text,,How often it is updated
+sources,cost,text,,"free, freemium or paid"
+sources,reuse,text,,Our reading of its reuse terms. Check them yourself
+sources,used_for,text,,Parts of this site it feeds

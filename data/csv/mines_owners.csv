@@ -1,0 +1,201 @@
+mine,owner,share_pct,country,status,id
+Cigar Lake,Cameco,57.418,Canada,operating,cigar-lake
+Cigar Lake,Orano Canada,42.582,Canada,operating,cigar-lake
+Navoiyuran ISR operations (national aggregate; Navoi hydrometallurgical plant),"Navoiyuran State Enterprise (Republic of Uzbekistan, Ministry of Economy and Finance)",100,Uzbekistan,operating,navoiyuran-isr-operations
+McArthur River / Key Lake,Cameco,69.805,Canada,operating,mcarthur-river-key-lake
+McArthur River / Key Lake,Orano Canada,30.195,Canada,operating,mcarthur-river-key-lake
+Husab,China General Nuclear (via CGN-URC 60% of Taurus Minerals),54,Namibia,operating,husab
+Husab,China-Africa Development Fund (40% of Taurus Minerals),36,Namibia,operating,husab
+Husab,Epangelo Mining (Namibian state),10,Namibia,operating,husab
+KATCO (Moinkum / Tortkuduk / South Tortkuduk),Orano,51,Kazakhstan,operating,katco-moinkum-tortkuduk
+KATCO (Moinkum / Tortkuduk / South Tortkuduk),Kazatomprom,49,Kazakhstan,operating,katco-moinkum-tortkuduk
+Karatau (Budenovskoye block 2),Kazatomprom,50,Kazakhstan,operating,karatau-budenovskoye-2
+Karatau (Budenovskoye block 2),Uranium One (Rosatom),50,Kazakhstan,operating,karatau-budenovskoye-2
+"Inkai (JV Inkai, block 1)",Kazatomprom,60,Kazakhstan,operating,inkai
+"Inkai (JV Inkai, block 1)",Cameco,40,Kazakhstan,operating,inkai
+Olympic Dam,BHP,100,Australia,operating,olympic-dam
+SMCC (South Inkai; Akdala to March 2026),Uranium One (Rosatom),70,Kazakhstan,operating,smcc-south-inkai-akdala
+SMCC (South Inkai; Akdala to March 2026),Kazatomprom,30,Kazakhstan,operating,smcc-south-inkai-akdala
+Rössing,China National Uranium Corporation (CNNC),68.62,Namibia,operating,rossing
+Rössing,Iranian Foreign Investment Company,15,Namibia,operating,rossing
+Rössing,Industrial Development Corporation of South Africa,10,Namibia,operating,rossing
+Rössing,Government of Namibia,3.4,Namibia,operating,rossing
+Rössing,Other minority shareholders,2.98,Namibia,operating,rossing
+"Akbastau (Budenovskoye blocks 1, 3, 4)",Kazatomprom,50,Kazakhstan,operating,akbastau-budenovskoye-1-3-4
+"Akbastau (Budenovskoye blocks 1, 3, 4)",Uranium One (Rosatom),50,Kazakhstan,operating,akbastau-budenovskoye-1-3-4
+Turanium (ex Khorasan-U; North Kharasan block 1),Kazatomprom,50,Kazakhstan,operating,turanium-kharasan-1
+Turanium (ex Khorasan-U; North Kharasan block 1),China Uranium Development (CGN),30,Kazakhstan,operating,turanium-kharasan-1
+Turanium (ex Khorasan-U; North Kharasan block 1),Energy Asia Holdings (Japanese consortium),20,Kazakhstan,operating,turanium-kharasan-1
+Four Mile (Beverley plant),Quasar Resources (General Atomics affiliate),100,Australia,operating,four-mile-beverley
+Ortalyk (Central Mynkuduk),Kazatomprom,51,Kazakhstan,operating,ortalyk-central-mynkuduk
+Ortalyk (Central Mynkuduk),CGN Mining,49,Kazakhstan,operating,ortalyk-central-mynkuduk
+Langer Heinrich,Paladin Energy,75,Namibia,operating,langer-heinrich
+Langer Heinrich,CNNC Overseas Uranium Holding (CNUC/CNNC),25,Namibia,operating,langer-heinrich
+JV Budenovskoye (blocks 6 & 7),Kazatomprom,51,Kazakhstan,ramp-up,budenovskoye-6-7
+JV Budenovskoye (blocks 6 & 7),Stepnogorsk Mining and Chemical Combine (Rosatom group companies are participants),49,Kazakhstan,ramp-up,budenovskoye-6-7
+Baiken-U (North Kharasan block 2),Kazatomprom,52.5,Kazakhstan,operating,baiken-u-kharasan-2
+Baiken-U (North Kharasan block 2),"Energy Asia (Japanese consortium: Marubeni, TEPCO, Toshiba, Chubu, Tohoku, Kyushu)",47.5,Kazakhstan,operating,baiken-u-kharasan-2
+"Yining (Yili basin ISL complex; Kujieertai, Mengqiguer)","China National Uranium Co., Ltd. (listed; controlled by CNNC)",100,China,operating,yining-yili-isl
+Khiagda (Vitim district ISL),"Rosatom (via Rosatom Nedra, formerly ARMZ)",100,Russia,operating,khiagda
+Priargunsky (PIMCU; Streltsovsk mines No. 1 and No. 8),"Rosatom (via Rosatom Nedra, formerly ARMZ; PIMCU is a PJSC with minority holders)",,Russia,operating,priargunsky-pimcu
+Semizbay-U (Irkol & Semizbay),Kazatomprom,51,Kazakhstan,operating,semizbay-u-irkol-semizbay
+Semizbay-U (Irkol & Semizbay),CGN Mining,49,Kazakhstan,operating,semizbay-u-irkol-semizbay
+RU-6 (North & South Karamurun),Kazatomprom,100,Kazakhstan,operating,ru-6-karamurun
+"Kazatomprom-SaUran (Kanzhugan, Central Moinkum, East Mynkuduk; Akdala from April 2026)",Kazatomprom,100,Kazakhstan,operating,sauran
+Appak (West Mynkuduk),Kazatomprom,65,Kazakhstan,operating,appak-west-mynkuduk
+Appak (West Mynkuduk),Sumitomo Corp,25,Kazakhstan,operating,appak-west-mynkuduk
+Appak (West Mynkuduk),Kansai Electric Power,10,Kazakhstan,operating,appak-west-mynkuduk
+"Dalur (Dalmatovskoye, Khokhlovskoye, Dobrovolnoye ISL)","Rosatom (via Rosatom Nedra, formerly ARMZ)",100,Russia,operating,dalur
+Honeymoon,Boss Energy,100,Australia,operating,honeymoon
+Zarechnoye,Kazatomprom,49.98,Kazakhstan,operating,zarechnoye
+Zarechnoye,"SNURDC Astana Mining (SPIC, China)",49.98,Kazakhstan,operating,zarechnoye
+Zarechnoye,Karabalta Mining Combine,0.04,Kazakhstan,operating,zarechnoye
+"Tongliao (Qianjiadian ISL, Songliao basin)","China National Uranium Co., Ltd. (listed; controlled by CNNC)",50,China,operating,tongliao-qianjiadian
+"Tongliao (Qianjiadian ISL, Songliao basin)","China National Petroleum Corporation (via Liaohe Petroleum Exploration Bureau Co., Ltd.)",50,China,operating,tongliao-qianjiadian
+White Mesa Mill,Energy Fuels,100,United States,operating,white-mesa-mill
+Singhbhum complex (Jaduguda and Turamdih mills; seven mines),"Uranium Corporation of India Ltd (state company: Government of India 75%, state utility NPCIL 25%)",100,India,operating,singhbhum-jaduguda-turamdih
+SOMAÏR (Arlit) / TSUMCO,Republic of Niger (nationalised June 2025; Orano's former 63.4% disputed at ICSID),100,Niger,operating,somair
+Erenhot / Erlian (Bayanwula ISL),"China National Uranium Co., Ltd. (listed; controlled by CNNC)",100,China,operating,erenhot-bayanwula
+COMINAK (Akouta),Orano,69,Niger,closed,cominak
+COMINAK (Akouta),SOPAMIN (Niger state),31,Niger,closed,cominak
+McClean Lake (mill; McClean North SABRE mining),Orano Canada,77.5,Canada,operating,mcclean-lake
+McClean Lake (mill; McClean North SABRE mining),Denison Mines,22.5,Canada,operating,mcclean-lake
+Alta Mesa CPP & wellfields,enCore Energy,70,United States,ramp-up,alta-mesa
+Alta Mesa CPP & wellfields,Boss Energy,30,United States,ramp-up,alta-mesa
+Fuzhou (Xiangshan volcanic deposits),China National Nuclear Corporation (via its wholly owned uranium holding company),100,China,care-maintenance,fuzhou-xiangshan
+Moab Khotsong (Vaal River by-product uranium),Harmony Gold Mining,100,South Africa,operating,moab-khotsong
+Tummalapalle,"Uranium Corporation of India Ltd (state company: Government of India 75%, state utility NPCIL 25%)",100,India,operating,tummalapalle
+Shaoguan (Xiazhuang / Zhuguang granite deposits),"China National Uranium Co., Ltd. (listed; controlled by CNNC)",100,China,operating,shaoguan
+Lost Creek,Ur-Energy,100,United States,operating,lost-creek
+Novokostiantynivska mine,"SE Eastern Mining and Processing Plant (SkhidGZK / VostGOK; State of Ukraine, Ministry of Energy)",100,Ukraine,operating,novokostiantynivska
+Ingulska mine (Michurinske and Tsentralne deposits),"SE Eastern Mining and Processing Plant (SkhidGZK / VostGOK; State of Ukraine, Ministry of Energy)",100,Ukraine,operating,ingulska
+Caetité / Lagoa Real (Engenho mine),INB (ENBPar),100,Brazil,operating,caetite-lagoa-real
+National Uranium No. 1 (Ordos ISL demonstration project),"China National Uranium Co., Ltd. (listed; controlled by CNNC)",100,China,ramp-up,ordos-national-uranium-no1
+Dera Ghazi Khan (Baghalchur mill; Sulaiman Range mines) - PAEC national aggregate,Pakistan Atomic Energy Commission (state),100,Pakistan,operating,dera-ghazi-khan
+Kayelekera,Lotus Resources,85,Malawi,ramp-up,kayelekera
+Kayelekera,Government of Malawi,15,Malawi,ramp-up,kayelekera
+Christensen Ranch / Irigaray CPP (Willow Creek),Uranium Energy Corp,100,United States,ramp-up,christensen-ranch-irigaray
+Smolinska mine (Vatutinske deposit),"SE Eastern Mining and Processing Plant (SkhidGZK / VostGOK; State of Ukraine, Ministry of Energy)",100,Ukraine,closed,smolinska
+Ranger,Energy Resources of Australia (Rio Tinto >98%),100,Australia,closed,ranger
+Saghand mine and Ardakan yellowcake plant,Atomic Energy Organization of Iran (state),100,Iran,operating,saghand-ardakan
+Smith Ranch-Highland (incl. North Butte),Cameco,100,United States,care-maintenance,smith-ranch-highland
+Lance (Ross CPP),Peninsula Energy,100,United States,ramp-up,lance
+Crow Butte,Cameco,100,United States,care-maintenance,crow-butte
+Rosita CPP,enCore Energy,100,United States,care-maintenance,rosita
+"Nichols Ranch (incl. Jane Dough, Hank)",Energy Fuels,100,United States,care-maintenance,nichols-ranch
+Rook I (Arrow),NexGen Energy,100,Canada,development,rook-i-arrow
+Rabbit Lake (Eagle Point),Cameco,100,Canada,care-maintenance,rabbit-lake
+Patterson Lake South (Triple R),Paladin Energy,100,Canada,development,patterson-lake-south
+Mkuju River (Nyota),Uranium One (Rosatom),80,Tanzania,development,mkuju-river
+Mkuju River (Nyota),Government of Tanzania,20,Tanzania,development,mkuju-river
+Wheeler River - Gryphon,Denison Mines,90,Canada,proposed,wheeler-river-gryphon
+Wheeler River - Gryphon,JCU (Canada) Exploration (50% Denison / 50% UEC),10,Canada,proposed,wheeler-river-gryphon
+Millennium,Cameco,69.9,Canada,proposed,millennium
+Millennium,JCU (Canada) Exploration,30.1,Canada,proposed,millennium
+Zuuvch-Ovoo and Dulaan Uul (Badrakh Energy),Orano,90,Mongolia,development,zuuvch-ovoo
+Zuuvch-Ovoo and Dulaan Uul (Badrakh Energy),Mon-Atom LLC (State of Mongolia),10,Mongolia,development,zuuvch-ovoo
+Midwest (Main & A),Orano Canada,74.83,Canada,proposed,midwest
+Midwest (Main & A),Denison Mines,25.17,Canada,proposed,midwest
+Macusani,American Lithium,100,Peru,proposed,macusani
+Kintyre,Cameco,100,Australia,proposed,kintyre
+Wheeler River - Phoenix (ISR),Denison Mines,90,Canada,development,wheeler-river-phoenix
+Wheeler River - Phoenix (ISR),JCU (Canada) Exploration (50% Denison / 50% UEC),10,Canada,development,wheeler-river-phoenix
+Elkon,Rosatom (via Rosatom Nedra),100,Russia,proposed,elkon
+Norasa (Valencia + Namibplaas),Asarian Energy (formerly Forsys Metals),100,Namibia,proposed,norasa
+Santa Quitéria (Itataia),INB (mining rights; uranium),,Brazil,proposed,santa-quiteria
+Santa Quitéria (Itataia),Galvani (phosphate),,Brazil,proposed,santa-quiteria
+Westmoreland,Laramide Resources,100,Australia,proposed,westmoreland
+Salamanca (Retortillo),Berkeley Energia,100,Spain,proposed,salamanca-retortillo
+Sweetwater mill & ISR complex (incl. JAB/Antelope),Uranium Energy Corp,100,United States,development,sweetwater
+Tumas,Deep Yellow,95,Namibia,development,tumas
+Tumas,Oponona Investments,5,Namibia,development,tumas
+Etango (Etango-8),Bannerman Energy,52.25,Namibia,development,etango
+Etango (Etango-8),CNNC Overseas Ltd (CNUC/CNNC),42.75,Namibia,development,etango
+Etango (Etango-8),One Economy Foundation (loan-carried),5,Namibia,development,etango
+Mulga Rock,Deep Yellow,100,Australia,proposed,mulga-rock
+Priargunsky Mine No. 6 (Argunskoye and Zherlovoye deposits),Rosatom (via PIMCU / Rosatom Nedra),,Russia,development,priargunsky-mine-6
+Viken,District Metals,100,Sweden,proposed,viken
+Qizilkok (Kyzylkok),"Navoiyuran State Enterprise (Republic of Uzbekistan, Ministry of Economy and Finance)",100,Uzbekistan,ramp-up,qizilkok
+Crownpoint-Churchrock ISR,Laramide Resources,100,United States,proposed,church-rock-crownpoint
+Moore Ranch,Uranium Energy Corp,100,United States,proposed,moore-ranch
+Letlhakane,Lotus Resources,100,Botswana,proposed,letlhakane
+Dasa,Global Atomic,80,Niger,development,dasa
+Dasa,Republic of Niger,20,Niger,development,dasa
+Madaouela,Atomic Eagle (formerly GoviEx Uranium),60,Niger,proposed,madaouela
+Madaouela,Republic of Niger (15% free-carried + 25% contributing),40,Niger,proposed,madaouela
+Roca Honda,Energy Fuels,100,United States,proposed,roca-honda
+Trekkopje,Orano,100,Namibia,care-maintenance,trekkopje
+Zhalpak (Ortalyk expansion),Kazatomprom,51,Kazakhstan,ramp-up,zhalpak
+Zhalpak (Ortalyk expansion),CGN Mining,49,Kazakhstan,ramp-up,zhalpak
+Muntanga,Atomic Eagle (formerly GoviEx Uranium),100,Zambia,proposed,muntanga
+Reno Creek,Uranium Energy Corp,100,United States,proposed,reno-creek
+Azelik (SOMINA),CNNC (CNNC International / CNUC),37.2,Niger,care-maintenance,azelik
+Azelik (SOMINA),Republic of Niger,33,Niger,care-maintenance,azelik
+Azelik (SOMINA),ZXJOY Invest (China),24.8,Niger,care-maintenance,azelik
+Azelik (SOMINA),"KOMIR (South Korea, formerly KORES), via Sarisbury",5,Niger,care-maintenance,azelik
+Gurvanbulag (Emeelt Mines),"CNNC International Ltd (HKEX:2302), through Emeelt Mines LLC",100,Mongolia,proposed,gurvanbulag
+Tiris,Aura Energy,85,Mauritania,development,tiris
+Tiris,Government of Mauritania,15,Mauritania,development,tiris
+Tthe Heldeth Tue (Waterbury Lake),Denison Mines,70.55,Canada,proposed,tthe-heldeth-tue-waterbury
+Tthe Heldeth Tue (Waterbury Lake),Korea Waterbury Uranium LP (KHNP-led),29.45,Canada,proposed,tthe-heldeth-tue-waterbury
+Ivana (Amarillo Grande),Blue Sky Uranium,99.07,Argentina,proposed,ivana-amarillo-grande
+Ivana (Amarillo Grande),"Abatare Spain (Corporación América, COAM) - earning 49.9%, option to 80%",0.93,Argentina,proposed,ivana-amarillo-grande
+Sheep Mountain,Energy Fuels,100,United States,proposed,sheep-mountain
+Shootaring Canyon Mill,Anfield Energy,100,United States,care-maintenance,shootaring-canyon-mill
+South Djengeldi (Nurlikum Mining JV),Orano,45,Uzbekistan,development,south-djengeldi-nurlikum
+South Djengeldi (Nurlikum Mining JV),Navoiyuran,45,Uzbekistan,development,south-djengeldi-nurlikum
+South Djengeldi (Nurlikum Mining JV),ITOCHU Corporation,10,Uzbekistan,development,south-djengeldi-nurlikum
+Wiluna / Lake Maitland,IsoEnergy,100,Australia,proposed,wiluna-lake-maitland
+Samphire (Blackbush / Plumbush),Alligator Energy,100,Australia,proposed,samphire
+Shirondukuyskoye (PIMCU molybdenum-uranium deposit),Rosatom (via PIMCU / Rosatom Nedra),,Russia,development,shirondukuyskoye
+Häggån,Aura Energy,100,Sweden,proposed,haggan
+Burke Hollow,Uranium Energy Corp,100,United States,ramp-up,burke-hollow
+Dewey Burdock,enCore Energy,100,United States,development,dewey-burdock
+Gas Hills (enCore),enCore Energy,100,United States,proposed,gas-hills
+Goliad,Uranium Energy Corp,100,United States,proposed,goliad
+Palangana ISR / Hobson CPP,Uranium Energy Corp,100,United States,care-maintenance,palangana-hobson
+Shirley Basin,Ur-Energy,100,United States,ramp-up,shirley-basin
+Upper Spring Creek (Brown / Brevard areas),enCore Energy,100,United States,ramp-up,upper-spring-creek
+Beisa (Beatrix 4 Shaft),Sibanye-Stillwater (vendor until completion; to hold ~40% of Neo Energy Metals),100,South Africa,proposed,beisa
+Kingsville Dome CPP,enCore Energy,100,United States,care-maintenance,kingsville-dome
+Bullfrog (Henry Mountains),Energy Fuels,100,United States,proposed,bullfrog
+Cerro Solo,Comisión Nacional de Energía Atómica (CNEA),100,Argentina,proposed,cerro-solo
+Honeymoon satellites (Jason's Deposit & Gould's Dam),Boss Energy,100,Australia,proposed,honeymoon-satellites
+Ludeman,Uranium Energy Corp,100,United States,development,ludeman
+Terrafame Sotkamo (uranium recovery plant),Finnish Minerals Group (state),56.2,Finland,ramp-up,terrafame-sotkamo
+Terrafame Sotkamo (uranium recovery plant),Trafigura / Galena funds,39.3,Finland,ramp-up,terrafame-sotkamo
+Terrafame Sotkamo (uranium recovery plant),Mandatum,4.4,Finland,ramp-up,terrafame-sotkamo
+Safonivske (Safonovka) ISL project,State of Ukraine (no current licence holder),,Ukraine,proposed,safonivske
+Sierra Pintada (San Rafael complex),Comisión Nacional de Energía Atómica (CNEA),100,Argentina,proposed,sierra-pintada
+Gchine (Gachin) mine and Bandar Abbas uranium plant,Atomic Energy Organization of Iran (state),100,Iran,closed,gchine
+Arnasay (Arnasoy),"Navoiyuran State Enterprise (Republic of Uzbekistan, Ministry of Economy and Finance)",100,Uzbekistan,development,arnasay
+Bigrlyi,Energy Metals (CGN-controlled),72.57,Australia,proposed,bigrlyi
+Bigrlyi,Northern Territory Uranium (Elevate Uranium),20.87,Australia,proposed,bigrlyi
+Bigrlyi,Noble Investments,6.56,Australia,proposed,bigrlyi
+Chongyi (Lujing / Taoshan granite deposits),China National Nuclear Corporation (via China National Uranium Corporation),100,China,care-maintenance,chongyi
+Cooke Uranium Project (tailings retreatment),Sibanye-Stillwater,100,South Africa,proposed,cooke-tailings
+Grants Precision ISR (Mt Taylor),General Atomics,100,United States,proposed,grants-precision-isr
+Imouraren,Republic of Niger (permit reverted June 2024; Orano/KEPCO claim under ICSID arbitration),,Niger,proposed,imouraren
+Inkai block 3 (Kazatomprom-SaUran),Kazatomprom,100,Kazakhstan,development,inkai-3
+Kara-Balta hydrometallurgical plant (Kara Balta Mining Combine),Kyrgyzaltyn OJSC (state-owned),,Kyrgyzstan,closed,kara-balta-mill
+Kvanefjeld (Kuannersuit),Energy Transition Minerals,100,Greenland,proposed,kvanefjeld
+Kyzyl-Ompol (Tash-Bulak / Kok-Moinok),Kyrgyzaltyn OJSC (state-owned),,Kyrgyzstan,proposed,kyzyl-ompol
+"La Sal Complex (La Sal, Pandora, Beaver, Energy Queen)",Energy Fuels,100,United States,operating,la-sal-complex
+Laguna Salada,Jaguar Uranium,100,Argentina,proposed,laguna-salada
+Manyingee / Carley Bore,Paladin Energy,100,Australia,proposed,manyingee-carley-bore
+Narigan uranium-molybdenum project,Atomic Energy Organization of Iran (state),100,Iran,development,narigan
+"Nurabad Mining Unit (Southern; Sabyrsay, Ingichki, Agron)","Navoiyuran State Enterprise (Republic of Uzbekistan, Ministry of Economy and Finance)",100,Uzbekistan,operating,navoiyuran-nurabad-mining-unit
+OCP / Uranext uranium-from-phosphoric-acid (Jorf Lasfar),OCP Group (via Uranext),,Morocco,proposed,jorf-lasfar-phosphate-uranium
+Pinyon Plain (formerly Canyon Mine),Energy Fuels,100,United States,operating,pinyon-plain
+Qabul Khel / Shanawa ISL (Bannu Basin - Kohat Plateau),Pakistan Atomic Energy Commission (state),100,Pakistan,operating,qabul-khel-shanawa
+Qinglong (volcanic deposit),China National Nuclear Corporation (via CNNC North Uranium Co.),100,China,care-maintenance,qinglong
+Rohil,"Uranium Corporation of India Ltd (state company: Government of India 75%, state utility NPCIL 25%)",100,India,proposed,rohil
+Sunday Mine Complex,Western Uranium & Vanadium,100,United States,care-maintenance,sunday-mine-complex
+Tony M,DISA Uranium,100,United States,care-maintenance,tony-m
+"Uchkuduk Mining Unit (Northern; Uchkuduk, Meylisay)","Navoiyuran State Enterprise (Republic of Uzbekistan, Ministry of Economy and Finance)",100,Uzbekistan,operating,navoiyuran-uchkuduk-mining-unit
+Valhalla / Mount Isa,Paladin Energy,100,Australia,proposed,valhalla-mount-isa
+Velvet-Wood,Anfield Energy,100,United States,development,velvet-wood
+Whirlwind,Energy Fuels,100,United States,development,whirlwind
+Wings (Leonardville) ISL project,Uranium One (Rosatom),100,Namibia,proposed,wings-leonardville
+Yeelirrie,Cameco,100,Australia,proposed,yeelirrie
+"Zafarabad Mining Unit (former Mining Directorate No. 5; Bukinay group, Sugraly, Kanimekh)","Navoiyuran State Enterprise (Republic of Uzbekistan, Ministry of Economy and Finance)",100,Uzbekistan,operating,navoiyuran-zafarabad-mining-unit

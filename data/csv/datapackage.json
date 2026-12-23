@@ -1,0 +1,2417 @@
+{
+ "profile": "tabular-data-package",
+ "name": "uranograph",
+ "title": "Uranograph uranium market data",
+ "description": "Issue 2, December 2026, as of 22 December 2026. tU is a tonne of uranium metal. 1 tU makes 2,599.8 lb of U3O8, the oxide that uranium is sold as.",
+ "homepage": "https://uranograph.com/data/",
+ "version": "2026.12",
+ "created": "2026-12-22T00:00:00Z",
+ "licenses": [
+  {
+   "title": "Each table has its own terms",
+   "path": "https://uranograph.com/data/#terms"
+  }
+ ],
+ "resources": [
+  {
+   "profile": "tabular-data-resource",
+   "name": "reactors",
+   "title": "Reactors",
+   "description": "877 power reactors: running, being built, planned, idle or shut.",
+   "path": "reactors.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 164359,
+   "rows": 877,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "name": "ODbL-1.0",
+     "title": "ODbL 1.0. Open Database License. Give credit, and share any adapted database under the same licence.",
+     "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IAEA PRIS",
+     "path": "https://pris.iaea.org/"
+    },
+    {
+     "title": "World Nuclear Association",
+     "path": "https://world-nuclear.org/"
+    },
+    {
+     "title": "GeoNuclearData (coordinates)",
+     "path": "https://github.com/cristianst85/GeoNuclearData"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "reactor",
+      "type": "string",
+      "description": "Name of the unit"
+     },
+     {
+      "name": "net_mwe",
+      "type": "number",
+      "description": "Electric power it can send to the grid",
+      "unit": "MWe"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "operating, construction, planned, idle or shutdown"
+     },
+     {
+      "name": "type",
+      "type": "string",
+      "description": "Reactor family. PWR and BWR are the common water-cooled kinds"
+     },
+     {
+      "name": "construction_year",
+      "type": "year",
+      "description": "Year of first concrete"
+     },
+     {
+      "name": "grid_year",
+      "type": "year",
+      "description": "Year it first sent power to the grid, or is expected to"
+     },
+     {
+      "name": "shutdown_year",
+      "type": "year",
+      "description": "Year it closed"
+     },
+     {
+      "name": "uranium_need_tu",
+      "type": "number",
+      "description": "About how much uranium it needs in a year of running. A model, not a measurement. Blank for closed units. For today’s total, add up only the operating rows",
+      "unit": "tU a year"
+     },
+     {
+      "name": "operator",
+      "type": "string",
+      "description": "Company that runs it"
+     },
+     {
+      "name": "site",
+      "type": "string",
+      "description": "Power station it belongs to"
+     },
+     {
+      "name": "design",
+      "type": "string",
+      "description": "Maker’s model name"
+     },
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Short fixed name for the reactor. Use it to join tables."
+     },
+     {
+      "name": "iso3",
+      "type": "string",
+      "description": "Three-letter country code. Use it to join tables, since names can differ"
+     },
+     {
+      "name": "world_region",
+      "type": "string",
+      "description": "Part of the world, as grouped on this site"
+     },
+     {
+      "name": "latitude",
+      "type": "number",
+      "description": "Position, north is positive",
+      "unit": "degrees"
+     },
+     {
+      "name": "longitude",
+      "type": "number",
+      "description": "Position, east is positive",
+      "unit": "degrees"
+     },
+     {
+      "name": "idle_since_year",
+      "type": "year",
+      "description": "Year a long stop began, also for units now back in use"
+     },
+     {
+      "name": "restart_year",
+      "type": "year",
+      "description": "Year a closed unit is due to run again"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Short remark. PRIS is the IAEA’s reactor list and WNA the World Nuclear Association"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "outlook_demand",
+   "title": "Demand outlook",
+   "description": "Uranium the world may need, as published by others. Not our forecast.",
+   "path": "outlook_demand.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 2660,
+   "rows": 13,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "CC BY 4.0 in part. The Red Book rows are CC BY 4.0, credit OECD-NEA and IAEA. The World Nuclear Association rows are quoted figures, credit the association.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "OECD-NEA and IAEA Red Book",
+     "path": "https://www.oecd-nea.org/"
+    },
+    {
+     "title": "World Nuclear Association",
+     "path": "https://world-nuclear.org/news-and-media/press-statements/world-nuclear-fuel-report-2025-investment-in-nuclear-fuel-cycle-needed-as-demand-for-nuclear-power-grows"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "publisher",
+      "type": "string",
+      "description": "Report the figure comes from"
+     },
+     {
+      "name": "scenario",
+      "type": "string",
+      "description": "Name of the case in that report"
+     },
+     {
+      "name": "year",
+      "type": "year",
+      "description": "Year the figure is for"
+     },
+     {
+      "name": "uranium_need_tu",
+      "type": "number",
+      "description": "Uranium reactors would need",
+      "unit": "tU a year"
+     },
+     {
+      "name": "published",
+      "type": "date",
+      "description": "Date of the report"
+     },
+     {
+      "name": "source_url",
+      "type": "string",
+      "format": "uri",
+      "description": "Where to read it"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "contracting_us",
+   "title": "US contracts",
+   "description": "Uranium US utilities signed for, received and loaded each year.",
+   "path": "contracting_us.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 888,
+   "rows": 23,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "Public domain. US government work. Please credit the US Energy Information Administration.",
+     "path": "https://uranograph.com/data/#contracting_us"
+    }
+   ],
+   "sources": [
+    {
+     "title": "EIA Uranium Marketing Annual Report",
+     "path": "https://www.eia.gov/uranium/marketing/"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "year",
+      "type": "year",
+      "description": "Calendar year"
+     },
+     {
+      "name": "new_contracts_max_tu",
+      "type": "number",
+      "description": "Uranium in contracts signed that year, if the buyers take the most they may",
+      "unit": "tU"
+     },
+     {
+      "name": "new_contracts_min_tu",
+      "type": "number",
+      "description": "The same, if they take the least",
+      "unit": "tU"
+     },
+     {
+      "name": "delivered_tu",
+      "type": "number",
+      "description": "Uranium delivered that year under all contracts",
+      "unit": "tU"
+     },
+     {
+      "name": "loaded_tu",
+      "type": "number",
+      "description": "Uranium in fuel loaded into reactors that year",
+      "unit": "tU"
+     },
+     {
+      "name": "loaded_is_preliminary",
+      "type": "boolean",
+      "description": "true if the loaded figure may still be revised"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "contracting_eu",
+   "title": "EU contracts",
+   "description": "Uranium EU utilities signed for, received and loaded each year.",
+   "path": "contracting_eu.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 650,
+   "rows": 23,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "Free with credit. You may reproduce it if you credit the Euratom Supply Agency.",
+     "path": "https://uranograph.com/data/#contracting_eu"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Euratom Supply Agency annual reports",
+     "path": "https://euratom-supply.ec.europa.eu/publications/esa-annual-reports_en"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "year",
+      "type": "year",
+      "description": "Calendar year. The group of countries grows over time, and leaves out the UK from 2021"
+     },
+     {
+      "name": "new_contracts_tu",
+      "type": "number",
+      "description": "Uranium in contracts signed that year. The agency stopped publishing it after 2008",
+      "unit": "tU"
+     },
+     {
+      "name": "delivered_tu",
+      "type": "number",
+      "description": "Uranium delivered that year",
+      "unit": "tU"
+     },
+     {
+      "name": "loaded_tu",
+      "type": "number",
+      "description": "Uranium in fuel loaded into reactors that year",
+      "unit": "tU"
+     },
+     {
+      "name": "new_long_term_contracts",
+      "type": "integer",
+      "description": "Contracts signed for more than 12 months of deliveries",
+      "unit": "contracts"
+     },
+     {
+      "name": "new_spot_contracts",
+      "type": "integer",
+      "description": "Contracts signed for one delivery, or up to 12 months of them",
+      "unit": "contracts"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "build_times",
+   "title": "Build times",
+   "description": "How long 669 finished reactors took, from first concrete to the grid.",
+   "path": "build_times.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 33444,
+   "rows": 669,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "name": "ODbL-1.0",
+     "title": "ODbL 1.0. Open Database License. Give credit, and share any adapted database under the same licence.",
+     "path": "https://opendatacommons.org/licenses/odbl/1-0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IAEA PRIS",
+     "path": "https://pris.iaea.org/"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "reactor",
+      "type": "string",
+      "description": "Name of the unit"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country"
+     },
+     {
+      "name": "construction_year",
+      "type": "year",
+      "description": "Year of first concrete"
+     },
+     {
+      "name": "grid_year",
+      "type": "year",
+      "description": "Year it first sent power to the grid"
+     },
+     {
+      "name": "years",
+      "type": "number",
+      "description": "Time between the two dates",
+      "unit": "years"
+     },
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Short fixed name for the reactor. Use it to join tables."
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "outlook_us_needs",
+   "title": "US needs ahead",
+   "description": "Uranium US reactors need in the years ahead: already under contract, and still to buy.",
+   "path": "outlook_us_needs.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 188,
+   "rows": 10,
+   "as_of": "2025-12-31",
+   "licenses": [
+    {
+     "title": "Public domain. US government work. Please credit the US Energy Information Administration.",
+     "path": "https://uranograph.com/data/#outlook_us_needs"
+    }
+   ],
+   "sources": [
+    {
+     "title": "EIA Uranium Marketing Annual Report",
+     "path": "https://www.eia.gov/uranium/marketing/table11.php"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "year",
+      "type": "year",
+      "description": "Year of delivery"
+     },
+     {
+      "name": "contracted_tu",
+      "type": "number",
+      "description": "Already under contract, if the buyers take the most they may",
+      "unit": "tU"
+     },
+     {
+      "name": "still_to_buy_tu",
+      "type": "number",
+      "description": "Not yet covered by a contract",
+      "unit": "tU"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "outlook_us_origins",
+   "title": "Where US buys",
+   "description": "Which countries the uranium bought by US utilities came from.",
+   "path": "outlook_us_origins.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 1288,
+   "rows": 70,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "Public domain. US government work. Please credit the US Energy Information Administration.",
+     "path": "https://uranograph.com/data/#outlook_us_origins"
+    }
+   ],
+   "sources": [
+    {
+     "title": "EIA Uranium Marketing Annual Report",
+     "path": "https://www.eia.gov/uranium/marketing/table3.php"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "origin",
+      "type": "string",
+      "description": "Country the uranium came from. Unknown and fully withheld origins are left out"
+     },
+     {
+      "name": "year",
+      "type": "year",
+      "description": "Year of delivery"
+     },
+     {
+      "name": "delivered_tu",
+      "type": "number",
+      "description": "Uranium delivered. Blank means the agency withheld the figure",
+      "unit": "tU"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "outlook_us_stocks",
+   "title": "US stocks",
+   "description": "Uranium held in the United States at the end of each year.",
+   "path": "outlook_us_stocks.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 411,
+   "rows": 23,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "Public domain. US government work. Please credit the US Energy Information Administration.",
+     "path": "https://uranograph.com/data/#outlook_us_stocks"
+    }
+   ],
+   "sources": [
+    {
+     "title": "EIA Uranium Marketing Annual Report",
+     "path": "https://www.eia.gov/uranium/marketing/summarytable3a.php"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "year",
+      "type": "year",
+      "description": "At the end of this year"
+     },
+     {
+      "name": "utilities_tu",
+      "type": "number",
+      "description": "Held by power companies",
+      "unit": "tU"
+     },
+     {
+      "name": "suppliers_tu",
+      "type": "number",
+      "description": "Held by traders, converters, enrichers, fuel makers and miners",
+      "unit": "tU"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "outlook_eu_stocks",
+   "title": "EU stocks",
+   "description": "Uranium held by EU utilities at the end of each year.",
+   "path": "outlook_eu_stocks.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 139,
+   "rows": 11,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "Free with credit. You may reproduce it if you credit the Euratom Supply Agency.",
+     "path": "https://uranograph.com/data/#outlook_eu_stocks"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Euratom Supply Agency annual reports",
+     "path": "https://euratom-supply.ec.europa.eu/publications/esa-annual-reports_en"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "year",
+      "type": "year",
+      "description": "At the end of this year. Includes the UK up to 2020"
+     },
+     {
+      "name": "utilities_tu",
+      "type": "number",
+      "description": "Held by power companies, all forms counted as natural uranium",
+      "unit": "tU"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "mines",
+   "title": "Mines",
+   "description": "146 uranium mines and projects: who owns them, how they work, what they make and what is planned. Most mines that closed long ago are not here.",
+   "path": "mines.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 102867,
+   "rows": 146,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
+     "path": "https://uranograph.com/data/#mines"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Company reports and filings, listed on each mine’s page",
+     "path": "https://uranograph.com/mines/"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "mine",
+      "type": "string",
+      "description": "Name of the mine or project"
+     },
+     {
+      "name": "latest_output_tu",
+      "type": "number",
+      "description": "Output in the latest year known, which is in latest_output_year. Blank means none, or not published",
+      "unit": "tU"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "operating, ramp-up, development, proposed, care-maintenance (paused) or closed"
+     },
+     {
+      "name": "latest_output_year",
+      "type": "year",
+      "description": "Last year it is known to have made uranium, looking back to 2019"
+     },
+     {
+      "name": "capacity_tu",
+      "type": "number",
+      "description": "Licensed or design output in a year. A mine can go over it",
+      "unit": "tU a year"
+     },
+     {
+      "name": "operator",
+      "type": "string",
+      "description": "Company that runs it"
+     },
+     {
+      "name": "owners",
+      "type": "string",
+      "description": "Owners and their shares. One row per owner in the Mine owners table"
+     },
+     {
+      "name": "method",
+      "type": "string",
+      "description": "How it is mined. ISR pumps liquid through the ore underground"
+     },
+     {
+      "name": "area",
+      "type": "string",
+      "description": "State, province or district"
+     },
+     {
+      "name": "planned_start_year",
+      "type": "year",
+      "description": "Year the owner planned to start or restart"
+     },
+     {
+      "name": "planned_output_tu",
+      "type": "number",
+      "description": "Output planned once at full speed",
+      "unit": "tU a year"
+     },
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Short fixed name for the mine. Use it to join tables."
+     },
+     {
+      "name": "iso3",
+      "type": "string",
+      "description": "Three-letter country code. Use it to join tables, since names can differ"
+     },
+     {
+      "name": "world_region",
+      "type": "string",
+      "description": "Part of the world, as grouped on this site"
+     },
+     {
+      "name": "latitude",
+      "type": "number",
+      "description": "Position, north is positive",
+      "unit": "degrees"
+     },
+     {
+      "name": "longitude",
+      "type": "number",
+      "description": "Position, east is positive",
+      "unit": "degrees"
+     },
+     {
+      "name": "tickers",
+      "type": "string",
+      "description": "Stock tickers of listed owners"
+     },
+     {
+      "name": "counted_in",
+      "type": "string",
+      "description": "If its output is counted in another row, the id of that row"
+     },
+     {
+      "name": "first_output_year",
+      "type": "year",
+      "description": "Year it first made uranium"
+     },
+     {
+      "name": "start_earliest_year",
+      "type": "year",
+      "description": "Early end of the start range used on this site"
+     },
+     {
+      "name": "start_latest_year",
+      "type": "year",
+      "description": "Late end of that range"
+     },
+     {
+      "name": "planned_output_low_tu",
+      "type": "number",
+      "description": "Low case",
+      "unit": "tU a year"
+     },
+     {
+      "name": "planned_output_high_tu",
+      "type": "number",
+      "description": "High case",
+      "unit": "tU a year"
+     },
+     {
+      "name": "ramp_up_years",
+      "type": "number",
+      "description": "Time from first output to full speed",
+      "unit": "years"
+     },
+     {
+      "name": "expected_end_year",
+      "type": "year",
+      "description": "Year mining is expected to stop"
+     },
+     {
+      "name": "guidance_year",
+      "type": "year",
+      "description": "Year of the owner’s own output target"
+     },
+     {
+      "name": "guidance_low_tu",
+      "type": "number",
+      "description": "Low end of that target",
+      "unit": "tU"
+     },
+     {
+      "name": "guidance_high_tu",
+      "type": "number",
+      "description": "High end of that target",
+      "unit": "tU"
+     },
+     {
+      "name": "cash_cost_usd_lb",
+      "type": "number",
+      "description": "Cost to mine and process a pound at this mine. See cost_kind before you compare. Blank if the owner gives only a company figure",
+      "unit": "USD per lb U3O8"
+     },
+     {
+      "name": "all_in_cost_usd_lb",
+      "type": "number",
+      "description": "The same with the spending needed to keep going. Some studies also count the cost of building the mine",
+      "unit": "USD per lb U3O8"
+     },
+     {
+      "name": "cost_kind",
+      "type": "string",
+      "description": "actual: what it cost. target: what the owner aims for. estimate: from a study or a plan, not a result"
+     },
+     {
+      "name": "cost_year",
+      "type": "year",
+      "description": "Year of the cost figure"
+     },
+     {
+      "name": "cost_basis",
+      "type": "string",
+      "description": "What the cost figure covers and where it is from, or why there is none. PEA, PFS, FS and DFS are project studies, from rough to detailed"
+     },
+     {
+      "name": "permits",
+      "type": "string",
+      "description": "Where it stands with permits"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Short remark. Mlb is a million pounds of U3O8. ISR and ISL both mean pumping liquid through the ore"
+     },
+     {
+      "name": "page",
+      "type": "string",
+      "format": "uri",
+      "description": "Its page on this site, if it has one"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "mines_output",
+   "title": "Mine output by year",
+   "description": "What 55 mines produced, year by year. Mines with no known output in these years are left out.",
+   "path": "mines_output.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 31493,
+   "rows": 381,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
+     "path": "https://uranograph.com/data/#mines_output"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Company reports and filings, listed on each mine’s page",
+     "path": "https://uranograph.com/mines/"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "mine",
+      "type": "string",
+      "description": "Name of the mine"
+     },
+     {
+      "name": "year",
+      "type": "year",
+      "description": "Calendar year"
+     },
+     {
+      "name": "output_tu",
+      "type": "number",
+      "description": "Uranium produced. 0 means none that year",
+      "unit": "tU"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country"
+     },
+     {
+      "name": "output_million_lb",
+      "type": "number",
+      "description": "The same in pounds of oxide",
+      "unit": "million lb U3O8"
+     },
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Same id as in the Mines table"
+     },
+     {
+      "name": "iso3",
+      "type": "string",
+      "description": "Three-letter country code. Use it to join tables, since names can differ"
+     },
+     {
+      "name": "is_expected",
+      "type": "boolean",
+      "description": "true if the source gave an expected figure, not a final one"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "mines_owners",
+   "title": "Mine owners",
+   "description": "Who owns how much of each mine and project.",
+   "path": "mines_owners.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 19180,
+   "rows": 200,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
+     "path": "https://uranograph.com/data/#mines_owners"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Company reports and filings, listed on each mine’s page",
+     "path": "https://uranograph.com/mines/"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "mine",
+      "type": "string",
+      "description": "Name of the mine or project"
+     },
+     {
+      "name": "owner",
+      "type": "string",
+      "description": "Company or state body"
+     },
+     {
+      "name": "share_pct",
+      "type": "number",
+      "description": "Share it owns. Blank means not published",
+      "unit": "%"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country of the mine"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "Status of the mine"
+     },
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Same id as in the Mines table"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "production_by_country",
+   "title": "Output by country",
+   "description": "Uranium mined in each country, year by year.",
+   "path": "production_by_country.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 14918,
+   "rows": 412,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to OECD-NEA and IAEA.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "OECD-NEA and IAEA Red Book",
+     "path": "https://www.oecd-nea.org/"
+    },
+    {
+     "title": "mines listed on this site, for the latest year",
+     "path": "https://uranograph.com/mines/"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country"
+     },
+     {
+      "name": "year",
+      "type": "year",
+      "description": "Calendar year"
+     },
+     {
+      "name": "output_tu",
+      "type": "number",
+      "description": "Uranium mined",
+      "unit": "tU"
+     },
+     {
+      "name": "output_million_lb",
+      "type": "number",
+      "description": "The same in pounds of oxide",
+      "unit": "million lb U3O8"
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "Red Book, or the sum of the mines listed on this site"
+     },
+     {
+      "name": "iso3",
+      "type": "string",
+      "description": "Three-letter country code. Use it to join tables, since names can differ"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "production_world",
+   "title": "World output",
+   "description": "Uranium mined worldwide, year by year.",
+   "path": "production_world.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 580,
+   "rows": 19,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to OECD-NEA and IAEA.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "OECD-NEA and IAEA Red Book",
+     "path": "https://www.oecd-nea.org/"
+    },
+    {
+     "title": "mines listed on this site, for the latest year",
+     "path": "https://uranograph.com/mines/"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "year",
+      "type": "year",
+      "description": "Calendar year"
+     },
+     {
+      "name": "output_tu",
+      "type": "number",
+      "description": "Uranium mined",
+      "unit": "tU"
+     },
+     {
+      "name": "output_million_lb",
+      "type": "number",
+      "description": "The same in pounds of oxide",
+      "unit": "million lb U3O8"
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "Red Book, or the sum of the mines listed on this site"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "mining_costs",
+   "title": "Mining costs",
+   "description": "What it costs producers to make a pound, in their own published figures.",
+   "path": "mining_costs.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 19403,
+   "rows": 70,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
+     "path": "https://uranograph.com/data/#mining_costs"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Company annual reports and reviews",
+     "path": "https://uranograph.com/#costs-block"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "company",
+      "type": "string",
+      "description": "Producer"
+     },
+     {
+      "name": "measure",
+      "type": "string",
+      "description": "Name of the cost measure. Companies define them differently, so compare with care"
+     },
+     {
+      "name": "period",
+      "type": "string",
+      "description": "Year, or part of a year"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "reported, part year, or company guidance"
+     },
+     {
+      "name": "cost_usd_lb",
+      "type": "number",
+      "description": "Cost per pound",
+      "unit": "USD per lb U3O8"
+     },
+     {
+      "name": "guidance_low_usd_lb",
+      "type": "number",
+      "description": "Low end of the company’s own target",
+      "unit": "USD per lb U3O8"
+     },
+     {
+      "name": "guidance_high_usd_lb",
+      "type": "number",
+      "description": "High end of that target",
+      "unit": "USD per lb U3O8"
+     },
+     {
+      "name": "converted_to_usd",
+      "type": "boolean",
+      "description": "true if the company reports in another currency"
+     },
+     {
+      "name": "definition",
+      "type": "string",
+      "description": "What the measure covers"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "secondary_supply",
+   "title": "Secondary supply",
+   "description": "Uranium that does not come from mines: stocks, recycling and re-enriched tails. An assumption, not a count.",
+   "path": "secondary_supply.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 45,
+   "rows": 2,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to OECD-NEA and IAEA.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "OECD-NEA and IAEA Red Book",
+     "path": "https://www.oecd-nea.org/upload/docs/application/pdf/2026-09/uranium_2026_-_resources_production_and_demand.pdf"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "year",
+      "type": "year",
+      "description": "Calendar year. This site draws a straight line between the two"
+     },
+     {
+      "name": "secondary_supply_tu",
+      "type": "number",
+      "description": "Uranium from sources other than mines",
+      "unit": "tU a year"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "prices_imf",
+   "title": "IMF monthly price",
+   "description": "The International Monetary Fund’s monthly average. It is not the spot price: since 2022 it has run about a fifth below it.",
+   "path": "prices_imf.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 5708,
+   "rows": 419,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "Non-commercial. Not for commercial use. Credit the International Monetary Fund.",
+     "path": "https://uranograph.com/data/#prices_imf"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IMF Primary Commodity Price System",
+     "path": "https://www.imf.org/en/Research/commodity-prices"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "month",
+      "type": "yearmonth",
+      "description": "Calendar month"
+     },
+     {
+      "name": "price_usd_lb",
+      "type": "number",
+      "description": "IMF average for that month, in the dollars of the day. Not the spot price: since 2022 it has run about a fifth below the month-end spot price that brokers publish",
+      "unit": "USD per lb U3O8"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "prices_us_paid",
+   "title": "US price paid",
+   "description": "Average price of all uranium delivered to US utilities each year.",
+   "path": "prices_us_paid.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 269,
+   "rows": 23,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "Public domain. US government work. Please credit the US Energy Information Administration.",
+     "path": "https://uranograph.com/data/#prices_us_paid"
+    }
+   ],
+   "sources": [
+    {
+     "title": "EIA Uranium Marketing Annual Report",
+     "path": "https://www.eia.gov/uranium/marketing/"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "year",
+      "type": "year",
+      "description": "Year of delivery"
+     },
+     {
+      "name": "price_usd_lb",
+      "type": "number",
+      "description": "Average price paid, spot and long-term contracts together, in the dollars of the day",
+      "unit": "USD per lb U3O8"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "prices_quotes",
+   "title": "Price quotes",
+   "description": "The latest published price for uranium, conversion and enrichment. One figure each, no history.",
+   "path": "prices_quotes.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 927,
+   "rows": 5,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "Quoted figures. Each is quoted from the publisher named in its row. Credit that publisher.",
+     "path": "https://uranograph.com/data/#prices_quotes"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Cameco",
+     "path": "https://www.cameco.com/invest/markets/uranium-price"
+    },
+    {
+     "title": "World Nuclear Association",
+     "path": "https://world-nuclear.org/"
+    },
+    {
+     "title": "EIA Uranium Marketing Annual Report",
+     "path": "https://www.eia.gov/uranium/marketing/"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "item",
+      "type": "string",
+      "description": "What is priced"
+     },
+     {
+      "name": "date",
+      "type": "string",
+      "description": "Month or year of the price"
+     },
+     {
+      "name": "price",
+      "type": "number",
+      "description": "Price",
+      "unit": "see price_unit"
+     },
+     {
+      "name": "price_unit",
+      "type": "string",
+      "description": "SWU is a unit of enrichment work"
+     },
+     {
+      "name": "detail",
+      "type": "string",
+      "description": "Kind of price and who published it"
+     },
+     {
+      "name": "source_url",
+      "type": "string",
+      "format": "uri",
+      "description": "Where to check it"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "funds_holdings",
+   "title": "Fund holdings",
+   "description": "Pounds of uranium held by the two big physical funds, on each report date.",
+   "path": "funds_holdings.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 2968,
+   "rows": 51,
+   "as_of": "2026-11-20",
+   "licenses": [
+    {
+     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
+     "path": "https://uranograph.com/data/#funds_holdings"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sprott Physical Uranium Trust",
+     "path": "https://sprott.com/investment-strategies/physical-commodity-funds/uranium/"
+    },
+    {
+     "title": "Yellow Cake plc",
+     "path": "https://www.yellowcakeplc.com/results-and-reports/"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "fund",
+      "type": "string",
+      "description": "Name of the fund"
+     },
+     {
+      "name": "ticker",
+      "type": "string",
+      "description": "Where it trades"
+     },
+     {
+      "name": "date",
+      "type": "date",
+      "description": "Date of the figure"
+     },
+     {
+      "name": "uranium_lb",
+      "type": "number",
+      "description": "Uranium held",
+      "unit": "lb U3O8"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "funds_latest",
+   "title": "Fund snapshot",
+   "description": "What each physical fund holds, what it is worth and how its shares are priced.",
+   "path": "funds_latest.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 503,
+   "rows": 2,
+   "as_of": "2026-11-20",
+   "licenses": [
+    {
+     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
+     "path": "https://uranograph.com/data/#funds_latest"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sprott Physical Uranium Trust",
+     "path": "https://sprott.com/investment-strategies/physical-commodity-funds/uranium/"
+    },
+    {
+     "title": "Yellow Cake plc",
+     "path": "https://www.yellowcakeplc.com/results-and-reports/"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "fund",
+      "type": "string",
+      "description": "Name of the fund"
+     },
+     {
+      "name": "ticker",
+      "type": "string",
+      "description": "Where it trades"
+     },
+     {
+      "name": "date",
+      "type": "date",
+      "description": "Date of the figures"
+     },
+     {
+      "name": "uranium_lb",
+      "type": "number",
+      "description": "Uranium held",
+      "unit": "lb U3O8"
+     },
+     {
+      "name": "net_assets_usd",
+      "type": "number",
+      "description": "Value of everything it owns, less debts",
+      "unit": "USD"
+     },
+     {
+      "name": "share_value",
+      "type": "number",
+      "description": "Net assets behind each share",
+      "unit": "see currency"
+     },
+     {
+      "name": "share_price",
+      "type": "number",
+      "description": "Market price of a share",
+      "unit": "see currency"
+     },
+     {
+      "name": "currency",
+      "type": "string",
+      "description": "Currency of the two share figures"
+     },
+     {
+      "name": "premium_pct",
+      "type": "number",
+      "description": "Share price against share value. Negative means a discount",
+      "unit": "%"
+     },
+     {
+      "name": "shares",
+      "type": "integer",
+      "description": "Shares in issue",
+      "unit": "shares"
+     },
+     {
+      "name": "source_url",
+      "type": "string",
+      "format": "uri",
+      "description": "Where to check it"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "funds_etfs",
+   "title": "Uranium ETFs",
+   "description": "Funds that hold shares in uranium and nuclear companies, by size.",
+   "path": "funds_etfs.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 901,
+   "rows": 8,
+   "as_of": "2026-11-19",
+   "licenses": [
+    {
+     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
+     "path": "https://uranograph.com/data/#funds_etfs"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Fund pages, linked in each row"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "ticker",
+      "type": "string",
+      "description": "Ticker"
+     },
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name of the fund"
+     },
+     {
+      "name": "assets_usd",
+      "type": "number",
+      "description": "Assets under management",
+      "unit": "USD"
+     },
+     {
+      "name": "date",
+      "type": "date",
+      "description": "Date of the figure"
+     },
+     {
+      "name": "source_url",
+      "type": "string",
+      "format": "uri",
+      "description": "Where to check it"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "news",
+   "title": "News",
+   "description": "About three months of uranium and nuclear news, one line each, with links.",
+   "path": "news.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 29251,
+   "rows": 72,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "Publishers’ own. Headlines belong to their publishers, so link to the original. The one-line summaries are ours. Credit Uranograph.",
+     "path": "https://uranograph.com/data/#news"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The publisher named in each row"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "Date published"
+     },
+     {
+      "name": "headline",
+      "type": "string",
+      "description": "Headline, as published"
+     },
+     {
+      "name": "publisher",
+      "type": "string",
+      "description": "Who published it"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "format": "uri",
+      "description": "The original"
+     },
+     {
+      "name": "topic",
+      "type": "string",
+      "description": "demand, supply, price, policy, fuel-cycle or corporate"
+     },
+     {
+      "name": "place",
+      "type": "string",
+      "description": "Country or region"
+     },
+     {
+      "name": "names",
+      "type": "string",
+      "description": "Companies and bodies mentioned"
+     },
+     {
+      "name": "tickers",
+      "type": "string",
+      "description": "Stock tickers mentioned"
+     },
+     {
+      "name": "summary",
+      "type": "string",
+      "description": "One line in our own words"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "filings",
+   "title": "Filings",
+   "description": "Recent reports to regulators by companies in uranium and nuclear fuel.",
+   "path": "filings.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 37820,
+   "rows": 124,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
+     "path": "https://uranograph.com/data/#filings"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The regulator linked in each row"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "Date filed"
+     },
+     {
+      "name": "company",
+      "type": "string",
+      "description": "Company"
+     },
+     {
+      "name": "ticker",
+      "type": "string",
+      "description": "Ticker"
+     },
+     {
+      "name": "form",
+      "type": "string",
+      "description": "Kind of filing. 8-K and 6-K report news, 10-Q is a quarterly report"
+     },
+     {
+      "name": "title",
+      "type": "string",
+      "description": "Title"
+     },
+     {
+      "name": "items",
+      "type": "string",
+      "description": "Item numbers on US forms"
+     },
+     {
+      "name": "summary",
+      "type": "string",
+      "description": "One line in our own words"
+     },
+     {
+      "name": "venue",
+      "type": "string",
+      "description": "Where it was filed"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "format": "uri",
+      "description": "The filing"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "companies",
+   "title": "Companies",
+   "description": "Listed companies in uranium and nuclear fuel, and where they file.",
+   "path": "companies.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 21583,
+   "rows": 70,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
+     "path": "https://uranograph.com/data/#companies"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Company reports and filings"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "company",
+      "type": "string",
+      "description": "Name"
+     },
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Short fixed name for the company. Use it to join tables."
+     },
+     {
+      "name": "tickers",
+      "type": "string",
+      "description": "Exchanges and tickers"
+     },
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Home country"
+     },
+     {
+      "name": "segment",
+      "type": "string",
+      "description": "Part of the fuel chain it works in"
+     },
+     {
+      "name": "role",
+      "type": "string",
+      "description": "What it does, in a line"
+     },
+     {
+      "name": "main_assets",
+      "type": "string",
+      "description": "Its best-known mines, plants or designs"
+     },
+     {
+      "name": "filings_venue",
+      "type": "string",
+      "description": "Where it files reports"
+     },
+     {
+      "name": "filings_url",
+      "type": "string",
+      "format": "uri",
+      "description": "Its filings"
+     },
+     {
+      "name": "investor_url",
+      "type": "string",
+      "format": "uri",
+      "description": "Its investor page"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "events",
+   "title": "Market events",
+   "description": "Dated events in uranium and nuclear power, as marked on the price chart.",
+   "path": "events.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 11718,
+   "rows": 41,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
+     "path": "https://uranograph.com/data/#events"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The page linked in each row"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "date",
+      "type": "date",
+      "description": "Date"
+     },
+     {
+      "name": "title",
+      "type": "string",
+      "description": "What happened"
+     },
+     {
+      "name": "detail",
+      "type": "string",
+      "description": "A little more"
+     },
+     {
+      "name": "topic",
+      "type": "string",
+      "description": "demand, supply, price, policy or finance"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "format": "uri",
+      "description": "Where to check it"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "changes",
+   "title": "Changes",
+   "description": "What changed since the last monthly issue, and what we corrected.",
+   "path": "changes.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 2392,
+   "rows": 19,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
+     "path": "https://uranograph.com/data/#changes"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Uranograph",
+     "path": "https://uranograph.com/changes/"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "issue",
+      "type": "yearmonth",
+      "description": "Month of the issue"
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "Kind of change. A correction fixes our own earlier mistake"
+     },
+     {
+      "name": "change",
+      "type": "string",
+      "description": "What changed"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "format": "uri",
+      "description": "Where to read more"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "scale",
+   "title": "Power sources",
+   "description": "Nuclear power sources from a coin-sized battery to the whole world fleet.",
+   "path": "scale.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 12819,
+   "rows": 26,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
+     "path": "https://uranograph.com/data/#scale"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The pages linked in each row"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name"
+     },
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Short fixed name for the power source. Use it to join tables."
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "Family it belongs to"
+     },
+     {
+      "name": "power_w",
+      "type": "number",
+      "description": "Power used to place it on the scale",
+      "unit": "W"
+     },
+     {
+      "name": "power_basis",
+      "type": "string",
+      "description": "What that power is: electric, heat or shaft"
+     },
+     {
+      "name": "electric_w",
+      "type": "number",
+      "description": "Electric power",
+      "unit": "W"
+     },
+     {
+      "name": "heat_w",
+      "type": "number",
+      "description": "Heat it makes",
+      "unit": "W"
+     },
+     {
+      "name": "year",
+      "type": "year",
+      "description": "Year it first ran or was announced"
+     },
+     {
+      "name": "fuel",
+      "type": "string",
+      "description": "Fuel"
+     },
+     {
+      "name": "about",
+      "type": "string",
+      "description": "One line about it"
+     },
+     {
+      "name": "about_as_much_as",
+      "type": "string",
+      "description": "A familiar comparison"
+     },
+     {
+      "name": "confidence",
+      "type": "string",
+      "description": "How sure we are: high or medium"
+     },
+     {
+      "name": "source_urls",
+      "type": "string",
+      "description": "Where to check it"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "facts",
+   "title": "Facts",
+   "description": "Sourced facts about uranium and the fuel cycle, with the working.",
+   "path": "facts.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 25723,
+   "rows": 49,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
+     "path": "https://uranograph.com/data/#facts"
+    }
+   ],
+   "sources": [
+    {
+     "title": "The pages linked in each row"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "statement",
+      "type": "string",
+      "description": "The fact in a sentence"
+     },
+     {
+      "name": "value",
+      "type": "number",
+      "description": "The number",
+      "unit": "see unit"
+     },
+     {
+      "name": "unit",
+      "type": "string",
+      "description": "Unit of the number"
+     },
+     {
+      "name": "topic",
+      "type": "string",
+      "description": "Group"
+     },
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Short fixed name for the fact. Use it to join tables."
+     },
+     {
+      "name": "detail",
+      "type": "string",
+      "description": "A little more"
+     },
+     {
+      "name": "working",
+      "type": "string",
+      "description": "How the number was worked out"
+     },
+     {
+      "name": "confidence",
+      "type": "string",
+      "description": "How sure we are: high or medium"
+     },
+     {
+      "name": "source_urls",
+      "type": "string",
+      "description": "Where to check it"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "sources",
+   "title": "Sources",
+   "description": "121 places to find uranium data, what each offers and on what terms.",
+   "path": "sources.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 34034,
+   "rows": 121,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
+     "path": "https://uranograph.com/data/#sources"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Uranograph",
+     "path": "https://uranograph.com/#sources"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "name",
+      "type": "string",
+      "description": "Name"
+     },
+     {
+      "name": "publisher",
+      "type": "string",
+      "description": "Who runs it"
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "format": "uri",
+      "description": "Address"
+     },
+     {
+      "name": "offers",
+      "type": "string",
+      "description": "What you can get there"
+     },
+     {
+      "name": "format",
+      "type": "string",
+      "description": "Format"
+     },
+     {
+      "name": "updated",
+      "type": "string",
+      "description": "How often it is updated"
+     },
+     {
+      "name": "cost",
+      "type": "string",
+      "description": "free, freemium or paid"
+     },
+     {
+      "name": "reuse",
+      "type": "string",
+      "description": "Our reading of its reuse terms. Check them yourself"
+     },
+     {
+      "name": "used_for",
+      "type": "string",
+      "description": "Parts of this site it feeds"
+     }
+    ]
+   }
+  }
+ ]
+}

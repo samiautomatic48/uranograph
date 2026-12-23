@@ -1,0 +1,413 @@
+country,year,output_tu,output_million_lb,basis,iso3
+Kazakhstan,2007,6633,17.244,Red Book,KAZ
+Kazakhstan,2008,8512,22.129,Red Book,KAZ
+Kazakhstan,2009,14020,36.449,Red Book,KAZ
+Kazakhstan,2010,17803,46.284,Red Book,KAZ
+Kazakhstan,2011,19450,50.566,Red Book,KAZ
+Kazakhstan,2012,21240,55.22,Red Book,KAZ
+Kazakhstan,2013,22513,58.529,Red Book,KAZ
+Kazakhstan,2014,22781,59.226,Red Book,KAZ
+Kazakhstan,2015,23806,61.891,Red Book,KAZ
+Kazakhstan,2016,24689,64.186,Red Book,KAZ
+Kazakhstan,2017,23391,60.812,Red Book,KAZ
+Kazakhstan,2018,21705,56.429,Red Book,KAZ
+Kazakhstan,2019,22808,59.296,Red Book,KAZ
+Kazakhstan,2020,19477,50.636,Red Book,KAZ
+Kazakhstan,2021,21834,56.764,Red Book,KAZ
+Kazakhstan,2022,21279,55.321,Red Book,KAZ
+Kazakhstan,2023,21112,54.887,Red Book,KAZ
+Kazakhstan,2024,23270,60.497,Red Book,KAZ
+Kazakhstan,2025,25839,67.176,Sum of listed mines,KAZ
+Canada,2007,9476,24.636,Red Book,CAN
+Canada,2008,9000,23.398,Red Book,CAN
+Canada,2009,10174,26.45,Red Book,CAN
+Canada,2010,9775,25.413,Red Book,CAN
+Canada,2011,9145,23.775,Red Book,CAN
+Canada,2012,8998,23.393,Red Book,CAN
+Canada,2013,9332,24.261,Red Book,CAN
+Canada,2014,9136,23.752,Red Book,CAN
+Canada,2015,13325,34.642,Red Book,CAN
+Canada,2016,14039,36.499,Red Book,CAN
+Canada,2017,13130,34.135,Red Book,CAN
+Canada,2018,6996,18.188,Red Book,CAN
+Canada,2019,6944,18.053,Red Book,CAN
+Canada,2020,3878,10.082,Red Book,CAN
+Canada,2021,4747,12.341,Red Book,CAN
+Canada,2022,7380,19.187,Red Book,CAN
+Canada,2023,10986,28.561,Red Book,CAN
+Canada,2024,14327,37.247,Red Book,CAN
+Canada,2025,13404,34.848,Sum of listed mines,CAN
+Australia,2007,8602,22.363,Red Book,AUS
+Australia,2008,8433,21.924,Red Book,AUS
+Australia,2009,7934,20.627,Red Book,AUS
+Australia,2010,5900,15.339,Red Book,AUS
+Australia,2011,5967,15.513,Red Book,AUS
+Australia,2012,7009,18.222,Red Book,AUS
+Australia,2013,6432,16.722,Red Book,AUS
+Australia,2014,5000,12.999,Red Book,AUS
+Australia,2015,5636,14.652,Red Book,AUS
+Australia,2016,6313,16.413,Red Book,AUS
+Australia,2017,5882,15.292,Red Book,AUS
+Australia,2018,6526,16.966,Red Book,AUS
+Australia,2019,6613,17.192,Red Book,AUS
+Australia,2020,6195,16.106,Red Book,AUS
+Australia,2021,3798,9.874,Red Book,AUS
+Australia,2022,4555,11.842,Red Book,AUS
+Australia,2023,4686,12.183,Red Book,AUS
+Australia,2024,4656,12.105,Red Book,AUS
+Australia,2025,5337,13.875,Sum of listed mines,AUS
+Namibia,2007,2832,7.363,Red Book,NAM
+Namibia,2008,4365,11.348,Red Book,NAM
+Namibia,2009,4626,12.027,Red Book,NAM
+Namibia,2010,4503,11.707,Red Book,NAM
+Namibia,2011,4078,10.602,Red Book,NAM
+Namibia,2012,4239,11.021,Red Book,NAM
+Namibia,2013,4264,11.086,Red Book,NAM
+Namibia,2014,3246,8.439,Red Book,NAM
+Namibia,2015,2992,7.779,Red Book,NAM
+Namibia,2016,3593,9.341,Red Book,NAM
+Namibia,2017,4221,10.974,Red Book,NAM
+Namibia,2018,5520,14.351,Red Book,NAM
+Namibia,2019,5103,13.267,Red Book,NAM
+Namibia,2020,5412,14.07,Red Book,NAM
+Namibia,2021,5754,14.959,Red Book,NAM
+Namibia,2022,5612,14.59,Red Book,NAM
+Namibia,2023,6986,18.162,Red Book,NAM
+Namibia,2024,7332,19.062,Red Book,NAM
+Namibia,2025,8860,23.034,Sum of listed mines,NAM
+Uzbekistan,2007,2270,5.902,Red Book,UZB
+Uzbekistan,2008,2283,5.935,Red Book,UZB
+Uzbekistan,2009,2657,6.908,Red Book,UZB
+Uzbekistan,2010,2874,7.472,Red Book,UZB
+Uzbekistan,2011,2500,6.5,Red Book,UZB
+Uzbekistan,2012,2400,6.24,Red Book,UZB
+Uzbekistan,2013,2400,6.24,Red Book,UZB
+Uzbekistan,2014,2700,7.019,Red Book,UZB
+Uzbekistan,2015,2400,6.24,Red Book,UZB
+Uzbekistan,2016,3325,8.644,Red Book,UZB
+Uzbekistan,2017,3400,8.839,Red Book,UZB
+Uzbekistan,2018,3450,8.969,Red Book,UZB
+Uzbekistan,2019,3500,9.099,Red Book,UZB
+Uzbekistan,2020,3512,9.13,Red Book,UZB
+Uzbekistan,2021,3526,9.167,Red Book,UZB
+Uzbekistan,2022,3561,9.258,Red Book,UZB
+Uzbekistan,2023,4050,10.529,Red Book,UZB
+Uzbekistan,2024,5200,13.519,Red Book,UZB
+Uzbekistan,2025,7000,18.199,Sum of listed mines,UZB
+Niger,2007,3193,8.301,Red Book,NER
+Niger,2008,2993,7.781,Red Book,NER
+Niger,2009,3245,8.436,Red Book,NER
+Niger,2010,4197,10.911,Red Book,NER
+Niger,2011,4264,11.086,Red Book,NER
+Niger,2012,4822,12.536,Red Book,NER
+Niger,2013,4528,11.772,Red Book,NER
+Niger,2014,4223,10.979,Red Book,NER
+Niger,2015,4116,10.701,Red Book,NER
+Niger,2016,3478,9.042,Red Book,NER
+Niger,2017,3484,9.058,Red Book,NER
+Niger,2018,2878,7.482,Red Book,NER
+Niger,2019,3053,7.937,Red Book,NER
+Niger,2020,2991,7.776,Red Book,NER
+Niger,2021,2248,5.844,Red Book,NER
+Niger,2022,2020,5.252,Red Book,NER
+Niger,2023,1130,2.938,Red Book,NER
+Niger,2024,959,2.493,Red Book,NER
+Niger,2025,300,0.78,Sum of listed mines,NER
+Russia,2007,3413,8.873,Red Book,RUS
+Russia,2008,3521,9.154,Red Book,RUS
+Russia,2009,3565,9.268,Red Book,RUS
+Russia,2010,3563,9.263,Red Book,RUS
+Russia,2011,2993,7.781,Red Book,RUS
+Russia,2012,2862,7.441,Red Book,RUS
+Russia,2013,3135,8.15,Red Book,RUS
+Russia,2014,2991,7.776,Red Book,RUS
+Russia,2015,3055,7.942,Red Book,RUS
+Russia,2016,3005,7.812,Red Book,RUS
+Russia,2017,2917,7.584,Red Book,RUS
+Russia,2018,2904,7.55,Red Book,RUS
+Russia,2019,2900,7.539,Red Book,RUS
+Russia,2020,2846,7.399,Red Book,RUS
+Russia,2021,2635,6.85,Red Book,RUS
+Russia,2022,2508,6.52,Red Book,RUS
+Russia,2023,2710,7.045,Red Book,RUS
+Russia,2024,2738,7.118,Red Book,RUS
+Russia,2025,2623,6.819,Sum of listed mines,RUS
+China,2007,710,1.846,Red Book,CHN
+China,2008,770,2.002,Red Book,CHN
+China,2009,1200,3.12,Red Book,CHN
+China,2010,1350,3.51,Red Book,CHN
+China,2011,1400,3.64,Red Book,CHN
+China,2012,1450,3.77,Red Book,CHN
+China,2013,1500,3.9,Red Book,CHN
+China,2014,1550,4.03,Red Book,CHN
+China,2015,1600,4.16,Red Book,CHN
+China,2016,1650,4.29,Red Book,CHN
+China,2017,1580,4.108,Red Book,CHN
+China,2018,1620,4.212,Red Book,CHN
+China,2019,1600,4.16,Red Book,CHN
+China,2020,1600,4.16,Red Book,CHN
+China,2021,1540,4.004,Red Book,CHN
+China,2022,1550,4.03,Red Book,CHN
+China,2023,1728,4.492,Red Book,CHN
+China,2024,1956,5.085,Red Book,CHN
+China,2025,2160,5.616,Sum of listed mines,CHN
+United States,2007,1747,4.542,Red Book,USA
+United States,2008,1492,3.879,Red Book,USA
+United States,2009,1594,4.144,Red Book,USA
+United States,2010,1630,4.238,Red Book,USA
+United States,2011,1582,4.113,Red Book,USA
+United States,2012,1667,4.334,Red Book,USA
+United States,2013,1792,4.659,Red Book,USA
+United States,2014,1889,4.911,Red Book,USA
+United States,2015,1427,3.71,Red Book,USA
+United States,2016,979,2.545,Red Book,USA
+United States,2017,442,1.149,Red Book,USA
+United States,2018,277,0.72,Red Book,USA
+United States,2019,67,0.174,Red Book,USA
+United States,2020,76,0.198,Red Book,USA
+United States,2021,8,0.021,Red Book,USA
+United States,2022,75,0.195,Red Book,USA
+United States,2023,19,0.049,Red Book,USA
+United States,2024,260,0.676,Red Book,USA
+United States,2025,833,2.166,Sum of listed mines,USA
+Ukraine,2007,800,2.08,Red Book,UKR
+Ukraine,2008,830,2.158,Red Book,UKR
+Ukraine,2009,815,2.119,Red Book,UKR
+Ukraine,2010,837,2.176,Red Book,UKR
+Ukraine,2011,873,2.27,Red Book,UKR
+Ukraine,2012,1012,2.631,Red Book,UKR
+Ukraine,2013,926,2.407,Red Book,UKR
+Ukraine,2014,954,2.48,Red Book,UKR
+Ukraine,2015,824,2.142,Red Book,UKR
+Ukraine,2016,808,2.101,Red Book,UKR
+Ukraine,2017,707,1.838,Red Book,UKR
+Ukraine,2018,790,2.054,Red Book,UKR
+Ukraine,2019,750,1.95,Red Book,UKR
+Ukraine,2020,711,1.848,Red Book,UKR
+Ukraine,2021,496,1.29,Red Book,UKR
+Ukraine,2022,120,0.312,Red Book,UKR
+Ukraine,2023,350,0.91,Red Book,UKR
+Ukraine,2024,329,0.855,Red Book,UKR
+Ukraine,2025,300,0.78,Sum of listed mines,UKR
+India,2007,250,0.65,Red Book,IND
+India,2008,250,0.65,Red Book,IND
+India,2009,290,0.754,Red Book,IND
+India,2010,400,1.04,Red Book,IND
+India,2011,400,1.04,Red Book,IND
+India,2012,385,1.001,Red Book,IND
+India,2013,385,1.001,Red Book,IND
+India,2014,385,1.001,Red Book,IND
+India,2015,385,1.001,Red Book,IND
+India,2016,385,1.001,Red Book,IND
+India,2017,400,1.04,Red Book,IND
+India,2018,400,1.04,Red Book,IND
+India,2019,400,1.04,Red Book,IND
+India,2020,540,1.404,Red Book,IND
+India,2021,450,1.17,Red Book,IND
+India,2022,488,1.269,Red Book,IND
+India,2023,485,1.261,Red Book,IND
+India,2024,485,1.261,Red Book,IND
+India,2025,485,1.261,Sum of listed mines,IND
+South Africa,2007,540,1.404,Red Book,ZAF
+South Africa,2008,566,1.471,Red Book,ZAF
+South Africa,2009,563,1.464,Red Book,ZAF
+South Africa,2010,582,1.513,Red Book,ZAF
+South Africa,2011,556,1.445,Red Book,ZAF
+South Africa,2012,467,1.214,Red Book,ZAF
+South Africa,2013,531,1.38,Red Book,ZAF
+South Africa,2014,566,1.471,Red Book,ZAF
+South Africa,2015,393,1.022,Red Book,ZAF
+South Africa,2016,490,1.274,Red Book,ZAF
+South Africa,2017,308,0.801,Red Book,ZAF
+South Africa,2018,346,0.9,Red Book,ZAF
+South Africa,2019,346,0.9,Red Book,ZAF
+South Africa,2020,250,0.65,Red Book,ZAF
+South Africa,2021,192,0.499,Red Book,ZAF
+South Africa,2022,200,0.52,Red Book,ZAF
+South Africa,2023,132,0.343,Red Book,ZAF
+South Africa,2024,235,0.611,Red Book,ZAF
+South Africa,2025,190,0.494,Sum of listed mines,ZAF
+Malawi,2007,0,0,Red Book,MWI
+Malawi,2008,0,0,Red Book,MWI
+Malawi,2009,90,0.234,Red Book,MWI
+Malawi,2010,681,1.77,Red Book,MWI
+Malawi,2011,842,2.189,Red Book,MWI
+Malawi,2012,1103,2.868,Red Book,MWI
+Malawi,2013,1132,2.943,Red Book,MWI
+Malawi,2014,369,0.959,Red Book,MWI
+Malawi,2015,0,0,Red Book,MWI
+Malawi,2016,0,0,Red Book,MWI
+Malawi,2017,0,0,Red Book,MWI
+Malawi,2018,0,0,Red Book,MWI
+Malawi,2019,0,0,Red Book,MWI
+Malawi,2020,0,0,Red Book,MWI
+Malawi,2021,0,0,Red Book,MWI
+Malawi,2022,0,0,Red Book,MWI
+Malawi,2023,0,0,Red Book,MWI
+Malawi,2024,0,0,Red Book,MWI
+Malawi,2025,38,0.099,Sum of listed mines,MWI
+Czechia,2007,307,0.798,Red Book,CZE
+Czechia,2008,275,0.715,Red Book,CZE
+Czechia,2009,258,0.671,Red Book,CZE
+Czechia,2010,254,0.66,Red Book,CZE
+Czechia,2011,229,0.595,Red Book,CZE
+Czechia,2012,228,0.593,Red Book,CZE
+Czechia,2013,215,0.559,Red Book,CZE
+Czechia,2014,154,0.4,Red Book,CZE
+Czechia,2015,152,0.395,Red Book,CZE
+Czechia,2016,138,0.359,Red Book,CZE
+Czechia,2017,64,0.166,Red Book,CZE
+Czechia,2018,34,0.088,Red Book,CZE
+Czechia,2019,39,0.101,Red Book,CZE
+Czechia,2020,34,0.088,Red Book,CZE
+Czechia,2021,34,0.088,Red Book,CZE
+Czechia,2022,26,0.068,Red Book,CZE
+Czechia,2023,24,0.062,Red Book,CZE
+Czechia,2024,17,0.044,Red Book,CZE
+Brazil,2007,300,0.78,Red Book,BRA
+Brazil,2008,330,0.858,Red Book,BRA
+Brazil,2009,347,0.902,Red Book,BRA
+Brazil,2010,148,0.385,Red Book,BRA
+Brazil,2011,265,0.689,Red Book,BRA
+Brazil,2012,326,0.848,Red Book,BRA
+Brazil,2013,192,0.499,Red Book,BRA
+Brazil,2014,55,0.143,Red Book,BRA
+Brazil,2015,44,0.114,Red Book,BRA
+Brazil,2016,0,0,Red Book,BRA
+Brazil,2017,0,0,Red Book,BRA
+Brazil,2018,0,0,Red Book,BRA
+Brazil,2019,0,0,Red Book,BRA
+Brazil,2020,0,0,Red Book,BRA
+Brazil,2021,29,0.075,Red Book,BRA
+Brazil,2022,43,0.112,Red Book,BRA
+Brazil,2023,91,0.237,Red Book,BRA
+Brazil,2024,85,0.221,Red Book,BRA
+Brazil,2025,64,0.166,Sum of listed mines,BRA
+Pakistan,2007,40,0.104,Red Book,PAK
+Pakistan,2008,45,0.117,Red Book,PAK
+Pakistan,2009,50,0.13,Red Book,PAK
+Pakistan,2010,45,0.117,Red Book,PAK
+Pakistan,2011,45,0.117,Red Book,PAK
+Pakistan,2012,45,0.117,Red Book,PAK
+Pakistan,2013,45,0.117,Red Book,PAK
+Pakistan,2014,45,0.117,Red Book,PAK
+Pakistan,2015,45,0.117,Red Book,PAK
+Pakistan,2016,45,0.117,Red Book,PAK
+Pakistan,2017,45,0.117,Red Book,PAK
+Pakistan,2018,45,0.117,Red Book,PAK
+Pakistan,2019,45,0.117,Red Book,PAK
+Pakistan,2020,35,0.091,Red Book,PAK
+Pakistan,2021,47,0.122,Red Book,PAK
+Pakistan,2022,50,0.13,Red Book,PAK
+Pakistan,2023,50,0.13,Red Book,PAK
+Pakistan,2024,50,0.13,Red Book,PAK
+Pakistan,2025,50,0.13,Sum of listed mines,PAK
+Romania,2007,80,0.208,Red Book,ROU
+Romania,2008,80,0.208,Red Book,ROU
+Romania,2009,80,0.208,Red Book,ROU
+Romania,2010,80,0.208,Red Book,ROU
+Romania,2011,80,0.208,Red Book,ROU
+Romania,2012,80,0.208,Red Book,ROU
+Romania,2013,80,0.208,Red Book,ROU
+Romania,2014,80,0.208,Red Book,ROU
+Romania,2015,75,0.195,Red Book,ROU
+Romania,2016,0,0,Red Book,ROU
+Romania,2017,0,0,Red Book,ROU
+Romania,2018,0,0,Red Book,ROU
+Romania,2019,0,0,Red Book,ROU
+Romania,2020,0,0,Red Book,ROU
+Romania,2021,0,0,Red Book,ROU
+Romania,2022,0,0,Red Book,ROU
+Romania,2023,0,0,Red Book,ROU
+Romania,2024,0.7,0.002,Red Book,ROU
+Germany,2007,41,0.107,Red Book,DEU
+Germany,2008,0,0,Red Book,DEU
+Germany,2009,0,0,Red Book,DEU
+Germany,2010,8,0.021,Red Book,DEU
+Germany,2011,51,0.133,Red Book,DEU
+Germany,2012,50,0.13,Red Book,DEU
+Germany,2013,27,0.07,Red Book,DEU
+Germany,2014,33,0.086,Red Book,DEU
+Germany,2015,0,0,Red Book,DEU
+Germany,2016,45,0.117,Red Book,DEU
+Germany,2017,34,0.088,Red Book,DEU
+Germany,2018,0,0,Red Book,DEU
+Germany,2019,30,0.078,Red Book,DEU
+Germany,2020,7,0.018,Red Book,DEU
+Germany,2021,0,0,Red Book,DEU
+Germany,2022,0,0,Red Book,DEU
+Germany,2023,0,0,Red Book,DEU
+Germany,2024,0,0,Red Book,DEU
+Iran,2007,5,0.013,Red Book,IRN
+Iran,2008,6,0.016,Red Book,IRN
+Iran,2009,8,0.021,Red Book,IRN
+Iran,2010,7,0.018,Red Book,IRN
+Iran,2011,12,0.031,Red Book,IRN
+Iran,2012,24,0.062,Red Book,IRN
+Iran,2013,8,0.021,Red Book,IRN
+Iran,2014,11,0.029,Red Book,IRN
+Iran,2015,10,0.026,Red Book,IRN
+Iran,2016,8,0.021,Red Book,IRN
+Iran,2017,15,0.039,Red Book,IRN
+Iran,2018,20,0.052,Red Book,IRN
+Iran,2019,21,0.055,Red Book,IRN
+Iran,2020,21,0.055,Red Book,IRN
+Iran,2021,21,0.055,Red Book,IRN
+Iran,2022,21,0.055,Red Book,IRN
+Iran,2023,21,0.055,Red Book,IRN
+Iran,2024,21,0.055,Red Book,IRN
+Iran,2025,21,0.055,Sum of listed mines,IRN
+France,2007,2,0.005,Red Book,FRA
+France,2008,5,0.013,Red Book,FRA
+France,2009,8,0.021,Red Book,FRA
+France,2010,9,0.023,Red Book,FRA
+France,2011,6,0.016,Red Book,FRA
+France,2012,3,0.008,Red Book,FRA
+France,2013,5,0.013,Red Book,FRA
+France,2014,3,0.008,Red Book,FRA
+France,2015,2,0.005,Red Book,FRA
+France,2016,3,0.008,Red Book,FRA
+France,2017,2,0.005,Red Book,FRA
+France,2018,0,0,Red Book,FRA
+France,2019,2,0.005,Red Book,FRA
+France,2020,0,0,Red Book,FRA
+France,2021,0,0,Red Book,FRA
+France,2022,0,0,Red Book,FRA
+France,2023,0,0,Red Book,FRA
+France,2024,0,0,Red Book,FRA
+Hungary,2007,1,0.003,Red Book,HUN
+Hungary,2008,1,0.003,Red Book,HUN
+Hungary,2009,1,0.003,Red Book,HUN
+Hungary,2010,6,0.016,Red Book,HUN
+Hungary,2011,2,0.005,Red Book,HUN
+Hungary,2012,1,0.003,Red Book,HUN
+Hungary,2013,3,0.008,Red Book,HUN
+Hungary,2014,2,0.005,Red Book,HUN
+Hungary,2015,4,0.01,Red Book,HUN
+Hungary,2016,4,0.01,Red Book,HUN
+Hungary,2017,3,0.008,Red Book,HUN
+Hungary,2018,5,0.013,Red Book,HUN
+Hungary,2019,3,0.008,Red Book,HUN
+Hungary,2020,3,0.008,Red Book,HUN
+Hungary,2021,2,0.005,Red Book,HUN
+Hungary,2022,2,0.005,Red Book,HUN
+Hungary,2023,3,0.008,Red Book,HUN
+Hungary,2024,3,0.008,Red Book,HUN
+Bulgaria,2007,2,0.005,Red Book,BGR
+Bulgaria,2008,1,0.003,Red Book,BGR
+Bulgaria,2009,1,0.003,Red Book,BGR
+Bulgaria,2010,1,0.003,Red Book,BGR
+Bulgaria,2011,0,0,Red Book,BGR
+Bulgaria,2012,0,0,Red Book,BGR
+Bulgaria,2013,0,0,Red Book,BGR
+Bulgaria,2014,0,0,Red Book,BGR
+Bulgaria,2015,0,0,Red Book,BGR
+Bulgaria,2016,0,0,Red Book,BGR
+Bulgaria,2017,0,0,Red Book,BGR
+Bulgaria,2018,0,0,Red Book,BGR
+Bulgaria,2019,0,0,Red Book,BGR
+Bulgaria,2020,0,0,Red Book,BGR
+Bulgaria,2021,0,0,Red Book,BGR
+Bulgaria,2022,0,0,Red Book,BGR
+Bulgaria,2023,0,0,Red Book,BGR
+Bulgaria,2024,0,0,Red Book,BGR

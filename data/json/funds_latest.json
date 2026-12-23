@@ -1,0 +1,4 @@
+[
+{"fund":"Sprott Physical Uranium Trust","ticker":"TSX: U.UN (CAD) / U.U (USD)","date":"2026-11-20","uranium_lb":81697348,"net_assets_usd":7433278065,"share_value":21.6,"share_price":17.22,"currency":"USD","premium_pct":-20.27,"shares":344156215,"source_url":"https://sprott.com/investment-strategies/physical-commodity-funds/uranium/"},
+{"fund":"Yellow Cake plc","ticker":"LSE (AIM): YCA","date":"2026-11-10","uranium_lb":24374996,"net_assets_usd":2272000000,"share_value":6.78,"share_price":5.24,"currency":"GBP","premium_pct":-22.7,"shares":251295208,"source_url":"https://www.yellowcakeplc.com/wp-content/uploads/2026/11/Yellow-Cake_November-2026_Investor-Presentation.pdf"}
+]

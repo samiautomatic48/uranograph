@@ -57,7 +57,7 @@
       U.stats(U.$('#price-stats'), items);
       if (!full) {
         const fig = host.closest('.fig');
-        const note = U.el('p', { class: 'note' }, 'The line is the International Monetary Fund’s monthly average, which is free to reuse. Since 2021 it has run 15 to 25 percent below the month-end spot price that brokers publish. ');
+        const note = U.el('p', { class: 'note' }, 'The line is the International Monetary Fund’s monthly average, which is free to reuse. Since 2022 it has run about a fifth below the month-end spot price that brokers publish. ');
         if (C && C.url) { note.appendChild(document.createTextNode('The broker figures above are quoted from ')); note.appendChild(U.el('a', { href: C.url, target: '_blank', rel: 'noopener noreferrer', text: 'Cameco’s price page' })); note.appendChild(document.createTextNode('; their full history is licensed and is not reproduced here.')); }
         fig.insertBefore(note, U.$('.fig__tools', fig));
       }

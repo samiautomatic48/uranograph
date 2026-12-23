@@ -1,0 +1,21 @@
+[
+{"issue":"2026-12","kind":"Price","change":"Month-end spot was $89.78 for November 2026, down $1.77 from October 2026.","url":null},
+{"issue":"2026-12","kind":"Price","change":"The long-term price was $98.50 for November 2026, up $0.50 from October 2026.","url":null},
+{"issue":"2026-12","kind":"Approved","change":"EDF's board approved six new reactors in France, the first due in 2038. Four more units join the planned list.","url":"https://www.world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision"},
+{"issue":"2026-12","kind":"New power","change":"San'ao 2 (China) joined the grid.","url":null},
+{"issue":"2026-12","kind":"Started","change":"Taishan 3 (China) is now under construction.","url":null},
+{"issue":"2026-12","kind":"Mine","change":"Upper Spring Creek (United States) is now ramping up; it was in development.","url":null},
+{"issue":"2026-12","kind":"Dropped","change":"Romania's six planned NuScale units at Doicești come off the list; the search for a design starts again.","url":"https://www.world-nuclear-news.org/articles/romania-set-to-restart-technology-search-for-smr-project"},
+{"issue":"2026-12","kind":"No date","change":"Tiris (Mauritania) no longer has a set start year; it was 2028.","url":"https://uranograph.com/mines/tiris/"},
+{"issue":"2026-12","kind":"Guidance","change":"White Mesa Mill (United States) now guides to 615–769 tU for 2026, from 577–962.","url":"https://uranograph.com/mines/white-mesa-mill/"},
+{"issue":"2026-12","kind":"New date","change":"Kozloduy 7 (Bulgaria) is now due in 2038, not 2035.","url":null},
+{"issue":"2026-12","kind":"New date","change":"Kozloduy 8 (Bulgaria) is now due in 2039, not 2037.","url":null},
+{"issue":"2026-12","kind":"New date","change":"San'ao 4 (China) is now due in 2030, not 2032.","url":null},
+{"issue":"2026-12","kind":"New date","change":"Whirlwind (United States) now plans first output in 2028, not 2027.","url":null},
+{"issue":"2026-12","kind":"Correction","change":"Hanbit 1, Hanbit 2 and Wolsong 2 in South Korea were counted as running. All three stopped when their licences ran out. The running total is now 415.","url":null},
+{"issue":"2026-12","kind":"Correction","change":"Kazakhstan's 150,000-tonne uranium reserve is a goal for 2050, not 2027 as our November news item said.","url":null},
+{"issue":"2026-12","kind":"Correction","change":"Russia's planned reactors now follow the government's own 2024 plan, which moves several dates.","url":null},
+{"issue":"2026-12","kind":"Correction","change":"The mines table left the planned output column blank, and the scale drawing labelled milliwatts as MW. Both are fixed.","url":null},
+{"issue":"2026-12","kind":"Correction","change":"Every mine record and every reactor being built, planned or idle was checked again at its source, which led to 584 corrections to dates, capacities, owners, locations and notes.","url":null},
+{"issue":"2026-12","kind":"Correction","change":"The balance held today's mines at a flat rate. It now follows owners' own published plans by year where they exist, which lowers mine supply in 2035 by about 11,800 tU (31 million lb).","url":null}
+]

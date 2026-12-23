@@ -1,0 +1,111 @@
+/* /owners/: a map whose land is shared out by tonnes of uranium. Colours are the site's own tokens, mixed with paper. */
+.own { --land-u: var(--paper); --land-s0: color-mix(in srgb, var(--supply) 58%, var(--paper)); --land-s1: color-mix(in srgb, var(--supply) 42%, var(--paper)); --land-s2: color-mix(in srgb, var(--supply) 28%, var(--paper)); --land-p0: var(--paper-2); --land-p1: color-mix(in srgb, var(--ink) 3.5%, var(--paper-2)); --land-p2: color-mix(in srgb, var(--ink) 7%, var(--paper-2)); --land-sea: var(--paper); }
+.own [hidden] { display: none; }
+/* the headline beside its sentence, so the map starts higher on a wide screen */
+@media (min-width: 900px) { .doc__head { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); column-gap: var(--s6); padding-block: var(--s6) var(--s5); } .doc__head > .label { grid-column: 1 / -1; } .doc__head .lede { align-self: end; } .doc__head h1 { grid-row: 2 / span 2; } .doc__go { margin: 0; } }
+.own-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s3) var(--s5); margin-bottom: var(--s4); }
+.own-seg button { min-height: 44px; padding-inline: 14px; }
+.own-total { font-size: var(--t-small); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.own-total b { font-size: clamp(1.5rem, 1.6vw + 1rem, 2.1rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1; color: var(--ink); font-variation-settings: "wdth" 104; }
+
+.own-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s6) var(--s6); align-items: start; }
+.own-fig { min-width: 0; }
+/* the frame of an atlas plate: a fine line, then a ruler of black and white bars */
+.own-frame { position: relative; border: 1px solid var(--ink); padding: 7px; background: var(--paper-2); }
+.own-frame::before { content: ""; position: absolute; inset: 1px; pointer-events: none; --x: linear-gradient(90deg, var(--ink) 50%, transparent 50%); --y: linear-gradient(0deg, var(--ink) 50%, transparent 50%);
+  background: var(--x) 0 0 / 48px 4px round no-repeat, var(--x) 0 100% / 48px 4px round no-repeat, var(--y) 0 0 / 4px 48px no-repeat round, var(--y) 100% 0 / 4px 48px no-repeat round; }
+.own-map { position: relative; width: 100%; height: auto; background: var(--land-sea); border: 1px solid var(--ink); touch-action: manipulation; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+.own-map--wide { display: none; }
+.own-map--tall { max-width: none; }
+@media (min-width: 640px) { .own-map--wide { display: block; } .own-map--tall { display: none; } }
+
+.own-map path, .own-map use { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.own-shore use { stroke: var(--ink-3); }
+.own-shore .own-shore__in { stroke: var(--land-sea); }
+.own-map .t-s0 { fill: var(--land-s0); } .own-map .t-s1 { fill: var(--land-s1); } .own-map .t-s2 { fill: var(--land-s2); }
+.own-map .t-p0 { fill: var(--land-p0); } .own-map .t-p1 { fill: var(--land-p1); } .own-map .t-p2 { fill: var(--land-p2); } .own-map .t-u { fill: var(--land-sea); }
+.own-edge use { fill: none !important; stroke-width: 13; stroke: var(--supply); stroke-opacity: 0.36; }
+.own-edge [class*="t-p"] { stroke: var(--ink); stroke-opacity: 0.07; }
+.own-mines path { stroke: var(--ink); stroke-opacity: 0.8; stroke-width: 0.9; stroke-dasharray: 0.1 2.6; pointer-events: all; }
+.own-map[data-live] .own-mines path { cursor: pointer; }
+.own-line path, .own-line use { stroke: var(--ink); stroke-width: 1.5; pointer-events: none; }
+.own-line--in path { stroke-width: 0.9; }
+.own-map .own-coast { stroke: var(--ink); stroke-width: 2.2; pointer-events: none; }
+.own-map--tall .own-edge use { stroke-width: 6; }
+.own-map--tall .own-mines path { stroke-width: 0.8; stroke-opacity: 0.9; stroke-dasharray: 0.5 1.7; }
+.own-map--tall .own-line use { stroke-width: 0.85; } .own-map--tall .own-line--in path { stroke-width: 0.5; } .own-map--tall .own-coast { stroke-width: 1.25; }
+.own-names { pointer-events: none; }
+.own-map text { font-family: var(--f-sans); font-weight: 640; font-variation-settings: "wdth" 100; fill: var(--ink); text-anchor: middle; }
+.own-names text { paint-order: stroke; stroke: var(--halo); stroke-width: 0.28em; stroke-linejoin: round; }
+.h-s0 { --halo: var(--land-s0); } .h-s1 { --halo: var(--land-s1); } .h-s2 { --halo: var(--land-s2); } .h-p0 { --halo: var(--land-p0); } .h-p1 { --halo: var(--land-p1); } .h-p2 { --halo: var(--land-p2); } .h-u { --halo: var(--land-sea); }
+.own-map .own-name .st { font-family: var(--f-serif); font-style: italic; font-weight: 500; }
+.own-map .own-name .tu { font-family: var(--f-mono); font-weight: 450; font-variation-settings: "wdth" 80; }
+.own-scale rect { fill: none; stroke: var(--ink); stroke-width: 1; }
+.own-map .own-scale text { font-family: var(--f-mono); font-weight: 450; font-variation-settings: "wdth" 80; font-size: 12px; text-anchor: end; fill: var(--ink-2); }
+.own-map--tall .own-scale text { font-size: 9.6px; } .own-map--tall .own-scale rect { stroke-width: 0.7; }
+
+.own-legend { margin: var(--s4) 0 0; }
+.own-sw { width: 20px; height: 14px; border: 1px solid var(--ink); flex: none; }
+.own-sw.t-s0 { background: var(--land-s0); } .own-sw.t-p0 { background: var(--land-p0); } .own-sw.t-u { width: 18px; height: 12px; margin-inline: 3px; border-radius: 50%; background: var(--land-sea); box-shadow: 0 0 0 1.5px var(--land-sea), 0 0 0 2.5px var(--ink-3); }
+.own-say { min-height: 1.45em; }
+
+/* beside the map: the owners, then one owner's mines */
+.own-panel { min-width: 0; border-top: 1px solid var(--ink); }
+.own-panel__h { font-size: var(--t-h3); font-weight: 620; letter-spacing: -0.01em; font-variation-settings: "wdth" 105; line-height: 1.15; padding: var(--s3) 0; }
+.own-row { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto 4.6em; align-items: center; gap: 0 var(--s3); width: 100%; min-height: 52px; padding: 6px 0 10px; border: 0; border-top: 1px solid var(--rule-2); background: none; text-align: left; font-variant-numeric: tabular-nums; line-height: 1.2; }
+.own-row__n { font-weight: 580; } .own-row__n i { display: block; font-family: var(--f-serif); font-weight: 400; font-size: 0.9375rem; color: var(--ink-3); }
+.own-row__v small { margin-left: 3px; color: var(--ink-3); font-size: var(--t-micro); }
+.own-row__p { text-align: right; color: var(--ink-2); font-size: var(--t-small); }
+.own-row__b { position: absolute; left: 0; bottom: 3px; height: 3px; background: var(--supply); } .own-row__b.t-p0 { background: var(--ink-2); } .own-row__b.t-u { background: none; border-top: 2px dotted var(--ink-3); height: 0; }
+.own-more { margin-top: var(--s4); min-height: 44px; }
+.own-after { padding-top: var(--s7); }
+@media (min-width: 1040px) { .own-grid { grid-template-columns: minmax(0, 1fr) 340px; } .own-fig { position: sticky; top: 72px; } }
+
+/* land that is not mining yet, in the view of plans */
+.own-sw--next { background: repeating-linear-gradient(135deg, var(--ink-2) 0 1px, transparent 1px 4px); }
+.own-sw--maybe { background: radial-gradient(circle, var(--ink-2) 0.8px, transparent 1.1px) 0 0 / 4.5px 4.5px; }
+
+/* picked */
+.is-picked .own-land, .is-picked .own-edge { opacity: 0.42; }
+.own-mines path.is-over { fill: color-mix(in srgb, var(--ink) 12%, transparent) !important; }
+.own-map .k-s { fill: color-mix(in srgb, var(--supply) 74%, var(--paper)); } .own-map .k-p { fill: color-mix(in srgb, var(--ink) 24%, var(--paper-2)); } .own-map .k-u { fill: color-mix(in srgb, var(--ink) 13%, var(--paper)); }
+.own-under { pointer-events: none; }
+.own-map .own-ring { stroke: var(--ink); stroke-width: 3.2; fill: none; } .own-map--tall .own-ring { stroke-width: 1.9; }
+.own-map .own-part { stroke: var(--ink); stroke-width: 2; } .own-map--tall .own-part { stroke-width: 1.2; }
+.own-map .own-route { stroke: var(--ink); stroke-width: 1.8; stroke-dasharray: 6 5; } .own-map--tall .own-route { stroke-width: 1.1; stroke-dasharray: 3.5 3; }
+.own-port { fill: var(--paper-2); stroke: var(--ink); stroke-width: 1.6; } .own-pick { pointer-events: none; }
+.own-name { transition: opacity 160ms ease; } .own-name.is-off { opacity: 0.4; } .own-name.is-off text { stroke: none; }
+.own-beast { pointer-events: none; } .own-map .own-beast path { stroke: var(--ink-2); stroke-width: 1.5; } .own-beast circle { fill: var(--ink-2); }
+
+.own-panel__top { display: flex; align-items: center; justify-content: space-between; gap: var(--s3); min-height: 56px; } .own-panel__top .btn { min-height: 44px; flex: none; }
+.own-of { color: var(--ink-2); font-size: var(--t-small); } .own-of b { color: var(--ink); font-weight: 600; }
+.own-big { display: flex; align-items: center; gap: var(--s3); margin: var(--s4) 0; font-size: var(--t-small); line-height: 1.35; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.own-big b { font-size: 2.6rem; line-height: 1; font-weight: 600; letter-spacing: -0.03em; color: var(--ink); white-space: nowrap; }
+.own-none { margin: var(--s4) 0; color: var(--ink-2); }
+.own-inset { width: 100%; height: auto; border: 1px solid var(--rule); background: var(--paper-2); overflow: hidden; }
+.own-inset path { vector-effect: non-scaling-stroke; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.own-inset .t-s0 { fill: var(--land-s0); } .own-inset .t-s1 { fill: var(--land-s1); } .own-inset .t-s2 { fill: var(--land-s2); } .own-inset [class*="t-p"] { fill: var(--land-p2); } .own-inset .t-u { fill: var(--land-sea); }
+.own-inset__m { stroke: var(--ink); stroke-width: 1; stroke-dasharray: 0.1 2.8; pointer-events: all; cursor: pointer; } .own-inset__m.is-on { fill: color-mix(in srgb, var(--supply) 72%, var(--paper)) !important; }
+.own-inset__o { stroke: var(--ink); stroke-width: 1.8; pointer-events: none; }
+.own-inset text { font-family: var(--f-mono); font-weight: 560; font-variation-settings: "wdth" 80; text-anchor: middle; fill: var(--ink); pointer-events: none; }
+.own-mine { margin-top: var(--s3); font-variant-numeric: tabular-nums; }
+.own-mine li { display: grid; grid-template-columns: 1.5em minmax(0, 1fr) auto 4.9em; gap: 0 var(--s2); align-items: baseline; padding: 9px 4px 9px 0; min-height: 44px; border-top: 1px solid var(--rule-2); cursor: default; line-height: 1.25; }
+.own-mine li.is-on { background: color-mix(in srgb, var(--supply) 18%, transparent); }
+.own-mine__i { font-family: var(--f-mono); font-variation-settings: "wdth" 80; font-size: var(--t-micro); color: var(--ink-3); }
+.own-mine__n a, .own-mine__n > span { font-weight: 560; } .own-mine__n small { display: block; margin-top: 2px; font-size: 12px; color: var(--ink-3); }
+.own-mine__p { color: var(--ink-2); font-size: var(--t-small); } .own-mine__v { text-align: right; } .own-mine__v small { margin-left: 3px; color: var(--ink-3); font-size: var(--t-micro); }
+.own-mine--plain li { grid-template-columns: minmax(0, 1fr) auto 4.9em; padding-left: 0; } .own-mine--plain .own-mine__i { display: none; }
+.own-also { padding: var(--s3) 0; border-top: 1px solid var(--rule-2); font-size: var(--t-small); color: var(--ink-2); } .own-also span { font-weight: 560; }
+.own-panel__h:focus { outline: none; }
+.own-panel__h:focus-visible { outline: 2px solid var(--demand); }
+@media (hover: hover) and (pointer: fine) { button.own-row:hover .own-row__n { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; } }
+.own-hatch path { stroke: var(--ink); stroke-opacity: 0.3; stroke-linecap: butt; } .own-hatch circle { fill: var(--ink); fill-opacity: 0.42; }
+.is-picked .own-names text { stroke: none; }
+
+/* between phone and desktop the panel sits under the map, so it uses the width in two columns */
+@media (min-width: 640px) and (max-width: 1039px) {
+  .own-list { columns: 2; column-gap: var(--s6); } .own-list li { break-inside: avoid; }
+  .is-one .own-panel__b { display: grid; grid-template-columns: 320px minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: 0 var(--s6); align-items: start; }
+  .is-one .own-mine { grid-column: 2; grid-row: 1 / span 3; margin-top: 0; } .is-one .own-also { grid-column: 2; }
+}
+.own .own-say { max-width: none; text-wrap: pretty; }

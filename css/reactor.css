@@ -1,0 +1,77 @@
+/* "Hold it at critical" (/play/reactor/). Uses the dark plate and its tokens from app.css. */
+.rx { border-radius: 4px; display: grid; grid-template-columns: minmax(0, 1fr); }
+.rx > * { min-width: 0; }
+.rx__mode { order: 1; } .rx__dial { order: 2; } .rx__pad { order: 3; } .rx__msg { order: 4; } .rx__acts { order: 5; }
+.rx__mode { margin: var(--s3) var(--s4) 0; display: grid; grid-template-columns: 1fr 1fr; }
+.rx .seg button { min-height: 44px; }
+.rx__dial { position: relative; height: clamp(380px, 116vw, 600px); overflow: hidden; }
+.rx__dial canvas, .rx__still { position: absolute; inset: 0; width: 100%; height: 100%; }
+.rx[data-on] .rx__still { display: none; }
+.rx:not([data-on]) .rx__js { display: none; }
+.rx:not([data-on]) .rx__msg { margin-bottom: var(--s5); }
+/* a finger scrolls the page from anywhere on the core except the amber handle, until a run is going; a mouse can drag the core anywhere */
+.rx__grab, .rx__knob { position: absolute; border-radius: 50%; cursor: grab; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; }
+.rx__grab { touch-action: pan-y; } .rx[data-going] .rx__grab, .rx__knob { touch-action: none; }
+.rx__knob { width: 56px; height: 56px; margin: -28px 0 0 -28px; }
+.rx__grab.is-held, .rx__knob.is-held { cursor: grabbing; }
+.rx[data-mode="run"]:not([data-going]) .rx__grab { pointer-events: none; } .rx[data-mode="run"] .rx__knob { display: none; }
+.rx__read { position: absolute; top: var(--s4); display: grid; gap: 3px; pointer-events: none; }
+.rx__read--l { left: var(--s4); } .rx__read--r { right: var(--s4); justify-items: end; text-align: right; }
+.rx__read .label { max-width: 13ch; color: var(--plate-ink-2); }
+.rx__read b { font-family: var(--f-display); font-weight: 900; font-size: 1.75rem; line-height: 0.95; letter-spacing: -0.02em; }
+.rx[data-phase="done"] .rx__read { visibility: hidden; }
+
+/* the thumbwheel */
+.rx__pad { position: relative; margin: 0 var(--s4); height: 72px; border: 1px solid var(--plate-rule); border-radius: 4px; background: var(--plate-2); overflow: hidden; touch-action: pan-y; cursor: ew-resize; user-select: none; -webkit-user-select: none; }
+.rx__pad canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.rx__pad .label { position: absolute; bottom: 8px; pointer-events: none; color: var(--plate-ink); } .rx__pad .label:first-of-type { left: 16px; } .rx__pad .label:last-of-type { right: 16px; }
+.rx__range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; pointer-events: none; }
+.rx__pad:has(.rx__range:focus-visible) { outline: 2px solid var(--glow-supply); outline-offset: 2px; }
+.rx[data-mode="run"]:not([data-phase="on"]) .rx__pad { opacity: 0.45; }
+
+.rx__msg { margin: var(--s3) var(--s4) 0; min-height: 2.7em; font-family: var(--f-serif); font-size: 1.125rem; line-height: 1.35; color: var(--plate-ink); text-wrap: pretty; }
+.rx__acts { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s2); padding: var(--s3) var(--s4) var(--s4); }
+.rx .rx__acts .btn { min-height: 44px; }
+.rx[data-mode="run"] .rx__acts--free, .rx:not([data-mode="run"]) .rx__acts--run, .rx[data-phase="done"] #rx-go, .rx:not([data-phase="done"]) .rx__done { display: none; }
+.rx .rx__sw { justify-content: space-between; color: var(--plate-ink); letter-spacing: 0.02em; text-align: left; padding-inline: 9px; }
+.rx__sw i { width: 30px; height: 16px; border: 1px solid var(--plate-ink-3); border-radius: 8px; position: relative; flex: none; transition: background-color 160ms ease; }
+.rx__sw i::after { content: ""; position: absolute; width: 10px; height: 10px; border-radius: 50%; left: 2px; top: 2px; background: var(--plate-ink-3); transition: transform 160ms var(--ease-out); }
+.rx__sw[aria-checked="true"] i { background: var(--plate-ink); border-color: var(--plate-ink); } .rx__sw[aria-checked="true"] i::after { transform: translateX(14px); background: var(--plate); }
+.rx .rx__acts .rx__go { grid-column: 1 / -1; min-height: 50px; font-size: 13px; }
+.rx:not([data-phase="on"]):not([data-phase="count"]) .rx__mid { display: none; } /* Start again and Sound, while a run is going or paused */
+.rx:not([data-going]) .rx__go { background: var(--glow-supply); border-color: var(--glow-supply); color: #121610; }
+.rx .btn[aria-pressed="true"]:not(.rx__go) { background: var(--plate-ink); color: var(--plate); border-color: var(--plate-ink); }
+.rx[data-phase="done"] .rx__pad { display: none; }
+@media (max-width: 519px) { .rx__msg { position: relative; transition: margin-top 500ms var(--ease-in-out); } .rx[data-phase="done"] .rx__msg { margin-top: -76px; } }
+@media (max-width: 899px) { .rx[data-going] .rx__mode, .rx[data-mode="run"][data-phase="on"] .rx__no, .rx[data-phase="count"] .rx__no { display: none; } }
+@media (max-width: 639px), (max-width: 899px) and (min-height: 501px) { /* stacked: before a run, the task and Start come first; when paused, the way out appears below, so nothing moves under the thumb */
+  .rx[data-phase="ready"] .rx__msg, .rx[data-phase="ready"] .rx__acts { order: 1; } .rx[data-phase="ready"] .rx__msg { min-height: 0; } .rx[data-phase="ready"] .rx__acts { padding-bottom: 0; } .rx[data-phase="ready"] .rx__pad { margin-bottom: var(--s4); }
+  .rx[data-mode="run"][data-phase="on"] .rx__mode, .rx[data-phase="count"] .rx__mode { order: 6; margin: 0 var(--s4) var(--s4); }
+}
+.rx__no { grid-column: 1 / -1; }
+.rx__no:empty { display: none; }
+.rx .rx__acts #rx-save { grid-column: 1 / -1; }
+@media (hover: hover) and (pointer: fine) { .rx:not([data-going]) .rx__go:hover { background: var(--plate-ink); border-color: var(--plate-ink); color: var(--plate); } .rx .btn:not(.rx__go):not([aria-pressed="true"]):hover { background: var(--plate-rule); color: var(--plate-ink); } }
+
+@media (min-width: 900px), (min-width: 640px) and (max-height: 500px) { /* side by side: wide screens, and phones held sideways */
+  .rx { grid-template-columns: minmax(0, 1.75fr) minmax(300px, 1fr); grid-template-rows: 1fr auto auto auto 1fr; }
+  .rx__dial { grid-column: 1; grid-row: 1 / -1; height: min(660px, 58vw); }
+  .rx__mode, .rx__pad, .rx__msg, .rx__acts { grid-column: 2; margin-inline: var(--s5) var(--s6); }
+  .rx__mode { grid-row: 1; align-self: end; margin-bottom: var(--s5); } .rx__msg { grid-row: 2; margin-top: 0; margin-bottom: var(--s5); min-height: 4.05em; font-size: 1.25rem; display: grid; align-content: end; } .rx__pad { grid-row: 3; height: 84px; }
+  .rx__acts { grid-row: 4; padding: var(--s4) 0 0; }
+  .rx__read { top: var(--s5); } .rx__read--l { left: var(--s5); } .rx__read--r { right: var(--s4); } .rx__read b { font-size: 2.4rem; }
+}
+
+/* what is in the picture */
+.rxkey { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 0 var(--s6); padding: 0; margin: 0; list-style: none; }
+.rxkey li { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: var(--s4); align-items: center; padding: var(--s3) 0; border-top: 1px solid var(--rule-2); font-size: 0.95rem; line-height: 1.4; color: var(--ink-2); }
+.rxkey b { display: block; color: var(--ink); font-weight: 620; }
+.rxkey svg { width: 52px; height: 52px; background: var(--plate); border-radius: 3px; }
+.rx__p { margin-top: var(--s5); }
+.rx ~ .fold { margin-top: var(--s6); } .rx ~ .fold .tablewrap { margin-bottom: 0; } .rx ~ .fold .note { margin: var(--s3) 0 var(--s5); } .rx ~ .fold .w { min-width: 0; }
+.rx ~ .linklist { margin-top: var(--s5); } .rx ~ .linklist a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (min-width: 640px) and (max-height: 500px) {
+  .rx { grid-template-columns: minmax(0, 1.2fr) minmax(280px, 1fr); } .rx__dial { height: max(290px, calc(100svh - 84px)); }
+  .rx__mode, .rx__pad, .rx__msg, .rx__acts { margin-inline: var(--s3) var(--s4); } .rx__mode { margin-bottom: var(--s2); } .rx__msg { font-size: 1rem; min-height: 2.7em; margin-bottom: var(--s2); } .rx__pad { height: 68px; }
+  .rx__read { top: var(--s3); } .rx__read--l { left: var(--s3); } .rx__read--r { right: var(--s2); } .rx__read b { font-size: 1.6rem; }
+}

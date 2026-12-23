@@ -1,0 +1,21 @@
+[
+{"year":2007,"output_tu":41244,"output_million_lb":107.226,"basis":"Red Book"},
+{"year":2008,"output_tu":43758,"output_million_lb":113.762,"basis":"Red Book"},
+{"year":2009,"output_tu":51526,"output_million_lb":133.957,"basis":"Red Book"},
+{"year":2010,"output_tu":54653,"output_million_lb":142.087,"basis":"Red Book"},
+{"year":2011,"output_tu":54740,"output_million_lb":142.313,"basis":"Red Book"},
+{"year":2012,"output_tu":58411,"output_million_lb":151.857,"basis":"Red Book"},
+{"year":2013,"output_tu":59445,"output_million_lb":154.545,"basis":"Red Book"},
+{"year":2014,"output_tu":56173,"output_million_lb":146.039,"basis":"Red Book"},
+{"year":2015,"output_tu":60291,"output_million_lb":156.745,"basis":"Red Book"},
+{"year":2016,"output_tu":62997,"output_million_lb":163.78,"basis":"Red Book"},
+{"year":2017,"output_tu":60025,"output_million_lb":156.053,"basis":"Red Book"},
+{"year":2018,"output_tu":53516,"output_million_lb":139.131,"basis":"Red Book"},
+{"year":2019,"output_tu":54224,"output_million_lb":140.972,"basis":"Red Book"},
+{"year":2020,"output_tu":47588,"output_million_lb":123.719,"basis":"Red Book"},
+{"year":2021,"output_tu":47361,"output_million_lb":123.129,"basis":"Red Book"},
+{"year":2022,"output_tu":49490,"output_million_lb":128.664,"basis":"Red Book"},
+{"year":2023,"output_tu":54563,"output_million_lb":141.853,"basis":"Red Book"},
+{"year":2024,"output_tu":61924,"output_million_lb":160.99,"basis":"Red Book"},
+{"year":2025,"output_tu":67504,"output_million_lb":175.497,"basis":"Sum of listed mines"}
+]

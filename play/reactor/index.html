@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hold it at critical: a chain reaction you can touch · Uranograph</title>
+<meta name="description" content="A free toy about how a nuclear reactor stays steady. Slide the control rods, watch the neutrons, and try to hold the power in the band for 60 seconds.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://uranograph.com/play/reactor/">
+<meta property="og:site_name" content="Uranograph">
+<meta property="og:title" content="Hold it at critical: a chain reaction you can touch">
+<meta property="og:description" content="A free toy about how a nuclear reactor stays steady. Slide the control rods, watch the neutrons, and try to hold the power in the band for 60 seconds.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://uranograph.com/play/reactor/">
+<meta property="og:image" content="https://uranograph.com/img/reactor-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hold it at critical: a chain reaction you can touch">
+<meta name="twitter:description" content="A free toy about how a nuclear reactor stays steady. Slide the control rods, watch the neutrons, and try to hold the power in the band for 60 seconds.">
+<meta name="twitter:image" content="https://uranograph.com/img/reactor-card.png">
+<meta name="theme-color" content="#0B0E0A">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Dataset","name":"Hold it at critical: a chain reaction you can touch, December 2026","description":"A free toy about how a nuclear reactor stays steady. Slide the control rods, watch the neutrons, and try to hold the power in the band for 60 seconds.","url":"https://uranograph.com/play/reactor/","isAccessibleForFree":true,"dateModified":"2026-12-22","creator":{"@type":"Organization","name":"Uranograph","url":"https://uranograph.com/"},"license":"https://opendatacommons.org/licenses/odbl/1-0/","keywords":["nuclear reactor simulator","chain reaction","control rods","delayed neutrons","point kinetics"],"distribution":[{"@type":"DataDownload","name":"reactors","description":"Every power reactor unit: name, country, coordinates, status, type, net MWe, grid-connection and shutdown years, and modelled annual uranium need (req, tU).","encodingFormat":"application/json","contentUrl":"https://uranograph.com/data/reactors.json","license":"https://opendatacommons.org/licenses/odbl/1-0/"}],"isPartOf":{"@type":"WebSite","name":"Uranograph","url":"https://uranograph.com/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Uranograph","item":"https://uranograph.com/"},{"@type":"ListItem","position":2,"name":"Play","item":"https://uranograph.com/play/"},{"@type":"ListItem","position":3,"name":"Hold it at critical","item":"https://uranograph.com/play/reactor/"}]}]</script>
+<script>
+(function () {
+  var id = 'G-72NVJNHCDB', h = location.hostname;
+  if (h !== 'uranograph.com' && h !== 'www.uranograph.com') return;
+  if (navigator.globalPrivacyControl || navigator.doNotTrack === '1' || window.doNotTrack === '1') return;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag('js', new Date());
+  window.gtag('config', id);
+  var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+  document.head.appendChild(s);
+})();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230B0E0A'/%3E%3Cpath d='M9 7v11a7 7 0 0 0 14 0V7' fill='none' stroke='%23FFC21A' stroke-width='3.5' stroke-linecap='square'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Doto:wght@100..900&family=Martian+Mono:wdth,wght@75..112.5,100..800&family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap">
+<link rel="alternate" type="application/rss+xml" title="Uranograph, monthly changes" href="../../feed.xml">
+<link rel="stylesheet" href="../../css/app.css">
+<link rel="stylesheet" href="../../css/reactor.css">
+<script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+</head>
+<body>
+
+<header class="mast">
+  <div class="wrap mast__row">
+    <a class="brand" href="../../">
+      <span class="brand__mark">Uranograph</span>
+      <span class="brand__issue label">No. 02 · Dec 2026</span>
+    </a>
+    <nav class="nav" aria-label="All pages">
+      <a href="../../countries/">Countries</a>
+      <a href="../../reactors/">Reactors</a>
+      <a href="../../mines/">Mines</a>
+      <a href="../../balance/">Balance</a>
+      <a href="../../price/">Price</a>
+      <a href="../../play/" aria-current="page">Play</a>
+      <a href="../../calculator/">Calculator</a>
+      <a href="../../">Atlas</a>
+    </nav>
+    <div class="mast__tools">
+      <button class="btn" type="button" id="theme-toggle" aria-label="Switch between light and dark">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<article class="wrap doc">
+  <nav class="subnav" aria-label="Data pages">
+      <a href="../../countries/">Countries</a>
+      <a href="../../reactors/">Reactors</a>
+      <a href="../../mines/">Mines</a>
+      <a href="../../balance/">Balance</a>
+      <a href="../../price/">Price</a>
+      <a href="../../play/" aria-current="page">Play</a>
+      <a href="../../calculator/">Calculator</a>
+      <a href="../../">Atlas</a>
+  </nav>
+  <header class="doc__head">
+    <p class="label">No. 02 · Dec 2026 · as of 22 December 2026</p>
+    <h1>Hold it at critical</h1>
+    <p class="lede">Critical means steady: each atom that splits sets off exactly one more. Slide the rods and keep it there.</p>
+  </header>
+  <section class="plate rx" id="rx" aria-label="The reactor" data-mode="free">
+    <div class="seg rx__mode rx__js" role="group" aria-label="Choose how to play"><button type="button" id="rx-free" aria-pressed="true">Free play</button><button type="button" id="rx-run" aria-pressed="false">60-second run</button></div>
+    <div class="rx__dial">
+      <svg class="rx__still" viewBox="-350 -350 700 700" role="img" aria-label="A reactor core seen through a round window, with one minute of power drawn around it as a ring of blue lines."><circle r="223.2" fill="none" stroke="var(--plate-rule)"/><circle r="272.5" fill="none" stroke="var(--plate-rule)"/><circle r="321.8" fill="none" stroke="var(--plate-rule)"/><path d="M2.3 -173.9L3.6 -273.0M6.8 -173.8L10.8 -273.8M11.4 -173.5L18.0 -274.8M15.9 -173.2L25.4 -276.0M20.4 -172.7L32.8 -277.3M25.0 -172.1L40.4 -278.6M29.5 -171.4L48.1 -279.7M33.9 -170.6L55.8 -280.6M38.4 -169.6L63.6 -281.0M42.8 -168.6L71.1 -280.1M47.2 -167.4L78.5 -278.5M51.6 -166.1L85.9 -276.7M55.9 -164.7L93.2 -274.6M60.2 -163.2L100.4 -272.2M64.4 -161.5L107.6 -269.8M68.6 -159.8L114.7 -266.9M72.8 -157.9L121.0 -262.4M76.9 -156.0L126.7 -257.0M81.0 -153.9L132.0 -251.0M85.0 -151.7L136.9 -244.4M88.9 -149.5L141.3 -237.5M92.8 -147.1L145.3 -230.4M96.6 -144.6L149.0 -223.1M100.4 -142.0L152.5 -215.8M104.1 -139.3L155.8 -208.6M107.7 -136.6L158.9 -201.6M111.2 -133.7L162.1 -194.9M114.7 -130.8L165.4 -188.6M118.1 -127.7L168.8 -182.6M121.4 -124.6L172.5 -177.0M124.6 -121.4L176.3 -171.8M127.7 -118.1L180.6 -167.0M130.8 -114.7L185.5 -162.7M133.7 -111.2L190.7 -158.6M136.6 -107.7L196.2 -154.7M139.3 -104.1L201.9 -150.8M142.0 -100.4L207.8 -146.8M144.6 -96.6L213.7 -142.8M147.1 -92.8L219.6 -138.5M149.5 -88.9L225.3 -134.0M151.7 -85.0L230.7 -129.2M153.9 -81.0L235.8 -124.0M156.0 -76.9L240.3 -118.5M157.9 -72.8L244.3 -112.6M159.8 -68.6L247.7 -106.4M161.5 -64.4L250.5 -99.9M163.2 -60.2L253.0 -93.3M164.7 -55.9L254.9 -86.5M166.1 -51.6L256.2 -79.6M167.4 -47.2L256.9 -72.5M168.6 -42.8L257.2 -65.3M169.6 -38.4L257.1 -58.2M170.6 -33.9L256.7 -51.1M171.4 -29.5L256.2 -44.0M172.1 -25.0L255.6 -37.1M172.7 -20.4L255.1 -30.2M173.2 -15.9L254.8 -23.4M173.5 -11.4L254.8 -16.7M173.8 -6.8L255.6 -10.0M173.9 -2.3L256.8 -3.4M173.9 2.3L258.6 3.4M173.8 6.8L260.7 10.2M173.5 11.4L263.2 17.2M173.2 15.9L265.9 24.4M172.7 20.4L268.9 31.8M172.1 25.0L271.9 39.4M171.4 29.5L274.8 47.2M170.6 33.9L277.5 55.2M169.6 38.4L277.7 62.8M168.6 42.8L276.7 70.3M167.4 47.2L275.3 77.6M166.1 51.6L273.7 85.0M164.7 55.9L271.8 92.2M163.2 60.2L269.6 99.5M161.5 64.4L267.2 106.6M159.8 68.6L264.5 113.7M157.9 72.8L261.7 120.6M156.0 76.9L258.6 127.5M153.9 81.0L255.3 134.3M151.7 85.0L252.2 141.3M149.5 88.9L248.6 147.9M147.1 92.8L244.7 154.4M144.6 96.6L238.6 159.4M142.0 100.4L231.7 163.7M139.3 104.1L224.7 167.8M136.6 107.7L217.9 171.7M133.7 111.2L211.1 175.6M130.8 114.7L204.7 179.5M127.7 118.1L198.4 183.4M124.6 121.4L192.5 187.5M121.4 124.6L186.8 191.8M118.1 127.7L181.5 196.4M114.7 130.8L176.7 201.5M111.2 133.7L172.0 206.8M107.7 136.6L167.3 212.3M104.1 139.3L162.7 217.8M100.4 142.0L157.9 223.4M96.6 144.6L152.9 228.8M92.8 147.1L147.7 234.1M88.9 149.5L142.2 239.0M85.0 151.7L136.4 243.5M81.0 153.9L130.2 247.5M76.9 156.0L123.7 250.9M72.8 157.9L117.1 254.0M68.6 159.8L110.2 256.5M64.4 161.5L103.0 258.3M60.2 163.2L95.7 259.3M55.9 164.7L88.1 259.6M51.6 166.1L80.5 259.3M47.2 167.4L72.9 258.3M42.8 168.6L65.2 256.9M38.4 169.6L57.7 255.1M33.9 170.6L50.3 253.1M29.5 171.4L43.1 250.9M25.0 172.1L36.1 248.8M20.4 172.7L29.2 246.9M15.9 173.2L22.5 245.1M11.4 173.5L16.0 243.7M6.8 173.8L9.5 242.7M2.3 173.9L3.2 242.0M-2.3 173.9L-3.2 242.2M-6.8 173.8L-9.5 243.0M-11.4 173.5L-16.0 244.3M-15.9 173.2L-22.6 246.0M-20.4 172.7L-29.4 248.0M-25.0 172.1L-36.3 250.3M-29.5 171.4L-43.4 252.6M-33.9 170.6L-50.7 254.9M-38.4 169.6L-58.1 257.0M-42.8 168.6L-65.7 258.7M-47.2 167.4L-73.3 260.0M-51.6 166.1L-81.0 260.8M-55.9 164.7L-88.5 260.8M-60.2 163.2L-96.0 260.2M-64.4 161.5L-103.2 258.8M-68.6 159.8L-110.3 256.6M-72.8 157.9L-117.0 253.8M-76.9 156.0L-123.6 250.6M-81.0 153.9L-129.9 247.0M-85.0 151.7L-135.9 242.7M-88.9 149.5L-141.6 238.0M-92.8 147.1L-147.0 232.9M-96.6 144.6L-152.1 227.6M-100.4 142.0L-157.0 222.2M-104.1 139.3L-161.8 216.7M-107.7 136.6L-166.6 211.3M-111.2 133.7L-171.4 206.0M-114.7 130.8L-176.2 200.9M-118.1 127.7L-181.4 196.3M-121.4 124.6L-187.1 192.1M-124.6 121.4L-193.0 188.0M-127.7 118.1L-199.3 184.2M-130.8 114.7L-205.8 180.5M-133.7 111.2L-212.5 176.8M-136.6 107.7L-219.5 173.0M-139.3 104.1L-226.6 169.2M-142.0 100.4L-233.6 165.1M-144.6 96.6L-238.6 159.4M-147.1 92.8L-243.1 153.4M-149.5 88.9L-247.4 147.2M-151.7 85.0L-251.5 140.8M-153.9 81.0L-255.3 134.3M-156.0 76.9L-258.9 127.7M-157.9 72.8L-262.4 121.0M-159.8 68.6L-265.6 114.1M-161.5 64.4L-269.1 107.3M-163.2 60.2L-271.9 100.3M-164.7 55.9L-274.5 93.2M-166.1 51.6L-277.1 86.1M-167.4 47.2L-279.6 78.8M-168.6 42.8L-279.0 70.9M-169.6 38.4L-277.1 62.7M-170.6 33.9L-274.8 54.7M-171.4 29.5L-272.2 46.8M-172.1 25.0L-269.4 39.1M-172.7 20.4L-266.7 31.6M-173.2 15.9L-264.1 24.3M-173.5 11.4L-261.7 17.2M-173.8 6.8L-259.6 10.2M-173.9 2.3L-257.9 3.4M-173.9 -2.3L-256.6 -3.4M-173.8 -6.8L-255.6 -10.0M-173.5 -11.4L-255.5 -16.7M-173.2 -15.9L-255.7 -23.5M-172.7 -20.4L-256.3 -30.3M-172.1 -25.0L-256.9 -37.2M-171.4 -29.5L-257.6 -44.3M-170.6 -33.9L-258.1 -51.3M-169.6 -38.4L-258.4 -58.5M-168.6 -42.8L-258.4 -65.6M-167.4 -47.2L-258.0 -72.8M-166.1 -51.6L-257.0 -79.8M-164.7 -55.9L-255.4 -86.7M-163.2 -60.2L-253.1 -93.4M-161.5 -64.4L-250.6 -100.0M-159.8 -68.6L-247.5 -106.3M-157.9 -72.8L-243.8 -112.4M-156.0 -76.9L-239.5 -118.1M-153.9 -81.0L-234.7 -123.5M-151.7 -85.0L-229.4 -128.5M-149.5 -88.9L-223.9 -133.2M-147.1 -92.8L-218.1 -137.6M-144.6 -96.6L-212.3 -141.8M-142.0 -100.4L-206.4 -145.9M-139.3 -104.1L-200.7 -149.9M-136.6 -107.7L-195.1 -153.8M-133.7 -111.2L-189.8 -157.9M-130.8 -114.7L-184.8 -162.1M-127.7 -118.1L-180.1 -166.5M-124.6 -121.4L-176.1 -171.6M-121.4 -124.6L-172.5 -177.1M-118.1 -127.7L-169.1 -182.9M-114.7 -130.8L-165.9 -189.2M-111.2 -133.7L-162.9 -195.8M-107.7 -136.6L-159.9 -202.8M-104.1 -139.3L-156.9 -210.1M-100.4 -142.0L-153.7 -217.5M-96.6 -144.6L-150.3 -224.9M-92.8 -147.1L-146.6 -232.3M-88.9 -149.5L-142.5 -239.5M-85.0 -151.7L-137.9 -246.3M-81.0 -153.9L-132.0 -250.9M-76.9 -156.0L-125.8 -255.0M-72.8 -157.9L-119.3 -258.8M-68.6 -159.8L-112.7 -262.4M-64.4 -161.5L-106.0 -265.7M-60.2 -163.2L-99.1 -268.7M-55.9 -164.7L-92.2 -271.6M-51.6 -166.1L-85.1 -274.2M-47.2 -167.4L-78.0 -276.6M-42.8 -168.6L-70.8 -278.6M-38.4 -169.6L-63.2 -279.4M-33.9 -170.6L-55.5 -278.8M-29.5 -171.4L-47.8 -277.9M-25.0 -172.1L-40.1 -276.9M-20.4 -172.7L-32.6 -275.8M-15.9 -173.2L-25.2 -274.7M-11.4 -173.5L-17.9 -273.8M-6.8 -173.8L-10.7 -273.1M-2.3 -173.9L-3.6 -272.7" stroke="var(--glow-demand)" stroke-width="1.9"/><path d="M-159.6 -28.2h22.3v16.2h-22.3zM-159.6 -8.1h22.3v16.2h-22.3zM-159.6 12.0h22.3v16.2h-22.3zM-110.1 -108.7h22.3v16.2h-22.3zM-110.1 -88.6h22.3v16.2h-22.3zM-110.1 -68.5h22.3v16.2h-22.3zM-110.1 -48.3h22.3v16.2h-22.3zM-110.1 -28.2h22.3v16.2h-22.3zM-110.1 -8.1h22.3v16.2h-22.3zM-110.1 12.0h22.3v16.2h-22.3zM-110.1 32.2h22.3v16.2h-22.3zM-110.1 52.3h22.3v16.2h-22.3zM-110.1 72.4h22.3v16.2h-22.3zM-110.1 92.6h22.3v16.2h-22.3zM-60.6 -149.0h22.3v16.2h-22.3zM-60.6 -128.9h22.3v16.2h-22.3zM-60.6 -108.7h22.3v16.2h-22.3zM-60.6 -88.6h22.3v16.2h-22.3zM-60.6 -68.5h22.3v16.2h-22.3zM-60.6 -48.3h22.3v16.2h-22.3zM-60.6 -28.2h22.3v16.2h-22.3zM-60.6 -8.1h22.3v16.2h-22.3zM-60.6 12.0h22.3v16.2h-22.3zM-60.6 32.2h22.3v16.2h-22.3zM-60.6 52.3h22.3v16.2h-22.3zM-60.6 72.4h22.3v16.2h-22.3zM-60.6 92.6h22.3v16.2h-22.3zM-60.6 112.7h22.3v16.2h-22.3zM-60.6 132.8h22.3v16.2h-22.3zM-11.1 -149.0h22.3v16.2h-22.3zM-11.1 -128.9h22.3v16.2h-22.3zM-11.1 -108.7h22.3v16.2h-22.3zM-11.1 -88.6h22.3v16.2h-22.3zM-11.1 -68.5h22.3v16.2h-22.3zM-11.1 -48.3h22.3v16.2h-22.3zM-11.1 -28.2h22.3v16.2h-22.3zM-11.1 -8.1h22.3v16.2h-22.3zM-11.1 12.0h22.3v16.2h-22.3zM-11.1 32.2h22.3v16.2h-22.3zM-11.1 52.3h22.3v16.2h-22.3zM-11.1 72.4h22.3v16.2h-22.3zM-11.1 92.6h22.3v16.2h-22.3zM-11.1 112.7h22.3v16.2h-22.3zM-11.1 132.8h22.3v16.2h-22.3zM38.4 -149.0h22.3v16.2h-22.3zM38.4 -128.9h22.3v16.2h-22.3zM38.4 -108.7h22.3v16.2h-22.3zM38.4 -88.6h22.3v16.2h-22.3zM38.4 -68.5h22.3v16.2h-22.3zM38.4 -48.3h22.3v16.2h-22.3zM38.4 -28.2h22.3v16.2h-22.3zM38.4 -8.1h22.3v16.2h-22.3zM38.4 12.0h22.3v16.2h-22.3zM38.4 32.2h22.3v16.2h-22.3zM38.4 52.3h22.3v16.2h-22.3zM38.4 72.4h22.3v16.2h-22.3zM38.4 92.6h22.3v16.2h-22.3zM38.4 112.7h22.3v16.2h-22.3zM38.4 132.8h22.3v16.2h-22.3zM87.9 -108.7h22.3v16.2h-22.3zM87.9 -88.6h22.3v16.2h-22.3zM87.9 -68.5h22.3v16.2h-22.3zM87.9 -48.3h22.3v16.2h-22.3zM87.9 -28.2h22.3v16.2h-22.3zM87.9 -8.1h22.3v16.2h-22.3zM87.9 12.0h22.3v16.2h-22.3zM87.9 32.2h22.3v16.2h-22.3zM87.9 52.3h22.3v16.2h-22.3zM87.9 72.4h22.3v16.2h-22.3zM87.9 92.6h22.3v16.2h-22.3zM137.4 -28.2h22.3v16.2h-22.3zM137.4 -8.1h22.3v16.2h-22.3zM137.4 12.0h22.3v16.2h-22.3z" fill="var(--plate-2)" stroke="var(--plate-ink-3)"/><path d="M-129.9 -101.8h12.2V-29.7h-12.2zM-80.4 -144.1h12.2V-29.7h-12.2zM-30.9 -162.1h12.2V-29.7h-12.2zM18.6 -162.1h12.2V-29.7h-12.2zM68.1 -144.1h12.2V-29.7h-12.2zM117.6 -101.8h12.2V-29.7h-12.2z" fill="var(--plate-ink)"/><circle r="165.0" fill="none" stroke="var(--plate-ink-2)" stroke-width="1.5"/></svg>
+      <canvas class="rx__js" id="rx-c" role="img" aria-label="The core seen through a round window, with power drawn around it. The numbers beside it say the same."></canvas>
+      <div class="rx__grab rx__js" id="rx-grab"></div><div class="rx__knob rx__js" id="rx-knob"></div>
+      <div class="rx__read rx__read--l rx__js"><span class="label">Power</span><b id="rx-power">100%</b><span class="label" id="rx-trend">Steady</span></div>
+      <div class="rx__read rx__read--r rx__js"><span class="label" id="rx-rl">Each split sets off</span><b id="rx-r">1.0000</b><span class="label" id="rx-rs">more splits</span></div>
+    </div>
+    <p class="rx__msg" id="rx-msg">Neutrons split atoms, and each split throws out more neutrons. Rods hold them in balance.<noscript> Playing needs JavaScript.</noscript></p>
+    <div class="rx__pad rx__js" id="rx-pad"><canvas id="rx-w" aria-hidden="true"></canvas><input class="rx__range" id="rx-range" type="range" min="0" max="1000" value="600" aria-label="Control rods. Arrow up pulls them out."><span class="label" aria-hidden="true">In</span><span class="label" aria-hidden="true">Out</span></div>
+    <div class="rx__acts rx__acts--free rx__js"><button class="btn rx__sw" type="button" role="switch" aria-checked="true" id="rx-late">Late neutrons<i aria-hidden="true"></i></button><button class="btn rx__sw" type="button" role="switch" aria-checked="true" id="rx-heat">Heat<i aria-hidden="true"></i></button><button class="btn" type="button" id="rx-cold">Cold water</button><button class="btn" type="button" id="rx-reset">Start over</button><button class="btn" type="button" id="rx-pause">Pause</button><button class="btn" type="button" id="rx-sound" aria-pressed="false">Sound</button></div>
+    <div class="rx__acts rx__acts--run rx__js"><p class="label rx__no" id="rx-no"></p><button class="btn rx__go" type="button" id="rx-go">Start</button><button class="btn rx__mid" type="button" id="rx-over">Start again</button><button class="btn rx__mid" type="button" id="rx-sound2" aria-pressed="false">Sound</button><button class="btn rx__go rx__done" type="button" id="rx-share">Share</button><button class="btn rx__done" type="button" id="rx-again">Try again</button><button class="btn rx__done" type="button" id="rx-new">New run</button><button class="btn rx__done" type="button" id="rx-save">Save picture</button></div>
+    <p class="vh" id="rx-say" role="status" aria-live="polite"></p>
+  </section>
+  <section class="doc__sec">
+    <h2>What is in the picture</h2>
+    <ul class="rxkey">
+      <li><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M12 36 25 27M20 14l5 9" stroke="var(--plate-ink)" stroke-width="5" stroke-linecap="round"/><circle cx="38" cy="19" r="2.500" fill="var(--plate-ink)"/><circle cx="36" cy="38" r="2.500" fill="var(--plate-ink)"/></svg><span><b>Neutron</b>Flies out when an atom splits, and can split the next one.</span></li>
+      <li><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="18" y="20" width="16" height="12" fill="var(--plate-2)" stroke="var(--plate-ink-3)"/><circle cx="26" cy="26" r="3.5" fill="var(--glow-supply)"/><circle cx="26" cy="26" r="17" fill="none" stroke="var(--glow-supply)" opacity=".6"/></svg><span><b>Late neutron</b>About 1 in 155 waits in the fuel first, most of them for seconds.</span></li>
+      <li><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="18" y="5" width="16" height="12" fill="var(--plate-2)" stroke="var(--plate-ink-3)"/><rect x="18" y="20" width="16" height="12" fill="var(--glow-demand)" stroke="var(--glow-demand)"/><rect x="18" y="35" width="16" height="12" fill="var(--plate-ink-2)" stroke="var(--plate-ink-3)"/></svg><span><b>Fuel</b>Flashes blue when an atom splits. Turns pale as it heats up.</span></li>
+      <li><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="21" y="0" width="10" height="36" fill="var(--plate-ink)"/><path d="M21 31h10M21 26h10" stroke="var(--plate)" stroke-width="1.500"/></svg><span><b>Control rod</b>Soaks up neutrons. Further in means fewer splits.</span></li>
+      <li><svg viewBox="0 0 52 52" aria-hidden="true"><rect width="52" height="52" fill="var(--glow-demand)" opacity=".2"/><path d="M8 14h14M28 20h16M12 28h12M30 34h12M8 41h16" stroke="var(--glow-demand)" stroke-width="1.500"/></svg><span><b>Water</b>Slows neutrons down, which makes them better at splitting atoms.</span></li>
+      <li><svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="10" fill="none" stroke="var(--plate-ink-2)"/><path d="M38.0 26.0L44.0 26.0M37.7 28.7L46.0 30.6M36.8 31.2L45.7 35.5M35.4 33.5L42.9 39.5M33.5 35.4L38.3 41.4M31.2 36.8L33.4 41.4M28.7 37.7L29.3 40.5M26.0 38.0L26.0 40.0M23.3 37.7L22.7 40.5M20.8 36.8L18.6 41.4M18.5 35.4L13.7 41.4M16.6 33.5L9.1 39.5M15.2 31.2L6.3 35.5M14.3 28.7L6.0 30.6M14.0 26.0L8.0 26.0M14.3 23.3L10.9 22.5M15.2 20.8L13.3 19.9M16.6 18.5L14.7 17.0M18.5 16.6L15.9 13.3M20.8 15.2L17.8 9.0M23.3 14.3L21.3 5.4M26.0 14.0L26.0 4.0M28.7 14.3L30.7 5.4M31.2 15.2L34.2 9.0M33.5 16.6L36.1 13.3M35.4 18.5L37.3 17.0M36.8 20.8L38.7 19.9M37.7 23.3L41.1 22.5" stroke="var(--glow-demand)" stroke-width="1.500"/><circle cx="26" cy="8" r="4" fill="var(--plate)" stroke="var(--glow-demand)" stroke-width="2"/></svg><span><b>The ring</b>Power, drawn as you go. The small circle is now. One turn is one minute.</span></li>
+    </ul>
+  </section>
+  <section class="doc__sec">
+    <h2>Why it can be held</h2>
+  <div class="stats">
+    <div class="stat"><div class="stat__v">2.42</div><div class="stat__l">neutrons from each split, on average</div><div class="stat__d">One goes on. The rest are soaked up or lost.</div></div>
+    <div class="stat"><div class="stat__v">1 in 155</div><div class="stat__l">neutrons arrives late</div><div class="stat__d">Few, but they set the pace.</div></div>
+    <div class="stat"><div class="stat__v">38<small>seconds</small></div><div class="stat__l">for power to double after a 0.1% push</div><div class="stat__d">With the late neutrons.</div></div>
+    <div class="stat"><div class="stat__v">0.07<small>seconds</small></div><div class="stat__l">for the same push without them</div><div class="stat__d">Far too fast to steer.</div></div>
+  </div>
+    <p class="doc__p rx__p">Heat helps too: hot fuel swallows more neutrons without splitting. Turn either one off in free play and feel the difference.</p>
+    <p class="note">Simplified: the whole core is one point with one temperature, and the rods move faster than real ones. The dots are a small sample, slowed down thousands of times.</p>
+  </section>
+<details class="fold">
+<summary>The numbers inside</summary>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Late neutrons from uranium-235">
+<table class="data">
+<caption>Late neutrons from uranium-235</caption>
+<thead><tr><th scope="col">Group</th><th scope="col">Half arrive in</th><th scope="col">Share</th></tr></thead>
+<tbody>
+<tr><th scope="row">1</th><td>55.6 s</td><td>0.021%</td></tr>
+<tr><th scope="row">2</th><td>22.7 s</td><td>0.141%</td></tr>
+<tr><th scope="row">3</th><td>6.22 s</td><td>0.127%</td></tr>
+<tr><th scope="row">4</th><td>2.3 s</td><td>0.255%</td></tr>
+<tr><th scope="row">5</th><td>0.61 s</td><td>0.074%</td></tr>
+<tr><th scope="row">6</th><td>0.23 s</td><td>0.027%</td></tr>
+</tbody>
+<tfoot><tr><th scope="row">All</th><td></td><td>0.645%</td></tr></tfoot>
+</table>
+</div>
+<p class="note">Share of all neutrons. This table and the 2.42 neutrons from each split: <a href="https://www.osti.gov/biblio/10144945" rel="noopener">US Department of Energy handbook, volume 2</a>.</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="The other settings">
+<table class="data">
+<caption>The other settings</caption>
+<thead><tr><th scope="col" class="w">Setting</th><th scope="col">Value</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="w">From one split to the next</th><td>0.0001 s</td></tr>
+<tr><th scope="row" class="w">Heat pushes back, at 100% power</th><td>0.32%</td></tr>
+<tr><th scope="row" class="w">Rods push, fully in to fully out</th><td>0.61%</td></tr>
+<tr><th scope="row" class="w">Cold water pushes</th><td>0.07%</td></tr>
+<tr><th scope="row" class="w">Fuel warms up in</th><td>about 6 s</td></tr>
+<tr><th scope="row" class="w">Rods stop rising near</th><td>130% power</td></tr>
+<tr><th scope="row" class="w">Rods drop above</th><td>150% power</td></tr>
+<tr><th scope="row" class="w">Half the width of the grey band</th><td>7 points</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">Pushes are in percent more splits. The time between splits is a <a href="https://www.nuclear-power.com/nuclear-power/reactor-physics/reactor-dynamics/point-kinetics-equations/" rel="noopener">typical size</a>. The rest is set for play. The heat effect <a href="https://www.nuclear-power.com/nuclear-power/reactor-physics/nuclear-fission-chain-reaction/reactivity-coefficients-reactivity-feedbacks/fuel-temperature-coefficient-doppler-coefficient" rel="noopener">is real</a>.</p>
+</details>
+  <p class="linklist"><a href="../../reactors/">See the real reactors</a> <a href="../fuel/">Keep the lights on</a> <a href="../">Where on Earth?</a></p>
+</article>
+</main>
+
+<footer class="wrap foot">
+  <div>
+    <span class="brand__mark">Uranograph</span>
+    <p class="label" style="margin-top:8px">No. 02 · Dec 2026 · as of 22 December 2026</p>
+  </div>
+  <div>
+    <p>A free, independent atlas of the uranium market, redrawn every month. It reports data and shows its sources. It is not investment advice and makes no price forecast.</p>
+    <p class="foot__contact" id="contact"><span>Corrections or ideas?</span> <a class="btn" href="https://www.linkedin.com/in/samir-almokhamad/" target="_blank" rel="me noopener">Contact me on LinkedIn</a></p>
+    <p class="note">Visits are counted with Google Analytics, unless your browser sends a Do Not Track or Global Privacy Control signal. <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses this data</a>.</p>
+  </div>
+  <nav class="foot__pages" aria-label="Data pages">
+    <p><span class="label">Look up</span> <a href="../../countries/">Countries</a> <a href="../../compare/">Compare</a> <a href="../../reactors/">Reactors</a> <a href="../../stations/">Stations</a> <a href="../../build-times/">Build times</a> <a href="../../mines/">Mines</a> <a href="../../owners/">Owners</a> <a href="../../plants/">Fuel plants</a> <a href="../../balance/">Balance</a> <a href="../../price/">Price</a></p>
+    <p><span class="label">Play and watch</span> <a href="../../film/">Film</a> <a href="../../pound/">Follow a pound</a> <a href="../../you/">Your lifetime</a> <a href="../../play/">Daily puzzle</a> <a href="../../play/reactor/">Hold it at critical</a> <a href="../../play/higher/">Which is more?</a></p>
+    <p><span class="label">Use</span> <a href="../../calculator/">Calculator</a> <a href="../../facts/">Facts</a> <a href="../../words/">Words</a> <a href="../../data/">Data</a> <a href="../../changes/">Changes</a> <a href="../../feed.xml">RSS</a> <a href="../../llms.txt">llms.txt</a> <a href="../../DATA-LICENSES.md">Licences</a></p>
+    <p><a href="../../">Interactive atlas</a></p>
+  </nav>
+</footer>
+<script>(function(){var b=document.getElementById('theme-toggle');if(!b)return;b.addEventListener('click',function(){var r=document.documentElement,c=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),n=c==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('u.theme',n)}catch(e){}})})()</script>
+<script src="../../js/reactor-core.js"></script>
+<script src="../../js/reactor.js"></script>
+</body>
+</html>

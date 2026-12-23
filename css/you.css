@@ -1,0 +1,83 @@
+/* "Your lifetime in uranium", /you/. Built by scripts/build-you.mjs. */
+
+/* ---------- the question ---------- */
+.doc__head { gap: var(--s3); padding-block: var(--s6) var(--s4); } /* tighter than other pages, so the answer is on the first screen */
+@media (min-width: 900px) { .doc__head { grid-template-columns: auto minmax(0, 1fr); column-gap: var(--s7); align-items: end; } .doc__head > .label { grid-column: 1 / -1; } .doc__head h1 { max-width: none; } .doc__head .lede { justify-self: end; max-width: 26em; } }
+.you { border-top: 1px solid var(--ink); padding-top: var(--s4); }
+.you__say { font-size: clamp(1.45rem, 2.4vw + 0.7rem, 2.6rem); line-height: 1.35; font-weight: 600; letter-spacing: -0.02em; font-variation-settings: "wdth" 104; }
+.you__and { display: inline-flex; flex-wrap: wrap; align-items: baseline; column-gap: 0.25em; max-width: 100%; vertical-align: baseline; } /* moves to the next line in one piece */
+.you__say input, .you__say select {
+  font: inherit; font-variation-settings: inherit; letter-spacing: inherit; color: var(--demand); background: transparent; border: 0; border-bottom: 2px solid var(--demand); border-radius: 0; padding: 0; min-height: 44px; line-height: 1.1;
+}
+.you__say input { width: 2.7em; text-align: center; appearance: textfield; -moz-appearance: textfield; font-variant-numeric: tabular-nums; }
+.you__say input::-webkit-inner-spin-button, .you__say input::-webkit-outer-spin-button { appearance: none; margin: 0; }
+.you__say select { appearance: none; -webkit-appearance: none; cursor: pointer; max-width: 100%; field-sizing: content; padding-right: 0.85em; text-overflow: ellipsis;
+background: linear-gradient(45deg, transparent 49%, currentColor 50%) right 0.29em center / 0.21em 0.21em no-repeat, linear-gradient(-45deg, transparent 49%, currentColor 50%) right 0.09em center / 0.21em 0.21em no-repeat; }
+.you__meas { position: absolute; visibility: hidden; white-space: nowrap; }
+.you__say select option, .you__say select optgroup { font-size: 1rem; color: var(--ink); background: var(--paper-2); }
+@media (hover: hover) and (pointer: fine) { .you__say input:hover, .you__say select:hover { background-color: var(--paper-2); } }
+.you__ask { position: relative; } .you__msg { position: absolute; left: 0; top: 100%; margin: 4px 0 0; font-size: var(--t-small); font-weight: 600; color: var(--demand); } .you__ask .note { margin-top: var(--s2); }
+.you__when { margin-top: var(--s2); position: relative; }
+.you__when input { display: block; width: 100%; height: 44px; margin: 0; appearance: none; -webkit-appearance: none; background: transparent; cursor: grab; }
+.you__when input { position: relative; z-index: 1; }
+.you__when input::-webkit-slider-runnable-track { height: 24px; background: transparent; } .you__when input::-moz-range-track { height: 24px; background: transparent; }
+.you__when input::-webkit-slider-thumb { -webkit-appearance: none; width: 24px; height: 24px; border-radius: 50%; background: var(--demand); border: 4px solid var(--paper); box-shadow: 0 0 0 2px var(--demand); }
+.you__when input::-moz-range-thumb { width: 16px; height: 16px; border-radius: 50%; background: var(--demand); border: 4px solid var(--paper); box-shadow: 0 0 0 2px var(--demand); }
+/* a ruler: one small tick a year, a long one each decade. It is inset by half a thumb so the thumb sits on its year. */
+.you__ticks { position: relative; height: 34px; margin: -22px 12px 0; border-top: 1px solid var(--ink); }
+.you__ticks::before { content: ""; position: absolute; inset: 0 0 auto; height: 6px; background: repeating-linear-gradient(90deg, var(--ink-3) 0 1px, transparent 1px calc((100% - 1px) / var(--n))); }
+.you__ticks span { position: absolute; top: 0; padding-top: 17px; transform: translateX(-50%); font-family: var(--f-mono); font-variation-settings: "wdth" 87.5; font-size: var(--t-micro); line-height: 1; color: var(--ink-3); }
+.you__ticks span::before { content: ""; position: absolute; left: 50%; top: 0; width: 1px; height: 12px; background: var(--ink); }
+
+/* ---------- the drawing and the numbers ---------- */
+.you__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s5) var(--s7); margin-top: var(--s3); }
+@media (min-width: 900px) { .you__grid { grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr); align-items: center; } }
+.you__fig { min-width: 0; }
+.you__log { cursor: crosshair; touch-action: pan-y; }
+@media (max-width: 700px) { .you__log { margin-inline: calc(-1 * var(--gutter-l)) calc(-1 * var(--gutter-r)); } } /* edge to edge on a phone, to give every ring its room */
+.you__log svg { display: block; width: 100%; height: auto; } .you__log path { fill: none; }
+.y-ring { stroke: var(--ink-3); } .y-pith { stroke: var(--ink-3); stroke-width: 0.75; }
+.y-ten { stroke: var(--ink); } .y-bark { stroke: var(--ink); stroke-width: 2.4; stroke-linejoin: round; }
+.y-dot { stroke: var(--demand); stroke-width: 4; stroke-linecap: round; }
+.y-halo { stroke: var(--paper); stroke-width: 8.5; stroke-linecap: round; } .y-mydot { stroke: var(--demand); stroke-width: 6; stroke-linecap: round; }
+.you__log .y-myoff { stroke: var(--demand); stroke-width: 1.5; fill: var(--paper); }
+.y-pick { stroke: var(--demand); stroke-width: 3; }
+.you__log text { font-family: var(--f-mono); font-variation-settings: "wdth" 87.5; text-anchor: middle; paint-order: stroke; stroke: var(--paper); stroke-width: 5; stroke-linejoin: round; }
+.y-year { fill: var(--ink); font-weight: 600; } .y-place { fill: var(--ink-3); letter-spacing: 0.06em; } .y-me { fill: var(--demand); font-weight: 600; letter-spacing: 0.06em; }
+.you__log .y-born { font-family: var(--f-display); font-variation-settings: normal; font-weight: 900; fill: var(--ink); stroke: none; }
+.you__read { min-height: 4.5em; margin-top: var(--s4); color: var(--ink-2); line-height: 1.5; max-width: 62ch; } .you__read b { color: var(--ink); font-weight: 640; }
+.you__cap { display: flex; flex-wrap: wrap; gap: var(--s3) var(--s5); align-items: flex-start; justify-content: space-between; margin-top: var(--s3); } .you__cap .you__read { flex: 1 1 18em; margin: 0; } .you__cap .btn { min-height: 44px; padding-inline: 14px; } .you__cap .btn[hidden] { display: none; }
+.you__key { display: flex; flex-wrap: wrap; gap: 4px var(--s4); margin-top: var(--s2); font-size: 12px; color: var(--ink-3); } .you__key > span { display: inline-flex; align-items: center; gap: 7px; } .you__key > span[hidden] { display: none; }
+.k { width: 4px; height: 4px; border-radius: 50%; background: var(--demand); } .k--my { width: 6px; height: 6px; } .k--off { width: 8px; height: 8px; } .k--off { background: transparent; border: 1.5px solid var(--demand); }
+.you__facts { display: grid; gap: var(--s4); align-content: center; }
+.you__block { border-top: 1px solid var(--rule); padding-top: var(--s3); }
+.you__two { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s4); margin-top: var(--s2); } .you__two[hidden] { display: none; }
+.you__two p > span:last-child { display: block; font-size: var(--t-small); color: var(--ink-2); margin-top: 4px; }
+.big { font-size: clamp(2.6rem, 3.4vw + 1rem, 4.2rem); line-height: 0.95; font-weight: 640; letter-spacing: -0.035em; font-variation-settings: "wdth" 104; font-variant-numeric: tabular-nums; }
+.you__line a { color: inherit; white-space: nowrap; display: inline-block; padding-block: 10px; margin-block: -10px; } .you__line a[hidden] { display: none; }
+.you__line { margin-top: var(--s2); color: var(--ink-2); font-size: 0.95rem; line-height: 1.5; }
+.you__acts { display: flex; flex-wrap: wrap; gap: var(--s2); } .you__acts[hidden] { display: none; } .you__acts .btn { min-height: 44px; padding-inline: 14px; }
+.you__facts .note { margin-top: 0; }
+
+@media (max-width: 359px) { .you .you__read { min-height: 7.5em; } } @media (min-width: 900px) and (max-width: 1080px) { .you__read { min-height: 6em; } }
+@media (max-width: 459px) { .you__read { min-height: 6em; } .y-dot { stroke-width: 3.2; } .y-mydot { stroke-width: 4.8; } .y-halo { stroke-width: 6.8; } .k { width: 3.2px; height: 3.2px; } .k--my { width: 4.8px; height: 4.8px; } .k--off { width: 6.5px; height: 6.5px; } }
+
+/* ---------- next to you: two drawings to scale ---------- */
+.you2__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s7); }
+@media (min-width: 820px) { .you2__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+.you2__card { display: grid; gap: var(--s3); align-content: start; }
+.you2__card--mine { --c: var(--supply); } .you2__card--home { --c: var(--demand); }
+.you2__art svg { display: block; width: 100%; max-width: 560px; height: auto; } .you2__art path { fill: none; stroke: var(--ink); stroke-width: 1.4; }
+.you2__art .p-you path { fill: var(--paper-2); stroke: var(--ink); vector-effect: non-scaling-stroke; stroke-width: 1.6; stroke-linejoin: round; } .you2__art .p-you path.p-fold { fill: none; stroke-width: 1; } .you2__art .p-you--far path { fill: var(--ink); stroke: none; } .you2__art .p-ground { stroke: var(--ink); stroke-width: 1; }
+.you2__art .p-hatch { stroke: var(--c); stroke-width: 1.2; } .you2__art .p-face { fill: var(--c); fill-opacity: 0.18; stroke: var(--c); stroke-width: 2; } .you2__art .p-edge { stroke: var(--c); stroke-width: 2; stroke-linejoin: round; }
+.you2__art .p-rod { fill: var(--c); stroke: none; } .you2__art .p-cut { stroke: var(--paper); stroke-width: 1; } .you2__art .p-dim { stroke: var(--ink-3); stroke-width: 1; }
+.you2__art .p-t { font-family: var(--f-mono); font-variation-settings: "wdth" 87.5; font-size: 13px; fill: var(--ink-2); }
+.you2__big .u { font-family: var(--f-mono); font-variation-settings: "wdth" 87.5; font-size: 1.05rem; color: var(--ink-3); }
+.you2__l { font-size: 1.05rem; color: var(--ink); } .you2__card p { max-width: 52ch; } .you2__card .note { margin-top: 0; }
+.you2 .inp { margin-top: var(--s2); } .you2 .inp input[type=range] { height: 44px; accent-color: var(--demand); } .you2 .inp__n input { min-height: 44px; } .you2__kwh { border-bottom: 0; padding-bottom: 0; }
+
+/* ---------- the link preview, only used by build-you.mjs --picture ---------- */
+.you-card { width: 1200px; height: 630px; padding: 40px 48px; display: grid; grid-template-rows: auto auto 1fr auto; overflow: hidden; }
+.you-card > p { display: flex; justify-content: space-between; align-items: baseline; font-size: 20px; color: var(--ink-2); } .you-card .brand__mark { font-size: 30px; color: var(--ink); } .you-card .label { font-size: 16px; text-transform: none; }
+.you-card h1 { font-size: 60px; line-height: 1; font-weight: 640; letter-spacing: -0.025em; font-variation-settings: "wdth" 108; margin-top: 18px; padding-top: 18px; border-top: 2px solid var(--ink); }
+.you-card > div { display: grid; grid-template-columns: repeat(3, 1fr); align-items: center; }

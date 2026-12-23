@@ -1,0 +1,21 @@
+/* The "better than 62% of players" figure. Loaded by js/crowd.js, and only when the service is connected. */
+.crowd { --lit: var(--demand); --me: var(--supply); --off: var(--neutral-mark); --soft: var(--ink-3); --strong: var(--ink); --gap: var(--paper);
+  display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1fr); gap: clamp(14px, 3vw, 28px); align-items: center; margin: var(--s3) 0 0; max-width: 470px; }
+.plate .crowd { --lit: var(--glow-demand); --me: var(--glow-supply); --off: var(--plate-ink-3); --soft: var(--plate-ink-2); --strong: var(--plate-ink); --gap: var(--plate); border-top: 1px dashed var(--plate-rule); padding-top: var(--s4); }
+.crowd__core { display: block; width: 100%; height: auto; }
+.crowd__wall { fill: none; stroke: var(--off); stroke-width: 1; }
+.crowd__rod rect { fill: none; stroke: var(--off); stroke-width: 1; } .crowd__rod circle { fill: var(--off); }
+.crowd__rod.is-worse rect { fill: var(--lit); stroke: var(--lit); } .crowd__rod.is-level rect { fill: var(--me); stroke: var(--me); }
+.crowd__rod.is-worse circle, .crowd__rod.is-level circle { fill: var(--gap); }
+.crowd__t { display: grid; gap: var(--s3); color: var(--soft); }
+.crowd .crowd__say { color: var(--soft); line-height: 1.3; margin: 0; }
+.crowd__say > * { display: block; }
+.crowd__big { color: var(--strong); font-size: clamp(2.5rem, 11vw, 3.4rem); font-weight: 640; line-height: 1; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; margin-block: 2px 4px; }
+.crowd__line { color: var(--strong); font-size: 1.25rem; font-weight: 600; line-height: 1.25; text-wrap: balance; }
+.crowd__key { list-style: none; margin: 0; padding: 0; font-size: var(--t-small); line-height: 1.6; }
+.crowd__key li { display: flex; align-items: center; gap: 8px; } .crowd__key li::before { content: ""; flex: none; width: 10px; height: 10px; border: 1px solid var(--off); }
+.crowd__key .is-worse::before { background: var(--lit); border-color: var(--lit); } .crowd__key .is-level::before { background: var(--me); border-color: var(--me); }
+.crowd .crowd__n { color: var(--soft); font-size: var(--t-small); margin: 0; line-height: 1.4; }
+@media (prefers-reduced-motion: no-preference) {
+  .crowd__rod { animation: crowd-lit 260ms var(--ease-out) both; animation-delay: calc(var(--i) * 9ms); } @keyframes crowd-lit { from { opacity: 0; } }
+}

@@ -1,0 +1,72 @@
+/* The plants page: five tilted map sheets, one country picker, and the river of fuel through its gates. */
+.pl { --pick: 44px; }
+.pl__bar, .pl__cells { background: var(--paper); z-index: 5; }
+.pl__bar { position: sticky; top: 57px; margin-top: var(--s4); padding-top: var(--s2); }
+.pl__picks { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-block: 4px 10px; margin-inline: calc(-1 * var(--gutter-l)) calc(-1 * var(--gutter-r)); padding-inline: var(--gutter-l) var(--gutter-r); }
+.pl__picks::-webkit-scrollbar { display: none; }
+.pl__picks .btn { flex: none; height: var(--pick); min-height: 0; }
+.pl__cells { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 0; border-block: 1px solid var(--rule); border-bottom-color: var(--ink); }
+.pl__bar[hidden], .pl__cells[hidden] { display: none; }
+@media (min-width: 1080px) and (min-height: 760px) { .pl__cells { position: sticky; top: calc(57px + var(--s2) + 14px + var(--pick)); } } /* elsewhere only the buttons stay */
+.pl__nb { white-space: nowrap; }
+.pl__cells > div { padding: 8px 6px 7px 0; min-width: 0; }
+.pl__cells dt { font-family: var(--f-mono); font-variation-settings: "wdth" 75; font-size: 11px; line-height: 1.25; letter-spacing: 0; color: var(--ink-3); }
+.pl__cells b { font-size: clamp(1.15rem, 2.4vw, 1.6rem); font-weight: 620; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.pl__cells small { display: block; font-size: 11px; line-height: 1.25; color: var(--ink-3); min-height: 2.5em; }
+@media (min-width: 1200px) and (pointer: fine) { .pl { --pick: 36px; } .pl__picks { gap: 4px; } .pl__picks .btn { padding-inline: 7px; letter-spacing: 0; font-variation-settings: "wdth" 75; } }
+@media (min-width: 900px) { .pl__cells small { min-height: 0; } .pl__cells dt { font-size: var(--t-micro); font-variation-settings: "wdth" 87.5; } .pl__cells dd { display: flex; align-items: baseline; gap: 8px; } }
+
+.pl__stack { padding-top: var(--s5); }
+.pl__h h3 { font-size: 1.5rem; line-height: 1.1; font-weight: 620; letter-spacing: -0.01em; font-variation-settings: "wdth" 104; margin: 4px 0 6px; }
+.pl__h p:not(.label) { font-size: var(--t-small); line-height: 1.45; color: var(--ink-2); max-width: 34ch; }
+.pl__h .pl__k { color: var(--ink-3); margin-top: 6px; } .pl__k b { color: var(--ink); font-weight: 620; }
+.pl__svg { width: 100%; height: auto; overflow: visible; } .pl__svg--w { display: none; }
+.pl__row + .pl__row .pl__h { margin-top: var(--s4); }
+@media (min-width: 760px) {
+  .pl__svg--w { display: block; } .pl__svg--s { display: none; }
+  .pl__row { display: grid; } .pl__h { display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 0 var(--s4); align-items: baseline; } .pl__h > .label { grid-column: 1 / -1; } .pl__h h3 { grid-row: 2 / span 2; } .pl__h p:not(.label) { max-width: none; } .pl__h .pl__k { margin-top: 2px; }
+}
+@media (min-width: 1080px) {
+  .pl__row { grid-template-columns: minmax(170px, 1fr) minmax(0, 4.6fr); gap: var(--s4); } .pl__row + .pl__row .pl__h { margin-top: 0; }
+  .pl__h { display: block; padding-top: var(--s6); } .pl__h .pl__k { margin-top: 6px; }
+}
+.pl__land { stroke: var(--ink-3); stroke-width: 0.75; fill: none; opacity: 0.62; }
+.pl__frame { fill: var(--paper-2); stroke: var(--rule); } .pl__tick { stroke: var(--ink-3); fill: none; stroke-width: 0.8; }
+.pl__rod { stroke: var(--rule); stroke-dasharray: 2 4; fill: none; }
+.pl__rule { stroke: var(--demand); stroke-width: 1.5; fill: none; }
+.pl__deg { font-family: var(--f-mono); font-variation-settings: "wdth" 75; font-size: 11px; fill: var(--ink-3); }
+.is-mine { --c: var(--supply); } .is-plant { --c: var(--ink); } .is-reactor { --c: var(--demand); }
+.pl__col { transition: opacity 260ms ease; } .pl__col--go { cursor: pointer; } .pl__col rect { fill: var(--c); } .pl__side { fill: color-mix(in srgb, var(--c) 55%, var(--paper)); } .pl__col .pl__pale { fill: color-mix(in srgb, var(--c) 34%, var(--paper-2)); } .pl__side--pale { fill: color-mix(in srgb, var(--c) 20%, var(--paper-2)); }
+.pl__col--hollow rect { fill: var(--paper-2); stroke: var(--c); stroke-width: 1.2; } .pl__col--hollow .pl__pale { fill: var(--paper-2); stroke: color-mix(in srgb, var(--c) 40%, var(--paper-2)); }
+.pl__dot { stroke: var(--c); stroke-width: 2.4; stroke-linecap: round; fill: none; opacity: 0.8; transition: opacity 260ms ease; }
+.pl__svg--s .pl__dot { stroke-width: 1.5; }
+.pl__lab { font-family: var(--f-sans); font-size: 12px; font-weight: 560; fill: var(--ink); paint-order: stroke; stroke: var(--paper-2); stroke-width: 3px; stroke-linejoin: round; transition: opacity 200ms ease; pointer-events: none; } .pl__svg--s .pl__lab { font-size: 11px; }
+.pl__lead { stroke: var(--ink-2); stroke-width: 0.8; fill: none; transition: opacity 200ms ease; pointer-events: none; }
+.pl__lab--own { opacity: 0; } @media (min-width: 760px) and (max-width: 1199px) { .pl__svg--w .pl__lab { font-size: 13.5px; } .pl__svg--w .pl__deg { font-size: 13.5px; } }
+.has-sel .pl__col:not(.on), .has-sel .pl__dot:not(.on) { opacity: 0.16; } .has-sel .pl__lab--all { opacity: 0; } .has-sel .pl__lab--own.on { opacity: 1; }
+
+/* the river */
+.rv__h { margin-top: var(--s8); }
+.rv { width: 100%; height: auto; display: none; } .rv--s { display: block; max-width: 480px; margin-inline: auto; } @media (min-width: 900px) { .rv--s { display: none; } .rv--w { display: block; } }
+.rv__box { margin-top: var(--s5); }
+.rv__band { fill: color-mix(in srgb, var(--demand) 24%, var(--paper)); } .rv__band--pale { fill: color-mix(in srgb, var(--demand) 13%, var(--paper)); } .rv__need { stroke: var(--demand); stroke-dasharray: 3 4; fill: none; }
+.rv__flow { stroke: var(--demand); stroke-width: 1.4; stroke-dasharray: 26 58; fill: none; opacity: 0.75; animation: rvflow 5s linear infinite; } @keyframes rvflow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -168; } }
+.rv__wall { fill: var(--paper-3); stroke: var(--rule); } .rv__b { fill: var(--ink); cursor: pointer; } .rv__b--pale { fill: color-mix(in srgb, var(--ink) 34%, var(--paper)); }
+.rv__c { font-family: var(--f-sans); font-size: 13px; font-weight: 560; fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 5px; stroke-linejoin: round; transition: opacity 200ms ease; } .rv__c[data-in="1"] { stroke: color-mix(in srgb, var(--demand) 24%, var(--paper)); } .rv__c[data-in="2"] { stroke: color-mix(in srgb, var(--demand) 13%, var(--paper)); } .rv__iso { font-family: var(--f-mono); font-variation-settings: "wdth" 75; font-size: 10.5px; fill: var(--paper); pointer-events: none; }
+.rv__n { font-family: var(--f-sans); font-size: 16px; font-weight: 620; fill: var(--ink); } .rv__r { font-family: var(--f-sans); font-size: 30px; font-weight: 640; letter-spacing: -0.02em; fill: var(--ink); } .rv__r[data-low="1"] { fill: var(--crit); } .rv--s .rv__r { font-size: 19px; }
+.rv__u, .rv__end { font-family: var(--f-mono); font-variation-settings: "wdth" 87.5; font-size: 11px; fill: var(--ink-3); } .rv__end { fill: var(--ink-2); } .rv--s .rv__end { paint-order: stroke; stroke: color-mix(in srgb, var(--demand) 24%, var(--paper)); stroke-width: 6px; }
+.rv__say { font-size: var(--t-h3); line-height: 1.35; font-weight: 600; max-width: 80ch; min-height: 1.35em; margin-top: var(--s4); } @media (max-width: 759px) { .rv__say { font-size: 1.0625rem; min-height: 4.05em; } }
+.pl__two > div { min-width: 0; }
+.pl__sub { font-size: var(--t-h3); font-weight: 620; margin: var(--s6) 0 var(--s3); } .pl__two .doc__list { margin-bottom: var(--s5); }
+
+/* tables that fit a phone: each cell carries its own small print, so there are never more than a few columns */
+.pl__tab { max-width: 900px; margin-bottom: var(--s5); } .pl__two .pl__tab { max-width: none; margin-bottom: 0; }
+.pl__tab table.data th, .pl__tab table.data td { white-space: normal; vertical-align: top; overflow-wrap: break-word; }
+.pl__tab td, .pl__tab tbody th { line-height: 1.4; }
+.pl__tab table.data small { display: block; margin: 1px 0 0; font-size: 12px; font-weight: 400; color: var(--ink-3); } .pl__tab th small { max-width: 62ch; }
+.pl__tab td + td.l { padding-left: 18px; }
+@media (max-width: 560px) {
+  .pl__tab table.data th, .pl__tab table.data td { padding-inline: 5px; } .pl__tab table.data tr > :first-child { padding-left: 10px; } .pl__tab table.data tr > :last-child { padding-right: 10px; }
+  .pl__tab table.data thead th { font-size: 10.5px; letter-spacing: 0; font-variation-settings: "wdth" 75; vertical-align: bottom; }
+}
+@media (prefers-reduced-motion: reduce) { .rv__flow { animation: none; } }

@@ -1,0 +1,10 @@
+[
+{"ticker":"URA","name":"Global X Uranium ETF","assets_usd":4037391243,"date":"2026-11-19","source_url":"https://www.globalxetfs.com/funds/ura/"},
+{"ticker":"NLR","name":"VanEck Uranium and Nuclear ETF","assets_usd":2580000000,"date":"2026-11-19","source_url":"https://www.vaneck.com/us/en/investments/uranium-nuclear-energy-etf-nlr/overview/"},
+{"ticker":"NUCL","name":"VanEck Uranium and Nuclear Technologies UCITS ETF","assets_usd":1600000000,"date":"2026-11-19","source_url":"https://www.vaneck.com/ie/en/investments/nuclear-etf/"},
+{"ticker":"URNM","name":"Sprott Uranium Miners ETF","assets_usd":1489615700.29,"date":"2026-11-19","source_url":"https://sprottetfs.com/urnm-sprott-uranium-miners-etf/"},
+{"ticker":"NUKZ","name":"Range Nuclear Renaissance Index ETF","assets_usd":540458332,"date":"2026-11-19","source_url":"https://www.rangeetfs.com/nukz"},
+{"ticker":"URNU","name":"Global X Uranium UCITS ETF","assets_usd":472491886.63,"date":"2026-11-19","source_url":"https://globalxetfs.eu/funds/urnu/"},
+{"ticker":"URNJ","name":"Sprott Junior Uranium Miners ETF","assets_usd":247456192.05,"date":"2026-11-19","source_url":"https://sprottetfs.com/urnj-sprott-junior-uranium-miners-etf/"},
+{"ticker":"URAN","name":"Themes Uranium & Nuclear ETF","assets_usd":19782000,"date":"2026-11-19","source_url":"https://themesetfs.com/etfs/URAN"}
+]

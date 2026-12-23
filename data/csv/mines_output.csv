@@ -1,0 +1,382 @@
+mine,year,output_tu,country,output_million_lb,id,iso3,is_expected
+Cigar Lake,2019,6925,Canada,18.004,cigar-lake,CAN,false
+Cigar Lake,2020,3885,Canada,10.1,cigar-lake,CAN,false
+Cigar Lake,2021,4693,Canada,12.201,cigar-lake,CAN,false
+Cigar Lake,2022,6928,Canada,18.011,cigar-lake,CAN,false
+Cigar Lake,2023,5808,Canada,15.1,cigar-lake,CAN,false
+Cigar Lake,2024,6501,Canada,16.901,cigar-lake,CAN,false
+Cigar Lake,2025,7347,Canada,19.101,cigar-lake,CAN,false
+Navoiyuran ISR operations (national aggregate; Navoi hydrometallurgical plant),2019,3500,Uzbekistan,9.099,navoiyuran-isr-operations,UZB,false
+Navoiyuran ISR operations (national aggregate; Navoi hydrometallurgical plant),2020,3512,Uzbekistan,9.13,navoiyuran-isr-operations,UZB,false
+Navoiyuran ISR operations (national aggregate; Navoi hydrometallurgical plant),2021,3526,Uzbekistan,9.167,navoiyuran-isr-operations,UZB,false
+Navoiyuran ISR operations (national aggregate; Navoi hydrometallurgical plant),2022,3561,Uzbekistan,9.258,navoiyuran-isr-operations,UZB,false
+Navoiyuran ISR operations (national aggregate; Navoi hydrometallurgical plant),2023,4050,Uzbekistan,10.529,navoiyuran-isr-operations,UZB,false
+Navoiyuran ISR operations (national aggregate; Navoi hydrometallurgical plant),2024,5200,Uzbekistan,13.519,navoiyuran-isr-operations,UZB,false
+Navoiyuran ISR operations (national aggregate; Navoi hydrometallurgical plant),2025,7000,Uzbekistan,18.199,navoiyuran-isr-operations,UZB,false
+McArthur River / Key Lake,2019,0,Canada,0,mcarthur-river-key-lake,CAN,false
+McArthur River / Key Lake,2020,0,Canada,0,mcarthur-river-key-lake,CAN,false
+McArthur River / Key Lake,2021,0,Canada,0,mcarthur-river-key-lake,CAN,false
+McArthur River / Key Lake,2022,423,Canada,1.1,mcarthur-river-key-lake,CAN,false
+McArthur River / Key Lake,2023,5193,Canada,13.501,mcarthur-river-key-lake,CAN,false
+McArthur River / Key Lake,2024,7808,Canada,20.299,mcarthur-river-key-lake,CAN,false
+McArthur River / Key Lake,2025,5808,Canada,15.1,mcarthur-river-key-lake,CAN,false
+Husab,2019,3400,Namibia,8.839,husab,NAM,false
+Husab,2020,3302,Namibia,8.585,husab,NAM,false
+Husab,2021,3309,Namibia,8.603,husab,NAM,false
+Husab,2022,3356,Namibia,8.725,husab,NAM,false
+Husab,2023,4510,Namibia,11.725,husab,NAM,false
+Husab,2024,4437,Namibia,11.535,husab,NAM,false
+Husab,2025,4605,Namibia,11.972,husab,NAM,false
+KATCO (Moinkum / Tortkuduk / South Tortkuduk),2019,3252,Kazakhstan,8.455,katco-moinkum-tortkuduk,KAZ,false
+KATCO (Moinkum / Tortkuduk / South Tortkuduk),2020,2833,Kazakhstan,7.365,katco-moinkum-tortkuduk,KAZ,false
+KATCO (Moinkum / Tortkuduk / South Tortkuduk),2021,2840,Kazakhstan,7.383,katco-moinkum-tortkuduk,KAZ,false
+KATCO (Moinkum / Tortkuduk / South Tortkuduk),2022,2564,Kazakhstan,6.666,katco-moinkum-tortkuduk,KAZ,false
+KATCO (Moinkum / Tortkuduk / South Tortkuduk),2023,2103,Kazakhstan,5.467,katco-moinkum-tortkuduk,KAZ,false
+KATCO (Moinkum / Tortkuduk / South Tortkuduk),2024,2388,Kazakhstan,6.208,katco-moinkum-tortkuduk,KAZ,false
+KATCO (Moinkum / Tortkuduk / South Tortkuduk),2025,3714,Kazakhstan,9.656,katco-moinkum-tortkuduk,KAZ,false
+Karatau (Budenovskoye block 2),2019,2600,Kazakhstan,6.759,karatau-budenovskoye-2,KAZ,false
+Karatau (Budenovskoye block 2),2020,2460,Kazakhstan,6.396,karatau-budenovskoye-2,KAZ,false
+Karatau (Budenovskoye block 2),2021,2561,Kazakhstan,6.658,karatau-budenovskoye-2,KAZ,false
+Karatau (Budenovskoye block 2),2022,2560,Kazakhstan,6.655,karatau-budenovskoye-2,KAZ,false
+Karatau (Budenovskoye block 2),2023,2611,Kazakhstan,6.788,karatau-budenovskoye-2,KAZ,false
+Karatau (Budenovskoye block 2),2024,3299,Kazakhstan,8.577,karatau-budenovskoye-2,KAZ,false
+Karatau (Budenovskoye block 2),2025,3622,Kazakhstan,9.416,karatau-budenovskoye-2,KAZ,false
+"Inkai (JV Inkai, block 1)",2019,3209,Kazakhstan,8.343,inkai,KAZ,false
+"Inkai (JV Inkai, block 1)",2020,2693,Kazakhstan,7.001,inkai,KAZ,false
+"Inkai (JV Inkai, block 1)",2021,3449,Kazakhstan,8.967,inkai,KAZ,false
+"Inkai (JV Inkai, block 1)",2022,3201,Kazakhstan,8.322,inkai,KAZ,false
+"Inkai (JV Inkai, block 1)",2023,3230,Kazakhstan,8.397,inkai,KAZ,false
+"Inkai (JV Inkai, block 1)",2024,2992,Kazakhstan,7.779,inkai,KAZ,false
+"Inkai (JV Inkai, block 1)",2025,3215,Kazakhstan,8.358,inkai,KAZ,false
+Olympic Dam,2019,3364,Australia,8.746,olympic-dam,AUS,false
+Olympic Dam,2020,3062,Australia,7.961,olympic-dam,AUS,false
+Olympic Dam,2021,1922,Australia,4.997,olympic-dam,AUS,false
+Olympic Dam,2022,2813,Australia,7.313,olympic-dam,AUS,false
+Olympic Dam,2023,2932,Australia,7.623,olympic-dam,AUS,false
+Olympic Dam,2024,2704,Australia,7.03,olympic-dam,AUS,false
+Olympic Dam,2025,2950,Australia,7.669,olympic-dam,AUS,false
+SMCC (South Inkai; Akdala to March 2026),2019,2401,Kazakhstan,6.242,smcc-south-inkai-akdala,KAZ,false
+SMCC (South Inkai; Akdala to March 2026),2020,2260,Kazakhstan,5.876,smcc-south-inkai-akdala,KAZ,false
+SMCC (South Inkai; Akdala to March 2026),2021,2321,Kazakhstan,6.034,smcc-south-inkai-akdala,KAZ,false
+SMCC (South Inkai; Akdala to March 2026),2022,2225,Kazakhstan,5.785,smcc-south-inkai-akdala,KAZ,false
+SMCC (South Inkai; Akdala to March 2026),2023,2488,Kazakhstan,6.468,smcc-south-inkai-akdala,KAZ,false
+SMCC (South Inkai; Akdala to March 2026),2024,2803,Kazakhstan,7.287,smcc-south-inkai-akdala,KAZ,false
+SMCC (South Inkai; Akdala to March 2026),2025,2845,Kazakhstan,7.396,smcc-south-inkai-akdala,KAZ,false
+Rössing,2019,2077,Namibia,5.4,rossing,NAM,false
+Rössing,2020,2111,Namibia,5.488,rossing,NAM,false
+Rössing,2021,2444,Namibia,6.354,rossing,NAM,false
+Rössing,2022,2255,Namibia,5.863,rossing,NAM,false
+Rössing,2023,2476,Namibia,6.437,rossing,NAM,false
+Rössing,2024,2205,Namibia,5.733,rossing,NAM,false
+Rössing,2025,2701,Namibia,7.022,rossing,NAM,false
+"Akbastau (Budenovskoye blocks 1, 3, 4)",2019,1550,Kazakhstan,4.03,akbastau-budenovskoye-1-3-4,KAZ,false
+"Akbastau (Budenovskoye blocks 1, 3, 4)",2020,1363,Kazakhstan,3.544,akbastau-budenovskoye-1-3-4,KAZ,false
+"Akbastau (Budenovskoye blocks 1, 3, 4)",2021,1545,Kazakhstan,4.017,akbastau-budenovskoye-1-3-4,KAZ,false
+"Akbastau (Budenovskoye blocks 1, 3, 4)",2022,1545,Kazakhstan,4.017,akbastau-budenovskoye-1-3-4,KAZ,false
+"Akbastau (Budenovskoye blocks 1, 3, 4)",2023,1647,Kazakhstan,4.282,akbastau-budenovskoye-1-3-4,KAZ,false
+"Akbastau (Budenovskoye blocks 1, 3, 4)",2024,2001,Kazakhstan,5.202,akbastau-budenovskoye-1-3-4,KAZ,false
+"Akbastau (Budenovskoye blocks 1, 3, 4)",2025,2227,Kazakhstan,5.79,akbastau-budenovskoye-1-3-4,KAZ,false
+Turanium (ex Khorasan-U; North Kharasan block 1),2019,1599,Kazakhstan,4.157,turanium-kharasan-1,KAZ,false
+Turanium (ex Khorasan-U; North Kharasan block 1),2020,1455,Kazakhstan,3.783,turanium-kharasan-1,KAZ,false
+Turanium (ex Khorasan-U; North Kharasan block 1),2021,1579,Kazakhstan,4.105,turanium-kharasan-1,KAZ,false
+Turanium (ex Khorasan-U; North Kharasan block 1),2022,1580,Kazakhstan,4.108,turanium-kharasan-1,KAZ,false
+Turanium (ex Khorasan-U; North Kharasan block 1),2023,1681,Kazakhstan,4.37,turanium-kharasan-1,KAZ,false
+Turanium (ex Khorasan-U; North Kharasan block 1),2024,2030,Kazakhstan,5.278,turanium-kharasan-1,KAZ,false
+Turanium (ex Khorasan-U; North Kharasan block 1),2025,2154,Kazakhstan,5.6,turanium-kharasan-1,KAZ,false
+Four Mile (Beverley plant),2019,1764,Australia,4.586,four-mile-beverley,AUS,false
+Four Mile (Beverley plant),2020,1806,Australia,4.695,four-mile-beverley,AUS,false
+Four Mile (Beverley plant),2021,1847,Australia,4.802,four-mile-beverley,AUS,false
+Four Mile (Beverley plant),2022,1740,Australia,4.524,four-mile-beverley,AUS,false
+Four Mile (Beverley plant),2023,1761,Australia,4.578,four-mile-beverley,AUS,false
+Four Mile (Beverley plant),2024,1808,Australia,4.7,four-mile-beverley,AUS,false
+Four Mile (Beverley plant),2025,1815,Australia,4.719,four-mile-beverley,AUS,false
+Ortalyk (Central Mynkuduk),2019,1694,Kazakhstan,4.404,ortalyk-central-mynkuduk,KAZ,false
+Ortalyk (Central Mynkuduk),2020,1308,Kazakhstan,3.401,ortalyk-central-mynkuduk,KAZ,false
+Ortalyk (Central Mynkuduk),2021,1579,Kazakhstan,4.105,ortalyk-central-mynkuduk,KAZ,false
+Ortalyk (Central Mynkuduk),2022,1650,Kazakhstan,4.29,ortalyk-central-mynkuduk,KAZ,false
+Ortalyk (Central Mynkuduk),2023,1648,Kazakhstan,4.284,ortalyk-central-mynkuduk,KAZ,false
+Ortalyk (Central Mynkuduk),2024,1739,Kazakhstan,4.521,ortalyk-central-mynkuduk,KAZ,false
+Ortalyk (Central Mynkuduk),2025,1789,Kazakhstan,4.651,ortalyk-central-mynkuduk,KAZ,false
+Langer Heinrich,2019,0,Namibia,0,langer-heinrich,NAM,false
+Langer Heinrich,2020,0,Namibia,0,langer-heinrich,NAM,false
+Langer Heinrich,2021,0,Namibia,0,langer-heinrich,NAM,false
+Langer Heinrich,2022,0,Namibia,0,langer-heinrich,NAM,false
+Langer Heinrich,2023,0,Namibia,0,langer-heinrich,NAM,false
+Langer Heinrich,2024,691,Namibia,1.796,langer-heinrich,NAM,false
+Langer Heinrich,2025,1554,Namibia,4.04,langer-heinrich,NAM,false
+JV Budenovskoye (blocks 6 & 7),2019,0,Kazakhstan,0,budenovskoye-6-7,KAZ,false
+JV Budenovskoye (blocks 6 & 7),2020,0,Kazakhstan,0,budenovskoye-6-7,KAZ,false
+JV Budenovskoye (blocks 6 & 7),2021,0,Kazakhstan,0,budenovskoye-6-7,KAZ,false
+JV Budenovskoye (blocks 6 & 7),2022,0,Kazakhstan,0,budenovskoye-6-7,KAZ,false
+JV Budenovskoye (blocks 6 & 7),2023,180,Kazakhstan,0.468,budenovskoye-6-7,KAZ,false
+JV Budenovskoye (blocks 6 & 7),2024,617,Kazakhstan,1.604,budenovskoye-6-7,KAZ,false
+JV Budenovskoye (blocks 6 & 7),2025,1210,Kazakhstan,3.146,budenovskoye-6-7,KAZ,false
+Baiken-U (North Kharasan block 2),2019,1560,Kazakhstan,4.056,baiken-u-kharasan-2,KAZ,false
+Baiken-U (North Kharasan block 2),2020,1181,Kazakhstan,3.07,baiken-u-kharasan-2,KAZ,false
+Baiken-U (North Kharasan block 2),2021,1230,Kazakhstan,3.198,baiken-u-kharasan-2,KAZ,false
+Baiken-U (North Kharasan block 2),2022,1315,Kazakhstan,3.419,baiken-u-kharasan-2,KAZ,false
+Baiken-U (North Kharasan block 2),2023,1066,Kazakhstan,2.771,baiken-u-kharasan-2,KAZ,false
+Baiken-U (North Kharasan block 2),2024,1141,Kazakhstan,2.966,baiken-u-kharasan-2,KAZ,false
+Baiken-U (North Kharasan block 2),2025,1203,Kazakhstan,3.128,baiken-u-kharasan-2,KAZ,false
+"Yining (Yili basin ISL complex; Kujieertai, Mengqiguer)",2019,816,China,2.121,yining-yili-isl,CHN,false
+"Yining (Yili basin ISL complex; Kujieertai, Mengqiguer)",2020,816,China,2.121,yining-yili-isl,CHN,false
+"Yining (Yili basin ISL complex; Kujieertai, Mengqiguer)",2021,786,China,2.043,yining-yili-isl,CHN,false
+"Yining (Yili basin ISL complex; Kujieertai, Mengqiguer)",2022,913,China,2.374,yining-yili-isl,CHN,false
+"Yining (Yili basin ISL complex; Kujieertai, Mengqiguer)",2023,962,China,2.501,yining-yili-isl,CHN,false
+"Yining (Yili basin ISL complex; Kujieertai, Mengqiguer)",2024,1101,China,2.862,yining-yili-isl,CHN,false
+"Yining (Yili basin ISL complex; Kujieertai, Mengqiguer)",2025,1196,China,3.109,yining-yili-isl,CHN,false
+Khiagda (Vitim district ISL),2019,1016,Russia,2.641,khiagda,RUS,false
+Khiagda (Vitim district ISL),2020,1021,Russia,2.654,khiagda,RUS,false
+Khiagda (Vitim district ISL),2021,900,Russia,2.34,khiagda,RUS,false
+Khiagda (Vitim district ISL),2022,920,Russia,2.392,khiagda,RUS,false
+Khiagda (Vitim district ISL),2023,1068,Russia,2.777,khiagda,RUS,false
+Khiagda (Vitim district ISL),2024,1103,Russia,2.868,khiagda,RUS,false
+Khiagda (Vitim district ISL),2025,1090,Russia,2.834,khiagda,RUS,false
+Priargunsky (PIMCU; Streltsovsk mines No. 1 and No. 8),2019,1300,Russia,3.38,priargunsky-pimcu,RUS,false
+Priargunsky (PIMCU; Streltsovsk mines No. 1 and No. 8),2020,1240,Russia,3.224,priargunsky-pimcu,RUS,false
+Priargunsky (PIMCU; Streltsovsk mines No. 1 and No. 8),2021,1150,Russia,2.99,priargunsky-pimcu,RUS,false
+Priargunsky (PIMCU; Streltsovsk mines No. 1 and No. 8),2022,1002,Russia,2.605,priargunsky-pimcu,RUS,false
+Priargunsky (PIMCU; Streltsovsk mines No. 1 and No. 8),2023,1055,Russia,2.743,priargunsky-pimcu,RUS,false
+Priargunsky (PIMCU; Streltsovsk mines No. 1 and No. 8),2024,1047,Russia,2.722,priargunsky-pimcu,RUS,false
+Priargunsky (PIMCU; Streltsovsk mines No. 1 and No. 8),2025,943,Russia,2.452,priargunsky-pimcu,RUS,false
+Semizbay-U (Irkol & Semizbay),2019,960,Kazakhstan,2.496,semizbay-u-irkol-semizbay,KAZ,false
+Semizbay-U (Irkol & Semizbay),2020,753,Kazakhstan,1.958,semizbay-u-irkol-semizbay,KAZ,false
+Semizbay-U (Irkol & Semizbay),2021,962,Kazakhstan,2.501,semizbay-u-irkol-semizbay,KAZ,false
+Semizbay-U (Irkol & Semizbay),2022,940,Kazakhstan,2.444,semizbay-u-irkol-semizbay,KAZ,false
+Semizbay-U (Irkol & Semizbay),2023,963,Kazakhstan,2.504,semizbay-u-irkol-semizbay,KAZ,false
+Semizbay-U (Irkol & Semizbay),2024,963,Kazakhstan,2.504,semizbay-u-irkol-semizbay,KAZ,false
+Semizbay-U (Irkol & Semizbay),2025,855,Kazakhstan,2.223,semizbay-u-irkol-semizbay,KAZ,false
+RU-6 (North & South Karamurun),2019,864,Kazakhstan,2.246,ru-6-karamurun,KAZ,false
+RU-6 (North & South Karamurun),2020,660,Kazakhstan,1.716,ru-6-karamurun,KAZ,false
+RU-6 (North & South Karamurun),2021,800,Kazakhstan,2.08,ru-6-karamurun,KAZ,false
+RU-6 (North & South Karamurun),2022,830,Kazakhstan,2.158,ru-6-karamurun,KAZ,false
+RU-6 (North & South Karamurun),2023,833,Kazakhstan,2.166,ru-6-karamurun,KAZ,false
+RU-6 (North & South Karamurun),2024,833,Kazakhstan,2.166,ru-6-karamurun,KAZ,false
+RU-6 (North & South Karamurun),2025,833,Kazakhstan,2.166,ru-6-karamurun,KAZ,false
+"Kazatomprom-SaUran (Kanzhugan, Central Moinkum, East Mynkuduk; Akdala from April 2026)",2019,1541,Kazakhstan,4.006,sauran,KAZ,false
+"Kazatomprom-SaUran (Kanzhugan, Central Moinkum, East Mynkuduk; Akdala from April 2026)",2020,1230,Kazakhstan,3.198,sauran,KAZ,false
+"Kazatomprom-SaUran (Kanzhugan, Central Moinkum, East Mynkuduk; Akdala from April 2026)",2021,1493,Kazakhstan,3.882,sauran,KAZ,false
+"Kazatomprom-SaUran (Kanzhugan, Central Moinkum, East Mynkuduk; Akdala from April 2026)",2022,1273,Kazakhstan,3.31,sauran,KAZ,false
+"Kazatomprom-SaUran (Kanzhugan, Central Moinkum, East Mynkuduk; Akdala from April 2026)",2023,1070,Kazakhstan,2.782,sauran,KAZ,false
+"Kazatomprom-SaUran (Kanzhugan, Central Moinkum, East Mynkuduk; Akdala from April 2026)",2024,1020,Kazakhstan,2.652,sauran,KAZ,false
+"Kazatomprom-SaUran (Kanzhugan, Central Moinkum, East Mynkuduk; Akdala from April 2026)",2025,821,Kazakhstan,2.134,sauran,KAZ,false
+Appak (West Mynkuduk),2019,800,Kazakhstan,2.08,appak-west-mynkuduk,KAZ,false
+Appak (West Mynkuduk),2020,633,Kazakhstan,1.646,appak-west-mynkuduk,KAZ,false
+Appak (West Mynkuduk),2021,805,Kazakhstan,2.093,appak-west-mynkuduk,KAZ,false
+Appak (West Mynkuduk),2022,803,Kazakhstan,2.088,appak-west-mynkuduk,KAZ,false
+Appak (West Mynkuduk),2023,832,Kazakhstan,2.163,appak-west-mynkuduk,KAZ,false
+Appak (West Mynkuduk),2024,833,Kazakhstan,2.166,appak-west-mynkuduk,KAZ,false
+Appak (West Mynkuduk),2025,805,Kazakhstan,2.093,appak-west-mynkuduk,KAZ,false
+"Dalur (Dalmatovskoye, Khokhlovskoye, Dobrovolnoye ISL)",2019,595,Russia,1.547,dalur,RUS,false
+"Dalur (Dalmatovskoye, Khokhlovskoye, Dobrovolnoye ISL)",2020,585,Russia,1.521,dalur,RUS,false
+"Dalur (Dalmatovskoye, Khokhlovskoye, Dobrovolnoye ISL)",2021,585,Russia,1.521,dalur,RUS,false
+"Dalur (Dalmatovskoye, Khokhlovskoye, Dobrovolnoye ISL)",2022,585,Russia,1.521,dalur,RUS,false
+"Dalur (Dalmatovskoye, Khokhlovskoye, Dobrovolnoye ISL)",2023,587,Russia,1.526,dalur,RUS,false
+"Dalur (Dalmatovskoye, Khokhlovskoye, Dobrovolnoye ISL)",2024,588,Russia,1.529,dalur,RUS,false
+"Dalur (Dalmatovskoye, Khokhlovskoye, Dobrovolnoye ISL)",2025,590,Russia,1.534,dalur,RUS,false
+Honeymoon,2019,0,Australia,0,honeymoon,AUS,false
+Honeymoon,2020,0,Australia,0,honeymoon,AUS,false
+Honeymoon,2021,0,Australia,0,honeymoon,AUS,false
+Honeymoon,2022,0,Australia,0,honeymoon,AUS,false
+Honeymoon,2023,0,Australia,0,honeymoon,AUS,false
+Honeymoon,2024,98,Australia,0.255,honeymoon,AUS,false
+Honeymoon,2025,572,Australia,1.487,honeymoon,AUS,false
+Zarechnoye,2019,778,Kazakhstan,2.023,zarechnoye,KAZ,false
+Zarechnoye,2020,648,Kazakhstan,1.685,zarechnoye,KAZ,false
+Zarechnoye,2021,655,Kazakhstan,1.703,zarechnoye,KAZ,false
+Zarechnoye,2022,741,Kazakhstan,1.926,zarechnoye,KAZ,false
+Zarechnoye,2023,757,Kazakhstan,1.968,zarechnoye,KAZ,false
+Zarechnoye,2024,611,Kazakhstan,1.588,zarechnoye,KAZ,false
+Zarechnoye,2025,546,Kazakhstan,1.419,zarechnoye,KAZ,false
+"Tongliao (Qianjiadian ISL, Songliao basin)",2019,337,China,0.876,tongliao-qianjiadian,CHN,false
+"Tongliao (Qianjiadian ISL, Songliao basin)",2020,337,China,0.876,tongliao-qianjiadian,CHN,false
+"Tongliao (Qianjiadian ISL, Songliao basin)",2021,324,China,0.842,tongliao-qianjiadian,CHN,false
+"Tongliao (Qianjiadian ISL, Songliao basin)",2022,377,China,0.98,tongliao-qianjiadian,CHN,false
+"Tongliao (Qianjiadian ISL, Songliao basin)",2023,397,China,1.032,tongliao-qianjiadian,CHN,false
+"Tongliao (Qianjiadian ISL, Songliao basin)",2024,455,China,1.183,tongliao-qianjiadian,CHN,false
+"Tongliao (Qianjiadian ISL, Songliao basin)",2025,494,China,1.284,tongliao-qianjiadian,CHN,false
+White Mesa Mill,2019,0,United States,0,white-mesa-mill,USA,false
+White Mesa Mill,2020,73,United States,0.19,white-mesa-mill,USA,false
+White Mesa Mill,2021,0,United States,0,white-mesa-mill,USA,false
+White Mesa Mill,2022,62,United States,0.161,white-mesa-mill,USA,false
+White Mesa Mill,2023,0,United States,0,white-mesa-mill,USA,false
+White Mesa Mill,2024,61,United States,0.159,white-mesa-mill,USA,false
+White Mesa Mill,2025,390,United States,1.014,white-mesa-mill,USA,false
+Singhbhum complex (Jaduguda and Turamdih mills; seven mines),2019,197,India,0.512,singhbhum-jaduguda-turamdih,IND,false
+Singhbhum complex (Jaduguda and Turamdih mills; seven mines),2020,256,India,0.666,singhbhum-jaduguda-turamdih,IND,false
+Singhbhum complex (Jaduguda and Turamdih mills; seven mines),2021,288,India,0.749,singhbhum-jaduguda-turamdih,IND,false
+Singhbhum complex (Jaduguda and Turamdih mills; seven mines),2022,312,India,0.811,singhbhum-jaduguda-turamdih,IND,false
+Singhbhum complex (Jaduguda and Turamdih mills; seven mines),2023,310,India,0.806,singhbhum-jaduguda-turamdih,IND,false
+Singhbhum complex (Jaduguda and Turamdih mills; seven mines),2024,310,India,0.806,singhbhum-jaduguda-turamdih,IND,false
+Singhbhum complex (Jaduguda and Turamdih mills; seven mines),2025,310,India,0.806,singhbhum-jaduguda-turamdih,IND,false
+SOMAÏR (Arlit) / TSUMCO,2019,1912,Niger,4.971,somair,NER,false
+SOMAÏR (Arlit) / TSUMCO,2020,1879,Niger,4.885,somair,NER,false
+SOMAÏR (Arlit) / TSUMCO,2021,1996,Niger,5.189,somair,NER,false
+SOMAÏR (Arlit) / TSUMCO,2022,2020,Niger,5.252,somair,NER,false
+SOMAÏR (Arlit) / TSUMCO,2023,1130,Niger,2.938,somair,NER,false
+SOMAÏR (Arlit) / TSUMCO,2024,959,Niger,2.493,somair,NER,false
+SOMAÏR (Arlit) / TSUMCO,2025,300,Niger,0.78,somair,NER,false
+Erenhot / Erlian (Bayanwula ISL),2019,0,China,0,erenhot-bayanwula,CHN,false
+Erenhot / Erlian (Bayanwula ISL),2020,0,China,0,erenhot-bayanwula,CHN,false
+Erenhot / Erlian (Bayanwula ISL),2021,0,China,0,erenhot-bayanwula,CHN,false
+Erenhot / Erlian (Bayanwula ISL),2022,100,China,0.26,erenhot-bayanwula,CHN,false
+Erenhot / Erlian (Bayanwula ISL),2023,209,China,0.543,erenhot-bayanwula,CHN,false
+Erenhot / Erlian (Bayanwula ISL),2024,240,China,0.624,erenhot-bayanwula,CHN,false
+Erenhot / Erlian (Bayanwula ISL),2025,260,China,0.676,erenhot-bayanwula,CHN,false
+COMINAK (Akouta),2019,1070,Niger,2.782,cominak,NER,false
+COMINAK (Akouta),2020,1112,Niger,2.891,cominak,NER,false
+COMINAK (Akouta),2021,252,Niger,0.655,cominak,NER,false
+COMINAK (Akouta),2022,0,Niger,0,cominak,NER,false
+COMINAK (Akouta),2023,0,Niger,0,cominak,NER,false
+COMINAK (Akouta),2024,0,Niger,0,cominak,NER,false
+COMINAK (Akouta),2025,0,Niger,0,cominak,NER,false
+McClean Lake (mill; McClean North SABRE mining),2019,0,Canada,0,mcclean-lake,CAN,false
+McClean Lake (mill; McClean North SABRE mining),2020,0,Canada,0,mcclean-lake,CAN,false
+McClean Lake (mill; McClean North SABRE mining),2021,0,Canada,0,mcclean-lake,CAN,false
+McClean Lake (mill; McClean North SABRE mining),2022,0,Canada,0,mcclean-lake,CAN,false
+McClean Lake (mill; McClean North SABRE mining),2023,0,Canada,0,mcclean-lake,CAN,false
+McClean Lake (mill; McClean North SABRE mining),2024,0,Canada,0,mcclean-lake,CAN,false
+McClean Lake (mill; McClean North SABRE mining),2025,249,Canada,0.647,mcclean-lake,CAN,false
+Alta Mesa CPP & wellfields,2019,0,United States,0,alta-mesa,USA,false
+Alta Mesa CPP & wellfields,2020,0,United States,0,alta-mesa,USA,false
+Alta Mesa CPP & wellfields,2021,0,United States,0,alta-mesa,USA,false
+Alta Mesa CPP & wellfields,2022,0,United States,0,alta-mesa,USA,false
+Alta Mesa CPP & wellfields,2023,0,United States,0,alta-mesa,USA,false
+Alta Mesa CPP & wellfields,2024,64,United States,0.166,alta-mesa,USA,false
+Alta Mesa CPP & wellfields,2025,230,United States,0.598,alta-mesa,USA,false
+Fuzhou (Xiangshan volcanic deposits),2019,229,China,0.595,fuzhou-xiangshan,CHN,false
+Fuzhou (Xiangshan volcanic deposits),2020,229,China,0.595,fuzhou-xiangshan,CHN,false
+Fuzhou (Xiangshan volcanic deposits),2021,220,China,0.572,fuzhou-xiangshan,CHN,false
+Fuzhou (Xiangshan volcanic deposits),2022,0,China,0,fuzhou-xiangshan,CHN,false
+Fuzhou (Xiangshan volcanic deposits),2023,0,China,0,fuzhou-xiangshan,CHN,false
+Fuzhou (Xiangshan volcanic deposits),2024,0,China,0,fuzhou-xiangshan,CHN,false
+Fuzhou (Xiangshan volcanic deposits),2025,0,China,0,fuzhou-xiangshan,CHN,false
+Moab Khotsong (Vaal River by-product uranium),2019,346,South Africa,0.9,moab-khotsong,ZAF,false
+Moab Khotsong (Vaal River by-product uranium),2020,250,South Africa,0.65,moab-khotsong,ZAF,false
+Moab Khotsong (Vaal River by-product uranium),2021,192,South Africa,0.499,moab-khotsong,ZAF,false
+Moab Khotsong (Vaal River by-product uranium),2022,200,South Africa,0.52,moab-khotsong,ZAF,false
+Moab Khotsong (Vaal River by-product uranium),2023,200,South Africa,0.52,moab-khotsong,ZAF,false
+Moab Khotsong (Vaal River by-product uranium),2024,200,South Africa,0.52,moab-khotsong,ZAF,false
+Moab Khotsong (Vaal River by-product uranium),2025,190,South Africa,0.494,moab-khotsong,ZAF,false
+Tummalapalle,2019,111,India,0.289,tummalapalle,IND,false
+Tummalapalle,2020,144,India,0.374,tummalapalle,IND,false
+Tummalapalle,2021,162,India,0.421,tummalapalle,IND,false
+Tummalapalle,2022,176,India,0.458,tummalapalle,IND,false
+Tummalapalle,2023,175,India,0.455,tummalapalle,IND,false
+Tummalapalle,2024,175,India,0.455,tummalapalle,IND,false
+Tummalapalle,2025,175,India,0.455,tummalapalle,IND,false
+Shaoguan (Xiazhuang / Zhuguang granite deposits),2019,200,China,0.52,shaoguan,CHN,false
+Shaoguan (Xiazhuang / Zhuguang granite deposits),2020,200,China,0.52,shaoguan,CHN,false
+Shaoguan (Xiazhuang / Zhuguang granite deposits),2021,210,China,0.546,shaoguan,CHN,false
+Shaoguan (Xiazhuang / Zhuguang granite deposits),2022,160,China,0.416,shaoguan,CHN,false
+Shaoguan (Xiazhuang / Zhuguang granite deposits),2023,160,China,0.416,shaoguan,CHN,false
+Shaoguan (Xiazhuang / Zhuguang granite deposits),2024,160,China,0.416,shaoguan,CHN,false
+Shaoguan (Xiazhuang / Zhuguang granite deposits),2025,160,China,0.416,shaoguan,CHN,false
+Lost Creek,2019,18,United States,0.047,lost-creek,USA,false
+Lost Creek,2020,4,United States,0.01,lost-creek,USA,false
+Lost Creek,2021,0,United States,0,lost-creek,USA,false
+Lost Creek,2022,0,United States,0,lost-creek,USA,false
+Lost Creek,2023,9,United States,0.023,lost-creek,USA,false
+Lost Creek,2024,96,United States,0.25,lost-creek,USA,false
+Lost Creek,2025,158,United States,0.411,lost-creek,USA,false
+Novokostiantynivska mine,2019,320,Ukraine,0.832,novokostiantynivska,UKR,false
+Novokostiantynivska mine,2020,284,Ukraine,0.738,novokostiantynivska,UKR,false
+Novokostiantynivska mine,2021,198,Ukraine,0.515,novokostiantynivska,UKR,false
+Novokostiantynivska mine,2022,48,Ukraine,0.125,novokostiantynivska,UKR,false
+Novokostiantynivska mine,2023,157,Ukraine,0.408,novokostiantynivska,UKR,false
+Novokostiantynivska mine,2024,164,Ukraine,0.426,novokostiantynivska,UKR,false
+Novokostiantynivska mine,2025,150,Ukraine,0.39,novokostiantynivska,UKR,false
+Ingulska mine (Michurinske and Tsentralne deposits),2019,320,Ukraine,0.832,ingulska,UKR,false
+Ingulska mine (Michurinske and Tsentralne deposits),2020,284,Ukraine,0.738,ingulska,UKR,false
+Ingulska mine (Michurinske and Tsentralne deposits),2021,198,Ukraine,0.515,ingulska,UKR,false
+Ingulska mine (Michurinske and Tsentralne deposits),2022,48,Ukraine,0.125,ingulska,UKR,false
+Ingulska mine (Michurinske and Tsentralne deposits),2023,158,Ukraine,0.411,ingulska,UKR,false
+Ingulska mine (Michurinske and Tsentralne deposits),2024,165,Ukraine,0.429,ingulska,UKR,false
+Ingulska mine (Michurinske and Tsentralne deposits),2025,150,Ukraine,0.39,ingulska,UKR,false
+Caetité / Lagoa Real (Engenho mine),2019,0,Brazil,0,caetite-lagoa-real,BRA,false
+Caetité / Lagoa Real (Engenho mine),2020,15,Brazil,0.039,caetite-lagoa-real,BRA,false
+Caetité / Lagoa Real (Engenho mine),2021,29,Brazil,0.075,caetite-lagoa-real,BRA,false
+Caetité / Lagoa Real (Engenho mine),2022,43,Brazil,0.112,caetite-lagoa-real,BRA,false
+Caetité / Lagoa Real (Engenho mine),2023,91,Brazil,0.237,caetite-lagoa-real,BRA,false
+Caetité / Lagoa Real (Engenho mine),2024,85,Brazil,0.221,caetite-lagoa-real,BRA,false
+Caetité / Lagoa Real (Engenho mine),2025,64,Brazil,0.166,caetite-lagoa-real,BRA,false
+National Uranium No. 1 (Ordos ISL demonstration project),2019,0,China,0,ordos-national-uranium-no1,CHN,false
+National Uranium No. 1 (Ordos ISL demonstration project),2020,0,China,0,ordos-national-uranium-no1,CHN,false
+National Uranium No. 1 (Ordos ISL demonstration project),2021,0,China,0,ordos-national-uranium-no1,CHN,false
+National Uranium No. 1 (Ordos ISL demonstration project),2022,0,China,0,ordos-national-uranium-no1,CHN,false
+National Uranium No. 1 (Ordos ISL demonstration project),2023,0,China,0,ordos-national-uranium-no1,CHN,false
+National Uranium No. 1 (Ordos ISL demonstration project),2024,0,China,0,ordos-national-uranium-no1,CHN,false
+National Uranium No. 1 (Ordos ISL demonstration project),2025,50,China,0.13,ordos-national-uranium-no1,CHN,false
+Dera Ghazi Khan (Baghalchur mill; Sulaiman Range mines) - PAEC national aggregate,2019,45,Pakistan,0.117,dera-ghazi-khan,PAK,false
+Dera Ghazi Khan (Baghalchur mill; Sulaiman Range mines) - PAEC national aggregate,2020,35,Pakistan,0.091,dera-ghazi-khan,PAK,false
+Dera Ghazi Khan (Baghalchur mill; Sulaiman Range mines) - PAEC national aggregate,2021,47,Pakistan,0.122,dera-ghazi-khan,PAK,false
+Dera Ghazi Khan (Baghalchur mill; Sulaiman Range mines) - PAEC national aggregate,2022,50,Pakistan,0.13,dera-ghazi-khan,PAK,false
+Dera Ghazi Khan (Baghalchur mill; Sulaiman Range mines) - PAEC national aggregate,2023,50,Pakistan,0.13,dera-ghazi-khan,PAK,false
+Dera Ghazi Khan (Baghalchur mill; Sulaiman Range mines) - PAEC national aggregate,2024,50,Pakistan,0.13,dera-ghazi-khan,PAK,false
+Dera Ghazi Khan (Baghalchur mill; Sulaiman Range mines) - PAEC national aggregate,2025,50,Pakistan,0.13,dera-ghazi-khan,PAK,false
+Kayelekera,2019,0,Malawi,0,kayelekera,MWI,false
+Kayelekera,2020,0,Malawi,0,kayelekera,MWI,false
+Kayelekera,2021,0,Malawi,0,kayelekera,MWI,false
+Kayelekera,2022,0,Malawi,0,kayelekera,MWI,false
+Kayelekera,2023,0,Malawi,0,kayelekera,MWI,false
+Kayelekera,2024,0,Malawi,0,kayelekera,MWI,false
+Kayelekera,2025,38,Malawi,0.099,kayelekera,MWI,false
+Christensen Ranch / Irigaray CPP (Willow Creek),2019,0,United States,0,christensen-ranch-irigaray,USA,false
+Christensen Ranch / Irigaray CPP (Willow Creek),2020,0,United States,0,christensen-ranch-irigaray,USA,false
+Christensen Ranch / Irigaray CPP (Willow Creek),2021,0,United States,0,christensen-ranch-irigaray,USA,false
+Christensen Ranch / Irigaray CPP (Willow Creek),2022,0,United States,0,christensen-ranch-irigaray,USA,false
+Christensen Ranch / Irigaray CPP (Willow Creek),2023,0,United States,0,christensen-ranch-irigaray,USA,false
+Christensen Ranch / Irigaray CPP (Willow Creek),2024,0,United States,0,christensen-ranch-irigaray,USA,false
+Christensen Ranch / Irigaray CPP (Willow Creek),2025,37,United States,0.096,christensen-ranch-irigaray,USA,false
+Smolinska mine (Vatutinske deposit),2019,161,Ukraine,0.419,smolinska,UKR,false
+Smolinska mine (Vatutinske deposit),2020,143,Ukraine,0.372,smolinska,UKR,false
+Smolinska mine (Vatutinske deposit),2021,100,Ukraine,0.26,smolinska,UKR,false
+Smolinska mine (Vatutinske deposit),2022,24,Ukraine,0.062,smolinska,UKR,false
+Smolinska mine (Vatutinske deposit),2023,35,Ukraine,0.091,smolinska,UKR,false
+Smolinska mine (Vatutinske deposit),2024,0,Ukraine,0,smolinska,UKR,false
+Smolinska mine (Vatutinske deposit),2025,0,Ukraine,0,smolinska,UKR,false
+Ranger,2019,1485,Australia,3.861,ranger,AUS,false
+Ranger,2020,1335,Australia,3.471,ranger,AUS,false
+Ranger,2021,29,Australia,0.075,ranger,AUS,false
+Ranger,2022,0,Australia,0,ranger,AUS,false
+Ranger,2023,0,Australia,0,ranger,AUS,false
+Ranger,2024,0,Australia,0,ranger,AUS,false
+Ranger,2025,0,Australia,0,ranger,AUS,false
+Saghand mine and Ardakan yellowcake plant,2019,21,Iran,0.055,saghand-ardakan,IRN,false
+Saghand mine and Ardakan yellowcake plant,2020,21,Iran,0.055,saghand-ardakan,IRN,false
+Saghand mine and Ardakan yellowcake plant,2021,21,Iran,0.055,saghand-ardakan,IRN,false
+Saghand mine and Ardakan yellowcake plant,2022,21,Iran,0.055,saghand-ardakan,IRN,false
+Saghand mine and Ardakan yellowcake plant,2023,21,Iran,0.055,saghand-ardakan,IRN,false
+Saghand mine and Ardakan yellowcake plant,2024,21,Iran,0.055,saghand-ardakan,IRN,false
+Saghand mine and Ardakan yellowcake plant,2025,21,Iran,0.055,saghand-ardakan,IRN,false
+Smith Ranch-Highland (incl. North Butte),2021,2,United States,0.005,smith-ranch-highland,USA,false
+Smith Ranch-Highland (incl. North Butte),2022,8,United States,0.021,smith-ranch-highland,USA,false
+Smith Ranch-Highland (incl. North Butte),2023,8,United States,0.021,smith-ranch-highland,USA,false
+Smith Ranch-Highland (incl. North Butte),2024,5,United States,0.013,smith-ranch-highland,USA,false
+Smith Ranch-Highland (incl. North Butte),2025,9,United States,0.023,smith-ranch-highland,USA,false
+Lance (Ross CPP),2019,13,United States,0.034,lance,USA,false
+Lance (Ross CPP),2020,0,United States,0,lance,USA,false
+Lance (Ross CPP),2021,1,United States,0.003,lance,USA,false
+Lance (Ross CPP),2022,2,United States,0.005,lance,USA,false
+Lance (Ross CPP),2023,1,United States,0.003,lance,USA,false
+Lance (Ross CPP),2024,1,United States,0.003,lance,USA,false
+Lance (Ross CPP),2025,5,United States,0.013,lance,USA,false
+Crow Butte,2021,3,United States,0.008,crow-butte,USA,false
+Crow Butte,2022,2,United States,0.005,crow-butte,USA,false
+Crow Butte,2023,1,United States,0.003,crow-butte,USA,false
+Crow Butte,2024,3,United States,0.008,crow-butte,USA,false
+Crow Butte,2025,2,United States,0.005,crow-butte,USA,false
+Rosita CPP,2019,0,United States,0,rosita,USA,false
+Rosita CPP,2020,0,United States,0,rosita,USA,false
+Rosita CPP,2021,0,United States,0,rosita,USA,false
+Rosita CPP,2022,0,United States,0,rosita,USA,false
+Rosita CPP,2023,0,United States,0,rosita,USA,false
+Rosita CPP,2024,28,United States,0.073,rosita,USA,false
+Rosita CPP,2025,2,United States,0.005,rosita,USA,false
+"Nichols Ranch (incl. Jane Dough, Hank)",2019,27,United States,0.07,nichols-ranch,USA,false
+"Nichols Ranch (incl. Jane Dough, Hank)",2020,2,United States,0.005,nichols-ranch,USA,false
+"Nichols Ranch (incl. Jane Dough, Hank)",2021,0,United States,0,nichols-ranch,USA,false
+"Nichols Ranch (incl. Jane Dough, Hank)",2022,0,United States,0,nichols-ranch,USA,false
+"Nichols Ranch (incl. Jane Dough, Hank)",2023,1,United States,0.003,nichols-ranch,USA,false
+"Nichols Ranch (incl. Jane Dough, Hank)",2024,0,United States,0,nichols-ranch,USA,false
+"Nichols Ranch (incl. Jane Dough, Hank)",2025,0,United States,0,nichols-ranch,USA,false

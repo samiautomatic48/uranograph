@@ -67,6 +67,7 @@
       $('r-name').textContent = place.name + ', ' + place.country; $('r-fact').textContent = place.fact;
       const l = $('r-link'); l.hidden = !place.page; if (place.page) { l.href = '../' + place.page; l.textContent = place.kind === 'mine' ? 'More on this mine' : 'More on ' + place.country; }
       $('r-stats').textContent = mode === 'daily' ? s.played + ' played · ' + s.won + ' found · streak ' + s.streak + ' · best ' + s.best : '';
+      if (window.Crowd) window.Crowd.show($('r-stats'), mode === 'daily' && 'puzzle', won ? guesses.length : TRIES + 1, window.Crowd.dayOf(D.epoch, day));
       $('share').hidden = mode !== 'daily'; $('result').hidden = false; $('again').hidden = false;
       setTimeout(() => globe.turnTo(place.at[0], Math.max(-60, Math.min(60, place.at[1])), 2.2), again ? 0 : 500);
     }

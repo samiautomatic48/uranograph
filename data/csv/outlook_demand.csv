@@ -1,0 +1,14 @@
+publisher,scenario,year,uranium_need_tu,published,source_url
+Red Book 2024 (NEA and IAEA),low,2022,59018,2025-04-08,https://www.oecd-nea.org/upload/docs/application/pdf/2025-04/7683_uranium_2024_-_resources_production_and_demand_2025-04-22_14-29-2_928.pdf
+Red Book 2024 (NEA and IAEA),low,2025,59779,2025-04-08,https://www.oecd-nea.org/upload/docs/application/pdf/2025-04/7683_uranium_2024_-_resources_production_and_demand_2025-04-22_14-29-2_928.pdf
+Red Book 2024 (NEA and IAEA),low,2030,67671,2025-04-08,https://www.oecd-nea.org/upload/docs/application/pdf/2025-04/7683_uranium_2024_-_resources_production_and_demand_2025-04-22_14-29-2_928.pdf
+Red Book 2024 (NEA and IAEA),low,2035,77242,2025-04-08,https://www.oecd-nea.org/upload/docs/application/pdf/2025-04/7683_uranium_2024_-_resources_production_and_demand_2025-04-22_14-29-2_928.pdf
+Red Book 2024 (NEA and IAEA),low,2040,85891,2025-04-08,https://www.oecd-nea.org/upload/docs/application/pdf/2025-04/7683_uranium_2024_-_resources_production_and_demand_2025-04-22_14-29-2_928.pdf
+Red Book 2024 (NEA and IAEA),high,2022,59018,2025-04-08,https://www.oecd-nea.org/upload/docs/application/pdf/2025-04/7683_uranium_2024_-_resources_production_and_demand_2025-04-22_14-29-2_928.pdf
+Red Book 2024 (NEA and IAEA),high,2025,67728,2025-04-08,https://www.oecd-nea.org/upload/docs/application/pdf/2025-04/7683_uranium_2024_-_resources_production_and_demand_2025-04-22_14-29-2_928.pdf
+Red Book 2024 (NEA and IAEA),high,2030,76552,2025-04-08,https://www.oecd-nea.org/upload/docs/application/pdf/2025-04/7683_uranium_2024_-_resources_production_and_demand_2025-04-22_14-29-2_928.pdf
+Red Book 2024 (NEA and IAEA),high,2035,93365,2025-04-08,https://www.oecd-nea.org/upload/docs/application/pdf/2025-04/7683_uranium_2024_-_resources_production_and_demand_2025-04-22_14-29-2_928.pdf
+Red Book 2024 (NEA and IAEA),high,2040,115692,2025-04-08,https://www.oecd-nea.org/upload/docs/application/pdf/2025-04/7683_uranium_2024_-_resources_production_and_demand_2025-04-22_14-29-2_928.pdf
+WNA Fuel Report 2025,lower,2040,107000,2025-09-05,https://world-nuclear.org/news-and-media/press-statements/world-nuclear-fuel-report-2025-investment-in-nuclear-fuel-cycle-needed-as-demand-for-nuclear-power-grows
+WNA Fuel Report 2025,reference,2040,150000,2025-09-05,https://world-nuclear.org/news-and-media/press-statements/world-nuclear-fuel-report-2025-investment-in-nuclear-fuel-cycle-needed-as-demand-for-nuclear-power-grows
+WNA Fuel Report 2025,upper,2040,204000,2025-09-05,https://world-nuclear.org/news-and-media/press-statements/world-nuclear-fuel-report-2025-investment-in-nuclear-fuel-cycle-needed-as-demand-for-nuclear-power-grows

@@ -1,0 +1,6 @@
+item,date,price,price_unit,detail,source_url
+"Uranium, spot",2026-11,89.78,USD per lb U3O8,"Industry month-end average, as published by Cameco",https://www.cameco.com/invest/markets/uranium-price
+"Uranium, long-term contract",2026-11,98.5,USD per lb U3O8,"Industry month-end average, as published by Cameco",https://www.cameco.com/invest/markets/uranium-price
+"Conversion, spot",2026-09,62,USD per kgU as UF6,"Spot, North America, quarter-end. Cameco MD&A (average of TradeTech and UxC)",https://www.cameco.com/invest/financial-information/quarterly-reports
+"Enrichment, market price",2026-06,200,USD per SWU,Market price as cited by the World Nuclear Association,https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment
+"Enrichment, average paid by US utilities",2025,108.7,USD per SWU,EIA Uranium Marketing Annual Report,https://www.eia.gov/uranium/marketing/

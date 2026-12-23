@@ -1,0 +1,7 @@
+[
+{"item":"Uranium, spot","date":"2026-11","price":89.78,"price_unit":"USD per lb U3O8","detail":"Industry month-end average, as published by Cameco","source_url":"https://www.cameco.com/invest/markets/uranium-price"},
+{"item":"Uranium, long-term contract","date":"2026-11","price":98.5,"price_unit":"USD per lb U3O8","detail":"Industry month-end average, as published by Cameco","source_url":"https://www.cameco.com/invest/markets/uranium-price"},
+{"item":"Conversion, spot","date":"2026-09","price":62,"price_unit":"USD per kgU as UF6","detail":"Spot, North America, quarter-end. Cameco MD&A (average of TradeTech and UxC)","source_url":"https://www.cameco.com/invest/financial-information/quarterly-reports"},
+{"item":"Enrichment, market price","date":"2026-06","price":200,"price_unit":"USD per SWU","detail":"Market price as cited by the World Nuclear Association","source_url":"https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment"},
+{"item":"Enrichment, average paid by US utilities","date":"2025","price":108.7,"price_unit":"USD per SWU","detail":"EIA Uranium Marketing Annual Report","source_url":"https://www.eia.gov/uranium/marketing/"}
+]

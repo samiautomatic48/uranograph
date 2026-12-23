@@ -1,0 +1,61 @@
+/* /ask/: questions run through the globe and come out as answers. The page exists only while the service is connected.
+   The drawing is made by scripts/lib/ask-drawing.mjs; the sizes here and the numbers there belong together. */
+.ask { border-radius: 3px; padding: clamp(18px, 4vw, 44px); }
+.ask__stage { position: relative; }
+
+/* the globe */
+.ask__globe path, .ask__globe circle { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.g-rim { stroke: var(--plate-ink-3); stroke-width: 1.2; }
+.g-spokes { stroke: var(--plate-rule); stroke-width: 1; }
+.g-land { stroke: var(--plate-land); stroke-width: 1.7; } .g-lit { stroke: var(--glow-supply); stroke-width: 3; } .g-shape { stroke: var(--glow-supply); stroke-width: 1.4; }
+.g-inland { stroke: var(--plate); stroke-width: 1.4; } .g-coast { stroke: var(--plate-ink-3); stroke-width: 1; }
+.g-mines { stroke: var(--glow-supply); stroke-width: 4; } .g-reactors { stroke: var(--glow-demand); stroke-width: 5.5; }
+
+/* the lines */
+.ask__lines { position: absolute; inset: 0; width: 100%; height: auto; pointer-events: none; }
+.ask__w { --c: var(--glow-supply); transition: opacity 200ms var(--ease-out); } .ask__w--3 { --c: var(--glow-demand); }
+.ask__w path, .ask__w circle { fill: none; stroke-linejoin: round; }
+.w-gap { stroke: var(--plate); stroke-width: 9; } .ask__w .w-hole { fill: var(--plate); stroke-width: 5; }
+.w-line { stroke: var(--plate-ink-2); stroke-width: 1.5; } .w-line.w-back { stroke: var(--c); stroke-width: 2.2; }
+.w-ring { stroke: var(--c); stroke-width: 1.8; } .ask__w .w-spot { fill: var(--c); }
+.w-from { stroke: var(--plate-ink-2); stroke-width: 1.5; } .w-to { stroke: var(--c); stroke-width: 2.2; stroke-linecap: round; }
+.w-pulse { stroke: var(--plate-ink); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 0.07 2; stroke-dashoffset: 0.1; opacity: 0; } .w-pulse.w-back { stroke: var(--c); }
+
+/* the words */
+.ask__row { color: var(--plate-ink-2); transition: opacity 200ms var(--ease-out); }
+.ask__row dt { font-family: var(--f-serif); color: var(--plate-ink); font-size: clamp(1.2rem, 1.1vw + 0.72rem, 1.7rem); line-height: 1.2; text-wrap: balance; }
+.ask__row dd { font-size: var(--t-small); line-height: 1.4; }
+.ask__row a { display: block; width: fit-content; min-height: 44px; max-width: 100%; padding-block: 7px 7px; outline-offset: -1px; color: var(--plate-ink); font-size: clamp(1.75rem, 2vw + 0.6rem, 2.6rem); font-weight: 640; line-height: 1.02; letter-spacing: -0.025em; text-decoration-color: var(--plate-ink-3); text-decoration-thickness: 1px; text-underline-offset: 0.14em; }
+.ask__row a:hover { text-decoration-color: currentColor; }
+.ask__stage[data-on="1"] :is(.ask__w, .ask__row):not(.ask__w--1, .ask__row--1), .ask__stage[data-on="2"] :is(.ask__w, .ask__row):not(.ask__w--2, .ask__row--2), .ask__stage[data-on="3"] :is(.ask__w, .ask__row):not(.ask__w--3, .ask__row--3) { opacity: 0.35; }
+
+/* the address */
+.ask__give { display: grid; gap: var(--s4) var(--s6); align-items: end; border-top: 1px solid var(--plate-rule); margin-top: var(--s5); padding-top: var(--s5); scroll-margin-top: 72px; }
+.ask__give h2 { font-weight: inherit; margin: 0; }
+.ask__at { display: flex; flex-wrap: wrap; gap: var(--s3) var(--s4); align-items: center; margin-top: var(--s2); }
+.ask__at code { font-family: var(--f-mono); font-size: clamp(0.95rem, 1.5vw + 0.35rem, 1.4rem); font-weight: 500; line-height: 1.35; color: var(--glow-supply); overflow-wrap: anywhere; user-select: all; }
+.ask .ask__give .btn { min-height: 44px; } #ask-copy { min-width: 96px; } #ask-copy[hidden] { display: none; }
+.ask__how { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.ask__free { color: var(--plate-ink-2); font-size: var(--t-small); }
+.ask__json { margin-top: var(--s5); overflow-wrap: anywhere; } .ask__json a { display: inline-block; padding-block: 12px; margin-block: -12px; }
+
+/* narrow: the globe on top, and three lanes that run on down the left edge to their rows */
+@media (max-width: 759.98px) {
+  .ask__globe { width: 88.889%; margin-left: 11.111%; } .ask__lines--wide { display: none; }
+  .ask__qa { padding-top: 6.667%; } /* the drawing is 344 high for a width of 360, the globe 320 */
+  .ask__row { position: relative; padding: 0 0 var(--s6) 13.5%; } .ask__row:last-child { padding-bottom: 0; }
+  .ask__row dt { padding-top: 6px; }
+  .ask__row::before, .ask__row::after { content: ""; position: absolute; top: 0; } /* own lane, turning to the question; then the lanes passing by */
+  .ask__row::before { left: calc(var(--x) - 1px); right: calc(100% - 11.5%); height: 20px; border: solid var(--c); border-width: 0 0 2px 2px; border-bottom-left-radius: 6px; }
+  .ask__row::after { left: calc(1.667% - 1px); bottom: 0; border: solid var(--glow-supply); border-width: 0; }
+  .ask__row--1 { --x: 8.333%; --c: var(--glow-supply); } .ask__row--2 { --x: 5%; --c: var(--glow-supply); } .ask__row--3 { --x: 1.667%; --c: var(--glow-demand); }
+  .ask__row--1::after { width: calc(3.333% + 2px); border-left: 2px solid var(--glow-demand); border-right-width: 2px; } .ask__row--2::after { border-left: 2px solid var(--glow-demand); } .ask__row--3::after { display: none; }
+}
+/* wide: question, globe, answer on one line, three times */
+@media (min-width: 760px) {
+  .ask__stage { aspect-ratio: 2; } .ask__globe { position: absolute; left: 25%; top: 0; width: 50%; } .ask__lines--tall { display: none; }
+  .ask__qa { position: absolute; inset: 0; display: grid; grid-template-rows: repeat(3, minmax(0, 1fr)); pointer-events: none; }
+  .ask__row { display: grid; grid-template-columns: 24.6% minmax(0, 1fr) 24.6%; align-items: center; } .ask__row dt, .ask__row dd { pointer-events: auto; }
+  .ask__row dt { text-align: right; } .ask__row dd { grid-column: 3; }
+}
+@media (min-width: 900px) { .ask__give { grid-template-columns: auto minmax(0, 1fr); align-items: center; } .ask__give > :first-child { grid-column: 1 / -1; } }

@@ -1,0 +1,878 @@
+reactor,net_mwe,country,status,type,construction_year,grid_year,shutdown_year,uranium_need_tu,operator,site,design,id,iso3,world_region,latitude,longitude,idle_since_year,restart_year,note
+APS-1 Obninsk,5,Russia,shutdown,LWGR,1951,1954,2002,,Ministry of Medium Machine Building of the USSR (Minsredmash),Obninsk (APS-1),AM-1,ru-aps-1-obninsk,RUS,Russia and Central Asia,55.084,36.57,,,
+Calder Hall 1,50,United Kingdom,shutdown,GCR,1953,1956,2003,,Sellafield Limited,Calder Hall,MAGNOX,gb-calder-hall-1,GBR,Europe,54.42,-3.491,,,
+Calder Hall 2,50,United Kingdom,shutdown,GCR,1953,1957,2003,,Sellafield Limited,Calder Hall,MAGNOX,gb-calder-hall-2,GBR,Europe,54.42,-3.491,,,
+Shippingport,60,United States,shutdown,PWR,1954,1957,1982,,Department of Energy and Duquesne Light Co.,Shippingport,PLWBR,us-shippingport,USA,North America,40.63,-80.418,,,
+Vallecitos,24,United States,shutdown,BWR,1956,1957,1963,,General Electric,Vallecitos,25,us-vallecitos,USA,North America,37.613,-121.84,,,
+Calder Hall 3,50,United Kingdom,shutdown,GCR,1955,1958,2003,,Sellafield Limited,Calder Hall,MAGNOX,gb-calder-hall-3,GBR,Europe,54.42,-3.491,,,
+Calder Hall 4,50,United Kingdom,shutdown,GCR,1955,1959,2003,,Sellafield Limited,Calder Hall,MAGNOX,gb-calder-hall-4,GBR,Europe,54.42,-3.491,,,
+Chapelcross 1,48,United Kingdom,shutdown,GCR,1955,1959,2004,,"Magnox, Ltd",Chapelcross,MAGNOX,gb-chapelcross-1,GBR,Europe,55.014,-3.223,,,
+Chapelcross 2,48,United Kingdom,shutdown,GCR,1955,1959,2004,,"Magnox, Ltd",Chapelcross,MAGNOX,gb-chapelcross-2,GBR,Europe,55.014,-3.223,,,
+Chapelcross 3,48,United Kingdom,shutdown,GCR,1955,1959,2004,,"Magnox, Ltd",Chapelcross,MAGNOX,gb-chapelcross-3,GBR,Europe,55.014,-3.223,,,
+G-2 (Marcoule),39,France,shutdown,GCR,1955,1959,1980,,Compagnie Generale des Matieres Nucleaires,Marcoule,MAGNOX,fr-g-2-marcoule,FRA,Europe,44.142,4.713,,,
+Chapelcross 4,48,United Kingdom,shutdown,GCR,1955,1960,2004,,"Magnox, Ltd",Chapelcross,MAGNOX,gb-chapelcross-4,GBR,Europe,55.014,-3.223,,,
+Dresden 1,197,United States,shutdown,BWR,1956,1960,1978,,"Exelon Generation Co., LLC",Dresden,,us-dresden-1,USA,North America,41.39,-88.268,,,
+G-3 (Marcoule),40,France,shutdown,GCR,1956,1960,1984,,Compagnie Generale des Matieres Nucleaires,Marcoule,GCR,fr-g-3-marcoule,FRA,Europe,44.142,4.713,,,
+Yankee NPS,167,United States,shutdown,PWR,1957,1960,1991,,Yankee Atomic Electric Co.,Yankee Rowe,PWR,us-yankee-nps,USA,North America,42.728,-72.929,,,
+VAK Kahl,15,Germany,shutdown,BWR,1958,1961,1985,,Versuchsatomkraftwerk Kahl GmbH,Kahl (VAK),BWR,de-vak-kahl,DEU,Europe,50.059,8.987,,,
+BR-3,10,Belgium,shutdown,PWR,1957,1962,1987,,SCK CEN,Mol (BR-3),Prototype,be-br-3,BEL,Europe,51.217,5.099,,,
+Berkeley 1,138,United Kingdom,shutdown,GCR,1957,1962,1989,,"Magnox, Ltd",Berkeley,MAGNOX,gb-berkeley-1,GBR,Europe,51.692,-2.494,,,
+Berkeley 2,138,United Kingdom,shutdown,GCR,1957,1962,1988,,"Magnox, Ltd",Berkeley,MAGNOX,gb-berkeley-2,GBR,Europe,51.692,-2.494,,,
+Big Rock Point,67,United States,shutdown,BWR,1960,1962,1997,,Consumers Power Co.,Big Rock Point,,us-big-rock-point,USA,North America,45.359,-85.195,,,
+Bradwell 1,123,United Kingdom,shutdown,GCR,1957,1962,2002,,"Magnox, Ltd",Bradwell,MAGNOX,gb-bradwell-1,GBR,Europe,51.742,0.899,,,
+Bradwell 2,123,United Kingdom,shutdown,GCR,1957,1962,2002,,"Magnox, Ltd",Bradwell,MAGNOX,gb-bradwell-2,GBR,Europe,51.742,0.899,,,
+Dounreay DFR,11,United Kingdom,shutdown,FBR,1955,1962,1977,,United Kingdom Atomic Energy Authority,Dounreay,DFR,gb-dounreay-dfr,GBR,Europe,58.577,-3.745,,,
+Indian Point 1,257,United States,shutdown,PWR,1956,1962,1974,,"Entergy Nuclear Operations, Inc.",Indian Point,PWR,us-indian-point-1,USA,North America,41.27,-73.95,,,
+Rolphton NPD,22,Canada,shutdown,PHWR,1958,1962,1987,,Ontario Hydro,Rolphton (NPD),CANDU,ca-rolphton-npd,CAN,North America,46.201,-77.705,,,
+CVTR (Carolinas-Virginia Tube Reactor),17,United States,shutdown,PHWR,1960,1963,1967,,Carolinas-Virginia Nuclear Power Assoc.,Parr (CVTR),Prototype,us-cvtr-carolinas-virginia-tube-reactor,USA,North America,34.263,-81.33,,,
+Chinon A 1,70,France,shutdown,GCR,1957,1963,1973,,EDF,Chinon,UNGG,fr-chinon-a-1,FRA,Europe,47.232,0.167,,,
+Elk River,22,United States,shutdown,BWR,1959,1963,1968,,Rural Cooperative Power Assoc.,Elk River,,us-elk-river,USA,North America,45.297,-93.557,,,
+Hallam,75,United States,shutdown,SGR,1959,1963,1964,,Atomic Energy Commission and Nebraska Public Power District,Hallam,LMGMR (SGR- Sodium cooled graphite moderated reactor),us-hallam,USA,North America,40.559,-96.785,,,
+Humboldt Bay,63,United States,shutdown,BWR,1960,1963,1976,,Pacific Gas and Electric Company,Humboldt Bay,Natural cir.,us-humboldt-bay,USA,North America,40.741,-124.21,,,
+Japan Power Demonstration Reactor (JPDR),12,Japan,shutdown,BWR,1960,1963,1976,,Japan Atomic Energy Agency,Tokai (JPDR),BWR-1,jp-japan-power-demonstration-reactor-jpdr,JPN,Other Asia and Middle East,36.462,140.61,,,
+Latina,153,Italy,shutdown,GCR,1958,1963,1987,,Societa Gestione Impanti Nucleari S.p.a.,Latina,MAGNOX,it-latina,ITA,Europe,41.427,12.808,,,
+Piqua,12,United States,shutdown,OMR,1960,1963,1966,,City of Piqua Government,Piqua,OCM (Organically Cooled and Moderated Reactor),us-piqua,USA,North America,40.132,-84.235,,,
+Windscale AGR,24,United Kingdom,shutdown,GCR,1958,1963,1981,,United Kingdom Atomic Energy Authority,Windscale,AGR,gb-windscale-agr,GBR,Europe,54.426,-3.505,,,
+Agesta,10,Sweden,shutdown,PHWR,1957,1964,1974,,AB SVAFO,Agesta,Prototype,se-agesta,SWE,Europe,59.206,18.083,,,
+BONUS,17,United States,shutdown,BWR,1960,1964,1968,,DOE & Puerto Rico Water Resources,"BONUS (Rincon, Puerto Rico)",Superheater,us-bonus,USA,North America,18.365,-67.268,,,
+Beloyarsk 1,102,Russia,shutdown,LWGR,1958,1964,1981,,Joint Stock Company 'Concern Rosenergoatom',Beloyarsk,AMB-100,ru-beloyarsk-1,RUS,Russia and Central Asia,56.842,61.321,,,
+Enrico Fermi (Trino Vercellese),260,Italy,shutdown,PWR,1961,1964,1990,,Societa Gestione Impanti Nucleari S.p.a.,Enrico Fermi (Trino),WH 4LP,it-enrico-fermi-trino-vercellese,ITA,Europe,45.183,8.283,,,
+Garigliano,150,Italy,shutdown,BWR,1959,1964,1982,,Societa Gestione Impanti Nucleari S.p.a.,Garigliano,BWR-1,it-garigliano,ITA,Europe,41.258,13.835,,,
+Hunterston A 1,150,United Kingdom,shutdown,GCR,1957,1964,1990,,"Magnox, Ltd",Hunterston A,MAGNOX,gb-hunterston-a-1,GBR,Europe,55.722,-4.893,,,
+Hunterston A 2,150,United Kingdom,shutdown,GCR,1957,1964,1989,,"Magnox, Ltd",Hunterston A,MAGNOX,gb-hunterston-a-2,GBR,Europe,55.722,-4.893,,,
+Novovoronezh 1,197,Russia,shutdown,PWR,1957,1964,1984,,Joint Stock Company 'Concern Rosenergoatom',Novovoronezh,VVER V-210,ru-novovoronezh-1,RUS,Russia and Central Asia,51.275,39.206,,,
+Chinon A 2,180,France,shutdown,GCR,1959,1965,1985,,EDF,Chinon,UNGG,fr-chinon-a-2,FRA,Europe,47.232,0.167,,,
+Dungeness A 1,225,United Kingdom,shutdown,GCR,1960,1965,2006,,"Magnox, Ltd",Dungeness A,MAGNOX,gb-dungeness-a-1,GBR,Europe,50.914,0.962,,,
+Dungeness A 2,225,United Kingdom,shutdown,GCR,1960,1965,2006,,"Magnox, Ltd",Dungeness A,MAGNOX,gb-dungeness-a-2,GBR,Europe,50.914,0.962,,,
+Hinkley Point A 1,235,United Kingdom,shutdown,GCR,1957,1965,2000,,"Magnox, Ltd",Hinkley Point A,MAGNOX,gb-hinkley-point-a-1,GBR,Europe,51.209,-3.131,,,
+Hinkley Point A 2,235,United Kingdom,shutdown,GCR,1957,1965,2000,,"Magnox, Ltd",Hinkley Point A,MAGNOX,gb-hinkley-point-a-2,GBR,Europe,51.209,-3.131,,,
+Tokai 1,137,Japan,shutdown,GCR,1961,1965,1998,,Japan Atomic Power Co.,Tokai,MAGNOX,jp-tokai-1,JPN,Other Asia and Middle East,36.466,140.612,,,
+Trawsfynydd 1,195,United Kingdom,shutdown,GCR,1959,1965,1991,,"Magnox, Ltd",Trawsfynydd,MAGNOX,gb-trawsfynydd-1,GBR,Europe,52.923,-3.947,,,
+Trawsfynydd 2,195,United Kingdom,shutdown,GCR,1959,1965,1991,,"Magnox, Ltd",Trawsfynydd,MAGNOX,gb-trawsfynydd-2,GBR,Europe,52.922,-3.947,,,
+Chinon A 3,360,France,shutdown,GCR,1961,1966,1990,,EDF,Chinon,UNGG,fr-chinon-a-3,FRA,Europe,47.232,0.167,,,
+Enrico Fermi 1,60,United States,shutdown,FBR,1956,1966,1972,,Detroit Edison Co.,Fermi,Liquid Metal FBR,us-enrico-fermi-1,USA,North America,41.96,-83.257,,,
+Gundremmingen A,237,Germany,shutdown,BWR,1962,1966,1977,,RWE Nuclear GmbH,Gundremmingen,BWR-1,de-gundremmingen-a,DEU,Europe,48.513,10.401,,,
+MZFR,52,Germany,shutdown,PHWR,1961,1966,1984,,Kernkraftwerk-Betriebsgesellschaft mbH,Karlsruhe (MZFR),,de-mzfr,DEU,Europe,49.104,8.432,,,
+Pathfinder,59,United States,shutdown,BWR,1959,1966,1967,,Nuclear Management Co.,Pathfinder,Prototype,us-pathfinder,USA,North America,43.603,-96.636,,,
+Rheinsberg,62,Germany,shutdown,PWR,1960,1966,1990,,Energiewerke Nord GmbH,Rheinsberg,VVER-70,de-rheinsberg,DEU,Europe,53.147,12.991,,,
+Sizewell A 1,210,United Kingdom,shutdown,GCR,1961,1966,2006,,"Magnox, Ltd",Sizewell A,MAGNOX,gb-sizewell-a-1,GBR,Europe,52.212,1.621,,,
+Sizewell A 2,210,United Kingdom,shutdown,GCR,1961,1966,2006,,"Magnox, Ltd",Sizewell A,MAGNOX,gb-sizewell-a-2,GBR,Europe,52.212,1.621,,,
+AVR Juelich,13,Germany,shutdown,HTGR,1961,1967,1988,,Arbeitsgemeinschaft Versuchsreaktor GmbH,Juelich (AVR),Pebble bed reactor prototype,de-avr-juelich,DEU,Europe,50.903,6.421,,,
+Beloyarsk 2,146,Russia,shutdown,LWGR,1962,1967,1989,,Joint Stock Company 'Concern Rosenergoatom',Beloyarsk,AMB-200,ru-beloyarsk-2,RUS,Russia and Central Asia,56.842,61.321,,,
+Chooz A (Ardennes),305,France,shutdown,PWR,1962,1967,1991,,Société d'énergie nucléaire franco-belge des Ardennes (SENA),Chooz,CHOOZ-A,fr-chooz-a-ardennes,FRA,Europe,50.086,4.792,,,
+Douglas Point,206,Canada,shutdown,PHWR,1960,1967,1984,,Ontario Hydro,Douglas Point,CANDU 200,ca-douglas-point,CAN,North America,44.326,-81.601,,,
+EL-4 (Monts d'Arree),70,France,shutdown,HWGCR,1962,1967,1985,,EDF,Brennilis (Monts d'Arree),MONTS-D'ARREE,fr-el-4-monts-d-arree,FRA,Europe,48.35,-3.867,,,
+Haddam Neck,560,United States,shutdown,PWR,1964,1967,1996,,Connecticut Yankee Atomic Power Co.,Haddam Neck,,us-haddam-neck,USA,North America,41.483,-72.5,,,
+Oldbury A 1,217,United Kingdom,shutdown,GCR,1962,1967,2012,,"Magnox, Ltd",Oldbury,MAGNOX,gb-oldbury-a-1,GBR,Europe,51.649,-2.567,,,
+Peach Bottom 1,40,United States,shutdown,HTGR,1962,1967,1974,,"Exelon Generation Co., LLC",Peach Bottom,,us-peach-bottom-1,USA,North America,39.759,-76.27,,,
+San Onofre 1,436,United States,shutdown,PWR,1964,1967,1992,,Southern California Edison Co.,San Onofre,PWR,us-san-onofre-1,USA,North America,33.368,-117.556,,,
+Saxton,3,United States,shutdown,PWR,1960,1967,1972,,Saxton Nuclear Experimental Reactor Corporation,Saxton,25,us-saxton,USA,North America,40.227,-78.242,,,
+Winfrith SGHWR,92,United Kingdom,shutdown,SGHWR,1963,1967,1990,,United Kingdom Atomic Energy Authority,Winfrith,SGHWR,gb-winfrith-sghwr,GBR,Europe,50.68,-2.272,,,
+Dodewaard,55,Netherlands,shutdown,BWR,1965,1968,1997,,BV Gemeenschappelijke Kernenergiecentrale Nederland (BV GKN),Dodewaard,GE design,nl-dodewaard,NLD,Europe,51.899,5.687,,,
+Jose Cabrera 1,141,Spain,shutdown,PWR,1964,1968,2006,,"Union Fenosa Generation, S.A.",Jose Cabrera,WH 1LP,es-jose-cabrera-1,ESP,Europe,40.362,-2.818,,,
+La Crosse,48,United States,shutdown,BWR,1963,1968,1987,,Dairyland Power Cooperative,La Crosse,,us-la-crosse,USA,North America,43.559,-91.23,,,
+Lingen,183,Germany,shutdown,BWR,1964,1968,1977,,Kernkraftwerk Lingen GmbH (RWE Nuclear GmbH),Lingen,BWR with fossil fuel-fired superheater,de-lingen,DEU,Europe,52.483,7.302,,,
+Lucens,6,Switzerland,shutdown,HWGCR,1962,1968,1969,,Energie de l'Ouest Suisse,Lucens,HWGCR: 2-loops,ch-lucens,CHE,Europe,46.693,6.827,,,
+Obrigheim,340,Germany,shutdown,PWR,1965,1968,2005,,EnBW Kraftwerke GmbH,Obrigheim,PWR,de-obrigheim,DEU,Europe,49.365,9.077,,,
+Oldbury A 2,217,United Kingdom,shutdown,GCR,1962,1968,2011,,"Magnox, Ltd",Oldbury,MAGNOX,gb-oldbury-a-2,GBR,Europe,51.649,-2.567,,,
+Beznau 1,365,Switzerland,operating,PWR,1965,1969,,50.6,Kernkraftwerk Beznau CH-5312 Döttingen,Beznau,WH 2LP,ch-beznau-1,CHE,Europe,47.552,8.229,,,
+Nine Mile Point 1,613,United States,operating,BWR,1965,1969,,120.2,"Exelon Generation Co., LLC",Nine Mile Point,BWR-2 (Mark 1),us-nine-mile-point-1,USA,North America,43.522,-76.412,,,
+Novovoronezh 2,336,Russia,shutdown,PWR,1964,1969,1990,,Joint Stock Company 'Concern Rosenergoatom',Novovoronezh,VVER V-365,ru-novovoronezh-2,RUS,Russia and Central Asia,51.275,39.206,,,
+Oyster Creek,619,United States,shutdown,BWR,1964,1969,2018,,"Exelon Generation Co., LLC",Oyster Creek,BWR-2 (Mark 1),us-oyster-creek,USA,North America,39.815,-74.208,,,
+R.E. Ginna,560,United States,operating,PWR,1966,1969,,109.8,"Exelon Generation Co., LLC",R.E. Ginna,WH 2LP (DRYAMB),us-r-e-ginna,USA,North America,43.279,-77.311,,,
+St. Laurent A 1,390,France,shutdown,GCR,1963,1969,1990,,EDF,St. Laurent,UNGG,fr-st-laurent-a-1,FRA,Europe,47.724,1.582,,,
+Tarapur 1,150,India,operating,BWR,1964,1969,,28.4,"Nuclear Power Corporation of India, Ltd.",Tarapur,BWR-1 (Mark 2),in-tarapur-1,IND,Other Asia and Middle East,19.834,72.657,2020,,
+Tarapur 2,150,India,operating,BWR,1964,1969,,28.4,"Nuclear Power Corporation of India, Ltd.",Tarapur,BWR-1 (Mark 2),in-tarapur-2,IND,Other Asia and Middle East,19.834,72.657,2020,,
+Tsuruga 1,340,Japan,shutdown,BWR,1966,1969,2015,,Japan Atomic Power Co.,Tsuruga,BWR-2,jp-tsuruga-1,JPN,Other Asia and Middle East,35.752,136.021,,,
+Dresden 2,894,United States,operating,BWR,1966,1970,,175.3,"Exelon Generation Co., LLC",Dresden,BWR-3 (Mark 1),us-dresden-2,USA,North America,41.39,-88.268,,,
+Fukushima Daiichi 1,439,Japan,shutdown,BWR,1967,1970,2011,,"Tokyo Electric Power Company Holdings, Inc.",Fukushima-Daiichi,BWR-3,jp-fukushima-daiichi-1,JPN,Other Asia and Middle East,37.423,141.032,,,
+H. B. Robinson 2,741,United States,operating,PWR,1967,1970,,145.3,Progress Energy,H.B. Robinson,WH 3LP (DRYAMB),us-h-b-robinson-2,USA,North America,34.402,-80.158,,,
+HDR Grosswelzheim,25,Germany,shutdown,BWR,1965,1970,1971,,Heissdampfreaktor-Betriebsgesellschaft mbH.,Grosswelzheim (HDR),Superheated steam reactor,de-hdr-grosswelzheim,DEU,Europe,50.055,8.985,,,
+Mihama 1,320,Japan,shutdown,PWR,1967,1970,2015,,Kansai Electric Power Co.,Mihama,WH 2LP,jp-mihama-1,JPN,Other Asia and Middle East,35.701,135.962,,,
+Millstone 1,641,United States,shutdown,BWR,1966,1970,1998,,Dominion Energy,Millstone,,us-millstone-1,USA,North America,41.312,-72.166,,,
+Point Beach 1,591,United States,operating,PWR,1967,1970,,115.9,"NextEra Energy Resources, LLC",Point Beach,WH 2LP (DRYAMB),us-point-beach-1,USA,North America,44.282,-87.534,,,
+Beznau 2,365,Switzerland,operating,PWR,1968,1971,,50.6,Kernkraftwerk Beznau CH-5312 Döttingen,Beznau,WH 2LP,ch-beznau-2,CHE,Europe,47.552,8.229,,,
+Dresden 3,879,United States,operating,BWR,1966,1971,,172.4,"Exelon Generation Co., LLC",Dresden,BWR-3 (Mark 1),us-dresden-3,USA,North America,41.39,-88.268,,,
+Gentilly 1,250,Canada,shutdown,HWLWR,1966,1971,1977,,Hydro Quebec,Gentilly,HW BLWR 250,ca-gentilly-1,CAN,North America,46.395,-72.357,,,
+Karachi 1,90,Pakistan,shutdown,PHWR,1966,1971,2021,,Pakistan Atomic Energy Commission,Karachi (KANUPP),CANDU-137 MW,pk-karachi-1,PAK,Other Asia and Middle East,24.845,66.79,,,
+Monticello,628,United States,operating,BWR,1967,1971,,123.1,Northern States Power Co. (subsidiary of Xcel Energy),Monticello,BWR-3 (Mark 1),us-monticello,USA,North America,45.334,-93.85,,,
+Muehleberg,373,Switzerland,shutdown,BWR,1967,1971,2019,,BKW Energie AG,Muehleberg,BWR-4,ch-muehleberg,CHE,Europe,46.969,7.266,,,
+Novovoronezh 3,385,Russia,shutdown,PWR,1967,1971,2016,,Joint Stock Company 'Concern Rosenergoatom',Novovoronezh,VVER V-179,ru-novovoronezh-3,RUS,Russia and Central Asia,51.275,39.206,,,
+Oskarshamn 1,473,Sweden,shutdown,BWR,1966,1971,2017,,OKG Aktiebolag,Oskarshamn,AA-I,se-oskarshamn-1,SWE,Europe,57.415,16.666,,,
+Palisades,805,United States,planned,PWR,1967,1971,2022,157.8,"Palisades Energy, LLC (Holtec)",Palisades,CE 2LP (DRYAMB),us-palisades,USA,North America,42.323,-86.316,,2027,"Shut in 2022 and being brought back. Fuel loading finished in November 2026 and the plant is in cold shutdown, with tests still to come. It is contracted to supply power by March 2027, so 2027 is used here."
+Pickering 1,515,Canada,shutdown,PHWR,1966,1971,2024,,Ontario Power Generation,Pickering,CANDU 500A,ca-pickering-1,CAN,North America,43.812,-79.07,1997,,
+Pickering 2,515,Canada,shutdown,PHWR,1966,1971,2007,,Ontario Power Generation,Pickering,CANDU 500A,ca-pickering-2,CAN,North America,43.812,-79.07,1997,,
+Santa Maria de Garona,446,Spain,shutdown,BWR,1966,1971,2017,,"Nuclenor, S.A.",Santa Maria de Garona,BWR-3,es-santa-maria-de-garona,ESP,Europe,42.775,-3.205,2013,,
+St. Laurent A 2,465,France,shutdown,GCR,1966,1971,1992,,EDF,St. Laurent,UNGG,fr-st-laurent-a-2,FRA,Europe,47.724,1.582,,,
+Wuergassen,640,Germany,shutdown,BWR,1968,1971,1994,,PreussenElektra GmbH,Wuergassen,BWR,de-wuergassen,DEU,Europe,51.639,9.393,,,
+Wylfa 1,490,United Kingdom,shutdown,GCR,1963,1971,2015,,"Magnox, Ltd",Wylfa,MAGNOX,gb-wylfa-1,GBR,Europe,53.416,-4.48,,,
+Wylfa 2,490,United Kingdom,shutdown,GCR,1963,1971,2012,,"Magnox, Ltd",Wylfa,MAGNOX,gb-wylfa-2,GBR,Europe,53.416,-4.48,,,
+Bohunice A1,93,Slovakia,shutdown,HWGCR,1958,1972,1977,,Jadrova a vyradovacia spolocnost (JAVYS),Bohunice A1,KS 150,sk-bohunice-a1,SVK,Europe,48.494,17.687,,,
+Bugey 1,540,France,shutdown,GCR,1965,1972,1994,,EDF,Bugey,UNGG,fr-bugey-1,FRA,Europe,45.796,5.268,,,
+Maine Yankee,860,United States,shutdown,PWR,1968,1972,1997,,Maine Yankee Atomic Power Co.,Maine Yankee,,us-maine-yankee,USA,North America,43.951,-69.695,,,
+Mihama 2,470,Japan,shutdown,PWR,1968,1972,2015,,Kansai Electric Power Co.,Mihama,M (2-loop),jp-mihama-2,JPN,Other Asia and Middle East,35.701,135.962,,,
+Novovoronezh 4,385,Russia,operating,PWR,1967,1972,,85.8,Joint Stock Company 'Concern Rosenergoatom',Novovoronezh,VVER V-179,ru-novovoronezh-4,RUS,Russia and Central Asia,51.275,39.206,,,
+Pickering 3,515,Canada,shutdown,PHWR,1967,1972,2008,,Ontario Power Generation,Pickering,CANDU 500A,ca-pickering-3,CAN,North America,43.812,-79.07,1997,,
+Pilgrim 1,677,United States,shutdown,BWR,1968,1972,2019,,"Entergy Nuclear Operations, Inc.",Pilgrim,BWR-3 (Mark 1),us-pilgrim-1,USA,North America,41.945,-70.578,,,
+Point Beach 2,591,United States,operating,PWR,1968,1972,,115.9,"NextEra Energy Resources, LLC",Point Beach,WH 2LP (DRYAMB),us-point-beach-2,USA,North America,44.282,-87.534,,,
+Quad Cities 1,908,United States,operating,BWR,1967,1972,,178,"Exelon Generation Co., LLC",Quad Cities,BWR-3 (Mark 1),us-quad-cities-1,USA,North America,41.727,-90.308,,,
+Quad Cities 2,911,United States,operating,BWR,1967,1972,,178.6,"Exelon Generation Co., LLC",Quad Cities,BWR-3 (Mark 1),us-quad-cities-2,USA,North America,41.727,-90.308,,,
+Rajasthan 1,134,India,shutdown,PHWR,1965,1972,2004,,"Nuclear Power Corporation of India, Ltd.",Rajasthan,Horizontal Pressure Tube type,in-rajasthan-1,IND,Other Asia and Middle East,24.876,75.608,2004,,
+Stade,640,Germany,shutdown,PWR,1967,1972,2003,,PreussenElektra GmbH,Stade,PWR,de-stade,DEU,Europe,53.62,9.53,,,
+Surry 1,838,United States,operating,PWR,1968,1972,,164.3,Dominion Energy,Surry,WH 3LP (DRYSUB),us-surry-1,USA,North America,37.166,-76.7,,,
+Turkey Point 3,837,United States,operating,PWR,1967,1972,,164.1,Florida Power & Light Co.,Turkey Point,WH 3LP (DRYAMB),us-turkey-point-3,USA,North America,25.435,-80.33,,,
+Vandellos 1,480,Spain,shutdown,GCR,1968,1972,1990,,"Hispano-Francesa de Energia Nuclear, S.A.",Vandellos,,es-vandellos-1,ESP,Europe,40.949,0.867,,,
+Vermont Yankee,605,United States,shutdown,BWR,1967,1972,2014,,"Entergy Nuclear Operations, Inc.",Vermont Yankee,BWR-4 (Mark 1),us-vermont-yankee,USA,North America,42.779,-72.514,,,
+Aktau,52,Kazakhstan,shutdown,FBR,1964,1973,1999,,Limited liability partnership «Mangistau atomic energy complex-Kazatomprom»,Aktau,BN-350,kz-aktau,KAZ,Russia and Central Asia,43.607,51.283,,,
+Borssele,482,Netherlands,operating,PWR,1969,1973,,72,N.V. Elektriciteits-Produktiemaatschappij Zuid-Nederland,Borssele,KWU 2LP,nl-borssele,NLD,Europe,51.431,3.719,,,
+Browns Ferry 1,1200,United States,operating,BWR,1967,1973,,235.3,Tennessee Valley Authority,Browns Ferry,BWR-4 (Mark 1),us-browns-ferry-1,USA,North America,34.704,-87.119,1985,,
+Fort Calhoun 1,482,United States,shutdown,PWR,1968,1973,2016,,"Exelon Generation Co., LLC",Fort Calhoun,CE 2LP,us-fort-calhoun-1,USA,North America,41.52,-96.076,,,
+Fukushima Daiichi 2,760,Japan,shutdown,BWR,1969,1973,2011,,"Tokyo Electric Power Company Holdings, Inc.",Fukushima-Daiichi,BWR-4,jp-fukushima-daiichi-2,JPN,Other Asia and Middle East,37.423,141.032,,,
+Greifswald 1,408,Germany,shutdown,PWR,1970,1973,1990,,Energiewerke Nord GmbH,Greifswald,VVER V-230,de-greifswald-1,DEU,Europe,54.143,13.668,,,
+Indian Point 2,998,United States,shutdown,PWR,1966,1973,2020,,"Entergy Nuclear Operations, Inc.",Indian Point,WH 4LP (DRYAMB),us-indian-point-2,USA,North America,41.27,-73.95,,,
+Kola 1,411,Russia,operating,PWR,1969,1973,,91.6,Joint Stock Company 'Concern Rosenergoatom',Kola,VVER V-230,ru-kola-1,RUS,Russia and Central Asia,67.467,32.491,,,
+Leningrad 1,925,Russia,shutdown,LWGR,1970,1973,2018,,Joint Stock Company 'Concern Rosenergoatom',Leningrad,RBMK-1000,ru-leningrad-1,RUS,Russia and Central Asia,59.837,29.039,,,
+Niederaichbach,100,Germany,shutdown,HWGCR,1966,1973,1974,,Kernkraftwerk Niederaichbach GmbH,Niederaichbach,pressure tube reactor,de-niederaichbach,DEU,Europe,48.604,12.304,,,
+Oconee 1,847,United States,operating,PWR,1967,1973,,166.1,Duke Energy Corp.,Oconee,B&W LLP (DRYAMB),us-oconee-1,USA,North America,34.796,-82.894,,,
+Oconee 2,848,United States,operating,PWR,1967,1973,,166.3,Duke Energy Corp.,Oconee,B&W LLP (DRYAMB),us-oconee-2,USA,North America,34.796,-82.894,,,
+Phenix,130,France,shutdown,FBR,1968,1973,2010,,Commissariat à l'Energie Atomique (80%) Electricité de France (20%),Phenix,PH-250,fr-phenix,FRA,Europe,44.142,4.712,,,
+Pickering 4,515,Canada,shutdown,PHWR,1968,1973,2024,,Ontario Power Generation,Pickering,CANDU 500A,ca-pickering-4,CAN,North America,43.812,-79.07,1998,,
+Prairie Island 1,522,United States,operating,PWR,1968,1973,,102.4,Northern States Power Co. (subsidiary of Xcel Energy),Prairie Island,WH 2LP (DRYAMB),us-prairie-island-1,USA,North America,44.622,-92.631,,,
+Shimane 1,439,Japan,shutdown,BWR,1970,1973,2015,,"The Chugoku Electric Power Co., Inc.",Shimane,BWR-3,jp-shimane-1,JPN,Other Asia and Middle East,35.537,132.999,,,
+Surry 2,838,United States,operating,PWR,1968,1973,,164.3,Dominion Energy,Surry,WH 3LP (DRYSUB),us-surry-2,USA,North America,37.166,-76.7,,,
+Turkey Point 4,821,United States,operating,PWR,1967,1973,,161,Florida Power & Light Co.,Turkey Point,WH 3LP (DRYAMB),us-turkey-point-4,USA,North America,25.435,-80.33,,,
+Zion 1,1040,United States,shutdown,PWR,1968,1973,1998,,"Exelon Generation Co., LLC",Zion,WH 4LP,us-zion-1,USA,North America,42.446,-87.801,,,
+Zion 2,1040,United States,shutdown,PWR,1968,1973,1998,,"Exelon Generation Co., LLC",Zion,WH 4LP,us-zion-2,USA,North America,42.446,-87.801,,,
+Arkansas Nuclear One 1,836,United States,operating,PWR,1968,1974,,163.9,"Entergy Nuclear Operations, Inc.",Arkansas Nuclear One,B&W LLP (DRYAMB),us-arkansas-nuclear-one-1,USA,North America,35.31,-93.23,,,
+Atucha 1,335,Argentina,operating,PHWR,1968,1974,,27.1,Nucleoelectrica Argentina S.A.,Atucha,PHWR KWU,ar-atucha-1,ARG,South America,-33.967,-59.209,,,
+Biblis A,1167,Germany,shutdown,PWR,1970,1974,2011,,RWE Nuclear GmbH,Biblis,PWR,de-biblis-a,DEU,Europe,49.709,8.415,,,
+Bilibino 1,11,Russia,shutdown,LWGR,1970,1974,2018,,Joint Stock Company 'Concern Rosenergoatom',Bilibino,EGP-6,ru-bilibino-1,RUS,Russia and Central Asia,68.059,166.492,,,
+Bilibino 2,11,Russia,shutdown,LWGR,1970,1974,2025,,Joint Stock Company 'Concern Rosenergoatom',Bilibino,EGP-6,ru-bilibino-2,RUS,Russia and Central Asia,68.059,166.492,,,
+Browns Ferry 2,1200,United States,operating,BWR,1967,1974,,235.3,Tennessee Valley Authority,Browns Ferry,BWR-4 (Mark 1),us-browns-ferry-2,USA,North America,34.704,-87.119,1985,,
+Cooper,769,United States,operating,BWR,1968,1974,,150.8,"Entergy Nuclear Operations, Inc.",Cooper,BWR-4 (Mark 1),us-cooper,USA,North America,40.361,-95.643,,,
+Crane Clean Energy Center (Three Mile Island 1),819,United States,planned,PWR,1968,1974,2019,160.6,Constellation Energy,Three Mile Island (Crane Clean Energy Center),B&W LLP (DRYAMB),us-crane-clean-energy-center-three-mile-island-1,USA,North America,40.154,-76.727,,2027,"Restart of Three Mile Island 1, shut down 2019-09-20, renamed Crane Clean Energy Center. NRC final environmental assessment Sept 2026; Constellation targets restart in 2027."
+Doel 1,445,Belgium,shutdown,PWR,1969,1974,2025,,Engie Electrabel + EDF Belgium + EDF Luminus,Doel,WH 2LP,be-doel-1,BEL,Europe,51.323,4.259,,,
+Duane Arnold 1,601,United States,planned,BWR,1970,1974,2020,117.8,NextEra Energy,Duane Arnold,BWR-4 (Mark 1),us-duane-arnold-1,USA,North America,42.101,-91.776,,2029,Shut in 2020 and due to restart in early 2029. The US regulator finished its environmental review on 14 December 2026 but still has to rule on the exemption and licence changes.
+Edwin I. Hatch 1,876,United States,operating,BWR,1968,1974,,171.8,"Southern Nuclear Operating Company, Inc.",Hatch,BWR-4 (Mark 1),us-edwin-i-hatch-1,USA,North America,31.935,-82.346,,,
+Fukushima Daiichi 3,760,Japan,shutdown,BWR,1970,1974,2011,,"Tokyo Electric Power Company Holdings, Inc.",Fukushima-Daiichi,BWR-4,jp-fukushima-daiichi-3,JPN,Other Asia and Middle East,37.423,141.032,,,
+Greifswald 2,408,Germany,shutdown,PWR,1970,1974,1990,,Energiewerke Nord GmbH,Greifswald,VVER V-230,de-greifswald-2,DEU,Europe,54.143,13.668,,,
+Hamaoka 1,515,Japan,shutdown,BWR,1971,1974,2009,,"Chubu Electric Power Co., Inc.",Hamaoka,BWR-4,jp-hamaoka-1,JPN,Other Asia and Middle East,34.621,138.141,,,
+Kewaunee,566,United States,shutdown,PWR,1968,1974,2013,,Dominion Energy,Kewaunee,WH 2LP (DRYAMB),us-kewaunee,USA,North America,44.342,-87.536,,,
+Kola 2,411,Russia,operating,PWR,1970,1974,,91.6,Joint Stock Company 'Concern Rosenergoatom',Kola,VVER V-230,ru-kola-2,RUS,Russia and Central Asia,67.467,32.491,,,
+Kozloduy 1,408,Bulgaria,shutdown,PWR,1970,1974,2002,,Kozloduy NPP Plc,Kozloduy,VVER V-230,bg-kozloduy-1,BGR,Europe,43.744,23.776,,,
+Oconee 3,859,United States,operating,PWR,1967,1974,,168.4,Duke Energy Corp.,Oconee,B&W LLP (DRYAMB),us-oconee-3,USA,North America,34.796,-82.894,,,
+Oskarshamn 2,638,Sweden,shutdown,BWR,1969,1974,2016,,OKG Aktiebolag,Oskarshamn,AA-II,se-oskarshamn-2,SWE,Europe,57.415,16.666,,,
+Peach Bottom 2,1300,United States,operating,BWR,1968,1974,,254.9,"Exelon Generation Co., LLC",Peach Bottom,BWR-4 (Mark 1),us-peach-bottom-2,USA,North America,39.759,-76.27,,,
+Peach Bottom 3,1331,United States,operating,BWR,1968,1974,,261,"Exelon Generation Co., LLC",Peach Bottom,BWR-4 (Mark 1),us-peach-bottom-3,USA,North America,39.759,-76.27,,,
+Prairie Island 2,519,United States,operating,PWR,1969,1974,,101.8,Northern States Power Co. (subsidiary of Xcel Energy),Prairie Island,WH 2LP (DRYAMB),us-prairie-island-2,USA,North America,44.622,-92.631,,,
+Rancho Seco 1,873,United States,shutdown,PWR,1969,1974,1989,,Sacramento Municipal Utility District,Rancho Seco,PWR,us-rancho-seco-1,USA,North America,38.345,-121.12,,,
+Ringhals 1,881,Sweden,shutdown,BWR,1969,1974,2020,,Ringhals AB,Ringhals,AA-I,se-ringhals-1,SWE,Europe,57.259,12.111,,,
+Ringhals 2,852,Sweden,shutdown,PWR,1970,1974,2019,,Ringhals AB,Ringhals,WH 3LP,se-ringhals-2,SWE,Europe,57.259,12.111,,,
+Takahama 1,780,Japan,operating,PWR,1970,1974,,119.4,Kansai Electric Power Co.,Takahama,M (3-loop),jp-takahama-1,JPN,Other Asia and Middle East,35.52,135.503,2011,,
+Barseback 1,600,Sweden,shutdown,BWR,1971,1975,1999,,Barsebäck Kraft AB,Barseback,AA-II,se-barseback-1,SWE,Europe,55.745,12.926,,,
+Bilibino 3,11,Russia,shutdown,LWGR,1970,1975,2025,,Joint Stock Company 'Concern Rosenergoatom',Bilibino,EGP-6,ru-bilibino-3,RUS,Russia and Central Asia,68.059,166.492,,,
+Brunswick 2,932,United States,operating,BWR,1970,1975,,182.8,Progress Energy,Brunswick,BWR-4 (Mark 1),us-brunswick-2,USA,North America,33.958,-78.007,,,
+Calvert Cliffs 1,877,United States,operating,PWR,1968,1975,,172,"Exelon Generation Co., LLC",Calvert Cliffs,CE 2LP (DRYAMB),us-calvert-cliffs-1,USA,North America,38.435,-76.439,,,
+Doel 2,445,Belgium,shutdown,PWR,1971,1975,2025,,Engie Electrabel + EDF Belgium + EDF Luminus,Doel,WH 2LP,be-doel-2,BEL,Europe,51.323,4.259,,,
+Donald C. Cook 1,1030,United States,operating,PWR,1969,1975,,202,"American Electric Power Company, Inc.",D.C. Cook,WH 4LP (ICECDN),us-donald-c-cook-1,USA,North America,41.975,-86.564,,,
+Dounreay PFR,234,United Kingdom,shutdown,FBR,1966,1975,1994,,United Kingdom Atomic Energy Authority,Dounreay,,gb-dounreay-pfr,GBR,Europe,58.577,-3.745,,,
+Fitzpatrick,813,United States,operating,BWR,1968,1975,,159.4,"Exelon Generation Co., LLC",FitzPatrick,BWR-4 (Mark 1),us-fitzpatrick,USA,North America,43.521,-76.403,,,
+Genkai 1,529,Japan,shutdown,PWR,1971,1975,2015,,"Kyushu Electric Power Co., Inc.",Genkai,M (2-loop),jp-genkai-1,JPN,Other Asia and Middle East,33.518,129.837,,,
+Kozloduy 2,408,Bulgaria,shutdown,PWR,1970,1975,2002,,Kozloduy NPP Plc,Kozloduy,VVER V-230,bg-kozloduy-2,BGR,Europe,43.744,23.776,,,
+Leningrad 2,925,Russia,shutdown,LWGR,1970,1975,2020,,Joint Stock Company 'Concern Rosenergoatom',Leningrad,RBMK-1000,ru-leningrad-2,RUS,Russia and Central Asia,59.837,29.039,,,
+Millstone 2,869,United States,operating,PWR,1969,1975,,170.4,Dominion Energy,Millstone,CE 2LP (DRYAMB),us-millstone-2,USA,North America,41.312,-72.166,,,
+Takahama 2,780,Japan,operating,PWR,1971,1975,,119.4,Kansai Electric Power Co.,Takahama,M (3-loop),jp-takahama-2,JPN,Other Asia and Middle East,35.52,135.503,2011,,
+Tihange 1,962,Belgium,shutdown,PWR,1970,1975,2025,,Engie Electrabel,Tihange,Framatome 3 loops reactor,be-tihange-1,BEL,Europe,50.533,5.271,,,
+Trojan,1095,United States,shutdown,PWR,1970,1975,1992,,Portland General Electric Co.,Trojan,,us-trojan,USA,North America,46.04,-122.887,,,
+Armenian 1,376,Armenia,shutdown,PWR,1969,1976,1989,,Closed Joint Stock Company Armenian NPP,Metsamor (Armenian NPP),VVER V-270,am-armenian-1,ARM,Russia and Central Asia,40.182,44.147,,,
+Beaver Valley 1,908,United States,operating,PWR,1970,1976,,178,First Energy Nuclear Operating Co.,Beaver Valley,WH 3LP (DRYSUB),us-beaver-valley-1,USA,North America,40.624,-80.432,,,
+Biblis B,1240,Germany,shutdown,PWR,1972,1976,2011,,RWE Nuclear GmbH,Biblis,PWR,de-biblis-b,DEU,Europe,49.709,8.415,,,
+Bilibino 4,11,Russia,shutdown,LWGR,1970,1976,2025,,Joint Stock Company 'Concern Rosenergoatom',Bilibino,EGP-6,ru-bilibino-4,RUS,Russia and Central Asia,68.059,166.492,,,
+Browns Ferry 3,1210,United States,operating,BWR,1968,1976,,237.3,Tennessee Valley Authority,Browns Ferry,BWR-4 (Mark 1),us-browns-ferry-3,USA,North America,34.704,-87.119,1985,,
+Bruce 2,817,Canada,operating,PHWR,1970,1976,,93.5,Bruce Power,Bruce A,CANDU 791,ca-bruce-2,CAN,North America,44.341,-81.572,1995,,
+Brunsbuettel,771,Germany,shutdown,BWR,1970,1976,2011,,Kernkraftwerk Brunsbüttel GmbH & Co. oHG,Brunsbuettel,BWR-69,de-brunsbuettel,DEU,Europe,53.891,9.202,,,
+Brunswick 1,938,United States,operating,BWR,1970,1976,,183.9,Progress Energy,Brunswick,BWR-4 (Mark 1),us-brunswick-1,USA,North America,33.958,-78.007,,,
+Calvert Cliffs 2,855,United States,operating,PWR,1968,1976,,167.7,"Exelon Generation Co., LLC",Calvert Cliffs,CE 2LP (DRYAMB),us-calvert-cliffs-2,USA,North America,38.435,-76.439,,,
+Fort St. Vrain,330,United States,shutdown,HTGR,1968,1976,1989,,Public Service Co. of Colorado,Fort St. Vrain,,us-fort-st-vrain,USA,North America,40.244,-104.874,,,
+Hinkley Point B 1,485,United Kingdom,shutdown,GCR,1967,1976,2022,,EDF Energy,Hinkley Point B,AGR,gb-hinkley-point-b-1,GBR,Europe,51.209,-3.131,,,
+Hinkley Point B 2,480,United Kingdom,shutdown,GCR,1967,1976,2022,,EDF Energy,Hinkley Point B,AGR,gb-hinkley-point-b-2,GBR,Europe,51.209,-3.131,,,
+Hunterston B 1,490,United Kingdom,shutdown,GCR,1967,1976,2021,,EDF Energy,Hunterston B,AGR,gb-hunterston-b-1,GBR,Europe,55.722,-4.893,,,
+Indian Point 3,1030,United States,shutdown,PWR,1968,1976,2021,,"Entergy Nuclear Operations, Inc.",Indian Point,WH 4LP (DRYAMB),us-indian-point-3,USA,North America,41.27,-73.95,,,
+Kursk 1,925,Russia,shutdown,LWGR,1972,1976,2021,,Joint Stock Company 'Concern Rosenergoatom',Kursk,RBMK-1000,ru-kursk-1,RUS,Russia and Central Asia,51.674,35.607,,,
+Mihama 3,780,Japan,operating,PWR,1972,1976,,119.4,Kansai Electric Power Co.,Mihama,M (3-loop),jp-mihama-3,JPN,Other Asia and Middle East,35.701,135.962,,,
+Neckarwestheim 1,785,Germany,shutdown,PWR,1972,1976,2011,,EnBW Kernkraft GmbH,Neckarwestheim,PWR,de-neckarwestheim-1,DEU,Europe,49.039,9.176,,,
+Salem 1,1169,United States,operating,PWR,1968,1976,,229.2,"PSEG Nuclear, LLC",Salem,WH 4LP (DRYAMB),us-salem-1,USA,North America,39.463,-75.534,,,
+St. Lucie 1,981,United States,operating,PWR,1970,1976,,192.4,Florida Power & Light Co.,St. Lucie,CE 2LP (DRYAMB),us-st-lucie-1,USA,North America,27.348,-80.244,,,
+Barseback 2,600,Sweden,shutdown,BWR,1973,1977,2005,,Barsebäck Kraft AB,Barseback,AA-II,se-barseback-2,SWE,Europe,55.745,12.926,,,
+Bruce 1,816,Canada,operating,PHWR,1971,1977,,93.4,Bruce Power,Bruce A,CANDU 791,ca-bruce-1,CAN,North America,44.341,-81.572,1997,,
+Bruce 3,770,Canada,operating,PHWR,1972,1977,,88.1,Bruce Power,Bruce A,CANDU 750A,ca-bruce-3,CAN,North America,44.341,-81.572,1998,,
+Chernobyl 1,740,Ukraine,shutdown,LWGR,1970,1977,1996,,Mintopenergo of Ukraine - Ministry of Fuel and Energy of Ukraine,Chornobyl,RBMK,ua-chernobyl-1,UKR,Europe,51.389,30.103,,,
+Chinshan 1,604,Taiwan,shutdown,BWR,1972,1977,2018,,Taiwan Power Co.,Chinshan,BWR-4 (Mark 1),tw-chinshan-1,TWN,Other Asia and Middle East,25.292,121.567,,,
+Crystal River 3,860,United States,shutdown,PWR,1968,1977,2013,,Progress Energy,Crystal River,B&W LLP (DRYAMB),us-crystal-river-3,USA,North America,28.966,-82.697,,,
+Davis Besse 1,894,United States,operating,PWR,1970,1977,,175.3,First Energy Nuclear Operating Co.,Davis Besse,B&W RLP (DRYAMB),us-davis-besse-1,USA,North America,41.597,-83.092,,,
+Fessenheim 1,880,France,shutdown,PWR,1971,1977,2020,,EDF,Fessenheim,CP0,fr-fessenheim-1,FRA,Europe,47.903,7.564,,,
+Fessenheim 2,880,France,shutdown,PWR,1972,1977,2020,,EDF,Fessenheim,CP0,fr-fessenheim-2,FRA,Europe,47.903,7.564,,,
+Fukushima Daiichi 5,760,Japan,shutdown,BWR,1972,1977,2013,,"Tokyo Electric Power Company Holdings, Inc.",Fukushima-Daiichi,BWR-4,jp-fukushima-daiichi-5,JPN,Other Asia and Middle East,37.423,141.032,,,
+Greifswald 3,408,Germany,shutdown,PWR,1972,1977,1990,,Energiewerke Nord GmbH,Greifswald,VVER V-230,de-greifswald-3,DEU,Europe,54.143,13.668,,,
+Hunterston B 2,495,United Kingdom,shutdown,GCR,1967,1977,2022,,EDF Energy,Hunterston B,AGR,gb-hunterston-b-2,GBR,Europe,55.722,-4.893,,,
+Ikata 1,538,Japan,shutdown,PWR,1973,1977,2016,,"Shikoku Electric Power Co., Inc",Ikata,M (2-loop),jp-ikata-1,JPN,Other Asia and Middle East,33.491,132.309,,,
+Isar 1,878,Germany,shutdown,BWR,1972,1977,2011,,PreussenElektra GmbH,Isar,BWR-69,de-isar-1,DEU,Europe,48.607,12.296,,,
+Joseph M. Farley 1,874,United States,operating,PWR,1970,1977,,171.4,"Southern Nuclear Operating Company, Inc.",Farley,WH 3LP (DRYAMB),us-joseph-m-farley-1,USA,North America,31.223,-85.115,,,
+Kori 1,576,South Korea,shutdown,PWR,1972,1977,2017,,Korea Hydro and Nuclear Power Co.,Kori,WH 60,kr-kori-1,KOR,Other Asia and Middle East,35.321,129.295,,,
+Loviisa 1,507,Finland,operating,PWR,1971,1977,,70.7,Fortum Power and Heat Oy,Loviisa,VVER V-213,fi-loviisa-1,FIN,Europe,60.372,26.342,,,
+Ohi 1,1120,Japan,shutdown,PWR,1972,1977,2018,,Kansai Electric Power Co.,Ohi,WH 4LP,jp-ohi-1,JPN,Other Asia and Middle East,35.544,135.652,,,
+Arkansas Nuclear One 2,988,United States,operating,PWR,1968,1978,,193.7,"Entergy Nuclear Operations, Inc.",Arkansas Nuclear One,CE 2LP (DRYAMB),us-arkansas-nuclear-one-2,USA,North America,35.31,-93.229,,,
+Bohunice 1,408,Slovakia,shutdown,PWR,1972,1978,2006,,Jadrova a vyradovacia spolocnost (JAVYS),Bohunice V1,VVER V-230,sk-bohunice-1,SVK,Europe,48.494,17.687,,,
+Bruce 4,807,Canada,operating,PHWR,1972,1978,,92.4,Bruce Power,Bruce A,CANDU 750A,ca-bruce-4,CAN,North America,44.341,-81.572,1998,,
+Bugey 2,910,France,operating,PWR,1972,1978,,121.2,EDF,Bugey,CP0,fr-bugey-2,FRA,Europe,45.796,5.268,,,
+Bugey 3,910,France,operating,PWR,1973,1978,,121.2,EDF,Bugey,CP0,fr-bugey-3,FRA,Europe,45.798,5.268,,,
+Caorso,860,Italy,shutdown,BWR,1970,1978,1990,,Societa Gestione Impanti Nucleari S.p.a.,Caorso,BWR-4 (Mark 2),it-caorso,ITA,Europe,45.072,9.872,,,
+Chernobyl 2,925,Ukraine,shutdown,LWGR,1973,1978,1991,,Mintopenergo of Ukraine - Ministry of Fuel and Energy of Ukraine,Chornobyl,RBMK,ua-chernobyl-2,UKR,Europe,51.389,30.103,,,
+Chinshan 2,604,Taiwan,shutdown,BWR,1973,1978,2019,,Taiwan Power Co.,Chinshan,BWR-4 (Mark 1),tw-chinshan-2,TWN,Other Asia and Middle East,25.292,121.567,,,
+Donald C. Cook 2,1168,United States,operating,PWR,1969,1978,,229,"American Electric Power Company, Inc.",D.C. Cook,WH 4LP (ICECDN),us-donald-c-cook-2,USA,North America,41.975,-86.564,,,
+Edwin I. Hatch 2,883,United States,operating,BWR,1972,1978,,173.1,"Southern Nuclear Operating Company, Inc.",Hatch,BWR-4 (Mark 1),us-edwin-i-hatch-2,USA,North America,31.935,-82.346,,,
+Fugen ATR,148,Japan,shutdown,HWLWR,1972,1978,2003,,Japan Atomic Energy Agency,Fugen,ATR,jp-fugen-atr,JPN,Other Asia and Middle East,35.751,136.02,,,
+Fukushima Daiichi 4,760,Japan,shutdown,BWR,1973,1978,2011,,"Tokyo Electric Power Company Holdings, Inc.",Fukushima-Daiichi,BWR-4,jp-fukushima-daiichi-4,JPN,Other Asia and Middle East,37.423,141.032,,,
+Hamaoka 2,806,Japan,shutdown,BWR,1974,1978,2009,,"Chubu Electric Power Co., Inc.",Hamaoka,BWR-4,jp-hamaoka-2,JPN,Other Asia and Middle East,34.621,138.141,,,
+KNK II,17,Germany,shutdown,FBR,1974,1978,1991,,Kernkraftwerk-Betriebsgesellschaft mbH,Karlsruhe (KNK),Prototype,de-knk-ii,DEU,Europe,49.098,8.441,,,
+North Anna 1,948,United States,operating,PWR,1971,1978,,185.9,Dominion Energy,North Anna,WH 3LP (DRYSUB),us-north-anna-1,USA,North America,38.061,-77.792,,,
+Ohi 2,1120,Japan,shutdown,PWR,1972,1978,2018,,Kansai Electric Power Co.,Ohi,WH 4LP,jp-ohi-2,JPN,Other Asia and Middle East,35.544,135.652,,,
+Olkiluoto 1,890,Finland,operating,BWR,1974,1978,,124.1,Teollisuuden Voima Oyj (TVO),Olkiluoto,"AA-III, BWR-2500",fi-olkiluoto-1,FIN,Europe,61.235,21.444,,,
+Three Mile Island 2,880,United States,shutdown,PWR,1969,1978,1979,,General Public Utilities (FirstEnergy Corp.),Three Mile Island (Crane Clean Energy Center),PWR,us-three-mile-island-2,USA,North America,40.154,-76.727,,,
+Tokai 2,1060,Japan,idle,BWR,1973,1978,,162.3,Japan Atomic Power Co.,Tokai,BWR-5,jp-tokai-2,JPN,Other Asia and Middle East,36.466,140.612,2011,,"Idle since March 2011. The regulator has approved a restart and a 20-year extension, but in October 2026 the owner moved the end of safety works to February 2029. No restart date is set."
+Unterweser,1345,Germany,shutdown,PWR,1972,1978,2011,,PreussenElektra GmbH,Unterweser,PWR,de-unterweser,DEU,Europe,53.429,8.477,,,
+Bugey 4,880,France,operating,PWR,1974,1979,,117.2,EDF,Bugey,CP0,fr-bugey-4,FRA,Europe,45.8,5.267,,,
+Bugey 5,880,France,operating,PWR,1974,1979,,117.2,EDF,Bugey,CP0,fr-bugey-5,FRA,Europe,45.8,5.267,,,
+Fukushima Daiichi 6,1067,Japan,shutdown,BWR,1973,1979,2013,,"Tokyo Electric Power Company Holdings, Inc.",Fukushima-Daiichi,BWR-5,jp-fukushima-daiichi-6,JPN,Other Asia and Middle East,37.423,141.032,,,
+Goesgen,1010,Switzerland,operating,PWR,1973,1979,,140,Kernkraftwerk Gösgen-Däniken AG,Goesgen,PWR 3 Loop,ch-goesgen,CHE,Europe,47.366,7.969,,,
+Greifswald 4,408,Germany,shutdown,PWR,1972,1979,1990,,Energiewerke Nord GmbH,Greifswald,VVER V-230,de-greifswald-4,DEU,Europe,54.143,13.668,,,
+Kursk 2,925,Russia,shutdown,LWGR,1973,1979,2024,,Joint Stock Company 'Concern Rosenergoatom',Kursk,RBMK-1000,ru-kursk-2,RUS,Russia and Central Asia,51.674,35.607,,,
+Leningrad 3,925,Russia,operating,LWGR,1973,1979,,231.2,Joint Stock Company 'Concern Rosenergoatom',Leningrad,RBMK-1000,ru-leningrad-3,RUS,Russia and Central Asia,59.837,29.039,,,
+Philippsburg 1,890,Germany,shutdown,BWR,1970,1979,2011,,EnBW Kernkraft GmbH,Philippsburg,BWR-69,de-philippsburg-1,DEU,Europe,49.253,8.432,,,
+Armenian 2,416,Armenia,operating,PWR,1975,1980,,56,Closed Joint Stock Company Armenian NPP,Metsamor (Armenian NPP),VVER V-270,am-armenian-2,ARM,Russia and Central Asia,40.182,44.147,1989,,
+Beloyarsk 3,560,Russia,operating,FBR,1969,1980,,60.9,Joint Stock Company 'Concern Rosenergoatom',Beloyarsk,BN-600,ru-beloyarsk-3,RUS,Russia and Central Asia,56.842,61.321,,,
+Bohunice 2,408,Slovakia,shutdown,PWR,1972,1980,2008,,Jadrova a vyradovacia spolocnost (JAVYS),Bohunice V1,VVER V-230,sk-bohunice-2,SVK,Europe,48.494,17.687,,,
+Dampierre 1,890,France,operating,PWR,1975,1980,,118.5,EDF,Dampierre,CP1,fr-dampierre-1,FRA,Europe,47.732,2.513,,,
+Dampierre 2,890,France,operating,PWR,1975,1980,,118.5,EDF,Dampierre,CP1,fr-dampierre-2,FRA,Europe,47.732,2.513,,,
+Forsmark 1,1103,Sweden,operating,BWR,1973,1980,,152.2,Forsmark Kraftgrupp AB,Forsmark,"AA-III, BWR-2500",se-forsmark-1,SWE,Europe,60.405,18.168,,,
+Genkai 2,529,Japan,shutdown,PWR,1977,1980,2019,,"Kyushu Electric Power Co., Inc.",Genkai,M (2-loop),jp-genkai-2,JPN,Other Asia and Middle East,33.518,129.837,,,
+Gravelines 1,910,France,operating,PWR,1975,1980,,121.2,EDF,Gravelines,CP1,fr-gravelines-1,FRA,Europe,51.014,2.138,,,
+Gravelines 2,910,France,operating,PWR,1975,1980,,121.2,EDF,Gravelines,CP1,fr-gravelines-2,FRA,Europe,51.014,2.138,,,
+Gravelines 3,910,France,operating,PWR,1975,1980,,121.2,EDF,Gravelines,CP1,fr-gravelines-3,FRA,Europe,51.014,2.138,,,
+Kozloduy 3,408,Bulgaria,shutdown,PWR,1973,1980,2006,,Kozloduy NPP Plc,Kozloduy,VVER V-230,bg-kozloduy-3,BGR,Europe,43.744,23.776,,,
+Loviisa 2,507,Finland,operating,PWR,1972,1980,,70.7,Fortum Power and Heat Oy,Loviisa,VVER V-213,fi-loviisa-2,FIN,Europe,60.372,26.342,,,
+North Anna 2,944,United States,operating,PWR,1971,1980,,185.1,Dominion Energy,North Anna,WH 3LP (DRYSUB),us-north-anna-2,USA,North America,38.061,-77.792,,,
+Novovoronezh 5,950,Russia,operating,PWR,1974,1980,,211.6,Joint Stock Company 'Concern Rosenergoatom',Novovoronezh,VVER V-187,ru-novovoronezh-5,RUS,Russia and Central Asia,51.275,39.206,,,
+Olkiluoto 2,890,Finland,operating,BWR,1975,1980,,124.1,Teollisuuden Voima Oyj (TVO),Olkiluoto,"AA-III, BWR-2500",fi-olkiluoto-2,FIN,Europe,61.235,21.444,,,
+Rajasthan 2,187,India,operating,PHWR,1968,1980,,28.5,"Nuclear Power Corporation of India, Ltd.",Rajasthan,Horizontal Pressure Tube type,in-rajasthan-2,IND,Other Asia and Middle East,24.876,75.608,,,
+Ringhals 3,1084,Sweden,operating,PWR,1972,1980,,149.6,Ringhals AB,Ringhals,WH 3LP,se-ringhals-3,SWE,Europe,57.259,12.111,,,
+Rivne 1,381,Ukraine,operating,PWR,1973,1980,,45.8,State Enterprise “National Nuclear Energy Generating Company ‘Energoatom”,Rivne,VVER V-213,ua-rivne-1,UKR,Europe,51.326,25.9,,,
+Sequoyah 1,1152,United States,operating,PWR,1970,1980,,225.9,Tennessee Valley Authority,Sequoyah,WH 4LP (ICECND),us-sequoyah-1,USA,North America,35.228,-85.094,,,
+Tricastin 1,915,France,operating,PWR,1974,1980,,121.8,EDF,Tricastin,CP1,fr-tricastin-1,FRA,Europe,44.33,4.733,,,
+Tricastin 2,915,France,operating,PWR,1974,1980,,121.8,EDF,Tricastin,CP1,fr-tricastin-2,FRA,Europe,44.33,4.733,,,
+Almaraz 1,1011,Spain,operating,PWR,1973,1981,,172.9,Centrales Nucleares Almaraz-Trillo (CNAT),Almaraz,WH 3LP,es-almaraz-1,ESP,Europe,39.807,-5.698,,,
+Blayais 1,910,France,operating,PWR,1977,1981,,121.2,EDF,Blayais,CP1,fr-blayais-1,FRA,Europe,45.256,-0.691,,,
+Chernobyl 3,925,Ukraine,shutdown,LWGR,1976,1981,2000,,Mintopenergo of Ukraine - Ministry of Fuel and Energy of Ukraine,Chornobyl,RBMK,ua-chernobyl-3,UKR,Europe,51.389,30.103,,,
+Dampierre 3,890,France,operating,PWR,1975,1981,,118.5,EDF,Dampierre,CP1,fr-dampierre-3,FRA,Europe,47.732,2.513,,,
+Dampierre 4,890,France,operating,PWR,1975,1981,,118.5,EDF,Dampierre,CP1,fr-dampierre-4,FRA,Europe,47.732,2.513,,,
+Forsmark 2,1121,Sweden,operating,BWR,1975,1981,,154.7,Forsmark Kraftgrupp AB,Forsmark,"AA-III, BWR-2500",se-forsmark-2,SWE,Europe,60.405,18.168,,,
+Fukushima Daini 1,1067,Japan,shutdown,BWR,1976,1981,2019,,"Tokyo Electric Power Company Holdings, Inc.",Fukushima-Daini,BWR-5,jp-fukushima-daini-1,JPN,Other Asia and Middle East,37.315,141.024,,,
+Grafenrheinfeld,1275,Germany,shutdown,PWR,1975,1981,2015,,PreussenElektra GmbH,Grafenrheinfeld,PWR,de-grafenrheinfeld,DEU,Europe,49.984,10.186,,,
+Gravelines 4,910,France,operating,PWR,1976,1981,,121.2,EDF,Gravelines,CP1,fr-gravelines-4,FRA,Europe,51.014,2.138,,,
+Ikata 2,538,Japan,shutdown,PWR,1978,1981,2018,,"Shikoku Electric Power Co., Inc",Ikata,M (2-loop),jp-ikata-2,JPN,Other Asia and Middle East,33.491,132.309,,,
+Joseph M. Farley 2,883,United States,operating,PWR,1970,1981,,173.1,"Southern Nuclear Operating Company, Inc.",Farley,WH 3LP (DRYAMB),us-joseph-m-farley-2,USA,North America,31.223,-85.115,,,
+Kola 3,411,Russia,operating,PWR,1975,1981,,91.6,Joint Stock Company 'Concern Rosenergoatom',Kola,VVER V-213,ru-kola-3,RUS,Russia and Central Asia,67.467,32.491,,,
+Krsko,696,Slovenia,operating,PWR,1975,1981,,128,Nuklearna elektrarna Krško,Krsko,WH 2LP,si-krsko,SVN,Europe,45.939,15.516,,,
+Kuosheng 1,985,Taiwan,shutdown,BWR,1975,1981,2021,,Taiwan Power Co.,Kuosheng,BWR-6,tw-kuosheng-1,TWN,Other Asia and Middle East,25.203,121.662,,,
+Leningrad 4,925,Russia,operating,LWGR,1975,1981,,231.2,Joint Stock Company 'Concern Rosenergoatom',Leningrad,RBMK-1000,ru-leningrad-4,RUS,Russia and Central Asia,59.837,29.039,,,
+McGuire 1,1158,United States,operating,PWR,1971,1981,,227.1,Duke Energy Corp.,McGuire,WH 4LP (ICECND),us-mcguire-1,USA,North America,35.433,-80.946,,,
+Rivne 2,376,Ukraine,operating,PWR,1973,1981,,45.2,State Enterprise “National Nuclear Energy Generating Company ‘Energoatom”,Rivne,VVER V-213,ua-rivne-2,UKR,Europe,51.326,25.9,,,
+Salem 2,1158,United States,operating,PWR,1968,1981,,227.1,"PSEG Nuclear, LLC",Salem,WH 4LP (DRYAMB),us-salem-2,USA,North America,39.463,-75.534,,,
+Sequoyah 2,1139,United States,operating,PWR,1970,1981,,223.3,Tennessee Valley Authority,Sequoyah,WH 4LP (ICECND),us-sequoyah-2,USA,North America,35.228,-85.094,,,
+St. Laurent B 1,915,France,operating,PWR,1976,1981,,121.8,EDF,St. Laurent,CP2,fr-st-laurent-b-1,FRA,Europe,47.724,1.582,,,
+St. Laurent B 2,915,France,operating,PWR,1976,1981,,121.8,EDF,St. Laurent,CP2,fr-st-laurent-b-2,FRA,Europe,47.72,1.581,,,
+Tricastin 3,915,France,operating,PWR,1975,1981,,121.8,EDF,Tricastin,CP1,fr-tricastin-3,FRA,Europe,44.331,4.733,,,
+Tricastin 4,915,France,operating,PWR,1975,1981,,121.8,EDF,Tricastin,CP1,fr-tricastin-4,FRA,Europe,44.331,4.733,,,
+Angra 1,609,Brazil,operating,PWR,1971,1982,,108.3,Eletronuclear S.A.,Angra,WH 2LP,br-angra-1,BRA,South America,-23.008,-44.457,,,
+Blayais 2,910,France,operating,PWR,1977,1982,,121.2,EDF,Blayais,CP1,fr-blayais-2,FRA,Europe,45.256,-0.691,,,
+Chinon B 1,905,France,operating,PWR,1977,1982,,120.5,EDF,Chinon,CP2,fr-chinon-b-1,FRA,Europe,47.232,0.167,,,
+Doel 3,1006,Belgium,shutdown,PWR,1975,1982,2022,,Engie Electrabel + EDF Belgium + EDF Luminus,Doel,WH 3LP,be-doel-3,BEL,Europe,51.323,4.259,,,
+Gentilly 2,635,Canada,shutdown,PHWR,1974,1982,2012,,Hydro Quebec,Gentilly,CANDU 6,ca-gentilly-2,CAN,North America,46.395,-72.357,,,
+Kozloduy 4,408,Bulgaria,shutdown,PWR,1973,1982,2006,,Kozloduy NPP Plc,Kozloduy,VVER V-230,bg-kozloduy-4,BGR,Europe,43.744,23.776,,,
+Kuosheng 2,985,Taiwan,shutdown,BWR,1976,1982,2023,,Taiwan Power Co.,Kuosheng,BWR-6,tw-kuosheng-2,TWN,Other Asia and Middle East,25.203,121.662,,,
+LaSalle 1,1137,United States,operating,BWR,1973,1982,,223,"Exelon Generation Co., LLC",LaSalle,BWR-5 (Mark 2),us-lasalle-1,USA,North America,41.246,-88.672,,,
+Paks 1,479,Hungary,operating,PWR,1974,1982,,80,"Paks Nuclear Power Plant, Ltd.",Paks,VVER V-213,hu-paks-1,HUN,Europe,46.574,18.855,,,
+Pickering 5,516,Canada,operating,PHWR,1974,1982,,59.1,Ontario Power Generation,Pickering,CANDU 500B,ca-pickering-5,CAN,North America,43.812,-79.07,,,
+Point Lepreau,660,Canada,operating,PHWR,1975,1982,,75.5,New Brunswick Electric Power Commission,Point Lepreau,CANDU 6,ca-point-lepreau,CAN,North America,45.068,-66.455,,,
+Ringhals 4,1134,Sweden,operating,PWR,1973,1982,,156.5,Ringhals AB,Ringhals,WH 3LP,se-ringhals-4,SWE,Europe,57.259,12.111,,,
+San Onofre 2,1070,United States,shutdown,PWR,1974,1982,2013,,Southern California Edison Co.,San Onofre,CE (2-loop) DRYAMB,us-san-onofre-2,USA,North America,33.368,-117.556,,,
+Smolensk 1,925,Russia,operating,LWGR,1975,1982,,231.2,Joint Stock Company 'Concern Rosenergoatom',Smolensk,RBMK-1000,ru-smolensk-1,RUS,Russia and Central Asia,54.169,33.245,,,
+South Ukraine 1,950,Ukraine,operating,PWR,1976,1982,,114.1,State Enterprise “National Nuclear Energy Generating Company ‘Energoatom”,South Ukraine,VVER V-302,ua-south-ukraine-1,UKR,Europe,47.811,31.22,,,
+Susquehanna 1,1257,United States,operating,BWR,1973,1982,,246.5,"PPL Susquehanna, LLC",Susquehanna,BWR-4 (Mark 2),us-susquehanna-1,USA,North America,41.093,-76.143,,,
+Tihange 2,1008,Belgium,shutdown,PWR,1976,1982,2023,,Engie Electrabel,Tihange,WH 3LP,be-tihange-2,BEL,Europe,50.533,5.271,,,
+Virgil C. Summer 1,973,United States,operating,PWR,1973,1982,,190.8,South Carolina Electric & Gas Co.,V.C. Summer,WH 3LP (DRYAMB),us-virgil-c-summer-1,USA,North America,34.299,-81.314,,,
+Wolsong 1,661,South Korea,shutdown,PHWR,1977,1982,2019,,Korea Hydro and Nuclear Power Co.,Wolsong,CANDU 6,kr-wolsong-1,KOR,Other Asia and Middle East,35.71,129.476,,,
+Almaraz 2,1006,Spain,operating,PWR,1973,1983,,172,Centrales Nucleares Almaraz-Trillo (CNAT),Almaraz,WH 3LP,es-almaraz-2,ESP,Europe,39.807,-5.698,,,
+Asco 1,995,Spain,operating,PWR,1974,1983,,170.1,Asociación Nuclear Ascó-Vandellós II (ANAV),Asco,WH 3LP,es-asco-1,ESP,Europe,41.202,0.571,,,
+Blayais 3,910,France,operating,PWR,1978,1983,,121.2,EDF,Blayais,CP1,fr-blayais-3,FRA,Europe,45.256,-0.691,,,
+Blayais 4,910,France,operating,PWR,1978,1983,,121.2,EDF,Blayais,CP1,fr-blayais-4,FRA,Europe,45.256,-0.691,,,
+Chernobyl 4,925,Ukraine,shutdown,LWGR,1979,1983,1986,,Mintopenergo of Ukraine - Ministry of Fuel and Energy of Ukraine,Chornobyl,RBMK,ua-chernobyl-4,UKR,Europe,51.389,30.103,,,
+Chinon B 2,905,France,operating,PWR,1977,1983,,120.5,EDF,Chinon,CP2,fr-chinon-b-2,FRA,Europe,47.232,0.167,,,
+Cruas 1,915,France,operating,PWR,1978,1983,,121.8,EDF,Cruas,CP2,fr-cruas-1,FRA,Europe,44.634,4.757,,,
+Dungeness B 1,545,United Kingdom,shutdown,GCR,1965,1983,2021,,EDF Energy,Dungeness B,AGR,gb-dungeness-b-1,GBR,Europe,50.914,0.962,,,
+Embalse,608,Argentina,operating,PHWR,1974,1983,,49.2,Nucleoelectrica Argentina S.A.,Embalse,CANDU 6,ar-embalse,ARG,South America,-32.232,-64.442,,,
+Fukushima Daini 2,1067,Japan,shutdown,BWR,1979,1983,2019,,"Tokyo Electric Power Company Holdings, Inc.",Fukushima-Daini,BWR-5,jp-fukushima-daini-2,JPN,Other Asia and Middle East,37.315,141.024,,,
+Hartlepool A 1,590,United Kingdom,operating,GCR,1968,1983,,90.3,EDF Energy,Hartlepool,AGR,gb-hartlepool-a-1,GBR,Europe,54.634,-1.18,,,
+Heysham A 1,485,United Kingdom,operating,GCR,1970,1983,,74.2,EDF Energy,Heysham,AGR,gb-heysham-a-1,GBR,Europe,54.029,-2.912,,,
+Ignalina 1,1185,Lithuania,shutdown,LWGR,1977,1983,2004,,Ignalina Nuclear Power Plant,Ignalina,RBMK-1500,lt-ignalina-1,LTU,Europe,55.604,26.562,,,
+Kori 2,640,South Korea,operating,PWR,1977,1983,,127.7,Korea Hydro and Nuclear Power Co.,Kori,WH F,kr-kori-2,KOR,Other Asia and Middle East,35.321,129.295,2023,,
+Kruemmel,1346,Germany,shutdown,BWR,1974,1983,2011,,Kernkraftwerk Krümmel GmbH & Co. oHG,Kruemmel,BWR-69,de-kruemmel,DEU,Europe,53.41,10.41,,,
+Kursk 3,925,Russia,operating,LWGR,1978,1983,,231.2,Joint Stock Company 'Concern Rosenergoatom',Kursk,RBMK-1000,ru-kursk-3,RUS,Russia and Central Asia,51.674,35.607,,,
+Madras 1,205,India,idle,PHWR,1971,1983,,31.2,"Nuclear Power Corporation of India, Ltd.",Kalpakkam (Madras),Horizontal Pressure Tube type,in-madras-1,IND,Other Asia and Middle East,12.553,80.174,2018,,Offline since 2018-01-30 (PRIS 'Suspended Operation'); still counted as operable by WNA.
+McGuire 2,1158,United States,operating,PWR,1971,1983,,227.1,Duke Energy Corp.,McGuire,WH 4LP (ICECND),us-mcguire-2,USA,North America,35.433,-80.946,,,
+Onagawa 1,498,Japan,shutdown,BWR,1980,1983,2018,,"Tohoku Electric Power Co., Inc",Onagawa,BWR-4,jp-onagawa-1,JPN,Other Asia and Middle East,38.4,141.504,,,
+Pickering 6,516,Canada,operating,PHWR,1975,1983,,59.1,Ontario Power Generation,Pickering,CANDU 500B,ca-pickering-6,CAN,North America,43.812,-79.07,,,
+San Onofre 3,1080,United States,shutdown,PWR,1974,1983,2013,,Southern California Edison Co.,San Onofre,CE (2-loop) DRYAMB,us-san-onofre-3,USA,North America,33.368,-117.556,,,
+Sendai 1,846,Japan,operating,PWR,1979,1983,,129.5,"Kyushu Electric Power Co., Inc.",Sendai,M (3-loop),jp-sendai-1,JPN,Other Asia and Middle East,31.834,130.193,,,
+St. Lucie 2,987,United States,operating,PWR,1977,1983,,193.5,Florida Power & Light Co.,St. Lucie,CE 2LP (DRYAMB),us-st-lucie-2,USA,North America,27.348,-80.244,,,
+Bohunice 3,466,Slovakia,operating,PWR,1976,1984,,75.2,"Slovenské elektrárne, a.s.",Bohunice V2,VVER V-213,sk-bohunice-3,SVK,Europe,48.494,17.687,,,
+Bruce 5,817,Canada,operating,PHWR,1978,1984,,93.5,Bruce Power,Bruce B,CANDU 750B,ca-bruce-5,CAN,North America,44.341,-81.572,,,
+Bruce 6,817,Canada,operating,PHWR,1978,1984,,93.5,Bruce Power,Bruce B,CANDU 750B,ca-bruce-6,CAN,North America,44.341,-81.572,,,
+Callaway 1,1215,United States,operating,PWR,1975,1984,,238.2,Ameren Missouri (Union Electric Company),Callaway,WH 4LP (DRYAMB),us-callaway-1,USA,North America,38.763,-91.781,,,
+Cofrentes,1064,Spain,operating,BWR,1975,1984,,181.9,"Iberdrola, S.A.",Cofrentes,BWR-6 (Mark 3),es-cofrentes,ESP,Europe,39.216,-1.051,,,
+Columbia,1131,United States,operating,BWR,1972,1984,,221.8,Energy Northwest,Columbia,BWR-5 (Mark 2),us-columbia,USA,North America,46.471,-119.333,,,
+Cruas 2,915,France,operating,PWR,1978,1984,,121.8,EDF,Cruas,CP2,fr-cruas-2,FRA,Europe,44.634,4.757,,,
+Cruas 3,915,France,operating,PWR,1979,1984,,121.8,EDF,Cruas,CP2,fr-cruas-3,FRA,Europe,44.634,4.757,,,
+Cruas 4,915,France,operating,PWR,1979,1984,,121.8,EDF,Cruas,CP2,fr-cruas-4,FRA,Europe,44.634,4.757,,,
+Diablo Canyon 1,1138,United States,operating,PWR,1968,1984,,223.1,Pacific Gas and Electric Company,Diablo Canyon,WH 4LP (DRYAMB),us-diablo-canyon-1,USA,North America,35.212,-120.854,,,
+Fukushima Daini 3,1067,Japan,shutdown,BWR,1981,1984,2019,,"Tokyo Electric Power Company Holdings, Inc.",Fukushima-Daini,BWR-5,jp-fukushima-daini-3,JPN,Other Asia and Middle East,37.315,141.024,,,
+Grand Gulf 1,1401,United States,operating,BWR,1974,1984,,274.7,"Entergy Nuclear Operations, Inc.",Grand Gulf,BWR-6 (Mark 3),us-grand-gulf-1,USA,North America,32.007,-91.045,,,
+Gravelines 5,910,France,operating,PWR,1979,1984,,121.2,EDF,Gravelines,CP1,fr-gravelines-5,FRA,Europe,51.014,2.138,,,
+Grohnde,1360,Germany,shutdown,PWR,1976,1984,2021,,PreussenElektra GmbH,Grohnde,PWR,de-grohnde,DEU,Europe,52.033,9.412,,,
+Gundremmingen B,1284,Germany,shutdown,BWR,1976,1984,2017,,RWE Nuclear GmbH,Gundremmingen,BWR-72,de-gundremmingen-b,DEU,Europe,48.513,10.401,,,
+Gundremmingen C,1288,Germany,shutdown,BWR,1976,1984,2021,,RWE Nuclear GmbH,Gundremmingen,BWR-72,de-gundremmingen-c,DEU,Europe,48.513,10.401,,,
+Hartlepool A 2,595,United Kingdom,operating,GCR,1968,1984,,91.1,EDF Energy,Hartlepool,AGR,gb-hartlepool-a-2,GBR,Europe,54.634,-1.18,,,
+Heysham A 2,575,United Kingdom,operating,GCR,1970,1984,,88,EDF Energy,Heysham,AGR,gb-heysham-a-2,GBR,Europe,54.029,-2.912,,,
+Kalinin 1,950,Russia,operating,PWR,1977,1984,,211.6,Joint Stock Company 'Concern Rosenergoatom',Kalinin,VVER V-338,ru-kalinin-1,RUS,Russia and Central Asia,57.903,35.057,,,
+Koeberg 1,924,South Africa,operating,PWR,1976,1984,,140,Eskom,Koeberg,CP1,za-koeberg-1,ZAF,Africa,-33.677,18.433,,,
+Kola 4,411,Russia,operating,PWR,1976,1984,,91.6,Joint Stock Company 'Concern Rosenergoatom',Kola,VVER V-213,ru-kola-4,RUS,Russia and Central Asia,67.467,32.491,,,
+LaSalle 2,1140,United States,operating,BWR,1973,1984,,223.5,"Exelon Generation Co., LLC",LaSalle,BWR-5 (Mark 2),us-lasalle-2,USA,North America,41.246,-88.672,,,
+Leibstadt,1233,Switzerland,operating,BWR,1974,1984,,170.9,Kernkraftwerk Leibstadt,Leibstadt,BWR-6,ch-leibstadt,CHE,Europe,47.601,8.183,,,
+Maanshan 1,936,Taiwan,shutdown,PWR,1978,1984,2024,,Taiwan Power Co.,Maanshan,WH 3LP (WE 312),tw-maanshan-1,TWN,Other Asia and Middle East,21.958,120.752,,,
+Paks 2,479,Hungary,operating,PWR,1974,1984,,80,"Paks Nuclear Power Plant, Ltd.",Paks,VVER V-213,hu-paks-2,HUN,Europe,46.574,18.855,,,
+Paluel 1,1330,France,operating,PWR,1977,1984,,177.1,EDF,Paluel,P4 REP 1300,fr-paluel-1,FRA,Europe,49.857,0.635,,,
+Paluel 2,1330,France,operating,PWR,1978,1984,,177.1,EDF,Paluel,P4 REP 1300,fr-paluel-2,FRA,Europe,49.857,0.635,,,
+Philippsburg 2,1402,Germany,shutdown,PWR,1977,1984,2019,,EnBW Kernkraft GmbH,Philippsburg,PWR,de-philippsburg-2,DEU,Europe,49.253,8.432,,,
+Pickering 7,516,Canada,operating,PHWR,1976,1984,,59.1,Ontario Power Generation,Pickering,CANDU 500B,ca-pickering-7,CAN,North America,43.812,-79.07,,,
+Susquehanna 2,1257,United States,operating,BWR,1973,1984,,246.5,"PPL Susquehanna, LLC",Susquehanna,BWR-4 (Mark 2),us-susquehanna-2,USA,North America,41.093,-76.143,,,
+Takahama 3,830,Japan,operating,PWR,1980,1984,,127.1,Kansai Electric Power Co.,Takahama,M (3-loop),jp-takahama-3,JPN,Other Asia and Middle East,35.52,135.503,,,
+Takahama 4,830,Japan,operating,PWR,1981,1984,,127.1,Kansai Electric Power Co.,Takahama,M (3-loop),jp-takahama-4,JPN,Other Asia and Middle East,35.52,135.503,,,
+Zaporizhzhia 1,950,Ukraine,idle,PWR,1980,1984,,114.1,Energoatom,Zaporizhzhia,VVER V-320,ua-zaporizhzhia-1,UKR,Europe,47.508,34.627,2022,,Zaporizhzhia NPP: under Russian military occupation; all six units shut down since 2022-09-11 (plant-level date). PRIS/WNA still count the unit as operational/operable.
+Asco 2,997,Spain,operating,PWR,1975,1985,,170.5,Asociación Nuclear Ascó-Vandellós II (ANAV),Asco,WH 3LP,es-asco-2,ESP,Europe,41.202,0.571,,,
+Balakovo 1,950,Russia,operating,PWR,1980,1985,,211.6,Joint Stock Company 'Concern Rosenergoatom',Balakovo,VVER V-320,ru-balakovo-1,RUS,Russia and Central Asia,52.092,47.952,,,
+Bohunice 4,466,Slovakia,operating,PWR,1976,1985,,75.2,"Slovenské elektrárne, a.s.",Bohunice V2,VVER V-213,sk-bohunice-4,SVK,Europe,48.494,17.687,,,
+Byron 1,1164,United States,operating,PWR,1975,1985,,228.2,"Exelon Generation Co., LLC",Byron,WH 4LP (DRYAMB),us-byron-1,USA,North America,42.074,-89.277,,,
+Catawba 1,1160,United States,operating,PWR,1974,1985,,227.5,Duke Energy Corp.,Catawba,WH 4LP (ICECND),us-catawba-1,USA,North America,35.053,-81.071,,,
+Diablo Canyon 2,1118,United States,operating,PWR,1970,1985,,219.2,Pacific Gas and Electric Company,Diablo Canyon,WH 4LP (DRYAMB),us-diablo-canyon-2,USA,North America,35.212,-120.854,,,
+Doel 4,1026,Belgium,operating,PWR,1978,1985,,137.7,Engie Electrabel + EDF Belgium + EDF Luminus,Doel,WH 3LP,be-doel-4,BEL,Europe,51.323,4.259,,,
+Dukovany 1,479,Czech Republic,operating,PWR,1979,1985,,85.3,"ČEZ, a.s.",Dukovany,VVER V-213,cz-dukovany-1,CZE,Europe,49.089,16.149,,,
+Dungeness B 2,545,United Kingdom,shutdown,GCR,1965,1985,2021,,EDF Energy,Dungeness B,AGR,gb-dungeness-b-2,GBR,Europe,50.914,0.962,,,
+Flamanville 1,1330,France,operating,PWR,1979,1985,,177.1,EDF,Flamanville,P4 REP 1300,fr-flamanville-1,FRA,Europe,49.537,-1.881,,,
+Forsmark 3,1172,Sweden,operating,BWR,1979,1985,,161.7,Forsmark Kraftgrupp AB,Forsmark,"AA-IV, BWR-3000",se-forsmark-3,SWE,Europe,60.405,18.168,,,
+Gravelines 6,910,France,operating,PWR,1979,1985,,121.2,EDF,Gravelines,CP1,fr-gravelines-6,FRA,Europe,51.014,2.138,,,
+Kashiwazaki Kariwa 1,1067,Japan,idle,BWR,1980,1985,,163.3,"Tokyo Electric Power Company Holdings, Inc.",Kashiwazaki Kariwa,BWR-5,jp-kashiwazaki-kariwa-1,JPN,Other Asia and Middle East,37.434,138.598,2011,,Long-term idle: PRIS 'Suspended Operation' since 2011-08-06; not restarted under Japan's post-2013 NRA rules.
+Koeberg 2,930,South Africa,operating,PWR,1976,1985,,141,Eskom,Koeberg,CP1,za-koeberg-2,ZAF,Africa,-33.677,18.433,,,
+Kori 3,996,South Korea,idle,PWR,1979,1985,,198.7,Korea Hydro and Nuclear Power Co.,Kori,WH F,kr-kori-3,KOR,Other Asia and Middle East,35.321,129.295,2024,,Offline since its 40-year licence expired in Sept 2024. NSSC approved operation to Sept 2034 (Oct 2026); KHNP plans restart in H1 2027. PRIS/WNA still count the unit as operational/operable.
+Kori 4,1001,South Korea,idle,PWR,1980,1985,,199.7,Korea Hydro and Nuclear Power Co.,Kori,WH F,kr-kori-4,KOR,Other Asia and Middle East,35.321,129.295,2025,,Offline since its 40-year licence expired in Aug 2025. NSSC approved operation to Aug 2035 (Oct 2026); KHNP plans restart in H1 2027. PRIS/WNA still count the unit as operational/operable.
+Kursk 4,925,Russia,operating,LWGR,1981,1985,,231.2,Joint Stock Company 'Concern Rosenergoatom',Kursk,RBMK-1000,ru-kursk-4,RUS,Russia and Central Asia,51.674,35.607,,,
+Limerick 1,1134,United States,operating,BWR,1974,1985,,222.4,"Exelon Generation Co., LLC",Limerick,BWR-4 (Mark 2),us-limerick-1,USA,North America,40.225,-75.584,,,
+Maanshan 2,938,Taiwan,shutdown,PWR,1979,1985,2025,,Taiwan Power Co.,Maanshan,WH 3LP (WE 312),tw-maanshan-2,TWN,Other Asia and Middle East,21.958,120.752,,,
+Madras 2,205,India,operating,PHWR,1972,1985,,31.2,"Nuclear Power Corporation of India, Ltd.",Kalpakkam (Madras),Horizontal Pressure Tube type,in-madras-2,IND,Other Asia and Middle East,12.553,80.174,,,
+Oskarshamn 3,1400,Sweden,operating,BWR,1980,1985,,193.2,OKG Aktiebolag,Oskarshamn,"AA-IV, BWR-3000",se-oskarshamn-3,SWE,Europe,57.415,16.666,,,
+Palo Verde 1,1311,United States,operating,PWR,1976,1985,,257.1,Arizona Public Service Co.,Palo Verde,CE80 2LP (DRYAMB),us-palo-verde-1,USA,North America,33.387,-112.863,,,
+Paluel 3,1330,France,operating,PWR,1979,1985,,177.1,EDF,Paluel,P4 REP 1300,fr-paluel-3,FRA,Europe,49.857,0.635,,,
+River Bend 1,967,United States,operating,BWR,1977,1985,,189.6,"Entergy Nuclear Operations, Inc.",River Bend,BWR-6 (Mark 3),us-river-bend-1,USA,North America,30.727,-91.372,,,
+Sendai 2,846,Japan,operating,PWR,1981,1985,,129.5,"Kyushu Electric Power Co., Inc.",Sendai,M (3-loop),jp-sendai-2,JPN,Other Asia and Middle East,31.834,130.193,,,
+Smolensk 2,925,Russia,operating,LWGR,1976,1985,,231.2,Joint Stock Company 'Concern Rosenergoatom',Smolensk,RBMK-1000,ru-smolensk-2,RUS,Russia and Central Asia,54.169,33.245,,,
+South Ukraine 2,950,Ukraine,operating,PWR,1981,1985,,114.1,State Enterprise “National Nuclear Energy Generating Company ‘Energoatom”,South Ukraine,VVER V-338,ua-south-ukraine-2,UKR,Europe,47.811,31.22,,,
+St. Alban 1,1335,France,operating,PWR,1979,1985,,177.8,EDF,St. Alban,P4 REP 1300,fr-st-alban-1,FRA,Europe,45.404,4.754,,,
+THTR-300,296,Germany,shutdown,HTGR,1971,1985,1988,,Hochtemperatur-Kernkraftwerk GmbH,Hamm-Uentrop (THTR-300),Pebble bed reactor,de-thtr-300,DEU,Europe,51.68,7.972,,,
+Tihange 3,1030,Belgium,operating,PWR,1978,1985,,138.3,Engie Electrabel,Tihange,WH 3LP,be-tihange-3,BEL,Europe,50.533,5.271,,,
+Waterford 3,1168,United States,operating,PWR,1974,1985,,229,"Entergy Nuclear Operations, Inc.",Waterford,CE 2LP (DRYAMB),us-waterford-3,USA,North America,29.994,-90.471,,,
+Wolf Creek,1200,United States,operating,PWR,1977,1985,,235.3,Wolf Creek Nuclear Operating Corp.,Wolf Creek,WH 4LP (DRYAMB),us-wolf-creek,USA,North America,38.239,-95.691,,,
+Zaporizhzhia 2,950,Ukraine,idle,PWR,1981,1985,,114.1,Energoatom,Zaporizhzhia,VVER V-320,ua-zaporizhzhia-2,UKR,Europe,47.508,34.627,2022,,Zaporizhzhia NPP: under Russian military occupation; all six units shut down since 2022-09-11 (plant-level date). PRIS/WNA still count the unit as operational/operable.
+Brokdorf,1410,Germany,shutdown,PWR,1976,1986,2021,,PreussenElektra GmbH,Brokdorf,PWR,de-brokdorf,DEU,Europe,53.85,9.345,,,
+Bruce 7,817,Canada,operating,PHWR,1979,1986,,93.5,Bruce Power,Bruce B,CANDU 750B,ca-bruce-7,CAN,North America,44.341,-81.572,,,
+Catawba 2,1150,United States,operating,PWR,1974,1986,,225.5,Duke Energy Corp.,Catawba,WH 4LP (ICECND),us-catawba-2,USA,North America,35.053,-81.071,,,
+Cattenom 1,1300,France,operating,PWR,1979,1986,,173.1,EDF,Cattenom,P4 REP 1300,fr-cattenom-1,FRA,Europe,49.416,6.217,,,
+Chinon B 3,905,France,operating,PWR,1980,1986,,120.5,EDF,Chinon,CP2,fr-chinon-b-3,FRA,Europe,47.232,0.167,,,
+Dukovany 2,479,Czech Republic,operating,PWR,1979,1986,,85.3,"ČEZ, a.s.",Dukovany,VVER V-213,cz-dukovany-2,CZE,Europe,49.089,16.149,,,
+Dukovany 3,479,Czech Republic,operating,PWR,1979,1986,,85.3,"ČEZ, a.s.",Dukovany,VVER V-213,cz-dukovany-3,CZE,Europe,49.089,16.149,,,
+Enrico Fermi 2,1115,United States,operating,BWR,1972,1986,,218.6,Detroit Edison Co.,Fermi,BWR-4 (Mark 1),us-enrico-fermi-2,USA,North America,41.96,-83.257,,,
+Flamanville 2,1330,France,operating,PWR,1980,1986,,177.1,EDF,Flamanville,P4 REP 1300,fr-flamanville-2,FRA,Europe,49.537,-1.881,,,
+Fukushima Daini 4,1067,Japan,shutdown,BWR,1981,1986,2019,,"Tokyo Electric Power Company Holdings, Inc.",Fukushima-Daini,BWR-5,jp-fukushima-daini-4,JPN,Other Asia and Middle East,37.315,141.024,,,
+Hanbit 1,965,South Korea,idle,PWR,1981,1986,,192.5,Korea Hydro and Nuclear Power Co.,Hanbit,WH F,kr-hanbit-1,KOR,Other Asia and Middle East,35.405,126.41,2025,,Offline since its 40-year licence expired in Dec 2025. NSSC cleared the accident management plan in Oct 2026; its review of continued operation was still open in Dec 2026.
+Hanbit 2,952,South Korea,idle,PWR,1981,1986,,189.9,Korea Hydro and Nuclear Power Co.,Hanbit,WH F,kr-hanbit-2,KOR,Other Asia and Middle East,35.405,126.41,2026,,Offline since its 40-year licence expired in Sept 2026. NSSC cleared the accident management plan in Oct 2026; its review of continued operation was still open in Dec 2026.
+Hope Creek 1,1172,United States,operating,BWR,1976,1986,,229.8,"PSEG Nuclear, LLC",Hope Creek,BWR-4 (Mark 1),us-hope-creek-1,USA,North America,39.467,-75.535,,,
+Kalinin 2,950,Russia,operating,PWR,1982,1986,,211.6,Joint Stock Company 'Concern Rosenergoatom',Kalinin,VVER V-338,ru-kalinin-2,RUS,Russia and Central Asia,57.903,35.057,,,
+Millstone 3,1210,United States,operating,PWR,1974,1986,,237.3,Dominion Energy,Millstone,WH 4LP (DRYSUB),us-millstone-3,USA,North America,41.312,-72.166,,,
+Muelheim Kaerlich,1219,Germany,shutdown,PWR,1975,1986,1988,,RWE Nuclear GmbH,Muelheim-Kaerlich,PWR,de-muelheim-kaerlich,DEU,Europe,50.409,7.485,,,
+Paks 3,479,Hungary,operating,PWR,1979,1986,,80,"Paks Nuclear Power Plant, Ltd.",Paks,VVER V-213,hu-paks-3,HUN,Europe,46.574,18.855,,,
+Palo Verde 2,1314,United States,operating,PWR,1976,1986,,257.7,Arizona Public Service Co.,Palo Verde,CE80 2LP (DRYAMB),us-palo-verde-2,USA,North America,33.387,-112.863,,,
+Paluel 4,1330,France,operating,PWR,1980,1986,,177.1,EDF,Paluel,P4 REP 1300,fr-paluel-4,FRA,Europe,49.857,0.635,,,
+Perry 1,1240,United States,operating,BWR,1974,1986,,243.1,First Energy Nuclear Operating Co.,Perry,BWR-6 (Mark 3),us-perry-1,USA,North America,41.801,-81.147,,,
+Pickering 8,516,Canada,operating,PHWR,1976,1986,,59.1,Ontario Power Generation,Pickering,CANDU 500B,ca-pickering-8,CAN,North America,43.812,-79.07,,,
+Rivne 3,950,Ukraine,operating,PWR,1980,1986,,114.1,State Enterprise “National Nuclear Energy Generating Company ‘Energoatom”,Rivne,VVER V-320,ua-rivne-3,UKR,Europe,51.326,25.9,,,
+Shoreham,820,United States,shutdown,BWR,1972,1986,1989,,Long Island Power Authority,Shoreham,BWR,us-shoreham,USA,North America,40.96,-72.866,,,
+St. Alban 2,1335,France,operating,PWR,1979,1986,,177.8,EDF,St. Alban,P4 REP 1300,fr-st-alban-2,FRA,Europe,45.404,4.754,,,
+Superphenix,1200,France,shutdown,FBR,1976,1986,1998,,EDF,Creys-Malville,Na-1200,fr-superphenix,FRA,Europe,45.76,5.474,,,
+Tsuruga 2,1108,Japan,idle,PWR,1982,1986,,169.6,Japan Atomic Power Co.,Tsuruga,M (4-loop),jp-tsuruga-2,JPN,Other Asia and Middle East,35.752,136.021,2011,,Long-term idle: PRIS 'Suspended Operation' since 2011-05-07; not restarted under Japan's post-2013 NRA rules. NRA formally rejected the restart application in Nov 2024 (active fault); JAPC plans to reapply.
+Zaporizhzhia 3,950,Ukraine,idle,PWR,1982,1986,,114.1,Energoatom,Zaporizhzhia,VVER V-320,ua-zaporizhzhia-3,UKR,Europe,47.508,34.627,2022,,Zaporizhzhia NPP: under Russian military occupation; all six units shut down since 2022-09-11 (plant-level date). PRIS/WNA still count the unit as operational/operable.
+Balakovo 2,950,Russia,operating,PWR,1981,1987,,211.6,Joint Stock Company 'Concern Rosenergoatom',Balakovo,VVER V-320,ru-balakovo-2,RUS,Russia and Central Asia,52.092,47.952,,,
+Beaver Valley 2,905,United States,operating,PWR,1974,1987,,177.5,First Energy Nuclear Operating Co.,Beaver Valley,WH 3LP (DRYSUB),us-beaver-valley-2,USA,North America,40.624,-80.432,,,
+Belleville 1,1310,France,operating,PWR,1980,1987,,174.4,EDF,Belleville,P4 REP 1300,fr-belleville-1,FRA,Europe,47.511,2.871,,,
+Braidwood 1,1194,United States,operating,PWR,1975,1987,,234.1,"Exelon Generation Co., LLC",Braidwood,WH 4LP (DRYAMB),us-braidwood-1,USA,North America,41.247,-88.23,,,
+Bruce 8,817,Canada,operating,PHWR,1979,1987,,93.5,Bruce Power,Bruce B,CANDU 750B,ca-bruce-8,CAN,North America,44.341,-81.572,,,
+Byron 2,1136,United States,operating,PWR,1975,1987,,222.8,"Exelon Generation Co., LLC",Byron,WH 4LP (DRYAMB),us-byron-2,USA,North America,42.074,-89.277,,,
+Cattenom 2,1300,France,operating,PWR,1980,1987,,173.1,EDF,Cattenom,P4 REP 1300,fr-cattenom-2,FRA,Europe,49.416,6.217,,,
+Chinon B 4,905,France,operating,PWR,1981,1987,,120.5,EDF,Chinon,CP2,fr-chinon-b-4,FRA,Europe,47.232,0.167,,,
+Clinton 1,1062,United States,operating,BWR,1975,1987,,208.2,"Exelon Generation Co., LLC",Clinton,BWR-6 (Mark 3),us-clinton-1,USA,North America,40.172,-88.834,,,
+Dukovany 4,479,Czech Republic,operating,PWR,1979,1987,,85.3,"ČEZ, a.s.",Dukovany,VVER V-213,cz-dukovany-4,CZE,Europe,49.089,16.149,,,
+Hamaoka 3,1056,Japan,idle,BWR,1983,1987,,161.7,"Chubu Electric Power Co., Inc.",Hamaoka,BWR-5,jp-hamaoka-3,JPN,Other Asia and Middle East,34.621,138.141,2010,,Long-term idle: PRIS 'Suspended Operation' since 2010-11-29; not restarted under Japan's post-2013 NRA rules. Restart application withdrawn Sept 2026 after seismic-data falsification came to light.
+Harris 1,964,United States,operating,PWR,1978,1987,,189,Progress Energy,Shearon Harris,WH 3LP (DRYAMB),us-harris-1,USA,North America,35.635,-78.955,,,
+Ignalina 2,1185,Lithuania,shutdown,LWGR,1978,1987,2009,,Ignalina Nuclear Power Plant,Ignalina,RBMK-1500,lt-ignalina-2,LTU,Europe,55.604,26.562,,,
+Khmelnitski 1,950,Ukraine,operating,PWR,1981,1987,,114.1,State Enterprise “National Nuclear Energy Generating Company ‘Energoatom”,Khmelnytskyi,VVER V-320,ua-khmelnitski-1,UKR,Europe,50.301,26.649,,,
+Kozloduy 5,1003,Bulgaria,operating,PWR,1980,1987,,169,Kozloduy NPP Plc,Kozloduy,VVER V-320,bg-kozloduy-5,BGR,Europe,43.744,23.776,,,
+Nine Mile Point 2,1277,United States,operating,BWR,1975,1987,,250.4,"Exelon Generation Co., LLC",Nine Mile Point,BWR-5 (Mark 2),us-nine-mile-point-2,USA,North America,43.522,-76.412,,,
+Nogent 1,1310,France,operating,PWR,1981,1987,,174.4,EDF,Nogent,P4 REP 1300,fr-nogent-1,FRA,Europe,48.517,3.52,,,
+Paks 4,479,Hungary,operating,PWR,1979,1987,,80,"Paks Nuclear Power Plant, Ltd.",Paks,VVER V-213,hu-paks-4,HUN,Europe,46.574,18.855,,,
+Palo Verde 3,1312,United States,operating,PWR,1976,1987,,257.3,Arizona Public Service Co.,Palo Verde,CE80 2LP (DRYAMB),us-palo-verde-3,USA,North America,33.387,-112.863,,,
+Vandellos 2,1047,Spain,operating,PWR,1980,1987,,179,Asociación Nuclear Ascó-Vandellós II (ANAV),Vandellos,WH 3LP,es-vandellos-2,ESP,Europe,40.949,0.867,,,
+Vogtle 1,1150,United States,operating,PWR,1976,1987,,225.5,"Southern Nuclear Operating Company, Inc.",Vogtle,WH 4LP (DRYAMB),us-vogtle-1,USA,North America,33.143,-81.76,,,
+Zaporizhzhia 4,950,Ukraine,idle,PWR,1983,1987,,114.1,Energoatom,Zaporizhzhia,VVER V-320,ua-zaporizhzhia-4,UKR,Europe,47.508,34.627,2022,,Zaporizhzhia NPP: under Russian military occupation; all six units shut down since 2022-09-11 (plant-level date). PRIS/WNA still count the unit as operational/operable.
+Balakovo 3,950,Russia,operating,PWR,1982,1988,,211.6,Joint Stock Company 'Concern Rosenergoatom',Balakovo,VVER V-320,ru-balakovo-3,RUS,Russia and Central Asia,52.092,47.952,,,
+Belleville 2,1310,France,operating,PWR,1980,1988,,174.4,EDF,Belleville,P4 REP 1300,fr-belleville-2,FRA,Europe,47.511,2.871,,,
+Braidwood 2,1160,United States,operating,PWR,1975,1988,,227.5,"Exelon Generation Co., LLC",Braidwood,WH 4LP (DRYAMB),us-braidwood-2,USA,North America,41.247,-88.23,,,
+Emsland,1335,Germany,shutdown,PWR,1982,1988,2023,,Kernkraftwerke Lippe-Ems GmbH,Emsland,Konvoi,de-emsland,DEU,Europe,52.471,7.322,,,
+Hanul 1,953,South Korea,operating,PWR,1983,1988,,190.1,Korea Hydro and Nuclear Power Co.,Hanul,France CPI,kr-hanul-1,KOR,Other Asia and Middle East,37.09,129.384,,,
+Heysham B 1,620,United Kingdom,operating,GCR,1980,1988,,94.9,EDF Energy,Heysham,AGR,gb-heysham-b-1,GBR,Europe,54.029,-2.912,,,
+Heysham B 2,620,United Kingdom,operating,GCR,1980,1988,,94.9,EDF Energy,Heysham,AGR,gb-heysham-b-2,GBR,Europe,54.029,-2.912,,,
+Isar 2,1410,Germany,shutdown,PWR,1982,1988,2023,,PreussenElektra GmbH,Isar,Konvoi,de-isar-2,DEU,Europe,48.607,12.296,,,
+Nogent 2,1310,France,operating,PWR,1982,1988,,174.4,EDF,Nogent,P4 REP 1300,fr-nogent-2,FRA,Europe,48.517,3.52,,,
+Shimane 2,789,Japan,operating,BWR,1985,1988,,120.8,"The Chugoku Electric Power Co., Inc.",Shimane,BWR-5,jp-shimane-2,JPN,Other Asia and Middle East,35.537,132.999,2012,,
+South Texas Project 1,1280,United States,operating,PWR,1975,1988,,251,STP Nuclear Operating Co.,South Texas,WH 4LP (DRYAMB),us-south-texas-project-1,USA,North America,28.797,-96.044,,,
+Tomari 1,550,Japan,idle,PWR,1985,1988,,84.2,"Hokkaido Electric Power Co., Inc.",Tomari,M (2-loop),jp-tomari-1,JPN,Other Asia and Middle East,43.038,140.515,2011,,Idle since April 2011 and under review by the regulator. Hokkaido Electric aims to restart units 1 and 2 in the first half of the 2030s.
+Torness 1,595,United Kingdom,operating,GCR,1980,1988,,91.1,EDF Energy,Torness,AGR,gb-torness-1,GBR,Europe,55.966,-2.399,,,
+Trillo 1,1003,Spain,operating,PWR,1979,1988,,171.5,Centrales Nucleares Almaraz-Trillo (CNAT),Trillo,PWR 3 loops,es-trillo-1,ESP,Europe,40.699,-2.622,,,
+Greifswald 5,408,Germany,shutdown,PWR,1976,1989,1989,,Energiewerke Nord GmbH,Greifswald,VVER V-213,de-greifswald-5,DEU,Europe,54.143,13.668,,,
+Hanul 2,957,South Korea,operating,PWR,1983,1989,,190.9,Korea Hydro and Nuclear Power Co.,Hanul,France CPI,kr-hanul-2,KOR,Other Asia and Middle East,37.09,129.384,,,
+Kashiwazaki Kariwa 5,1067,Japan,idle,BWR,1985,1989,,163.3,"Tokyo Electric Power Company Holdings, Inc.",Kashiwazaki Kariwa,BWR-5,jp-kashiwazaki-kariwa-5,JPN,Other Asia and Middle East,37.434,138.598,2012,,Long-term idle: PRIS 'Suspended Operation' since 2012-01-25; not restarted under Japan's post-2013 NRA rules.
+Laguna Verde 1,777,Mexico,operating,BWR,1976,1989,,118.7,Comision Federal de Electricidad,Laguna Verde,BWR-5,mx-laguna-verde-1,MEX,North America,19.719,-96.405,,,
+Limerick 2,1134,United States,operating,BWR,1974,1989,,222.4,"Exelon Generation Co., LLC",Limerick,BWR-4 (Mark 2),us-limerick-2,USA,North America,40.225,-75.584,,,
+Narora 1,202,India,operating,PHWR,1976,1989,,30.8,"Nuclear Power Corporation of India, Ltd.",Narora,Horizontal Pressure Tube type,in-narora-1,IND,Other Asia and Middle East,28.156,78.409,,,
+Neckarwestheim 2,1310,Germany,shutdown,PWR,1982,1989,2023,,EnBW Kernkraft GmbH,Neckarwestheim,Konvoi,de-neckarwestheim-2,DEU,Europe,49.039,9.176,,,
+South Texas Project 2,1280,United States,operating,PWR,1975,1989,,251,STP Nuclear Operating Co.,South Texas,WH 4LP (DRYAMB),us-south-texas-project-2,USA,North America,28.796,-96.044,,,
+South Ukraine 3,950,Ukraine,operating,PWR,1984,1989,,114.1,State Enterprise “National Nuclear Energy Generating Company ‘Energoatom”,South Ukraine,VVER V-320,ua-south-ukraine-3,UKR,Europe,47.811,31.22,,,
+Torness 2,605,United Kingdom,operating,GCR,1980,1989,,92.6,EDF Energy,Torness,AGR,gb-torness-2,GBR,Europe,55.966,-2.399,,,
+Vogtle 2,1152,United States,operating,PWR,1976,1989,,225.9,"Southern Nuclear Operating Company, Inc.",Vogtle,WH 4LP (DRYAMB),us-vogtle-2,USA,North America,33.143,-81.76,,,
+Zaporizhzhia 5,950,Ukraine,idle,PWR,1985,1989,,114.1,Energoatom,Zaporizhzhia,VVER V-320,ua-zaporizhzhia-5,UKR,Europe,47.508,34.627,2022,,Zaporizhzhia NPP: under Russian military occupation; all six units shut down since 2022-09-11 (plant-level date). PRIS/WNA still count the unit as operational/operable.
+Cattenom 3,1300,France,operating,PWR,1982,1990,,173.1,EDF,Cattenom,P4 REP 1300,fr-cattenom-3,FRA,Europe,49.416,6.217,,,
+Comanche Peak 1,1205,United States,operating,PWR,1974,1990,,236.3,"Luminant Generation Company, LLC",Comanche Peak,WH 4LP (DRYAMB),us-comanche-peak-1,USA,North America,32.301,-97.787,,,
+Darlington 1,878,Canada,operating,PHWR,1982,1990,,100.5,Ontario Power Generation,Darlington,CANDU 850,ca-darlington-1,CAN,North America,43.867,-78.724,,,
+Darlington 2,878,Canada,operating,PHWR,1981,1990,,100.5,Ontario Power Generation,Darlington,CANDU 850,ca-darlington-2,CAN,North America,43.867,-78.724,,,
+Golfech 1,1310,France,operating,PWR,1982,1990,,174.4,EDF,Golfech,P4 REP 1300,fr-golfech-1,FRA,Europe,44.105,0.845,,,
+Kashiwazaki Kariwa 2,1067,Japan,idle,BWR,1985,1990,,163.3,"Tokyo Electric Power Company Holdings, Inc.",Kashiwazaki Kariwa,BWR-5,jp-kashiwazaki-kariwa-2,JPN,Other Asia and Middle East,37.434,138.598,2007,,Long-term idle: PRIS 'Suspended Operation' since 2007-07-05; not restarted under Japan's post-2013 NRA rules.
+Penly 1,1330,France,operating,PWR,1982,1990,,177.1,EDF,Penly,P4 REP 1300,fr-penly-1,FRA,Europe,49.975,1.215,,,
+Seabrook 1,1246,United States,operating,PWR,1976,1990,,244.3,"NextEra Energy Resources, LLC",Seabrook,WH 4LP (DRYAMB),us-seabrook-1,USA,North America,42.897,-70.849,,,
+Smolensk 3,925,Russia,operating,LWGR,1984,1990,,231.2,Joint Stock Company 'Concern Rosenergoatom',Smolensk,RBMK-1000,ru-smolensk-3,RUS,Russia and Central Asia,54.169,33.245,,,
+Tomari 2,550,Japan,idle,PWR,1985,1990,,84.2,"Hokkaido Electric Power Co., Inc.",Tomari,M (2-loop),jp-tomari-2,JPN,Other Asia and Middle East,43.038,140.515,2011,,Idle since August 2011 and under review by the regulator. Hokkaido Electric aims to restart units 1 and 2 in the first half of the 2030s.
+Cattenom 4,1300,France,operating,PWR,1983,1991,,173.1,EDF,Cattenom,P4 REP 1300,fr-cattenom-4,FRA,Europe,49.416,6.217,,,
+Kozloduy 6,1003,Bulgaria,operating,PWR,1982,1991,,169,Kozloduy NPP Plc,Kozloduy,VVER V-320,bg-kozloduy-6,BGR,Europe,43.744,23.776,,,
+Ohi 3,1127,Japan,operating,PWR,1987,1991,,172.5,Kansai Electric Power Co.,Ohi,M (4-loop),jp-ohi-3,JPN,Other Asia and Middle East,35.544,135.652,,,
+Qinshan 1,326,China,operating,PWR,1985,1991,,55,CNNC Nuclear Operation Management Company Limited,Qinshan,CNP-300,cn-qinshan-1,CHN,China,30.44,120.95,,,
+Darlington 3,878,Canada,operating,PHWR,1984,1992,,100.5,Ontario Power Generation,Darlington,CANDU 850,ca-darlington-3,CAN,North America,43.867,-78.724,,,
+Kakrapar 1,202,India,operating,PHWR,1984,1992,,30.8,"Nuclear Power Corporation of India, Ltd.",Kakrapar,Horizontal Pressure Tube type,in-kakrapar-1,IND,Other Asia and Middle East,21.236,73.351,,,
+Kashiwazaki Kariwa 3,1067,Japan,idle,BWR,1989,1992,,163.3,"Tokyo Electric Power Company Holdings, Inc.",Kashiwazaki Kariwa,BWR-5,jp-kashiwazaki-kariwa-3,JPN,Other Asia and Middle East,37.434,138.598,2007,,Shut down by the earthquake of 16 July 2007 and not restarted since. The IAEA dates the formal suspension to 19 September 2007.
+Narora 2,202,India,operating,PHWR,1977,1992,,30.8,"Nuclear Power Corporation of India, Ltd.",Narora,Horizontal Pressure Tube type,in-narora-2,IND,Other Asia and Middle East,28.155,78.409,,,
+Ohi 4,1127,Japan,operating,PWR,1988,1992,,172.5,Kansai Electric Power Co.,Ohi,M (4-loop),jp-ohi-4,JPN,Other Asia and Middle East,35.544,135.652,,,
+Penly 2,1330,France,operating,PWR,1984,1992,,177.1,EDF,Penly,P4 REP 1300,fr-penly-2,FRA,Europe,49.975,1.215,,,
+Balakovo 4,950,Russia,operating,PWR,1984,1993,,211.6,Joint Stock Company 'Concern Rosenergoatom',Balakovo,VVER V-320,ru-balakovo-4,RUS,Russia and Central Asia,52.092,47.952,,,
+Comanche Peak 2,1195,United States,operating,PWR,1974,1993,,234.3,"Luminant Generation Company, LLC",Comanche Peak,WH 4LP (DRYAMB),us-comanche-peak-2,USA,North America,32.301,-97.787,,,
+Darlington 4,878,Canada,operating,PHWR,1985,1993,,100.5,Ontario Power Generation,Darlington,CANDU 850,ca-darlington-4,CAN,North America,43.867,-78.724,,,
+Daya Bay 1,986,China,operating,PWR,1987,1993,,166.3,"Daya Bay Nuclear Power Operations and Management Co, Ltd.",Daya Bay,M310,cn-daya-bay-1,CHN,China,22.599,114.544,,,
+Genkai 3,1127,Japan,operating,PWR,1988,1993,,172.5,"Kyushu Electric Power Co., Inc.",Genkai,M (4-loop),jp-genkai-3,JPN,Other Asia and Middle East,33.518,129.837,,,
+Golfech 2,1310,France,operating,PWR,1984,1993,,174.4,EDF,Golfech,P4 REP 1300,fr-golfech-2,FRA,Europe,44.105,0.845,,,
+Hamaoka 4,1092,Japan,idle,BWR,1989,1993,,167.2,"Chubu Electric Power Co., Inc.",Hamaoka,BWR-5,jp-hamaoka-4,JPN,Other Asia and Middle East,34.621,138.141,2011,,Long-term idle: PRIS 'Suspended Operation' since 2011-05-13; not restarted under Japan's post-2013 NRA rules. Restart application withdrawn Sept 2026 after seismic-data falsification came to light.
+Kashiwazaki Kariwa 4,1067,Japan,idle,BWR,1990,1993,,163.3,"Tokyo Electric Power Company Holdings, Inc.",Kashiwazaki Kariwa,BWR-5,jp-kashiwazaki-kariwa-4,JPN,Other Asia and Middle East,37.434,138.598,2007,,Shut down by the earthquake of 16 July 2007 and not restarted since. The IAEA dates the formal suspension to 11 February 2008.
+Shika 1,505,Japan,idle,BWR,1989,1993,,77.3,Hokuriku Electric Power Co.,Shika,BWR-5,jp-shika-1,JPN,Other Asia and Middle East,37.061,136.728,2011,,Long-term idle: PRIS 'Suspended Operation' since 2011-03-01; not restarted under Japan's post-2013 NRA rules.
+Daya Bay 2,986,China,operating,PWR,1988,1994,,166.3,"Daya Bay Nuclear Power Operations and Management Co, Ltd.",Daya Bay,M310,cn-daya-bay-2,CHN,China,22.599,114.544,,,
+Hanbit 3,983,South Korea,operating,PWR,1989,1994,,196.1,Korea Hydro and Nuclear Power Co.,Hanbit,OPR-1000,kr-hanbit-3,KOR,Other Asia and Middle East,35.405,126.41,,,
+Ikata 3,846,Japan,operating,PWR,1990,1994,,129.5,"Shikoku Electric Power Co., Inc",Ikata,M (3-loop),jp-ikata-3,JPN,Other Asia and Middle East,33.491,132.309,,,
+Laguna Verde 2,775,Mexico,operating,BWR,1977,1994,,118.3,Comision Federal de Electricidad,Laguna Verde,BWR-5,mx-laguna-verde-2,MEX,North America,19.719,-96.405,,,
+Onagawa 2,796,Japan,operating,BWR,1991,1994,,121.9,"Tohoku Electric Power Co., Inc",Onagawa,BWR-5,jp-onagawa-2,JPN,Other Asia and Middle East,38.4,141.504,2011,,
+Hanbit 4,961,South Korea,operating,PWR,1990,1995,,191.7,Korea Hydro and Nuclear Power Co.,Hanbit,OPR-1000,kr-hanbit-4,KOR,Other Asia and Middle East,35.405,126.41,,,
+Kakrapar 2,202,India,operating,PHWR,1985,1995,,30.8,"Nuclear Power Corporation of India, Ltd.",Kakrapar,Horizontal Pressure Tube type,in-kakrapar-2,IND,Other Asia and Middle East,21.236,73.351,,,
+Monju,246,Japan,shutdown,FBR,1986,1995,2017,,Japan Atomic Energy Agency,Monju,,jp-monju,JPN,Other Asia and Middle East,35.739,135.988,1995,,
+Sizewell B,1198,United Kingdom,operating,PWR,1988,1995,,179,EDF Energy,Sizewell B,SNUPPS,gb-sizewell-b,GBR,Europe,52.212,1.621,,,
+Zaporizhzhia 6,950,Ukraine,idle,PWR,1986,1995,,114.1,Energoatom,Zaporizhzhia,VVER V-320,ua-zaporizhzhia-6,UKR,Europe,47.508,34.627,2022,,Zaporizhzhia NPP: under Russian military occupation; all six units shut down since 2022-09-11 (plant-level date). PRIS/WNA still count the unit as operational/operable.
+Cernavoda 1,650,Romania,operating,PHWR,1983,1996,,91.5,"Societatea Nationala Nuclearelectrica, S.A.",Cernavoda,CANDU 6,ro-cernavoda-1,ROU,Europe,44.322,28.061,,,
+Chooz B 1,1500,France,operating,PWR,1984,1996,,199.7,EDF,Chooz,N4 REP 1450,fr-chooz-b-1,FRA,Europe,50.086,4.792,,,
+Genkai 4,1127,Japan,operating,PWR,1992,1996,,172.5,"Kyushu Electric Power Co., Inc.",Genkai,M (4-loop),jp-genkai-4,JPN,Other Asia and Middle East,33.518,129.837,,,
+Kashiwazaki Kariwa 6,1315,Japan,operating,BWR,1992,1996,,201.3,"Tokyo Electric Power Company Holdings, Inc.",Kashiwazaki Kariwa,ABWR,jp-kashiwazaki-kariwa-6,JPN,Other Asia and Middle East,37.434,138.598,2012,,
+Kashiwazaki Kariwa 7,1315,Japan,idle,BWR,1993,1996,,201.3,"Tokyo Electric Power Company Holdings, Inc.",Kashiwazaki Kariwa,ABWR,jp-kashiwazaki-kariwa-7,JPN,Other Asia and Middle East,37.434,138.598,2011,,"Cleared by the regulator, but it cannot restart before its anti-terrorism facility is built. In November 2026 TEPCO said that will slip past August 2029, with no new date; the station head aims for about April 2031."
+Watts Bar 1,1157,United States,operating,PWR,1973,1996,,226.9,Tennessee Valley Authority,Watts Bar,WH 4LP (ICECND),us-watts-bar-1,USA,North America,35.601,-84.789,,,
+Chooz B 2,1500,France,operating,PWR,1985,1997,,199.7,EDF,Chooz,N4 REP 1450,fr-chooz-b-2,FRA,Europe,50.086,4.792,,,
+Civaux 1,1495,France,operating,PWR,1988,1997,,199.1,EDF,Civaux,N4 REP 1450,fr-civaux-1,FRA,Europe,46.457,0.654,,,
+Wolsong 2,571,South Korea,idle,PHWR,1992,1997,,91.7,Korea Hydro and Nuclear Power Co.,Wolsong,CANDU 6,kr-wolsong-2,KOR,Other Asia and Middle East,35.71,129.476,2026,,Offline since its operating licence expired on 1 Nov 2026; continued operation is under NSSC review with no decision date. PRIS/WNA still count the unit as operational/operable.
+Hanul 3,991,South Korea,operating,PWR,1993,1998,,197.7,Korea Hydro and Nuclear Power Co.,Hanul,OPR-1000,kr-hanul-3,KOR,Other Asia and Middle East,37.09,129.384,,,
+Hanul 4,994,South Korea,operating,PWR,1993,1998,,198.3,Korea Hydro and Nuclear Power Co.,Hanul,OPR-1000,kr-hanul-4,KOR,Other Asia and Middle East,37.09,129.384,,,
+Mochovce 1,467,Slovakia,operating,PWR,1983,1998,,75.3,"Slovenské elektrárne, a.s.",Mochovce,VVER V-213,sk-mochovce-1,SVK,Europe,48.261,18.455,,,
+Wolsong 3,595,South Korea,operating,PHWR,1994,1998,,95.5,Korea Hydro and Nuclear Power Co.,Wolsong,CANDU 6,kr-wolsong-3,KOR,Other Asia and Middle East,35.71,129.476,,,
+Civaux 2,1495,France,operating,PWR,1991,1999,,199.1,EDF,Civaux,N4 REP 1450,fr-civaux-2,FRA,Europe,46.457,0.654,,,
+Kaiga 2,202,India,operating,PHWR,1989,1999,,30.8,"Nuclear Power Corporation of India, Ltd.",Kaiga,Horizontal Pressure Tube type,in-kaiga-2,IND,Other Asia and Middle East,14.865,74.438,,,
+Mochovce 2,469,Slovakia,operating,PWR,1983,1999,,75.7,"Slovenské elektrárne, a.s.",Mochovce,VVER V-213,sk-mochovce-2,SVK,Europe,48.261,18.455,,,
+Wolsong 4,569,South Korea,operating,PHWR,1994,1999,,91.4,Korea Hydro and Nuclear Power Co.,Wolsong,CANDU 6,kr-wolsong-4,KOR,Other Asia and Middle East,35.71,129.476,,,
+Angra 2,1275,Brazil,operating,PWR,1976,2000,,226.7,Eletronuclear S.A.,Angra,PRE KONVOI,br-angra-2,BRA,South America,-23.008,-44.457,,,
+Chashma 1,300,Pakistan,operating,PWR,1993,2000,,47.9,Pakistan Atomic Energy Commission,Chashma (CHASNUPP),CNP-300,pk-chashma-1,PAK,Other Asia and Middle East,32.392,71.463,,,
+Kaiga 1,202,India,operating,PHWR,1989,2000,,30.8,"Nuclear Power Corporation of India, Ltd.",Kaiga,Horizontal Pressure Tube type,in-kaiga-1,IND,Other Asia and Middle East,14.865,74.438,,,
+Rajasthan 3,202,India,operating,PHWR,1990,2000,,30.8,"Nuclear Power Corporation of India, Ltd.",Rajasthan,Horizontal Pressure Tube type,in-rajasthan-3,IND,Other Asia and Middle East,24.876,75.608,,,
+Rajasthan 4,202,India,operating,PHWR,1990,2000,,30.8,"Nuclear Power Corporation of India, Ltd.",Rajasthan,Horizontal Pressure Tube type,in-rajasthan-4,IND,Other Asia and Middle East,24.876,75.608,,,
+Temelin 1,1027,Czech Republic,operating,PWR,1987,2000,,182.8,"ČEZ, a.s.",Temelin,VVER V-320,cz-temelin-1,CZE,Europe,49.181,14.377,,,
+Hanbit 5,974,South Korea,operating,PWR,1997,2001,,194.3,Korea Hydro and Nuclear Power Co.,Hanbit,OPR-1000,kr-hanbit-5,KOR,Other Asia and Middle East,35.405,126.41,,,
+Onagawa 3,796,Japan,idle,BWR,1998,2001,,121.9,"Tohoku Electric Power Co., Inc",Onagawa,BWR-5,jp-onagawa-3,JPN,Other Asia and Middle East,38.4,141.504,2011,,Long-term idle: PRIS 'Suspended Operation' since 2011-03-11; not restarted under Japan's post-2013 NRA rules.
+Rostov 1,989,Russia,operating,PWR,1981,2001,,220.3,Joint Stock Company 'Concern Rosenergoatom',Rostov,VVER V-320,ru-rostov-1,RUS,Russia and Central Asia,47.599,42.373,,,
+Hanbit 6,978,South Korea,operating,PWR,1997,2002,,195.1,Korea Hydro and Nuclear Power Co.,Hanbit,OPR-1000,kr-hanbit-6,KOR,Other Asia and Middle East,35.405,126.41,,,
+Ling Ao 1,950,China,operating,PWR,1997,2002,,160.2,"Daya Bay Nuclear Power Operations and Management Co, Ltd.",Ling Ao,M310,cn-ling-ao-1,CHN,China,22.606,114.55,,,
+Ling Ao 2,950,China,operating,PWR,1997,2002,,160.2,"Daya Bay Nuclear Power Operations and Management Co, Ltd.",Ling Ao,M310,cn-ling-ao-2,CHN,China,22.606,114.55,,,
+Qinshan 2-1,623,China,operating,PWR,1996,2002,,105.1,CNNC Nuclear Operation Management Company Limited,Qinshan,CNP-600,cn-qinshan-2-1,CHN,China,30.44,120.95,,,
+Qinshan 3-1,677,China,operating,PHWR,1998,2002,,91.9,CNNC Nuclear Operation Management Company Limited,Qinshan,CANDU 6,cn-qinshan-3-1,CHN,China,30.44,120.95,,,
+Temelin 2,1029,Czech Republic,operating,PWR,1987,2002,,183.2,"ČEZ, a.s.",Temelin,VVER V-320,cz-temelin-2,CZE,Europe,49.181,14.377,,,
+Hanul 5,989,South Korea,operating,PWR,1999,2003,,197.3,Korea Hydro and Nuclear Power Co.,Hanul,OPR-1000,kr-hanul-5,KOR,Other Asia and Middle East,37.09,129.384,,,
+Qinshan 3-2,677,China,operating,PHWR,1998,2003,,91.9,CNNC Nuclear Operation Management Company Limited,Qinshan,CANDU 6,cn-qinshan-3-2,CHN,China,30.44,120.95,,,
+Hamaoka 5,1325,Japan,idle,BWR,2000,2004,,202.8,"Chubu Electric Power Co., Inc.",Hamaoka,ABWR,jp-hamaoka-5,JPN,Other Asia and Middle East,34.621,138.141,2011,,Long-term idle: PRIS 'Suspended Operation' since 2011-05-14; not restarted under Japan's post-2013 NRA rules.
+Kalinin 3,950,Russia,operating,PWR,1985,2004,,211.6,Joint Stock Company 'Concern Rosenergoatom',Kalinin,VVER V-320,ru-kalinin-3,RUS,Russia and Central Asia,57.903,35.057,,,
+Khmelnitski 2,950,Ukraine,operating,PWR,1985,2004,,114.1,State Enterprise “National Nuclear Energy Generating Company ‘Energoatom”,Khmelnytskyi,VVER V-320,ua-khmelnitski-2,UKR,Europe,50.301,26.649,,,
+Qinshan 2-2,623,China,operating,PWR,1997,2004,,105.1,CNNC Nuclear Operation Management Company Limited,Qinshan,CNP-600,cn-qinshan-2-2,CHN,China,30.44,120.95,,,
+Rivne 4,950,Ukraine,operating,PWR,1986,2004,,114.1,State Enterprise “National Nuclear Energy Generating Company ‘Energoatom”,Rivne,VVER V-320,ua-rivne-4,UKR,Europe,51.326,25.9,,,
+Hanul 6,987,South Korea,operating,PWR,2000,2005,,196.9,Korea Hydro and Nuclear Power Co.,Hanul,OPR-1000,kr-hanul-6,KOR,Other Asia and Middle East,37.09,129.384,,,
+Higashi Dori 1 (Tohoku),1067,Japan,idle,BWR,2000,2005,,163.3,"Tohoku Electric Power Co., Inc",Higashidori,BWR-5,jp-higashi-dori-1-tohoku,JPN,Other Asia and Middle East,41.188,141.393,2011,,Long-term idle: PRIS 'Suspended Operation' since 2011-03-11; not restarted under Japan's post-2013 NRA rules. NRA review ongoing.
+Shika 2,1108,Japan,idle,BWR,2001,2005,,169.6,Hokuriku Electric Power Co.,Shika,ABWR,jp-shika-2,JPN,Other Asia and Middle East,37.061,136.728,2011,,Long-term idle: PRIS 'Suspended Operation' since 2011-03-11; not restarted under Japan's post-2013 NRA rules. NRA review ongoing.
+Tarapur 4,378,India,operating,PHWR,2000,2005,,57.6,"Nuclear Power Corporation of India, Ltd.",Tarapur,Horizontal Pressure Tube Type,in-tarapur-4,IND,Other Asia and Middle East,19.834,72.657,,,
+Tarapur 3,482,India,operating,PHWR,2000,2006,,73.5,"Nuclear Power Corporation of India, Ltd.",Tarapur,Horizontal Pressure Tube Type,in-tarapur-3,IND,Other Asia and Middle East,19.834,72.657,,,
+Tianwan 1,1000,China,operating,PWR,1999,2006,,168.7,Jiangsu Nuclear Power Corporation,Tianwan,VVER V-428,cn-tianwan-1,CHN,China,34.69,119.456,,,
+Cernavoda 2,650,Romania,operating,PHWR,1983,2007,,91.5,"Societatea Nationala Nuclearelectrica, S.A.",Cernavoda,CANDU 6,ro-cernavoda-2,ROU,Europe,44.322,28.061,,,
+Kaiga 3,202,India,operating,PHWR,2002,2007,,30.8,"Nuclear Power Corporation of India, Ltd.",Kaiga,Horizontal Pressure Tube type,in-kaiga-3,IND,Other Asia and Middle East,14.865,74.438,,,
+Tianwan 2,1000,China,operating,PWR,2000,2007,,168.7,Jiangsu Nuclear Power Corporation,Tianwan,VVER V-428,cn-tianwan-2,CHN,China,34.69,119.456,,,
+Rajasthan 5,202,India,operating,PHWR,2002,2009,,30.8,"Nuclear Power Corporation of India, Ltd.",Rajasthan,Horizontal Pressure Tube type,in-rajasthan-5,IND,Other Asia and Middle East,24.876,75.608,,,
+Tomari 3,866,Japan,idle,PWR,2004,2009,,132.6,"Hokkaido Electric Power Co., Inc.",Tomari,M (3-loop),jp-tomari-3,JPN,Other Asia and Middle East,43.038,140.515,2012,,Long-term idle: PRIS 'Suspended Operation' since 2012-05-05; not restarted under Japan's post-2013 NRA rules. NRA basic-design approval July 2025; Hokkaido Electric targets restart in 2027.
+Ling Ao 3,1007,China,operating,PWR,2005,2010,,169.8,"Daya Bay Nuclear Power Operations and Management Co, Ltd.",Ling Ao II,CPR-1000,cn-ling-ao-3,CHN,China,22.609,114.552,,,
+Qinshan 2-3,623,China,operating,PWR,2006,2010,,105.1,CNNC Nuclear Operation Management Company Limited,Qinshan,CNP-600,cn-qinshan-2-3,CHN,China,30.44,120.95,,,
+Rajasthan 6,202,India,operating,PHWR,2003,2010,,30.8,"Nuclear Power Corporation of India, Ltd.",Rajasthan,Horizontal Pressure Tube type,in-rajasthan-6,IND,Other Asia and Middle East,24.876,75.608,,,
+Rostov 2,950,Russia,operating,PWR,1983,2010,,211.6,Joint Stock Company 'Concern Rosenergoatom',Rostov,VVER V-320,ru-rostov-2,RUS,Russia and Central Asia,47.599,42.373,,,
+Shin Kori 1,986,South Korea,operating,PWR,2006,2010,,196.7,Korea Hydro and Nuclear Power Co.,Shin Kori,OPR-1000,kr-shin-kori-1,KOR,Other Asia and Middle East,35.327,129.302,,,
+Bushehr 1,915,Iran,operating,PWR,1975,2011,,149,Nuclear Power Production and Development Co. of Iran,Bushehr,VVER V-446,ir-bushehr-1,IRN,Other Asia and Middle East,28.831,50.887,,,
+Chashma 2,300,Pakistan,operating,PWR,2005,2011,,47.9,Pakistan Atomic Energy Commission,Chashma (CHASNUPP),CNP-300,pk-chashma-2,PAK,Other Asia and Middle East,32.392,71.463,,,
+Kaiga 4,202,India,operating,PHWR,2002,2011,,30.8,"Nuclear Power Corporation of India, Ltd.",Kaiga,Horizontal Pressure Tube type,in-kaiga-4,IND,Other Asia and Middle East,14.865,74.438,,,
+Kalinin 4,950,Russia,operating,PWR,1986,2011,,211.6,Joint Stock Company 'Concern Rosenergoatom',Kalinin,VVER V-320,ru-kalinin-4,RUS,Russia and Central Asia,57.903,35.057,,,
+Ling Ao 4,1007,China,operating,PWR,2006,2011,,169.8,"Daya Bay Nuclear Power Operations and Management Co, Ltd.",Ling Ao II,CPR-1000,cn-ling-ao-4,CHN,China,22.609,114.552,,,
+Qinshan 2-4,623,China,operating,PWR,2007,2011,,105.1,CNNC Nuclear Operation Management Company Limited,Qinshan,CNP-600,cn-qinshan-2-4,CHN,China,30.44,120.95,,,
+Ningde 1,1018,China,operating,PWR,2008,2012,,171.7,"Fujian Ningde Nuclear Power Company, Ltd.",Ningde,CPR-1000,cn-ningde-1,CHN,China,27.046,120.287,,,
+Shin Kori 2,982,South Korea,operating,PWR,2007,2012,,195.9,Korea Hydro and Nuclear Power Co.,Shin Kori,OPR-1000,kr-shin-kori-2,KOR,Other Asia and Middle East,35.327,129.302,,,
+Shin Wolsong 1,980,South Korea,operating,PWR,2007,2012,,195.5,Korea Hydro and Nuclear Power Co.,Shin Wolsong,OPR-1000,kr-shin-wolsong-1,KOR,Other Asia and Middle East,35.722,129.479,,,
+Hongyanhe 1,1061,China,operating,PWR,2007,2013,,178.9,Liaoning Hongyanhe Nuclear Power Co. Ltd. (LHNPC),Hongyanhe,CPR-1000,cn-hongyanhe-1,CHN,China,39.797,121.477,,,
+Hongyanhe 2,1061,China,operating,PWR,2008,2013,,178.9,Liaoning Hongyanhe Nuclear Power Co. Ltd. (LHNPC),Hongyanhe,CPR-1000,cn-hongyanhe-2,CHN,China,39.797,121.477,,,
+Kudankulam 1,932,India,operating,PWR,2002,2013,,176.5,"Nuclear Power Corporation of India, Ltd.",Kudankulam,VVER V-412,in-kudankulam-1,IND,Other Asia and Middle East,8.167,77.713,,,
+Yangjiang 1,1000,China,operating,PWR,2008,2013,,168.7,Yangjiang Nuclear Power Company,Yangjiang,CPR-1000,cn-yangjiang-1,CHN,China,21.708,112.261,,,
+Atucha 2,688,Argentina,operating,PHWR,1981,2014,,55.7,Nucleoelectrica Argentina S.A.,Atucha,PHWR KWU,ar-atucha-2,ARG,South America,-33.967,-59.209,,,
+Fangjiashan 1,1012,China,operating,PWR,2008,2014,,170.7,CNNC Nuclear Operation Management Company Limited,Qinshan,CPR-1000,cn-fangjiashan-1,CHN,China,30.416,120.951,,,
+Fuqing 1,1000,China,operating,PWR,2008,2014,,168.7,"CNNC Fujian Fuqing Nuclear Power Co., LTD",Fuqing,CNP-1000,cn-fuqing-1,CHN,China,25.446,119.447,,,
+Ningde 2,1018,China,operating,PWR,2008,2014,,171.7,"Fujian Ningde Nuclear Power Company, Ltd.",Ningde,CPR-1000,cn-ningde-2,CHN,China,27.046,120.287,,,
+Rostov 3,950,Russia,operating,PWR,2009,2014,,211.6,Joint Stock Company 'Concern Rosenergoatom',Rostov,VVER V-320,ru-rostov-3,RUS,Russia and Central Asia,47.599,42.373,,,
+Beloyarsk 4,820,Russia,operating,FBR,2006,2015,,89.1,Joint Stock Company 'Concern Rosenergoatom',Beloyarsk,BN-800,ru-beloyarsk-4,RUS,Russia and Central Asia,56.842,61.321,,,
+Changjiang 1,601,China,operating,PWR,2010,2015,,101.4,Hainan Nuclear Power Company,Changjiang,CNP-600,cn-changjiang-1,CHN,China,19.461,108.9,,,
+Fangchenggang 1,1000,China,operating,PWR,2010,2015,,168.7,"Guangxi Fangchenggang Nuclear Power Company, Ltd.",Fangchenggang,CPR-1000,cn-fangchenggang-1,CHN,China,21.667,108.563,,,
+Fangjiashan 2,1012,China,operating,PWR,2009,2015,,170.7,CNNC Nuclear Operation Management Company Limited,Qinshan,CPR-1000,cn-fangjiashan-2,CHN,China,30.416,120.951,,,
+Fuqing 2,1000,China,operating,PWR,2009,2015,,168.7,"CNNC Fujian Fuqing Nuclear Power Co., LTD",Fuqing,CNP-1000,cn-fuqing-2,CHN,China,25.446,119.447,,,
+Hongyanhe 3,1061,China,operating,PWR,2009,2015,,178.9,Liaoning Hongyanhe Nuclear Power Co. Ltd. (LHNPC),Hongyanhe,CPR-1000,cn-hongyanhe-3,CHN,China,39.797,121.477,,,
+Ningde 3,1018,China,operating,PWR,2010,2015,,171.7,"Fujian Ningde Nuclear Power Company, Ltd.",Ningde,CPR-1000,cn-ningde-3,CHN,China,27.046,120.287,,,
+Shin Wolsong 2,976,South Korea,operating,PWR,2008,2015,,194.7,Korea Hydro and Nuclear Power Co.,Shin Wolsong,OPR-1000,kr-shin-wolsong-2,KOR,Other Asia and Middle East,35.722,129.479,,,
+Yangjiang 2,1000,China,operating,PWR,2009,2015,,168.7,Yangjiang Nuclear Power Company,Yangjiang,CPR-1000,cn-yangjiang-2,CHN,China,21.708,112.261,,,
+Yangjiang 3,1000,China,operating,PWR,2010,2015,,168.7,Yangjiang Nuclear Power Company,Yangjiang,CPR-1000,cn-yangjiang-3,CHN,China,21.708,112.261,,,
+Changjiang 2,601,China,operating,PWR,2010,2016,,101.4,Hainan Nuclear Power Company,Changjiang,CNP-600,cn-changjiang-2,CHN,China,19.461,108.9,,,
+Chashma 3,315,Pakistan,operating,PWR,2011,2016,,50.3,Pakistan Atomic Energy Commission,Chashma (CHASNUPP),CNP-300,pk-chashma-3,PAK,Other Asia and Middle East,32.392,71.465,,,
+Fangchenggang 2,1000,China,operating,PWR,2010,2016,,168.7,"Guangxi Fangchenggang Nuclear Power Company, Ltd.",Fangchenggang,CPR-1000,cn-fangchenggang-2,CHN,China,21.667,108.563,,,
+Fuqing 3,1000,China,operating,PWR,2010,2016,,168.7,"CNNC Fujian Fuqing Nuclear Power Co., LTD",Fuqing,CNP-1000,cn-fuqing-3,CHN,China,25.446,119.447,,,
+Hongyanhe 4,1061,China,operating,PWR,2009,2016,,178.9,Liaoning Hongyanhe Nuclear Power Co. Ltd. (LHNPC),Hongyanhe,CPR-1000,cn-hongyanhe-4,CHN,China,39.797,121.477,,,
+Kudankulam 2,932,India,operating,PWR,2002,2016,,176.5,"Nuclear Power Corporation of India, Ltd.",Kudankulam,VVER V-412,in-kudankulam-2,IND,Other Asia and Middle East,8.167,77.713,,,
+Ningde 4,1018,China,operating,PWR,2010,2016,,171.7,"Fujian Ningde Nuclear Power Company, Ltd.",Ningde,CPR-1000,cn-ningde-4,CHN,China,27.046,120.287,,,
+Novovoronezh 2-1,1100,Russia,operating,PWR,2008,2016,,245.1,Joint Stock Company 'Concern Rosenergoatom',Novovoronezh II,VVER V-392M,ru-novovoronezh-2-1,RUS,Russia and Central Asia,51.273,39.197,,,
+Saeul 1,1392,South Korea,operating,PWR,2008,2016,,277.7,Korea Hydro and Nuclear Power Co.,Saeul,APR-1400,kr-saeul-1,KOR,Other Asia and Middle East,35.327,129.302,,,
+Watts Bar 2,1164,United States,operating,PWR,1973,2016,,228.2,Tennessee Valley Authority,Watts Bar,WH 4LP (ICECND),us-watts-bar-2,USA,North America,35.601,-84.789,,,
+Chashma 4,313,Pakistan,operating,PWR,2011,2017,,50,Pakistan Atomic Energy Commission,Chashma (CHASNUPP),CNP-300,pk-chashma-4,PAK,Other Asia and Middle East,32.392,71.462,,,
+Fuqing 4,1000,China,operating,PWR,2012,2017,,168.7,"CNNC Fujian Fuqing Nuclear Power Co., LTD",Fuqing,CNP-1000,cn-fuqing-4,CHN,China,25.446,119.447,,,
+Tianwan 3,1060,China,operating,PWR,2012,2017,,178.8,Jiangsu Nuclear Power Corporation,Tianwan,VVER V-428M,cn-tianwan-3,CHN,China,34.687,119.456,,,
+Yangjiang 4,1000,China,operating,PWR,2012,2017,,168.7,Yangjiang Nuclear Power Company,Yangjiang,CPR-1000,cn-yangjiang-4,CHN,China,21.708,112.261,,,
+Haiyang 1,1170,China,operating,PWR,2009,2018,,197.3,"Shandong Nuclear Power Company, Ltd.",Haiyang,AP-1000,cn-haiyang-1,CHN,China,36.704,121.382,,,
+Haiyang 2,1170,China,operating,PWR,2010,2018,,197.3,"Shandong Nuclear Power Company, Ltd.",Haiyang,AP-1000,cn-haiyang-2,CHN,China,36.704,121.382,,,
+Leningrad 2-1,1101,Russia,operating,PWR,2008,2018,,245.3,Joint Stock Company 'Concern Rosenergoatom',Leningrad,VVER V-491,ru-leningrad-2-1,RUS,Russia and Central Asia,59.837,29.039,,,
+Rostov 4,979,Russia,operating,PWR,2010,2018,,218.1,Joint Stock Company 'Concern Rosenergoatom',Rostov,VVER V-320,ru-rostov-4,RUS,Russia and Central Asia,47.599,42.373,,,
+Sanmen 1,1157,China,operating,PWR,2009,2018,,195.1,"Sanmen Nuclear Power Co., Ltd.",Sanmen,AP-1000,cn-sanmen-1,CHN,China,29.101,121.642,,,
+Sanmen 2,1157,China,operating,PWR,2009,2018,,195.1,"Sanmen Nuclear Power Co., Ltd.",Sanmen,AP-1000,cn-sanmen-2,CHN,China,29.101,121.642,,,
+Taishan 1,1660,China,operating,PWR,2009,2018,,280,Taishan Nuclear Power Joint Venture Company Limited,Taishan,EPR-1750,cn-taishan-1,CHN,China,21.918,112.982,,,
+Tianwan 4,1060,China,operating,PWR,2013,2018,,178.8,Jiangsu Nuclear Power Corporation,Tianwan,VVER V-428M,cn-tianwan-4,CHN,China,34.686,119.456,,,
+Yangjiang 5,1000,China,operating,PWR,2013,2018,,168.7,Yangjiang Nuclear Power Company,Yangjiang,ACPR-1000,cn-yangjiang-5,CHN,China,21.708,112.261,,,
+Akademik Lomonosov 1,32,Russia,operating,SMR-PWR,2007,2019,,7.8,Joint Stock Company 'Concern Rosenergoatom',Pevek (Akademik Lomonosov),KLT-40S 'Floating',ru-akademik-lomonosov-1,RUS,Russia and Central Asia,69.71,170.306,,,
+Akademik Lomonosov 2,32,Russia,operating,SMR-PWR,2007,2019,,7.8,Joint Stock Company 'Concern Rosenergoatom',Pevek (Akademik Lomonosov),KLT-40S 'Floating',ru-akademik-lomonosov-2,RUS,Russia and Central Asia,69.71,170.306,,,
+Novovoronezh 2-2,1101,Russia,operating,PWR,2009,2019,,245.3,Joint Stock Company 'Concern Rosenergoatom',Novovoronezh II,VVER V-392M,ru-novovoronezh-2-2,RUS,Russia and Central Asia,51.273,39.197,,,
+Saeul 2,1392,South Korea,operating,PWR,2009,2019,,277.7,Korea Hydro and Nuclear Power Co.,Saeul,APR-1400,kr-saeul-2,KOR,Other Asia and Middle East,35.327,129.302,,,
+Taishan 2,1660,China,operating,PWR,2010,2019,,280,Taishan Nuclear Power Joint Venture Company Limited,Taishan,EPR-1750,cn-taishan-2,CHN,China,21.918,112.982,,,
+Yangjiang 6,1000,China,operating,PWR,2013,2019,,168.7,Yangjiang Nuclear Power Company,Yangjiang,ACPR-1000,cn-yangjiang-6,CHN,China,21.708,112.261,,,
+Barakah 1,1337,United Arab Emirates,operating,PWR,2012,2020,,225.5,Nawah Energy Company,Barakah,APR-1400,ae-barakah-1,ARE,Other Asia and Middle East,23.953,52.193,,,
+Fuqing 5,1075,China,operating,PWR,2015,2020,,181.3,"CNNC Fujian Fuqing Nuclear Power Co., LTD",Fuqing,HPR1000,cn-fuqing-5,CHN,China,25.446,119.447,,,
+Leningrad 2-2,1101,Russia,operating,PWR,2010,2020,,245.3,Joint Stock Company 'Concern Rosenergoatom',Leningrad,VVER V-491,ru-leningrad-2-2,RUS,Russia and Central Asia,59.837,29.039,,,
+Ostrovets 1,1110,Belarus,operating,PWR,2013,2020,,174,"Republican Unitary Enterprise ""Belarusian Nuclear Power Plant""",Ostrovets,VVER V-491,by-ostrovets-1,BLR,Europe,54.767,26.117,,,
+Tianwan 5,1060,China,operating,PWR,2015,2020,,178.8,Jiangsu Nuclear Power Corporation,Tianwan,CNP-1000,cn-tianwan-5,CHN,China,34.684,119.456,,,
+Barakah 2,1337,United Arab Emirates,operating,PWR,2013,2021,,225.5,Nawah Energy Company,Barakah,APR-1400,ae-barakah-2,ARE,Other Asia and Middle East,23.953,52.193,,,
+Hongyanhe 5,1061,China,operating,PWR,2015,2021,,178.9,Liaoning Hongyanhe Nuclear Power Co. Ltd. (LHNPC),Hongyanhe,ACPR-1000,cn-hongyanhe-5,CHN,China,39.797,121.483,,,
+Kakrapar 3,630,India,operating,PHWR,2010,2021,,96,"Nuclear Power Corporation of India, Ltd.",Kakrapar,PHWR-700,in-kakrapar-3,IND,Other Asia and Middle East,21.236,73.351,,,
+Karachi 2,1017,Pakistan,operating,PWR,2015,2021,,162.4,Pakistan Atomic Energy Commission,Karachi (KANUPP),ACP-1000,pk-karachi-2,PAK,Other Asia and Middle East,24.845,66.79,,,
+Shidaowan HTR-PM,150,China,operating,HTGR,2012,2021,,22.2,"Huaneng Shandong Shidao Bay Nuclear Power Company, Ltd.",Shidaowan,HTR-PM,cn-shidaowan-htr-pm,CHN,China,36.979,122.531,,,
+Tianwan 6,1060,China,operating,PWR,2016,2021,,178.8,Jiangsu Nuclear Power Corporation,Tianwan,CNP-1000,cn-tianwan-6,CHN,China,34.683,119.456,,,
+Barakah 3,1337,United Arab Emirates,operating,PWR,2014,2022,,225.5,Nawah Energy Company,Barakah,APR-1400,ae-barakah-3,ARE,Other Asia and Middle East,23.953,52.203,,,
+Fuqing 6,1075,China,operating,PWR,2015,2022,,181.3,"CNNC Fujian Fuqing Nuclear Power Co., LTD",Fuqing,HPR1000,cn-fuqing-6,CHN,China,25.446,119.447,,,
+Hongyanhe 6,1061,China,operating,PWR,2015,2022,,178.9,Liaoning Hongyanhe Nuclear Power Co. Ltd. (LHNPC),Hongyanhe,ACPR-1000,cn-hongyanhe-6,CHN,China,39.797,121.483,,,
+Karachi 3,1017,Pakistan,operating,PWR,2016,2022,,162.4,Pakistan Atomic Energy Commission,Karachi (KANUPP),ACP-1000,pk-karachi-3,PAK,Other Asia and Middle East,24.845,66.79,,,
+Olkiluoto 3,1575,Finland,operating,PWR,2005,2022,,219.5,Teollisuuden Voima Oyj (TVO),Olkiluoto,EPR,fi-olkiluoto-3,FIN,Europe,61.234,21.435,,,
+Shin Hanul 1,1429,South Korea,operating,PWR,2012,2022,,285,Korea Hydro and Nuclear Power Co.,Shin Hanul,APR-1400,kr-shin-hanul-1,KOR,Other Asia and Middle East,37.084,129.392,,,
+Fangchenggang 3,1000,China,operating,PWR,2015,2023,,168.7,"Guangxi Fangchenggang Nuclear Power Company, Ltd.",Fangchenggang,HPR1000,cn-fangchenggang-3,CHN,China,21.667,108.563,,,
+Mochovce 3,438,Slovakia,operating,PWR,1987,2023,,70.7,"Slovenské elektrárne, a.s.",Mochovce II,VVER V-213,sk-mochovce-3,SVK,Europe,48.261,18.455,,,
+Ostrovets 2,1110,Belarus,operating,PWR,2014,2023,,174,"Republican Unitary Enterprise ""Belarusian Nuclear Power Plant""",Ostrovets,VVER V-491,by-ostrovets-2,BLR,Europe,54.767,26.117,,,
+Shin Hanul 2,1416,South Korea,operating,PWR,2013,2023,,282.5,Korea Hydro and Nuclear Power Co.,Shin Hanul,APR-1400,kr-shin-hanul-2,KOR,Other Asia and Middle East,37.084,129.392,,,
+Vogtle 3,1117,United States,operating,PWR,2013,2023,,219,"Southern Nuclear Operating Company, Inc.",Vogtle,AP-1000,us-vogtle-3,USA,North America,33.14,-81.769,,,
+Barakah 4,1337,United Arab Emirates,operating,PWR,2015,2024,,225.5,Nawah Energy Company,Barakah,APR-1400,ae-barakah-4,ARE,Other Asia and Middle East,23.953,52.203,,,
+Fangchenggang 4,1000,China,operating,PWR,2016,2024,,168.7,"Guangxi Fangchenggang Nuclear Power Company, Ltd.",Fangchenggang,HPR1000,cn-fangchenggang-4,CHN,China,21.667,108.563,,,
+Flamanville 3,1630,France,operating,PWR,2007,2024,,217,EDF,Flamanville,EPR,fr-flamanville-3,FRA,Europe,49.537,-1.881,,,
+Kakrapar 4,630,India,operating,PHWR,2010,2024,,96,"Nuclear Power Corporation of India, Ltd.",Kakrapar,PHWR-700,in-kakrapar-4,IND,Other Asia and Middle East,21.236,73.351,,,
+Shidaowan Guohe One 1,1419,China,operating,PWR,2019,2024,,239.3,State Nuclear Power Demonstration Plant Co. (SPIC / Huaneng),Shidaowan,CAP1400 (Guohe One),cn-shidaowan-guohe-one-1,CHN,China,36.979,122.531,,,
+Vogtle 4,1117,United States,operating,PWR,2013,2024,,219,"Southern Nuclear Operating Company, Inc.",Vogtle,AP-1000,us-vogtle-4,USA,North America,33.14,-81.771,,,
+Zhangzhou 1,1126,China,operating,PWR,2019,2024,,189.9,"CNNP Guodian Zhangzhou Energy Co.,Ltd",Zhangzhou,HPR1000,cn-zhangzhou-1,CHN,China,23.829,117.492,,,
+Kursk 2-1,1200,Russia,operating,PWR,2018,2025,,267.3,Joint Stock Company 'Concern Rosenergoatom',Kursk,VVER V-510,ru-kursk-2-1,RUS,Russia and Central Asia,51.674,35.607,,,
+Rajasthan 7,630,India,operating,PHWR,2011,2025,,96,"Nuclear Power Corporation of India, Ltd.",Rajasthan,Horizontal Pressure Tube type,in-rajasthan-7,IND,Other Asia and Middle East,24.876,75.608,,,
+Shidaowan Guohe One 2,1419,China,operating,PWR,2020,2025,,239.3,State Nuclear Power Demonstration Plant Co. (SPIC / Huaneng),Shidaowan,CAP1400 (Guohe One),cn-shidaowan-guohe-one-2,CHN,China,36.979,122.531,,,
+Zhangzhou 2,1126,China,operating,PWR,2020,2025,,189.9,"CNNP Guodian Zhangzhou Energy Co.,Ltd",Zhangzhou,HPR1000,cn-zhangzhou-2,CHN,China,23.829,117.492,,,
+Changjiang 3,1000,China,operating,PWR,2021,2026,,168.7,China Huaneng Group,Changjiang,HPR1000,cn-changjiang-3,CHN,China,19.461,108.9,,,
+Changjiang SMR 1 (Linglong One),100,China,construction,SMR-PWR,2021,2026,,18.5,Hainan Nuclear Power Company,Changjiang,ACP100,cn-changjiang-smr-1-linglong-one,CHN,China,19.46,108.89,,,The ACP100 demonstration unit. 2026 is the last date published. In late November 2026 the regulator said the first fuel was about to arrive. No operating licence had been announced by 18 December.
+Mochovce 4,440,Slovakia,operating,PWR,1987,2026,,71,"Slovenské elektrárne, a.s.",Mochovce II,VVER V-213,sk-mochovce-4,SVK,Europe,48.261,18.455,,,
+Rooppur 1,1080,Bangladesh,operating,PWR,2017,2026,,82.7,Nuclear Power Plant Company Bangladesh Limited,Rooppur,VVER V-523,bd-rooppur-1,BGD,Other Asia and Middle East,24.067,89.047,,,
+Saeul 3,1340,South Korea,construction,PWR,2017,2026,,267.3,Korea Hydro and Nuclear Power Co.,Saeul,APR-1400,kr-saeul-3,KOR,Other Asia and Middle East,35.327,129.302,,,"Reached its first chain reaction on 12 April 2026 and was supplying power in tests by May, but is not yet in commercial operation. Shutdowns in August and September 2026 interrupted the tests."
+San'ao 1,1117,China,operating,PWR,2020,2026,,188.4,"CGN Cangnan Nuclear Power Co., Ltd.",San'ao,HPR1000,cn-san-ao-1,CHN,China,27.201,120.518,,,
+San'ao 2,1117,China,operating,PWR,2021,2026,,188.4,"CGN Cangnan Nuclear Power Co., Ltd.",San'ao,HPR1000,cn-san-ao-2,CHN,China,27.201,120.518,,,
+Taipingling 1,1116,China,operating,PWR,2019,2026,,188.2,"CGN Huizhou Nuclear Power Co.,Ltd",Taipingling,HPR1000,cn-taipingling-1,CHN,China,22.693,114.983,,,
+Taipingling 2,1116,China,operating,PWR,2020,2026,,188.2,"CGN Huizhou Nuclear Power Co.,Ltd",Taipingling,HPR1000,cn-taipingling-2,CHN,China,22.693,114.983,,,
+Tianwan 7,1171,China,operating,PWR,2021,2026,,197.5,Jiangsu Nuclear Power Corporation,Tianwan,VVER-1200/V491,cn-tianwan-7,CHN,China,34.683,119.456,,,
+Xiapu 1,642,China,construction,FBR,2017,2026,,52.8,China National Nuclear Corporation,Xiapu,CFR600,cn-xiapu-1,CHN,China,26.804,120.155,,,"A demonstration fast reactor. It is reported to have joined the grid in early 2024 and passed its full-power test. Nothing has been confirmed officially, so it is still listed as under construction."
+Akkuyu 1,1114,Turkey,construction,PWR,2018,2027,,155,Akkuyu Nuclear Joint Stock Company (JSC),Akkuyu,VVER V-509,tr-akkuyu-1,TUR,Europe,36.144,33.541,,,
+Akkuyu 2,1114,Turkey,construction,PWR,2020,2027,,155,Akkuyu Nuclear Joint Stock Company (JSC),Akkuyu,VVER V-509,tr-akkuyu-2,TUR,Europe,36.144,33.541,,,
+Changjiang 4,1000,China,construction,PWR,2021,2027,,168.7,China Huaneng Group,Changjiang,HPR1000,cn-changjiang-4,CHN,China,19.461,108.9,,,
+Haiyang 3,1161,China,construction,PWR,2022,2027,,195.8,"Shandong Nuclear Power Company, Ltd.",Haiyang,CAP1000,cn-haiyang-3,CHN,China,36.704,121.382,,,
+Haiyang 4,1161,China,construction,PWR,2023,2027,,195.8,"Shandong Nuclear Power Company, Ltd.",Haiyang,CAP1000,cn-haiyang-4,CHN,China,36.704,121.382,,,
+Kudankulam 3,917,India,construction,PWR,2017,2027,,173.6,"Nuclear Power Corporation of India, Ltd.",Kudankulam,VVER V-412,in-kudankulam-3,IND,Other Asia and Middle East,8.167,77.708,,,The government expects commissioning in June 2027. The World Nuclear Association still lists 2026.
+Lufeng 5,1116,China,construction,PWR,2022,2027,,188.2,"CGN Lufeng Nuclear Power Co., Ltd",Lufeng,HPR1000,cn-lufeng-5,CHN,China,22.75,115.8,,,CGN Power expects operation in 2027 and had the unit in commissioning in October 2026. The World Nuclear Association gives 2028.
+PFBR,470,India,construction,FBR,2004,2027,,43.4,Bharatiya Nabhikiya Vidyut Nigam Limited,Kalpakkam (Madras),Prototype,in-pfbr,IND,Other Asia and Middle East,12.553,80.174,,,Reached its first chain reaction on 6 April 2026. The Department of Atomic Energy expects grid connection early in 2027.
+Rajasthan 8,630,India,construction,PHWR,2011,2027,,96,"Nuclear Power Corporation of India, Ltd.",Rajasthan,Horizontal Pressure Tube type,in-rajasthan-8,IND,Other Asia and Middle East,24.876,75.608,,,First criticality 2026-11-30; NPCIL expects commercial operation by 31 March 2027.
+Rooppur 2,1080,Bangladesh,construction,PWR,2018,2027,,82.7,Nuclear Power Plant Company Bangladesh Limited,Rooppur,VVER V-523,bd-rooppur-2,BGD,Other Asia and Middle East,24.067,89.047,,,
+Saeul 4,1340,South Korea,construction,PWR,2018,2027,,267.3,Korea Hydro and Nuclear Power Co.,Saeul,APR-1400,kr-saeul-4,KOR,Other Asia and Middle East,35.327,129.302,,,
+Sanmen 3,1163,China,construction,PWR,2022,2027,,196.1,"Sanmen Nuclear Power Co., Ltd.",Sanmen,CAP1000,cn-sanmen-3,CHN,China,29.101,121.652,,,
+Tianwan 8,1171,China,construction,PWR,2022,2027,,197.5,Jiangsu Nuclear Power Corporation,Tianwan,VVER-1200/V491,cn-tianwan-8,CHN,China,34.683,119.456,,,
+Xiapu 2,642,China,construction,FBR,2020,2027,,52.8,China National Nuclear Corporation,Xiapu,CFR600,cn-xiapu-2,CHN,China,26.804,120.155,,,A demonstration fast reactor. The research group IPFM reported in November 2026 that it had probably begun trial operation that autumn. There has been no official announcement.
+Xudabao 3,1200,China,construction,PWR,2021,2027,,202.4,"Liaoning Nuclear Power Company, Lmt.",Xudabao,VVER-1200/V491,cn-xudabao-3,CHN,China,40.351,120.546,,,
+Akkuyu 3,1114,Turkey,construction,PWR,2021,2028,,155,Akkuyu Nuclear Joint Stock Company (JSC),Akkuyu,VVER V-509,tr-akkuyu-3,TUR,Europe,36.144,33.541,,,
+Akkuyu 4,1114,Turkey,construction,PWR,2022,2028,,155,Akkuyu Nuclear Joint Stock Company (JSC),Akkuyu,VVER V-509,tr-akkuyu-4,TUR,Europe,36.144,33.541,,,
+BREST-OD-300 (Seversk),281,Russia,construction,FBR,2021,2028,,30.5,Siberian Chemical Plant JSC,Seversk,BREST-OD-300,ru-brest-od-300-seversk,RUS,Russia and Central Asia,56.637,84.904,,,The start year is the date planned in PRIS (2028-12-31).
+Cape Nagloynyn 1,50,Russia,construction,SMR-PWR,2022,2028,,12.2,Rosatom (Atomflot / Rosenergoatom),Cape Nagloynyn (Baimsky floating units),RITM-200S (floating),ru-cape-nagloynyn-1,RUS,Russia and Central Asia,69.03,170.9,,,Floating power unit for the Baimsky mine; not in PRIS. Keel-laying date and capacity from WNA; 198 MWt is the RITM-200S design value. Coordinates approximate.
+Cape Nagloynyn 2,50,Russia,construction,SMR-PWR,2022,2028,,12.2,Rosatom (Atomflot / Rosenergoatom),Cape Nagloynyn (Baimsky floating units),RITM-200S (floating),ru-cape-nagloynyn-2,RUS,Russia and Central Asia,69.03,170.9,,,Floating power unit for the Baimsky mine; not in PRIS. Keel-laying date and capacity from WNA; 198 MWt is the RITM-200S design value. Coordinates approximate.
+Kudankulam 4,917,India,construction,PWR,2017,2028,,173.6,"Nuclear Power Corporation of India, Ltd.",Kudankulam,VVER V-412,in-kudankulam-4,IND,Other Asia and Middle East,8.167,77.708,,,The government expects commissioning in June 2028; grid connection could come some months earlier. The World Nuclear Association still lists 2027.
+Kursk 2-2,1123,Russia,construction,PWR,2019,2028,,250.2,Joint Stock Company 'Concern Rosenergoatom',Kursk,VVER V-510,ru-kursk-2-2,RUS,Russia and Central Asia,51.674,35.607,,,The start year is the date planned in PRIS (2028-04-21).
+Lianjiang 1,1161,China,construction,PWR,2023,2028,,195.8,"Zhanjiang Nuclear Power Company, Ltd.",Lianjiang,CAP1000,cn-lianjiang-1,CHN,China,21.554,109.807,,,Net capacity is from the World Nuclear Association; the IAEA's database repeats the gross figure as net.
+Lufeng 6,1116,China,construction,PWR,2023,2028,,188.2,"CGN Lufeng Nuclear Power Co., Ltd",Lufeng,HPR1000,cn-lufeng-6,CHN,China,22.75,115.8,,,CGN Power expects operation in 2028. The World Nuclear Association gives 2029.
+Sanmen 4,1163,China,construction,PWR,2023,2028,,196.1,"Sanmen Nuclear Power Co., Ltd.",Sanmen,CAP1000,cn-sanmen-4,CHN,China,29.101,121.657,,,
+Xudabao 1,1000,China,construction,PWR,2023,2028,,168.7,"Liaoning Nuclear Power Company, Lmt.",Xudabao,CAP1000,cn-xudabao-1,CHN,China,40.351,120.546,,,"PRIS lists 1000 MWe net / 2905 MWt, low for a CAP1000 (norm ~1161 MWe / 3400 MWt); treat capacity as uncertain."
+Xudabao 4,1200,China,construction,PWR,2022,2028,,202.4,"Liaoning Nuclear Power Company, Lmt.",Xudabao,VVER-1200/V491,cn-xudabao-4,CHN,China,40.351,120.546,,,
+Bushehr 2,974,Iran,construction,PWR,2019,2029,,158.6,Nuclear Power Production and Development Co. of Iran,Bushehr,V-528 VVER-1000 AES-92 GIII+,ir-bushehr-2,IRN,Other Asia and Middle East,28.829,50.889,,,"Iran's target is commercial operation in 2029, set before the conflict stopped work in March 2026. Iran said in July that US missiles had hit the site. Rosatom staff began returning in August."
+El Dabaa 1,1100,Egypt,construction,PWR,2022,2029,,187.2,Nuclear Power Plants Authority,El Dabaa,VVER-1200,eg-el-dabaa-1,EGY,Africa,31.044,28.498,,,
+Kudankulam 5,917,India,construction,PWR,2021,2029,,173.6,"Nuclear Power Corporation of India, Ltd.",Kudankulam,VVER V-412,in-kudankulam-5,IND,Other Asia and Middle East,8.166,77.708,,,The government expects commissioning in June 2029; grid connection could come some months earlier. The World Nuclear Association still lists 2028.
+Lianjiang 2,1161,China,construction,PWR,2024,2029,,195.8,"Zhanjiang Nuclear Power Company, Ltd.",Lianjiang,CAP1000,cn-lianjiang-2,CHN,China,21.554,109.807,,,Net capacity is from the World Nuclear Association; the IAEA's database repeats the gross figure as net.
+Ningde 5,1116,China,construction,PWR,2024,2029,,188.2,"Fujian Ningde Nuclear Power Company, Ltd.",Ningde,HPR1000,cn-ningde-5,CHN,China,27.046,120.287,,,Net capacity is from the World Nuclear Association; the IAEA's database repeats the gross figure as net.
+Shidaowan 1,1134,China,construction,PWR,2024,2029,,191.3,"Huaneng Shandong Shidao Bay Nuclear Power Company, Ltd.",Shidaowan,HPR1000,cn-shidaowan-1,CHN,China,36.972,122.529,,,
+Xudabao 2,1000,China,construction,PWR,2024,2029,,168.7,"Liaoning Nuclear Power Company, Lmt.",Xudabao,CAP1000,cn-xudabao-2,CHN,China,40.351,120.546,,,"PRIS lists 1000 MWe net / 2905 MWt, low for a CAP1000 (norm ~1161 MWe / 3400 MWt); treat capacity as uncertain."
+Zhangzhou 3,1129,China,construction,PWR,2024,2029,,190.4,"CNNP Guodian Zhangzhou Energy Co.,Ltd",Zhangzhou,HPR1000,cn-zhangzhou-3,CHN,China,23.829,117.492,,,
+Zhangzhou 4,1129,China,construction,PWR,2024,2029,,190.4,"CNNP Guodian Zhangzhou Energy Co.,Ltd",Zhangzhou,HPR1000,cn-zhangzhou-4,CHN,China,23.829,117.492,,,
+Cernavoda 3,677,Romania,planned,PHWR,,2030,,95.3,Nuclearelectrica,Cernavoda,CANDU 6,ro-cernavoda-3,ROU,Europe,44.322,28.061,,,"Building began in the 1980s and stopped. The stated date is 2030, but the World Nuclear Association calls it very unlikely and expects the mid-2030s at best. A decision to build is due by June 2027."
+Chashma 5,1117,Pakistan,construction,PWR,2024,2030,,178.4,Pakistan Atomic Energy Commission,Chashma (CHASNUPP),Hualong-1,pk-chashma-5,PAK,Other Asia and Middle East,32.392,71.463,,,
+El Dabaa 2,1100,Egypt,construction,PWR,2022,2030,,187.2,Nuclear Power Plants Authority,El Dabaa,VVER-1200,eg-el-dabaa-2,EGY,Africa,31.044,28.498,,,
+El Dabaa 3,1100,Egypt,construction,PWR,2023,2030,,187.2,Nuclear Power Plants Authority,El Dabaa,VVER-1200,eg-el-dabaa-3,EGY,Africa,31.044,28.498,,,
+El Dabaa 4,1100,Egypt,construction,PWR,2024,2030,,187.2,Nuclear Power Plants Authority,El Dabaa,VVER-1200,eg-el-dabaa-4,EGY,Africa,31.044,28.498,,,
+Hinkley Point C 1,1630,United Kingdom,construction,PWR,2018,2030,,243.5,EDF Energy - China General Nuclear joint venture,Hinkley Point C,EPR-1750,gb-hinkley-point-c-1,GBR,Europe,51.209,-3.131,,,EDF now expects unit 1 to start operating in 2030 and unit 2 in 2031.
+Jinqimen 1,1145,China,construction,PWR,2025,2030,,193.1,China National Nuclear Corporation,Jinqimen,HPR1000,cn-jinqimen-1,CHN,China,29.056,121.945,,,
+Jizzakh 1,52,Uzbekistan,planned,SMR-PWR,,2030,,9.7,Uzatom,Jizzakh (Farish),RITM-200N,uz-jizzakh-1,UZB,Russia and Central Asia,40.583,67.333,,,"Site works/first RITM-200N unit officially started June 2026 (WNA: not yet first safety-related concrete). Contract schedule: first criticality late 2029, so ~2030 online. WNA calls it Jizzakh SMR-1."
+Kudankulam 6,917,India,construction,PWR,2021,2030,,173.6,"Nuclear Power Corporation of India, Ltd.",Kudankulam,VVER V-412,in-kudankulam-6,IND,Other Asia and Middle East,8.166,77.708,,,"The government expects commissioning in March 2030; grid connection could come in late 2029, the year the World Nuclear Association lists."
+Leningrad 2-3,1064,Russia,construction,PWR,2024,2030,,237,Joint Stock Company 'Concern Rosenergoatom',Leningrad,VVER V-491,ru-leningrad-2-3,RUS,Russia and Central Asia,59.837,29.039,,,The start year is the date planned in PRIS (2030-03-06).
+Lufeng 1,1161,China,construction,PWR,2025,2030,,195.8,"CGN Lufeng Nuclear Power Co., Ltd",Lufeng,CAP1000,cn-lufeng-1,CHN,China,22.75,115.8,,,Net capacity is from the World Nuclear Association; the IAEA's database repeats the gross figure as net.
+Lufeng 2,1161,China,construction,PWR,2025,2030,,195.8,"CGN Lufeng Nuclear Power Co., Ltd",Lufeng,CAP1000,cn-lufeng-2,CHN,China,22.75,115.8,,,CGN Power expects operation in 2030. Net capacity is from the World Nuclear Association and gross from CGN Power; the IAEA's database has a net figure above the gross.
+Ningde 6,1117,China,construction,PWR,2025,2030,,188.4,"Fujian Ningde Nuclear Power Company, Ltd.",Ningde,HPR1000,cn-ningde-6,CHN,China,27.046,120.287,,,
+San'ao 3,1117,China,construction,PWR,2025,2030,,188.4,"CGN Cangnan Second Nuclear Power Company, Ltd.",San'ao,HPR1000,cn-san-ao-3,CHN,China,27.201,120.516,,,Net capacity is from the World Nuclear Association; the net figure in the IAEA's database matches what CGN Power calls installed capacity.
+San'ao 4,1117,China,construction,PWR,2026,2030,,188.4,"CGN Cangnan Second Nuclear Power Company, Ltd.",San'ao,HPR1000,cn-san-ao-4,CHN,China,27.201,120.516,,,First concrete was poured on 10 November 2026. The 2030 date is from the World Nuclear Association; CGN Power has not published one. Thermal power is taken from the sister unit.
+Shidaowan 2,1134,China,construction,PWR,2025,2030,,191.3,"Huaneng Shandong Shidao Bay Nuclear Power Company, Ltd.",Shidaowan,HPR1000,cn-shidaowan-2,CHN,China,36.972,122.529,,,
+Shimane 3,1325,Japan,construction,BWR,2006,2030,,202.8,"The Chugoku Electric Power Co., Inc.",Shimane,ABWR,jp-shimane-3,JPN,Other Asia and Middle East,35.537,132.999,,,"Nearly finished but never started; its safety review began in 2018. Chugoku Electric aims for commercial operation by the year ending March 2031, with safety works done in the year to March 2029."
+Taipingling 3,1116,China,construction,PWR,2025,2030,,188.2,"CGN Huizhou Second Nuclear Power Co., Ltd",Taipingling,HPR1000,cn-taipingling-3,CHN,China,22.695,114.979,,,Net capacity is from the World Nuclear Association; the IAEA's database repeats the gross figure as net.
+Zhaoyuan 1,1117,China,construction,PWR,2025,2030,,188.4,CGN,Zhaoyuan,HPR1000,cn-zhaoyuan-1,CHN,China,37.487,120.345,,,
+Bailong 1,1160,China,construction,PWR,2025,2031,,195.6,"State Power Investment Guangxi Nuclear Power Co., Ltd.",Bailong,CAP1000,cn-bailong-1,CHN,China,21.545,108.294,,,
+Cernavoda 4,677,Romania,planned,PHWR,,2031,,95.3,Nuclearelectrica,Cernavoda,CANDU 6,ro-cernavoda-4,ROU,Europe,44.322,28.061,,,"Building began in the 1980s and stopped. The stated date is 2031, but the World Nuclear Association calls it very unlikely and expects the mid-2030s at best. A decision to build is due by June 2027."
+Hinkley Point C 2,1630,United Kingdom,construction,PWR,2019,2031,,243.5,EDF Energy - China General Nuclear joint venture,Hinkley Point C,EPR-1750,gb-hinkley-point-c-2,GBR,Europe,51.209,-3.131,,,EDF now expects unit 1 to start operating in 2030 and unit 2 in 2031.
+Jinqimen 2,1145,China,construction,PWR,2026,2031,,193.1,"CNNC Zhejiang Energy Co., Ltd.",Jinqimen,HPR1000,cn-jinqimen-2,CHN,China,29.056,121.945,,,
+Kaiga 5,630,India,construction,PHWR,2026,2031,,96,"Nuclear Power Corporation of India, Ltd.",Kaiga,PHWR-700 (Horizontal Pressure Tubes),in-kaiga-5,IND,Other Asia and Middle East,14.865,74.438,,,The government expects commissioning in June 2031.
+Kemmerer 1,324,United States,planned,SMR-FBR,,2031,,69.7,TerraPower (US SFR Owner),Kemmerer,Natrium (sodium-cooled fast reactor + molten-salt storage),us-kemmerer-1,USA,North America,41.706,-110.561,,,"TerraPower aims to finish building in 2030 and run commercially by 2031. The permit was issued on 9 March 2026. Building was declared under way in April, with first safety-related concrete expected in 2027."
+Kursk 2-3,1123,Russia,construction,PWR,2025,2031,,250.2,Joint Stock Company 'Concern Rosenergoatom',Kursk,VVER V-510,ru-kursk-2-3,RUS,Russia and Central Asia,51.674,35.607,,,"The planned grid date is 8 May 2031, with commercial operation on 1 December 2031. First concrete was poured in December 2025; the World Nuclear Association gives 29 January 2026."
+Taipingling 4,1116,China,construction,PWR,2026,2031,,188.2,"CGN Huizhou Second Nuclear Power Co., Ltd",Taipingling,HPR1000,cn-taipingling-4,CHN,China,22.695,114.979,,,Net capacity is from the World Nuclear Association; the IAEA's database repeats the gross figure as net.
+Ust-Kuyga 1,52,Russia,planned,SMR-PWR,,2031,,12.7,Rosatom,Ust-Kuyga (Yakutia),RITM-200N,ru-ust-kuyga-1,RUS,Russia and Central Asia,70.001,135.55,,,"In Russia's General Scheme for power facilities to 2042 (order 4153-r, 30 Dec 2024); year is the scheme's. Land-based SMR; the second unit is conditional on electricity supply agreements."
+Ust-Kuyga 2,52,Russia,planned,SMR-PWR,,2031,,12.7,Rosatom,Ust-Kuyga (Yakutia),RITM-200N,ru-ust-kuyga-2,RUS,Russia and Central Asia,70.001,135.55,,,Russia's 2024 power plan gives 2031 for both units but makes this one conditional on supply agreements with customers. It is a land-based small reactor.
+Xuwei 1,729,China,construction,PWR,2026,2031,,122.9,"CNNC SuNeng Nuclear Power Co., Ltd.",Xuwei,HPR1000,cn-xuwei-1,CHN,China,34.625,119.508,,,"PRIS net capacity (729 MWe) is far below the Hualong One norm (~1116, as listed by WNA): the Xuwei project is designed to export industrial steam."
+Xuwei 2,1116,China,planned,PWR,,2031,,188.2,CNNC,Xuwei,Hualong One (HPR1000),cn-xuwei-2,CHN,China,34.625,119.508,,,State Council approval Aug 2024. The start year is our estimate: approval plus 7 years. Sister of Xuwei 1 (under construction since Jan 2026); project exports industrial steam.
+Zhaoyuan 2,1116,China,construction,PWR,2026,2031,,188.2,CGN,Zhaoyuan,HPR1000,cn-zhaoyuan-2,CHN,China,37.487,120.345,,,Not yet in PRIS. First concrete date and net capacity from WNA; gross capacity copied from its sister unit.
+Bailong 2,1161,China,construction,PWR,2026,2032,,195.8,"State Power Investment Guangxi Nuclear Power Co., Ltd.",Bailong,CAP1000,cn-bailong-2,CHN,China,21.545,108.294,,,Not yet in PRIS. First concrete date and net capacity from WNA; gross capacity copied from its sister unit.
+Fangchenggang 5,1116,China,planned,PWR,,2032,,188.2,CGN,Fangchenggang,Hualong One (HPR1000),cn-fangchenggang-5,CHN,China,21.667,108.563,,,State Council approval April 2025. The start year is our estimate: approval plus 7 years. Capacity is the design value for this model.
+Fangchenggang 6,1116,China,planned,PWR,,2032,,188.2,CGN,Fangchenggang,Hualong One (HPR1000),cn-fangchenggang-6,CHN,China,21.667,108.563,,,State Council approval April 2025. The start year is our estimate: approval plus 7 years. Capacity is the design value for this model.
+Gorakhpur 1,630,India,planned,PHWR,,2032,,96,NPCIL,Gorakhpur (Haryana),PHWR-700,in-gorakhpur-1,IND,Other Asia and Middle East,29.45,75.68,,,The government says units 1 and 2 will take about six years from first concrete. Concrete for an emergency cooling pit began on 14 August 2026; the IAEA does not yet list the unit as under construction.
+Gorakhpur 2,630,India,planned,PHWR,,2032,,96,NPCIL,Gorakhpur (Haryana),PHWR-700,in-gorakhpur-2,IND,Other Asia and Middle East,29.45,75.68,,,"The government says units 1 and 2 will take about six years from first concrete. None has been reported for unit 2, so 2032 is the earliest likely year."
+Haiyang 5,1161,China,construction,PWR,2026,2032,,195.8,"Shandong Nuclear Power No. 3 Nuclear Energy Co., Ltd.",Haiyang,CAP1000,cn-haiyang-5,CHN,China,36.704,121.382,,,Not yet in PRIS. First concrete date and net capacity from WNA; gross capacity copied from its sister unit.
+Haiyang 6,1161,China,planned,PWR,,2032,,195.8,SPIC,Haiyang,CAP1000,cn-haiyang-6,CHN,China,36.704,121.382,,,State Council approval April 2025. The start year is our estimate: approval plus 7 years. Capacity is the design value for this model.
+Huaneng Xiapu 3,1116,China,planned,PWR,,2032,,188.2,Huaneng & CNNC,Xiapu,Hualong One (HPR1000),cn-huaneng-xiapu-3,CHN,China,26.804,120.155,,,State Council approval April 2025. The start year is our estimate: approval plus 7 years. Capacity is the design value for this model.
+Huaneng Xiapu 4,1116,China,planned,PWR,,2032,,188.2,Huaneng & CNNC,Xiapu,Hualong One (HPR1000),cn-huaneng-xiapu-4,CHN,China,26.804,120.155,,,State Council approval April 2025. The start year is our estimate: approval plus 7 years. Capacity is the design value for this model.
+Kaiga 6,630,India,construction,PHWR,2026,2032,,96,"Nuclear Power Corporation of India, Ltd.",Kaiga,PHWR-700 (Horizontal Pressure Tubes),in-kaiga-6,IND,Other Asia and Middle East,14.865,74.438,,,The government expects commissioning in June 2032.
+Leningrad 2-4,1064,Russia,construction,PWR,2025,2032,,237,Joint Stock Company 'Concern Rosenergoatom',Leningrad,VVER V-491,ru-leningrad-2-4,RUS,Russia and Central Asia,59.837,29.039,,,The start year is the date planned in PRIS (2032-03-06).
+Paks II-1,1185,Hungary,construction,PWR,2026,2032,,197.9,Paks II. Nuclear Power Plant Private Company Limited by Shares,Paks II,VVER-1200/V-527,hu-paks-ii-1,HUN,Europe,46.572,18.854,,,First concrete 2026-02-05; foundation slab completed Nov 2026. The Hungarian government elected in 2026 is reviewing the whole project; no decision yet.
+Sanmen 5,1116,China,planned,PWR,,2032,,188.2,CNNC,Sanmen,Hualong One (HPR1000),cn-sanmen-5,CHN,China,29.101,121.642,,,State Council approval April 2025. The start year is our estimate: approval plus 7 years. Capacity is the design value for this model.
+Sanmen 6,1116,China,planned,PWR,,2032,,188.2,CNNC,Sanmen,Hualong One (HPR1000),cn-sanmen-6,CHN,China,29.101,121.642,,,State Council approval April 2025. The start year is our estimate: approval plus 7 years. Capacity is the design value for this model.
+Shin Hanul 3,1340,South Korea,construction,PWR,2025,2032,,267.3,Korea Hydro and Nuclear Power Co.,Shin Hanul,APR-1400,kr-shin-hanul-3,KOR,Other Asia and Middle East,37.084,129.392,,,
+Taishan 3,1116,China,construction,PWR,2026,2032,,188.2,CGN,Taishan,HPR1000,cn-taishan-3,CHN,China,21.918,112.982,,,"Approved in April 2025, with the construction licence and first concrete in November 2026. The 2032 date is from the World Nuclear Association; CGN has not published one."
+Taishan 4,1116,China,planned,PWR,,2032,,188.2,CGN,Taishan,Hualong One (HPR1000),cn-taishan-4,CHN,China,21.918,112.982,,,State Council approval April 2025. The start year is our estimate: approval plus 7 years. Capacity is the design value for this model.
+Xuwei HTR-PM600 1,600,China,construction,HTGR,2026,2032,,88.9,CNNC Suneng Nuclear Power Co.,Xuwei,HTR-PM600,cn-xuwei-htr-pm600-1,CHN,China,34.625,119.508,,,Not yet in PRIS. Six-module HTR-PM600 (6 x 250 MWt design); output partly used as industrial steam. Capacities from WNA.
+Angra 3,1340,Brazil,construction,PWR,2010,2033,,238.3,Eletronuclear S.A.,Angra,PRE KONVOI,br-angra-3,BRA,South America,-23.01,-44.47,,,The start year is the date planned in PRIS (2033-07-14). Construction suspended (WNA); PRIS carries a planned grid date of 2033.
+Clinch River 1,300,United States,planned,SMR-BWR,,2033,,64.6,Tennessee Valley Authority,Clinch River,BWRX-300,us-clinch-river-1,USA,North America,35.89,-84.382,,,"The US regulator issued the construction permit on 28 September 2026, the first for this design in the US. TVA has set no start of building and aims for the early 2030s; the year used here is an approximation."
+Jinqimen 3,1116,China,planned,PWR,,2033,,188.2,CNNC,Jinqimen,Hualong One 2.0 (HPR1000),cn-jinqimen-3,CHN,China,29.056,121.945,,,State Council approval July 2026. The start year is our estimate: approval plus 7 years. Capacity is the design value for this model.
+Jinqimen 4,1116,China,planned,PWR,,2033,,188.2,CNNC,Jinqimen,Hualong One 2.0 (HPR1000),cn-jinqimen-4,CHN,China,29.056,121.945,,,State Council approval July 2026. The start year is our estimate: approval plus 7 years. Capacity is the design value for this model.
+Jizzakh 3,940,Uzbekistan,planned,PWR,,2033,,159.9,Uzatom,Jizzakh (Farish),VVER-1000,uz-jizzakh-3,UZB,Russia and Central Asia,40.583,67.333,,,WNA: the two VVER-1000 units are expected to be commissioned in 2033 and 2035. WNA calls this unit Jizzakh 1. Capacity is the design value for this model.
+Laiyang 1,1419,China,planned,PWR,,2033,,239.3,SPIC,Laiyang,CAP1400 (Guohe One),cn-laiyang-1,CHN,China,36.62,120.87,,,State Council approval July 2026. The start year is our estimate: approval plus 7 years. Capacity is the design value for this model.
+Laiyang 2,1419,China,planned,PWR,,2033,,239.3,SPIC,Laiyang,CAP1400 (Guohe One),cn-laiyang-2,CHN,China,36.62,120.87,,,State Council approval July 2026. The start year is our estimate: approval plus 7 years. Capacity is the design value for this model.
+Primorye 1,940,Russia,planned,PWR,,2033,,209.4,Rosenergoatom,Primorye (Ussuriysk district),VVER-1000,ru-primorye-1,RUS,Russia and Central Asia,43.67,131.9,,,"Russia's 2024 power plan has unit 1 in 2033 and unit 2 in 2035. The plan names Fokino, but the site chosen since is near Ussuriysk. First concrete for unit 1 is due in December 2027."
+Shin Hanul 4,1340,South Korea,construction,PWR,2026,2033,,267.3,Korea Hydro and Nuclear Power Co.,Shin Hanul,APR-1400,kr-shin-hanul-4,KOR,Other Asia and Middle East,37.084,129.392,,,
+Smolensk II-1,1128,Russia,planned,PWR,,2033,,251.3,Rosenergoatom,Smolensk,VVER-optim,ru-smolensk-ii-1,RUS,Russia and Central Asia,54.169,33.245,,,Russia's 2024 power plan has unit 1 in 2033 and unit 2 in 2035. First concrete for unit 1 is planned for 2027.
+Taipingling 5,1116,China,planned,PWR,,2033,,188.2,CGN,Taipingling,Hualong One 2.0 (HPR1000),cn-taipingling-5,CHN,China,22.693,114.983,,,State Council approval July 2026. The start year is our estimate: approval plus 7 years. Capacity is the design value for this model.
+Taipingling 6,1116,China,planned,PWR,,2033,,188.2,CGN,Taipingling,Hualong One 2.0 (HPR1000),cn-taipingling-6,CHN,China,22.693,114.983,,,State Council approval July 2026. The start year is our estimate: approval plus 7 years. Capacity is the design value for this model.
+Tarapur SMR-55,52,India,planned,SMR-PWR,,2033,,10.8,NPCIL,Tarapur,SMR-55,in-tarapur-smr-55,IND,Other Asia and Middle East,19.834,72.657,,,"A project of two 55 MW units. The government's target is 2033, but building takes 60 to 72 months from financial approval, which had not been reported by August 2026."
+Zhuanghe 1,1116,China,planned,PWR,,2033,,188.2,CNNC & Datang,Zhuanghe,Hualong One (HPR1000),cn-zhuanghe-1,CHN,China,39.69,122.97,,,State Council approval July 2026. The start year is our estimate: approval plus 7 years. Capacity is the design value for this model.
+Zhuanghe 2,1116,China,planned,PWR,,2033,,188.2,CNNC & Datang,Zhuanghe,Hualong One (HPR1000),cn-zhuanghe-2,CHN,China,39.69,122.97,,,State Council approval July 2026. The start year is our estimate: approval plus 7 years. Capacity is the design value for this model.
+Beloyarsk 5,1175,Russia,planned,FBR,,2034,,127.7,Rosenergoatom,Beloyarsk,BN-1200M,ru-beloyarsk-5,RUS,Russia and Central Asia,56.842,61.321,,,"In Russia's General Scheme for power facilities to 2042 (order 4153-r, 30 Dec 2024); year is the scheme's."
+Kursk II-4,1123,Russia,planned,PWR,,2034,,250.2,Rosenergoatom,Kursk,VVER-TOI (V-510),ru-kursk-ii-4,RUS,Russia and Central Asia,51.674,35.607,,,"In Russia's General Scheme for power facilities to 2042 (order 4153-r, 30 Dec 2024); year is the scheme's. Capacity is the design value for this model."
+Darlington SMR 2,300,Canada,planned,SMR-BWR,,2035,,46.8,Ontario Power Generation,Darlington,BWRX-300,ca-darlington-smr-2,CAN,North America,43.867,-78.724,,,Not in WNA's 'planned' count (WNA: 'proposed'). Ontario approved the four-unit project (C$20.9bn) in May 2025; unit 1 is under construction.
+Darlington SMR 3,300,Canada,planned,SMR-BWR,,2035,,46.8,Ontario Power Generation,Darlington,BWRX-300,ca-darlington-smr-3,CAN,North America,43.867,-78.724,,,Not in WNA's 'planned' count (WNA: 'proposed'). Ontario approved the four-unit project (C$20.9bn) in May 2025; unit 1 is under construction.
+Darlington SMR 4,300,Canada,planned,SMR-BWR,,2035,,46.8,Ontario Power Generation,Darlington,BWRX-300,ca-darlington-smr-4,CAN,North America,43.867,-78.724,,,Not in WNA's 'planned' count (WNA: 'proposed'). Ontario approved the four-unit project (C$20.9bn) in May 2025; unit 1 is under construction.
+Jizzakh 4,940,Uzbekistan,planned,PWR,,2035,,159.9,Uzatom,Jizzakh (Farish),VVER-1000,uz-jizzakh-4,UZB,Russia and Central Asia,40.583,67.333,,,WNA: the two VVER-1000 units are expected to be commissioned in 2033 and 2035. WNA calls this unit Jizzakh 2. Capacity is the design value for this model.
+Kola II-1,564,Russia,planned,PWR,,2035,,125.7,Rosenergoatom,Kola,VVER-S-600,ru-kola-ii-1,RUS,Russia and Central Asia,67.467,32.491,,,"Russia's 2024 power plan has three units here, in 2035, 2037 and 2040. The regulator licensed the site for units 1 and 2 in July 2026."
+Ninh Thuan 1-1,1114,Vietnam,planned,PWR,,2035,,189.5,EVN,Ninh Thuan 1 (Phuoc Dinh),VVER-1200,vn-ninh-thuan-1-1,VNM,Other Asia and Middle East,11.413,108.975,,,"Vietnam's March 2026 strategy aims for the plant by 2035. A draft power plan of November 2026 would move it to 2037 or 2038; the owner, EVN, proposes 2034 or 2035."
+Ninh Thuan 1-2,1114,Vietnam,planned,PWR,,2035,,189.5,EVN,Ninh Thuan 1 (Phuoc Dinh),VVER-1200,vn-ninh-thuan-1-2,VNM,Other Asia and Middle East,11.413,108.975,,,"Vietnam's strategy aims for the whole plant by 2035, with no separate date for this unit. A draft power plan of November 2026 would move it to 2037 or 2038."
+Ostrovets 3,1114,Belarus,planned,PWR,,2035,,174.6,Belarusian NPP,Ostrovets,VVER-1200,by-ostrovets-3,BLR,Europe,54.767,26.117,,,WNA: first power 2035-2038; contract with Rosatom expected before 2027. Capacity is the design value for this model.
+Primorye 2,940,Russia,planned,PWR,,2035,,209.4,Rosenergoatom,Primorye (Ussuriysk district),VVER-1000,ru-primorye-2,RUS,Russia and Central Asia,43.67,131.9,,,"Russia's 2024 power plan has unit 1 in 2033 and unit 2 in 2035. The plan names Fokino, but the site chosen since is near Ussuriysk. Rosatom had set no date in December 2026 for deciding on unit 2."
+Ringhals (Varo) SMR 1,470,Sweden,planned,SMR-PWR,,2035,,71.2,Videberg Kraft (Vattenfall),Ringhals,Rolls-Royce SMR,se-ringhals-varo-smr-1,SWE,Europe,57.259,12.111,,,One of three Rolls-Royce SMRs planned next to Ringhals. The operator expects the first unit in the mid-2030s at the earliest.
+Smolensk II-2,1128,Russia,planned,PWR,,2035,,251.3,Rosenergoatom,Smolensk,VVER-optim,ru-smolensk-ii-2,RUS,Russia and Central Asia,54.169,33.245,,,Russia's 2024 power plan has unit 1 in 2033 and unit 2 in 2035. First concrete for unit 2 is planned for 2028.
+Temelin SMR,470,Czech Republic,planned,SMR-PWR,,2035,,91.8,CEZ,Temelin,Rolls-Royce SMR,cz-temelin-smr,CZE,Europe,49.181,14.377,,,"CEZ expects building to start after 2030 and operation in the second half of the 2030s. The year used here, 2035, is the earliest reading of that. The environmental report was filed in October 2026."
+Ulken 1,1114,Kazakhstan,planned,PWR,,2035,,189.5,Kazakhstan Nuclear Power Plants,Ulken (Balkhash),VVER-1200,kz-ulken-1,KAZ,Russia and Central Asia,45.205,73.981,,,"A Rosatom-led project, with site works planned from 2027 and first concrete in 2029. Official dates for the first unit range from 2034 to 2038; the government says the mid-2030s."
+Wloclawek 1,300,Poland,planned,SMR-BWR,,2035,,56,Orlen Synthos Green Energy,Wloclawek,BWRX-300,pl-wloclawek-1,POL,Europe,52.65,19.05,,,The developers said in October 2026 that they expect the first unit in the mid-2030s; an earlier plan said 2032. The construction licence application had not been filed by then.
+Wylfa SMR 1,470,United Kingdom,planned,SMR-PWR,,2035,,77.1,Great British Energy - Nuclear,Wylfa,Rolls-Royce SMR,gb-wylfa-smr-1,GBR,Europe,53.416,-4.48,,,"The first of three Rolls-Royce SMRs of 470 MW each, now called the Gwyndod project. The delivery contract was signed in April 2026. The UK government aims for grid power in the mid-2030s."
+Lubiatowo-Kopalino 1,1117,Poland,planned,PWR,,2036,,190.1,Polskie Elektrownie Jadrowe,Lubiatowo-Kopalino (Choczewo),AP1000,pl-lubiatowo-kopalino-1,POL,Europe,54.796,17.788,,,"PEJ schedule: first concrete 2028, units online 2036/2037/2038. Capacity is the design value for this model."
+Novovoronezh II-3,1128,Russia,planned,PWR,,2036,,251.3,Rosenergoatom,Novovoronezh II,VVER-optim,ru-novovoronezh-ii-3,RUS,Russia and Central Asia,51.273,39.197,,,"In Russia's General Scheme for power facilities to 2042 (order 4153-r, 30 Dec 2024); year is the scheme's."
+Southern 1,1128,Russia,planned,PWR,,2036,,251.3,Rosenergoatom,Southern (Rostov / Krasnodar),VVER-optim,ru-southern-1,RUS,Russia and Central Asia,47.42,40.09,,,"In Russia's General Scheme for power facilities to 2042 (order 4153-r, 30 Dec 2024); year is the scheme's. Listed as Novocherkassk before Dec 2026. Site in Rostov region or Krasnodar territory still to be confirmed."
+Ulken 2,1114,Kazakhstan,planned,PWR,,2036,,189.5,Kazakhstan Nuclear Power Plants,Ulken (Balkhash),VVER-1200,kz-ulken-2,KAZ,Russia and Central Asia,45.205,73.981,,,Estimate: one year after unit 1. Capacity is the design value for this model.
+Wylfa SMR 2,470,United Kingdom,planned,SMR-PWR,,2036,,77.1,Great British Energy - Nuclear,Wylfa,Rolls-Royce SMR,gb-wylfa-smr-2,GBR,Europe,53.416,-4.48,,,WNA moved units 2 and 3 from 'proposed' to 'planned' in Dec 2026. The start year is an estimate: one year per unit after unit 1. Capacity is the design value for this model.
+Dukovany 5,976,Czech Republic,planned,PWR,,2037,,173.7,"Elektrarna Dukovany II (80% Czech state, 20% CEZ)",Dukovany,APR1000,cz-dukovany-5,CZE,Europe,49.089,16.149,,,"KHNP signed in June 2025 and must name a new builder by July 2027. The EU approved the state aid on 22 December 2026. The owner plans first concrete in 2030, fuel loading in 2036 and trial operation in 2037."
+Kola II-2,564,Russia,planned,PWR,,2037,,125.7,Rosenergoatom,Kola,VVER-S-600,ru-kola-ii-2,RUS,Russia and Central Asia,67.467,32.491,,,"Russia's 2024 power plan has three units here, in 2035, 2037 and 2040. The regulator licensed the site for units 1 and 2 in July 2026."
+Lubiatowo-Kopalino 2,1117,Poland,planned,PWR,,2037,,190.1,Polskie Elektrownie Jadrowe,Lubiatowo-Kopalino (Choczewo),AP1000,pl-lubiatowo-kopalino-2,POL,Europe,54.796,17.788,,,"PEJ schedule: first concrete 2028, units online 2036/2037/2038. Capacity is the design value for this model."
+Seversk 1,1180,Russia,planned,FBR,,2037,,128.2,Rosenergoatom,Seversk,BN-1200,ru-seversk-1,RUS,Russia and Central Asia,56.637,84.904,,,"In Russia's General Scheme for power facilities to 2042 (order 4153-r, 30 Dec 2024); year is the scheme's. The scheme says only 'fast reactor' (RBN); WNA lists the unit as a BN-1200."
+Wylfa SMR 3,470,United Kingdom,planned,SMR-PWR,,2037,,77.1,Great British Energy - Nuclear,Wylfa,Rolls-Royce SMR,gb-wylfa-smr-3,GBR,Europe,53.416,-4.48,,,WNA moved units 2 and 3 from 'proposed' to 'planned' in Dec 2026. The start year is an estimate: one year per unit after unit 1. Capacity is the design value for this model.
+Dukovany 6,976,Czech Republic,planned,PWR,,2038,,173.7,"Elektrarna Dukovany II (80% Czech state, 20% CEZ)",Dukovany,APR1000,cz-dukovany-6,CZE,Europe,49.089,16.149,,,"The owner plans trial operation in 2038, one year after unit 5. The World Nuclear Association gives no date for this unit."
+Kozloduy 7,1117,Bulgaria,planned,PWR,,2038,,188.2,Kozloduy NPP - New Builds,Kozloduy,AP1000,bg-kozloduy-7,BGR,Europe,43.744,23.776,,,"Roadmap presented Dec 2026: construction from 2031, unit 7 in operation by the end of 2038 (previously 2035). Capacity is the design value for this model."
+Lubiatowo-Kopalino 3,1117,Poland,planned,PWR,,2038,,190.1,Polskie Elektrownie Jadrowe,Lubiatowo-Kopalino (Choczewo),AP1000,pl-lubiatowo-kopalino-3,POL,Europe,54.796,17.788,,,"PEJ schedule: first concrete 2028, units online 2036/2037/2038. Capacity is the design value for this model."
+Penly 3,1551,France,planned,PWR,,2038,,206.5,EDF,Penly,EPR2,fr-penly-3,FRA,Europe,49.975,1.215,,,"The first of EDF's new EPR2 reactors, due in 2038. EDF's board approved six units on 10 December 2026, subject to EU approval and the 2027 French budget. First concrete is planned for March 2029."
+Sizewell C1,1630,United Kingdom,planned,PWR,,2038,,243.5,Sizewell C Ltd,Sizewell C,EPR,gb-sizewell-c1,GBR,Europe,52.212,1.621,,,Funded in July 2025. The National Audit Office expects first electricity from 2038 and unit 2 about a year later. The company plans to finish by July 2039; the regulator's higher threshold is August 2043.
+South Urals 1,1180,Russia,planned,FBR,,2038,,128.2,Rosenergoatom,South Urals,BN-1200,ru-south-urals-1,RUS,Russia and Central Asia,55.76,60.7,,,Russia's 2024 power plan has unit 1 in 2038 and unit 2 in 2040. It lists fast reactors without naming the design; the World Nuclear Association lists them as BN-1200.
+Kozloduy 8,1117,Bulgaria,planned,PWR,,2039,,188.2,Kozloduy NPP - New Builds,Kozloduy,AP1000,bg-kozloduy-8,BGR,Europe,43.744,23.776,,,"Roadmap presented Dec 2026: construction from 2031, unit 8 in operation by the end of 2039 (previously 2037). Capacity is the design value for this model."
+Penly 4,1551,France,planned,PWR,,2039,,206.5,EDF,Penly,EPR2,fr-penly-4,FRA,Europe,49.975,1.215,,,"The start year is an estimate: the six units are scheduled between 2038 and 2043, 12-18 months apart."
+Seversk 2,1180,Russia,planned,FBR,,2039,,128.2,Rosenergoatom,Seversk,BN-1200,ru-seversk-2,RUS,Russia and Central Asia,56.637,84.904,,,"In Russia's General Scheme for power facilities to 2042 (order 4153-r, 30 Dec 2024); year is the scheme's. The scheme says only 'fast reactor' (RBN); WNA lists the unit as a BN-1200."
+Sizewell C2,1630,United Kingdom,planned,PWR,,2039,,243.5,Sizewell C Ltd,Sizewell C,EPR,gb-sizewell-c2,GBR,Europe,52.212,1.621,,,Funded in July 2025. The National Audit Office expects first electricity from 2038 and unit 2 about a year later. The company plans to finish by July 2039; the regulator's higher threshold is August 2043.
+Southern 2,1128,Russia,planned,PWR,,2039,,251.3,Rosenergoatom,Southern (Rostov / Krasnodar),VVER-optim,ru-southern-2,RUS,Russia and Central Asia,47.42,40.09,,,"In Russia's General Scheme for power facilities to 2042 (order 4153-r, 30 Dec 2024); year is the scheme's. Listed as Novocherkassk before Dec 2026. Site in Rostov region or Krasnodar territory still to be confirmed."
+Gravelines 7,1551,France,planned,PWR,,2040,,206.5,EDF,Gravelines,EPR2,fr-gravelines-7,FRA,Europe,51.014,2.138,,,"The start year is an estimate: the six units are scheduled between 2038 and 2043, 12-18 months apart."
+Kola II-3,564,Russia,planned,PWR,,2040,,125.7,Rosenergoatom,Kola,VVER-S-600,ru-kola-ii-3,RUS,Russia and Central Asia,67.467,32.491,,,"Russia's 2024 power plan has three units here, in 2035, 2037 and 2040."
+South Urals 2,1180,Russia,planned,FBR,,2040,,128.2,Rosenergoatom,South Urals,BN-1200,ru-south-urals-2,RUS,Russia and Central Asia,55.76,60.7,,,Russia's 2024 power plan has unit 1 in 2038 and unit 2 in 2040. It lists fast reactors without naming the design; the World Nuclear Association lists them as BN-1200.
+Gravelines 8,1551,France,planned,PWR,,2041,,206.5,EDF,Gravelines,EPR2,fr-gravelines-8,FRA,Europe,51.014,2.138,,,"The start year is an estimate: the six units are scheduled between 2038 and 2043, 12-18 months apart."
+Khabarovsk 1,564,Russia,planned,PWR,,2041,,125.7,Rosenergoatom,Khabarovsk,VVER-S-600,ru-khabarovsk-1,RUS,Russia and Central Asia,50.72,136.63,,,Russia's 2024 power plan has unit 1 in 2041 and unit 2 in 2042. Rosatom's draft plan of April 2026 has 2037 and 2039.
+Reftinskaya 1,1180,Russia,planned,FBR,,2041,,128.2,Rosenergoatom,Reftinskaya,BN-1200,ru-reftinskaya-1,RUS,Russia and Central Asia,57.09,61.68,,,"Russia's 2024 power plan lists one fast reactor of 1,255 MW here for 2041 without naming the design. The World Nuclear Association lists it as a BN-1200."
+Siberian 1,1180,Russia,planned,FBR,,2041,,128.2,Rosenergoatom,Siberian (Irkutsk region),BN-1200,ru-siberian-1,RUS,Russia and Central Asia,57.37,106,,,"In Russia's General Scheme for power facilities to 2042 (order 4153-r, 30 Dec 2024); year is the scheme's. The scheme says only 'fast reactor' (RBN); WNA lists the unit as a BN-1200."
+Bugey 6,1551,France,planned,PWR,,2042,,206.5,EDF,Bugey,EPR2,fr-bugey-6,FRA,Europe,45.8,5.267,,,"The start year is an estimate: the six units are scheduled between 2038 and 2043, 12-18 months apart."
+Khabarovsk 2,564,Russia,planned,PWR,,2042,,125.7,Rosenergoatom,Khabarovsk,VVER-S-600,ru-khabarovsk-2,RUS,Russia and Central Asia,50.72,136.63,,,Russia's 2024 power plan has unit 1 in 2041 and unit 2 in 2042. Rosatom's draft plan of April 2026 has 2037 and 2039.
+Siberian 2,1180,Russia,planned,FBR,,2042,,128.2,Rosenergoatom,Siberian (Irkutsk region),BN-1200,ru-siberian-2,RUS,Russia and Central Asia,57.37,106,,,"In Russia's General Scheme for power facilities to 2042 (order 4153-r, 30 Dec 2024); year is the scheme's. The scheme says only 'fast reactor' (RBN); WNA lists the unit as a BN-1200."
+Bugey 7,1551,France,planned,PWR,,2043,,206.5,EDF,Bugey,EPR2,fr-bugey-7,FRA,Europe,45.8,5.267,,,Last of the six EPR2 units; the programme schedule runs from 2038 to 2043 (AFP).
+Bohai Shipyard FNPP,56,China,planned,SMR-PWR,,,,10.4,CGN,Bohai Shipyard (floating),ACPR50S (floating),cn-bohai-shipyard-fnpp,CHN,China,40.72,121.02,,,"A floating demonstration unit that has been listed as planned for years, with no date. CGN received a site permit in November 2026 for another floating reactor platform, Huakun One, at Taipingling."
+Bushehr 3,974,Iran,construction,PWR,2024,,,158.6,Nuclear Power Production and Development Co. of Iran,Bushehr,VVER V-528,ir-bushehr-3,IRN,Other Asia and Middle East,28.831,50.887,,,PRIS records first concrete 2024-04-25; WNA still classes the unit as 'planned'. Work disrupted by military conflict from March 2026.
+Carem25,25,Argentina,construction,SMR-PWR,2015,,,2.8,Comision Nacional de Energia Atomica,Atucha (CAREM),CAREM Prototype (Integrated-PWR),ar-carem25,ARG,South America,-33.967,-59.211,,,Construction suspended (WNA).
+Changjiang SMR 2,100,China,planned,SMR-PWR,,,,18.5,CNNC,Changjiang,ACP100 (Linglong One),cn-changjiang-smr-2,CHN,China,19.46,108.89,,,WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model.
+Chutka 1,630,India,planned,PHWR,,,,96,NPCIL,Chutka,PHWR-700,in-chutka-1,IND,Other Asia and Middle East,22.781,80.09,,,Capacity is the design value for this model.
+Chutka 2,630,India,planned,PHWR,,,,96,NPCIL,Chutka,PHWR-700,in-chutka-2,IND,Other Asia and Middle East,22.781,80.09,,,Capacity is the design value for this model.
+Darkhovin,338,Iran,planned,PWR,,,,55,AEOI,Darkhovin,IR-360,ir-darkhovin,IRN,Other Asia and Middle East,30.707,48.38,,,Indigenous 360 MWe PWR; status opaque.
+Darlington SMR 1,300,Canada,construction,SMR-BWR,2026,,,46.8,Ontario Power Generation,Darlington,BWRX-300,ca-darlington-smr-1,CAN,North America,43.867,-78.724,,,"OPG said in November 2026 that the unit will miss its October 2030 target. It expects to finish a review of cost and schedule by mid-2027, so no date is given. First grid-scale small reactor in a G7 country."
+Gorakhpur 3,630,India,planned,PHWR,,,,96,NPCIL,Gorakhpur (Haryana),PHWR-700,in-gorakhpur-3,IND,Other Asia and Middle East,29.45,75.68,,,Capacity is the design value for this model.
+Gorakhpur 4,630,India,planned,PHWR,,,,96,NPCIL,Gorakhpur (Haryana),PHWR-700,in-gorakhpur-4,IND,Other Asia and Middle East,29.45,75.68,,,Capacity is the design value for this model.
+Haixing 1,1161,China,planned,PWR,,,,195.8,CNNC & Huadian,Haixing,CAP1000,cn-haixing-1,CHN,China,38.14,117.48,,,WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model.
+Haixing 2,1161,China,planned,PWR,,,,195.8,CNNC & Huadian,Haixing,CAP1000,cn-haixing-2,CHN,China,38.14,117.48,,,WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model.
+Huaneng Xiapu 5,1116,China,planned,PWR,,,,188.2,Huaneng & CNNC,Xiapu,Hualong One (HPR1000),cn-huaneng-xiapu-5,CHN,China,26.804,120.155,,,WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model.
+Huaneng Xiapu 6,1116,China,planned,PWR,,,,188.2,Huaneng & CNNC,Xiapu,Hualong One (HPR1000),cn-huaneng-xiapu-6,CHN,China,26.804,120.155,,,WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model.
+Jizzakh 2,52,Uzbekistan,planned,SMR-PWR,,,,9.7,Uzatom,Jizzakh (Farish),RITM-200N,uz-jizzakh-2,UZB,Russia and Central Asia,40.583,67.333,,,WNA calls it Jizzakh SMR-2.
+Kalpakkam FBR 1,470,India,planned,FBR,,,,43.4,BHAVINI,Kalpakkam (Madras),"FBR (500 MWe, PFBR follow-on)",in-kalpakkam-fbr-1,IND,Other Asia and Middle East,12.553,80.174,,,Follow-on fast breeders to the PFBR.
+Kalpakkam FBR 2,470,India,planned,FBR,,,,43.4,BHAVINI,Kalpakkam (Madras),"FBR (500 MWe, PFBR follow-on)",in-kalpakkam-fbr-2,IND,Other Asia and Middle East,12.553,80.174,,,Follow-on fast breeders to the PFBR.
+Khmelnitski 3,1035,Ukraine,construction,PWR,1986,,,124.4,Energoatom,Khmelnytskyi,VVER,ua-khmelnitski-3,UKR,Europe,50.303,26.643,,,Construction suspended since 1990 (WNA).
+Khmelnitski 4,1035,Ukraine,construction,PWR,1987,,,124.4,Energoatom,Khmelnytskyi,VVER,ua-khmelnitski-4,UKR,Europe,50.303,26.643,,,Construction suspended since 1990 (WNA).
+Khmelnitski 5,1117,Ukraine,planned,PWR,,,,134.2,Energoatom,Khmelnytskyi,AP1000,ua-khmelnitski-5,UKR,Europe,50.301,26.649,,,Timing unknown (war). Capacity is the design value for this model.
+Khmelnitski 6,1117,Ukraine,planned,PWR,,,,134.2,Energoatom,Khmelnytskyi,AP1000,ua-khmelnitski-6,UKR,Europe,50.301,26.649,,,Timing unknown (war). Capacity is the design value for this model.
+Long Mott 1,85,United States,planned,SMR-HTGR,,,,18.3,X-energy / Long Mott Energy (Dow),Long Mott (Dow Seadrift),Xe-100,us-long-mott-1,USA,North America,28.51,-96.77,,,"One of four reactors planned for Dow's Seadrift site. The construction permit was issued on 9 November 2026, and Texas granted up to $116 million in December. Dow expects a first decision on building in 2027."
+Long Mott 2,85,United States,planned,SMR-HTGR,,,,18.3,X-energy / Long Mott Energy (Dow),Long Mott (Dow Seadrift),Xe-100,us-long-mott-2,USA,North America,28.51,-96.77,,,"One of four reactors planned for Dow's Seadrift site. The construction permit was issued on 9 November 2026, and Texas granted up to $116 million in December. Dow expects a first decision on building in 2027."
+Long Mott 3,85,United States,planned,SMR-HTGR,,,,18.3,X-energy / Long Mott Energy (Dow),Long Mott (Dow Seadrift),Xe-100,us-long-mott-3,USA,North America,28.51,-96.77,,,"One of four reactors planned for Dow's Seadrift site. The construction permit was issued on 9 November 2026, and Texas granted up to $116 million in December. Dow expects a first decision on building in 2027."
+Long Mott 4,85,United States,planned,SMR-HTGR,,,,18.3,X-energy / Long Mott Energy (Dow),Long Mott (Dow Seadrift),Xe-100,us-long-mott-4,USA,North America,28.51,-96.77,,,"One of four reactors planned for Dow's Seadrift site. The construction permit was issued on 9 November 2026, and Texas granted up to $116 million in December. Dow expects a first decision on building in 2027."
+Lufeng 3,1161,China,planned,PWR,,,,195.8,CGN,Lufeng,CAP1000,cn-lufeng-3,CHN,China,22.75,115.8,,,WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model.
+Lufeng 4,1161,China,planned,PWR,,,,195.8,CGN,Lufeng,CAP1000,cn-lufeng-4,CHN,China,22.75,115.8,,,WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model.
+Mahi Banswara 1,630,India,planned,PHWR,,,,96,NPCIL / NTPC (ASHVINI JV),Mahi Banswara,PHWR-700,in-mahi-banswara-1,IND,Other Asia and Middle East,23.529,74.591,,,Capacity is the design value for this model.
+Mahi Banswara 2,630,India,planned,PHWR,,,,96,NPCIL / NTPC (ASHVINI JV),Mahi Banswara,PHWR-700,in-mahi-banswara-2,IND,Other Asia and Middle East,23.529,74.591,,,Capacity is the design value for this model.
+Mahi Banswara 3,630,India,planned,PHWR,,,,96,NPCIL / NTPC (ASHVINI JV),Mahi Banswara,PHWR-700,in-mahi-banswara-3,IND,Other Asia and Middle East,23.529,74.591,,,Capacity is the design value for this model.
+Mahi Banswara 4,630,India,planned,PHWR,,,,96,NPCIL / NTPC (ASHVINI JV),Mahi Banswara,PHWR-700,in-mahi-banswara-4,IND,Other Asia and Middle East,23.529,74.591,,,Capacity is the design value for this model.
+Ohma,1328,Japan,construction,BWR,2010,,,203.3,"Electric Power Development Co., Ltd.",Ohma,ABWR,jp-ohma,JPN,Other Asia and Middle East,41.507,140.909,,,"Construction suspended/slow since 2011; NRA review continuing, operation date undecided (WNA)."
+Paks II-2,1114,Hungary,planned,PWR,,,,186.1,MVM Paks II,Paks II,VVER-1200,hu-paks-ii-2,HUN,Europe,46.572,18.854,,,"Second Paks II unit (PRIS will call it Paks 6). WNA lists first power 2032, which is the unit-1 date; no separate unit-2 date published. Capacity is the design value for this model."
+Point Lepreau ARC-100,94,Canada,planned,SMR-FBR,,,,14.7,NB Power,Point Lepreau,ARC-100 (sodium-cooled fast reactor),ca-point-lepreau-arc-100,CAN,North America,45.068,-66.455,,,NB Power's 2026 plan has no small reactors in its main scenarios and assumes new nuclear by 2039 or 2040. The site licence application of June 2023 is waiting for more documents from NB Power.
+Ringhals (Varo) SMR 2,470,Sweden,planned,SMR-PWR,,,,71.2,Videberg Kraft (Vattenfall),Ringhals,Rolls-Royce SMR,se-ringhals-varo-smr-2,SWE,Europe,57.259,12.111,,,"The second of three Rolls-Royce SMRs planned next to Ringhals. The operator dates only the first unit, in the mid-2030s at the earliest."
+Ringhals (Varo) SMR 3,470,Sweden,planned,SMR-PWR,,,,71.2,Videberg Kraft (Vattenfall),Ringhals,Rolls-Royce SMR,se-ringhals-varo-smr-3,SWE,Europe,57.259,12.111,,,"The third of three Rolls-Royce SMRs planned next to Ringhals. The operator dates only the first unit, in the mid-2030s at the earliest."
+San'ao 5,1116,China,planned,PWR,,,,188.2,CGN,San'ao,Hualong One (HPR1000),cn-san-ao-5,CHN,China,27.201,120.518,,,WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model.
+San'ao 6,1116,China,planned,PWR,,,,188.2,CGN,San'ao,Hualong One (HPR1000),cn-san-ao-6,CHN,China,27.201,120.518,,,WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model.
+Shidaowan 3,1116,China,planned,PWR,,,,188.2,China Huaneng & CNNC,Shidaowan,Hualong One (HPR1000),cn-shidaowan-3,CHN,China,36.979,122.531,,,WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model.
+Shidaowan 4,1116,China,planned,PWR,,,,188.2,China Huaneng & CNNC,Shidaowan,Hualong One (HPR1000),cn-shidaowan-4,CHN,China,36.979,122.531,,,WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model.
+Tarapur BSMR,207,India,planned,SMR-PWR,,,,43,NPCIL,Tarapur,BSMR-200 (Bharat Small Modular Reactor),in-tarapur-bsmr,IND,Other Asia and Middle East,19.834,72.657,,,A demonstration small reactor. The government said in August 2026 that the Atomic Energy Commission had approved Tarapur as the site. Building should take 60 to 72 months from financial approval.
+Wloclawek 2,300,Poland,planned,SMR-BWR,,,,56,Orlen Synthos Green Energy,Wloclawek,BWRX-300,pl-wloclawek-2,POL,Europe,52.65,19.05,,,WNA: construction start targeted 2028; no firm operation date. Capacity is the design value for this model.
+Wloclawek 3,300,Poland,planned,SMR-BWR,,,,56,Orlen Synthos Green Energy,Wloclawek,BWRX-300,pl-wloclawek-3,POL,Europe,52.65,19.05,,,WNA: construction start targeted 2028; no firm operation date. Capacity is the design value for this model.
+Wloclawek 4,300,Poland,planned,SMR-BWR,,,,56,Orlen Synthos Green Energy,Wloclawek,BWRX-300,pl-wloclawek-4,POL,Europe,52.65,19.05,,,WNA: construction start targeted 2028; no firm operation date. Capacity is the design value for this model.
+Xianning 1,1161,China,planned,PWR,,,,195.8,CGN,Xianning,CAP1000,cn-xianning-1,CHN,China,29.66,114.67,,,"Inland site, stalled since 2011 moratorium on inland plants. WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model."
+Xianning 2,1161,China,planned,PWR,,,,195.8,CGN,Xianning,CAP1000,cn-xianning-2,CHN,China,29.66,114.67,,,"Inland site, stalled since 2011 moratorium on inland plants. WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model."
+Xiapu HTR,600,China,planned,HTGR,,,,88.9,Huaneng,Xiapu,HTR-PM600,cn-xiapu-htr,CHN,China,26.804,120.155,,,WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model.
+Xin'an 1,1116,China,planned,PWR,,,,188.2,CNNC,Xin'an,Hualong One 2.0 (HPR1000),cn-xin-an-1,CHN,China,36.658,120.988,,,"The regulator approved the site on 17 November 2026. The owner said on 28 October that the project itself was not yet approved, so there is no date. Net output is the design's nominal value."
+Xin'an 2,1116,China,planned,PWR,,,,188.2,CNNC,Xin'an,Hualong One 2.0 (HPR1000),cn-xin-an-2,CHN,China,36.658,120.988,,,"The regulator approved the site on 17 November 2026. The owner said on 28 October that the project itself was not yet approved, so there is no date. Net output is the design's nominal value."
+Xin'an HTR-PM600 1,600,China,construction,HTGR,2024,,,88.9,CNNC,Xin'an,HTR-PM600,cn-xin-an-htr-pm600-1,CHN,China,36.658,120.988,,,Not in PRIS. WNA dates construction from satellite imagery ('official first concrete yet to be confirmed and may be significantly earlier'). Coordinates approximate.
+Xin'an HTR-PM600 2,600,China,construction,HTGR,2024,,,88.9,CNNC,Xin'an,HTR-PM600,cn-xin-an-htr-pm600-2,CHN,China,36.658,120.988,,,Not in PRIS. WNA dates construction from satellite imagery ('official first concrete yet to be confirmed and may be significantly earlier'). Coordinates approximate.
+Zhuanghe 3,1116,China,planned,PWR,,,,188.2,CNNC & Datang,Zhuanghe,Hualong One (HPR1000),cn-zhuanghe-3,CHN,China,39.69,122.97,,,WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model.
+Zhuanghe 4,1116,China,planned,PWR,,,,188.2,CNNC & Datang,Zhuanghe,Hualong One (HPR1000),cn-zhuanghe-4,CHN,China,39.69,122.97,,,WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model.
+Zhuanghe 5,1116,China,planned,PWR,,,,188.2,CNNC & Datang,Zhuanghe,Hualong One (HPR1000),cn-zhuanghe-5,CHN,China,39.69,122.97,,,WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model.
+Zhuanghe 6,1116,China,planned,PWR,,,,188.2,CNNC & Datang,Zhuanghe,Hualong One (HPR1000),cn-zhuanghe-6,CHN,China,39.69,122.97,,,WNA 'planned' but no State Council approval recorded yet; timing unknown. Capacity is the design value for this model.

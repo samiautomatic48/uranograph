@@ -18,16 +18,27 @@ Units: tU is tonnes of uranium metal. One tU is 2599.8 lb of U3O8, so 1 million 
 ## Pages
 
 - [Countries](https://uranograph.com/countries/): Uranium mined, reactors running and uranium needed in every country, with a page for each.
+- [Compare](https://uranograph.com/compare/): Any two countries side by side: uranium mined each year, reactors running, being built and planned, uranium needed, and build times.
 - [Reactors](https://uranograph.com/reactors/): Reactors by country, every unit under construction, and every running and planned unit, as plain tables.
-- [Mines](https://uranograph.com/mines/): Mine production by country and every uranium mine and project with owner, status, output and planned start.
+- [Stations](https://uranograph.com/stations/): Every nuclear power station that is running, idle, being built or planned, with a page for each.
+- [Build times](https://uranograph.com/build-times/): How long reactors take from first concrete to the grid, by decade and by country.
+- [Mines](https://uranograph.com/mines/): Mine production by country and 146 uranium mines and projects with owner, status, output and planned start.
+- [Owners](https://uranograph.com/owners/): Uranium mine output by owner, today and if every plan were built, with the states behind the companies and the share that is not known.
+- [Fuel plants](https://uranograph.com/plants/): The world's uranium conversion, enrichment and fuel plants on a map, each country's share, and capacity against what reactors need in a year.
 - [Balance](https://uranograph.com/balance/): Reactor need against modelled mine output and secondary supply, year by year to the model horizon.
 - [Price](https://uranograph.com/price/): The latest cited spot and long-term price, the IMF monthly series, US delivered prices, and conversion and enrichment.
-- [Facts](https://uranograph.com/facts/): Sourced facts about uranium and the fuel cycle, and nuclear power sources from smallest to largest.
+- [Film](https://uranograph.com/film/): A 90-second film of every nuclear power reactor joining the grid and closing since 1954, with starts, closures and running reactors by decade.
+- [Follow a pound](https://uranograph.com/pound/): One pound of U3O8 followed gram by gram from rock to fuel, electricity and storage, in eight drawings.
+- [Your lifetime](https://uranograph.com/you/): Give a birth year and a country: reactors started and shut down since, uranium mined, and the uranium a home would have used.
+- [Daily puzzle](https://uranograph.com/play/): A daily puzzle: find the uranium mine or power station on the globe in five tries.
+- [Hold it at critical](https://uranograph.com/play/reactor/): A toy about how a nuclear reactor stays steady: slide the control rods and hold the power on the band for 60 seconds.
+- [Which is more?](https://uranograph.com/play/higher/): A streak game with real numbers: pick the bigger of two mines, countries, power stations or reactors.
 - [Calculator](https://uranograph.com/calculator/): Uranium for a reactor, the cheapest enrichment tails, uranium for a home or data center, and unit conversion.
-- [Build times](https://uranograph.com/build-times/): How long reactors take from first concrete to the grid, by decade and by country.
-- [Play](https://uranograph.com/play/): A daily puzzle: find the uranium mine or power station on the globe in five tries.
+- [Facts](https://uranograph.com/facts/): Sourced facts about uranium and the fuel cycle, and nuclear power sources from smallest to largest.
+- [Words](https://uranograph.com/words/): Uranium and nuclear fuel terms in one or two plain sentences each, with sources, a link to each term and one drawing of the whole chain.
+- [Data](https://uranograph.com/data/): Every table on the site as CSV, JSON and Excel, with each column explained, the licence and how to cite it.
 - [Changes](https://uranograph.com/changes/): What changed in each monthly issue: prices, reactors, mines and the main news.
-- One page per country, for example https://uranograph.com/countries/kazakhstan/, and one per major mine, for example https://uranograph.com/mines/cigar-lake/. All of them are in https://uranograph.com/sitemap.xml.
+- One page per country, for example https://uranograph.com/countries/kazakhstan/, one per major mine, for example https://uranograph.com/mines/cigar-lake/, and one per power station, listed at https://uranograph.com/stations/. All of them are in https://uranograph.com/sitemap.xml.
 - [RSS feed](https://uranograph.com/feed.xml): what changed, one item per monthly issue.
 
 ## How the numbers are made
@@ -39,8 +50,10 @@ Units: tU is tonnes of uranium metal. One tU is 2599.8 lb of U3O8, so 1 million 
 
 ## Data
 
+Flat CSV and JSON versions are at https://uranograph.com/data/, with every column explained in https://uranograph.com/data/csv/columns.csv.
+
 - [reactors](https://uranograph.com/data/reactors.json): Every power reactor unit: name, country, coordinates, status, type, net MWe, grid-connection and shutdown years, and modelled annual uranium need (req, tU).
-- [mines](https://uranograph.com/data/mines.json): Every uranium mine and project: owners, method, status, coordinates, production by year (tU), capacity, planned start, ramp and planned output.
+- [mines](https://uranograph.com/data/mines.json): Uranium mines and projects, working, idle, planned and some closed: owners, method, status, coordinates, production by year (tU), capacity, planned start, ramp and planned output.
 - [production by country](https://uranograph.com/data/production_by_country.json): Mine production by country and year, 2007 onward (tU). OECD-NEA/IAEA Red Book, CC BY 4.0, plus the latest year summed from listed mines.
 - [prices](https://uranograph.com/data/prices.json): Uranium price series: IMF monthly average and EIA annual delivered price (USD per lb U3O8), the latest cited spot and long-term prices, and conversion and enrichment prices.
 - [outlook](https://uranograph.com/data/outlook.json): Published outlooks: Red Book production scenarios, World Nuclear Association 2040 demand scenarios, US utility uncovered requirements, inventories and origins of US purchases.
@@ -52,6 +65,12 @@ Units: tU is tonnes of uranium metal. One tU is 2599.8 lb of U3O8, so 1 million 
 - [companies](https://uranograph.com/data/companies.json): Listed uranium and nuclear-fuel companies: tickers, role in the fuel chain, filing venues.
 - [filings](https://uranograph.com/data/filings.json): Recent regulatory filings by those companies, with links.
 - [news](https://uranograph.com/data/news.json): The month's news: headline, source, date, link and a one-line summary.
+- [owners](https://uranograph.com/data/owners.json): Uranium output by owner: each owner's percentage of every mine times that mine's output, for the latest full year and for planned output.
+- [fuel cycle plants](https://uranograph.com/data/fuel_cycle_plants.json): Uranium conversion, enrichment and fuel plants: operator, coordinates, capacity, range, kind of figure, year and source.
+- [words](https://uranograph.com/data/words.json): Uranium and nuclear fuel terms: plain definition, other names, related search words, place in the fuel chain, address and sources.
+- [build times](https://uranograph.com/data/build_times.json): Every finished power reactor with the year construction started, the year it joined the grid and the years between.
+- [film](https://uranograph.com/data/film.json): What the film at /film/ needs: every reactor with its first grid day, closing day and long stops, and the film clock and camera path.
+- [atlas](https://uranograph.com/data/atlas.json): The month in one compact file: mines, reactors, countries and the balance by year. It is what the optional API and assistant tools read.
 - [changes](https://uranograph.com/data/changes.json): What changed since the previous issue: prices, reactor and mine status, and the main news.
 - [scale](https://uranograph.com/data/scale.json): Nuclear power sources from microwatt batteries to the largest plants (watts).
 - [facts](https://uranograph.com/data/facts.json): Sourced facts about uranium and the fuel cycle.

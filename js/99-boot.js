@@ -51,7 +51,9 @@
     });
     // links such as /#at-cigar-lake turn the globe to that mine and open its card
     const at = /^#at-([a-z0-9-]+)$/.exec(location.hash);
-    if (at) { const m = (U.data.mines || []).find((x) => x.id === at[1]); if (m && U.globe && U.globe.focus) safe('focus', () => { window.scrollTo(0, 0); U.globe.focus(m); }); }
+    if (at) { const m = (U.data.mines || []).find((x) => x.id === at[1]); if (m && U.globe && U.globe.focus) safe('focus', () => { window.scrollTo(0, 0); U.globe.focus(m); });
+      const key = (x) => (x.iso2 + '-' + x.key.split('|')[1]).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      const st = !m && U.model.sites.find((x) => key(x) === at[1]); if (st && U.globe && U.globe.focus) safe('focus', () => { window.scrollTo(0, 0); U.globe.focus(st); }); }
     document.documentElement.setAttribute('data-ready', '1');
   });
 })();

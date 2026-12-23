@@ -675,6 +675,18 @@ table.data td small { color: var(--ink-3); margin-left: 4px; }
 @media (max-width: 699px) { .strip { grid-template-columns: minmax(0, 1fr) 3rem; gap: 0 var(--s3); padding-top: 6px; } .strip__l { grid-column: 1 / -1; padding: 0; justify-content: flex-start; } .strip--x .strip__l { display: none; } }
 .twocol { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s5); } @media (min-width: 900px) { .twocol { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
+/* home: play, watch, compare */
+.explore__in { display: grid; gap: var(--s5); margin-top: var(--s4); } @media (min-width: 900px) { .explore__in { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); } }
+.explore__film { position: relative; display: block; overflow: hidden; border-radius: 6px; background: var(--plate); color: var(--plate-ink); text-decoration: none; }
+.explore__film img { display: block; width: 100%; height: 100%; min-height: 240px; object-fit: cover; } .explore__film span { position: absolute; left: var(--s4); bottom: var(--s4); right: var(--s4); display: grid; gap: 2px; }
+@media (min-width: 900px) { .explore__film img { position: absolute; inset: 0; } } @media (max-width: 599px) { .explore__film img { aspect-ratio: 4 / 3; min-height: 0; } .explore__list a { display: grid; gap: 1px; } }
+.explore b { font-weight: 620; font-size: 1.12rem; letter-spacing: -0.01em; } .explore i { font-style: normal; font-size: var(--t-small); } .explore__film i { color: var(--plate-ink-2); }
+.explore__list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); } .explore__list li { border-bottom: 1px solid var(--rule-2); }
+.explore__list a { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 var(--s4); padding: 11px 0; min-height: 44px; color: var(--ink); text-decoration: none; } .explore__list i { color: var(--ink-2); }
+.explore a:hover b, .explore a:focus-visible b { text-decoration: underline; text-underline-offset: 3px; }
+.play__more { display: flex; flex-wrap: wrap; gap: var(--s3); margin-top: var(--s5); } .play__more .btn { min-height: 44px; }
+.foot__pages > p { max-width: none; flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s2) var(--s4); } .foot__pages .label { min-width: 8.5rem; }
+
 /* share: the code to embed a chart */
 .fig__tools { flex-wrap: wrap; }
 .embedbox { margin-top: var(--s3); display: grid; gap: var(--s2); justify-items: start; padding: var(--s4); border: 1px solid var(--rule); background: var(--paper-2); }

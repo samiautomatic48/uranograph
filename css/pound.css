@@ -1,0 +1,138 @@
+/* "Follow a pound" (site/pound/). Still version first: eight drawings in a grid, which is also what you get without
+   JavaScript, in print and with reduced motion. The .trip--live rules at the end turn it into one pinned drawing. */
+
+/* ---------- the plate ---------- */
+.trip { margin-inline: calc(50% - 50vw); padding: var(--s5) max(var(--gutter-l), calc(50vw - var(--page) / 2 + var(--gutter-l))) var(--s7); overflow: visible; scroll-margin-top: calc(var(--top, 57px) - 72px); } /* a link to it stops right under the page header; 72px is the scroll-padding-top in app.css */
+.trip__key { display: flex; flex-wrap: wrap; gap: 4px var(--s5); font-size: var(--t-small); color: var(--plate-ink-2); }
+.trip__key span { display: inline-flex; align-items: center; gap: 7px; }
+.trip .k { width: 9px; height: 9px; border-radius: 50%; flex: none; }
+.trip .k--u { background: var(--glow-supply); }
+.trip .k--o { background: var(--plate-ink-2); }
+.trip .k--t { background: var(--supply-3); }
+.trip .k--b { background: var(--glow-demand); }
+
+.trip__steps { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s7) var(--s6); margin-top: var(--s5); }
+@media (min-width: 640px) { .trip__steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .trip__steps { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.trip__step { min-width: 0; border-top: 1px solid var(--plate-rule); padding-top: var(--s3); }
+.trip__art { width: 100%; height: auto; overflow: hidden; }
+.trip__text h2 { font-size: 1.6rem; line-height: 1.05; font-weight: 640; letter-spacing: -0.02em; font-variation-settings: "wdth" 108; color: var(--plate-ink); }
+.trip__text h2 .label { display: block; margin-bottom: 8px; font-weight: 400; }
+.trip__text p { margin-top: var(--s2); font-family: var(--f-serif); font-size: 1.125rem; line-height: 1.36; color: var(--plate-ink-2); text-wrap: pretty; max-width: 34ch; }
+.trip__num { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s4); margin-top: var(--s4); }
+.trip__num dt { font-family: var(--f-mono); font-variation-settings: "wdth" 75; font-size: 10px; letter-spacing: 0.02em; text-transform: uppercase; color: var(--plate-ink-3); }
+.trip__num dd { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--plate-ink); }
+
+/* ---------- line art. --z is how far the drawing is scaled, so lines keep their printed weight ---------- */
+.trip svg path, .trip svg circle { fill: none; stroke: var(--plate-ink); stroke-linecap: round; stroke-linejoin: round; }
+.trip svg .p1 { stroke-width: calc(1.6px / var(--z, 1)); }
+.trip svg .p2 { stroke-width: calc(1px / var(--z, 1)); }
+.trip svg .p3 { stroke-width: calc(0.7px / var(--z, 1)); stroke: var(--plate-ink-3); }
+.trip svg .pf { fill: var(--glow-supply); stroke: none; }
+.trip svg .pr { stroke: var(--glow-demand); stroke-width: calc(1.2px / var(--z, 1)); }
+.trip svg .ps { stroke: var(--glow-demand); stroke-width: calc(1.4px / var(--z, 1)); }
+.trip svg .pm { stroke: var(--plate-ink-3); stroke-width: calc(1px / var(--z, 1)); }
+.trip svg .pm.on, .trip__art .pm { fill: var(--plate-ink); stroke: var(--plate-ink); }
+.trip svg .pw { fill: var(--glow-supply); stroke: none; }
+.trip svg [data-lit] { stroke: var(--glow-supply); }
+.trip svg [data-p="pulse"] { stroke: var(--glow-demand); stroke-width: calc(1.8px / var(--z, 1)); }
+.trip svg text { fill: var(--plate-ink-2); text-anchor: middle; font-family: var(--f-mono); font-variation-settings: "wdth" 87.5; font-size: max(calc(10px / var(--z, 1)), min(12px, calc(15px / var(--z, 1)))); letter-spacing: 0.02em; }
+.trip .trip__art text { font-size: 15px; } .trip .trip__art .pt--b { font-size: 16px; } .trip .trip__art .pd { font-size: 92px; }
+.trip svg .pt--b { font-size: max(calc(11px / var(--z, 1)), min(14px, calc(18px / var(--z, 1)))); fill: var(--plate-ink); }
+.trip svg .pt--e { text-anchor: end; }
+.trip svg .pt--s { text-anchor: start; }
+.trip svg .pd { font-family: var(--f-display); font-weight: 900; font-size: 92px; letter-spacing: 0; fill: var(--plate-ink); }
+/* dots are zero-length strokes with round ends, one per gram */
+.trip svg .dg { stroke: var(--plate-ink-3); }
+.trip svg .du { stroke: var(--glow-supply); }
+.trip svg .do { stroke: var(--plate-ink-2); }
+.trip svg .dt { stroke: var(--supply-3); }
+.trip svg .db { stroke: var(--glow-demand); }
+.trip__art .live { display: none; }
+/* lines draw themselves in: --d runs from 0 to 1 */
+.trip__view .is-drawing path { stroke-dasharray: 1 2; stroke-dashoffset: calc(1 - var(--d, 1)); }
+.trip__view .is-drawing path[data-dash] { stroke-dasharray: 2 7; stroke-dashoffset: 0; opacity: var(--d, 1); }
+.trip__view .is-drawing :is(text, circle, rect) { opacity: var(--d, 1); }
+
+/* ---------- the pinned version. site/js/pound.js adds .trip--live, plus --wide (words beside the drawing) or not
+   (words under it), and --short on small phones ---------- */
+.trip--live { --band: 11.75rem; padding-block: 0; }
+.trip--live > .trip__key, .trip--live .trip__art { display: none; }
+.trip--live .trip__steps { display: block; margin-top: calc(-1 * var(--band)); }
+.trip--live .trip__step { border: 0; padding: 0; height: calc(var(--h) * 100svh); }
+.trip--live .trip__text { position: sticky; top: calc(100svh - var(--band)); min-height: var(--band); padding-top: var(--s4); }
+.trip--live .trip__num { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.trip__stage { position: sticky; top: var(--top, 57px); z-index: 2; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; height: calc(100svh - var(--top, 57px) - var(--band)); margin-bottom: var(--band); background: var(--plate); }
+.trip__view { position: relative; min-height: 0; margin-inline: calc(-1 * var(--gutter-l)) calc(-1 * var(--gutter-r)); clip-path: inset(0 -100vw); }
+.trip__view canvas, .trip__view svg { position: absolute; left: 0; top: 0; max-width: none; overflow: visible; }
+.trip__view canvas { width: 100%; height: 100%; }
+.trip__view .trip__key { position: absolute; z-index: 1; left: var(--gutter-l); top: 8px; transition: opacity 300ms ease; }
+.trip__view .trip__key span { background: var(--plate); box-shadow: 0 0 0 4px var(--plate); } /* lines and dots pass behind the key */
+.trip__view .trip__key span[hidden] { display: none; }
+
+/* step ruler: a jump link per step, with the trip so far drawn along it */
+.trip__ruler { position: relative; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); margin-inline: calc(-1 * var(--gutter-l)) calc(-1 * var(--gutter-r)); }
+.trip__ruler::before { content: ""; position: absolute; inset: auto 0 0; height: 1px; background: var(--plate-rule); }
+.trip__ruler i { position: absolute; left: 0; bottom: 0; width: 100%; height: 2px; background: var(--glow-supply); transform-origin: 0 50%; transform: scaleX(0); }
+.trip__ruler a { position: relative; display: flex; align-items: flex-end; justify-content: center; min-height: 44px; padding-bottom: 12px; text-decoration: none; font-family: var(--f-mono); font-variation-settings: "wdth" 75; font-size: 10px; text-transform: uppercase; white-space: nowrap; color: var(--plate-ink-3); }
+.trip__ruler a::after { content: ""; position: absolute; left: 50%; bottom: 0; width: 1px; height: 7px; background: var(--plate-ink-3); }
+.trip__ruler a[aria-current] { color: var(--plate-ink); }
+.trip__ruler a[aria-current]::after { height: 9px; background: var(--plate-ink); }
+.trip__ruler a:focus-visible { outline-offset: -3px; }
+.trip__ruler b { display: none; font-weight: 400; margin-left: 5px; }
+@media (hover: hover) and (pointer: fine) { .trip__ruler a:hover { color: var(--plate-ink); } }
+@media (min-width: 640px) { .trip__ruler b { display: inline; } .trip__ruler a { font-size: 11px; } }
+
+.trip__hud { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-block: 1px solid var(--plate-rule); }
+.trip__hud div { padding: 9px 0 8px 10px; border-left: 1px solid var(--plate-rule); min-width: 0; }
+.trip__hud div:first-child { border-left: 0; padding-left: 0; }
+.trip__hud span { display: block; font-family: var(--f-mono); font-variation-settings: "wdth" 75; font-size: 10px; letter-spacing: 0.02em; text-transform: uppercase; color: var(--plate-ink-3); white-space: nowrap; }
+.trip__hud b { display: block; margin-top: 2px; font-family: var(--f-display); font-weight: 900; font-size: clamp(1.3rem, 6.6vw, 1.9rem); line-height: 1; color: var(--plate-ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+@media (max-width: 359px) { .trip__hud span { font-size: 9px; letter-spacing: 0; } .trip__hud div { padding-left: 7px; } .trip__key { column-gap: var(--s4); } }
+
+.trip--wide { --band: 0px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 0 var(--s7); }
+.trip--wide .trip__steps { grid-area: 1 / 1; margin-top: 0; padding-top: calc(32svh - var(--top, 57px)); }
+.trip--wide .trip__stage { grid-area: 1 / 2; }
+.trip--wide .trip__steps { position: relative; z-index: 3; }
+.trip--wide .trip__text :is(h2, p) { width: fit-content; background: var(--plate); box-shadow: 0 0 0 10px var(--plate); } /* the big rock passes behind the words */
+.trip--wide .trip__text p { position: relative; }
+.trip--wide .trip__step { height: calc((var(--h) + 0.15) * 100svh); }
+.trip--wide .trip__text { top: 32svh; min-height: 56svh; padding-top: 0; }
+.trip--wide .trip__text h2 { font-size: clamp(1.8rem, 4.2vw, 4.2rem); line-height: 1; }
+.trip--wide .trip__text p { font-size: clamp(1.1rem, 1.6vw, 1.6rem); margin-top: var(--s4); }
+.trip--wide .trip__ruler, .trip--wide .trip__view { margin-inline: 0; }
+.trip--wide .trip__view .trip__key { left: 0; flex-direction: column; }
+.trip--wide .trip__hud { margin-bottom: var(--s3); }
+.trip--wide .trip__hud b { font-size: clamp(1.4rem, 3vw, 2.6rem); }
+.trip--wide .trip__hud span { font-size: 11px; }
+.trip--wide .trip__hud div:not(:first-child) { padding-left: var(--s4); }
+
+.trip--short { --band: 9.4rem; }
+.trip--short .trip__stage { grid-template-rows: minmax(0, 1fr) auto; }
+.trip--short .trip__ruler, .trip--short .trip__text h2 .label { display: none; }
+.trip--short .trip__text { padding-top: var(--s3); }
+.trip--short .trip__text h2 { font-size: 1.35rem; }
+.trip--short .trip__text p { font-size: 1.05rem; line-height: 1.3; margin-top: 5px; }
+.trip--short.trip--wide { --band: 0px; }
+.trip--short.trip--wide .trip__steps { padding-top: calc(24svh - var(--top, 57px)); }
+.trip--short.trip--wide .trip__text { top: 24svh; min-height: 70svh; }
+
+/* ---------- on paper: the still drawings, in ink ---------- */
+@media print {
+  .trip { --plate: var(--paper); --plate-ink: var(--ink); --plate-ink-2: var(--ink-2); --plate-ink-3: var(--ink-3); --plate-rule: var(--rule); --glow-supply: var(--supply); --glow-demand: var(--demand); print-color-adjust: exact; -webkit-print-color-adjust: exact; margin-inline: 0; padding-inline: 0; }
+  .trip__steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .trip__step, .went li { break-inside: avoid; }
+}
+
+/* ---------- where the pound went ---------- */
+.went { border-top: 1px solid var(--ink); }
+.went li { display: grid; gap: var(--s3); padding: var(--s4) 0; border-bottom: 1px solid var(--rule); align-items: center; }
+.went svg { height: auto; }
+.went p { display: grid; grid-template-columns: 5.4rem minmax(0, 1fr); align-items: baseline; color: var(--ink-2); }
+.went b { font-size: 1.5rem; font-weight: 640; letter-spacing: -0.02em; color: var(--ink); font-variant-numeric: tabular-nums; }
+.went path { stroke-linecap: round; fill: none; }
+.went .wt { stroke: var(--supply-3); } .went .wo { stroke: var(--neutral-mark); } .went .wu { stroke: var(--supply); } .went .wb { stroke: var(--demand); }
+@media (min-width: 720px) { .went li { grid-template-columns: 330px minmax(0, 1fr); gap: var(--s6); } }
+.went + .doc__p { margin-top: var(--s5); }
+.pound__how { margin: 0 0 var(--s5); }
