@@ -23,6 +23,7 @@ Units: tU is tonnes of uranium metal. One tU is 2599.8 lb of U3O8, so 1 million 
 - [Stations](https://uranograph.com/stations/): Every nuclear power station that is running, idle, being built or planned, with a page for each.
 - [Build times](https://uranograph.com/build-times/): How long reactors take from first concrete to the grid, by decade and by country.
 - [Mines](https://uranograph.com/mines/): Mine production by country and 146 uranium mines and projects with owner, status, output and planned start.
+- [Mine delays](https://uranograph.com/delays/): Start dates promised for uranium mines, restarts and expansions since 2000 against when they really started, each with its source.
 - [Owners](https://uranograph.com/owners/): Uranium mine output by owner, today and if every plan were built, with the states behind the companies and the share that is not known.
 - [Fuel plants](https://uranograph.com/plants/): The world's uranium conversion, enrichment and fuel plants on a map, each country's share, and capacity against what reactors need in a year.
 - [Balance](https://uranograph.com/balance/): Reactor need against modelled mine output and secondary supply, year by year to the model horizon.
@@ -69,6 +70,7 @@ Flat CSV and JSON versions are at https://uranograph.com/data/, with every colum
 - [owners](https://uranograph.com/data/owners.json): Uranium output by owner: each owner's percentage of every mine times that mine's output, for the latest full year and for planned output.
 - [fuel cycle plants](https://uranograph.com/data/fuel_cycle_plants.json): Uranium conversion, enrichment and fuel plants: operator, coordinates, capacity, range, kind of figure, year and source.
 - [words](https://uranograph.com/data/words.json): Uranium and nuclear fuel terms: plain definition, other names, related search words, place in the fuel chain, address and sources.
+- [delays](https://uranograph.com/data/delays.json): Uranium mines, restarts and expansions since 2000: the first start date given, the date given when building was decided, the real start, and a source for each.
 - [build times](https://uranograph.com/data/build_times.json): Every finished power reactor with the year construction started, the year it joined the grid and the years between.
 - [film](https://uranograph.com/data/film.json): What the film at /film/ needs: every reactor with its first grid day, closing day and long stops, and the film clock and camera path.
 - [atlas](https://uranograph.com/data/atlas.json): The month in one compact file: mines, reactors, countries and the balance by year. It is what the optional API and assistant tools read.
