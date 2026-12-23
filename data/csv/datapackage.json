@@ -689,8 +689,9 @@
    "as_of": "2026-12-22",
    "licenses": [
     {
-     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
-     "path": "https://uranograph.com/data/#mines"
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to Uranograph. Anything quoted from others stays theirs.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "sources": [
@@ -926,8 +927,9 @@
    "as_of": "2026-12-22",
    "licenses": [
     {
-     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
-     "path": "https://uranograph.com/data/#mines_output"
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to Uranograph. Anything quoted from others stays theirs.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "sources": [
@@ -1007,8 +1009,9 @@
    "as_of": "2026-12-22",
    "licenses": [
     {
-     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
-     "path": "https://uranograph.com/data/#mines_owners"
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to Uranograph. Anything quoted from others stays theirs.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "sources": [
@@ -1410,8 +1413,9 @@
    "as_of": "2026-12-22",
    "licenses": [
     {
-     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
-     "path": "https://uranograph.com/data/#mining_costs"
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to Uranograph. Anything quoted from others stays theirs.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "sources": [
@@ -1727,8 +1731,9 @@
    "as_of": "2026-11-20",
    "licenses": [
     {
-     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
-     "path": "https://uranograph.com/data/#funds_holdings"
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to Uranograph. Anything quoted from others stays theirs.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "sources": [
@@ -1791,8 +1796,9 @@
    "as_of": "2026-11-20",
    "licenses": [
     {
-     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
-     "path": "https://uranograph.com/data/#funds_latest"
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to Uranograph. Anything quoted from others stays theirs.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "sources": [
@@ -1896,8 +1902,9 @@
    "as_of": "2026-11-19",
    "licenses": [
     {
-     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
-     "path": "https://uranograph.com/data/#funds_etfs"
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to Uranograph. Anything quoted from others stays theirs.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "sources": [
@@ -2045,8 +2052,9 @@
    "as_of": "2026-12-22",
    "licenses": [
     {
-     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
-     "path": "https://uranograph.com/data/#filings"
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to Uranograph. Anything quoted from others stays theirs.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "sources": [
@@ -2129,8 +2137,9 @@
    "as_of": "2026-12-22",
    "licenses": [
     {
-     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
-     "path": "https://uranograph.com/data/#companies"
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to Uranograph. Anything quoted from others stays theirs.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "sources": [
@@ -2219,8 +2228,9 @@
    "as_of": "2026-12-22",
    "licenses": [
     {
-     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
-     "path": "https://uranograph.com/data/#events"
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to Uranograph. Anything quoted from others stays theirs.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "sources": [
@@ -2283,8 +2293,9 @@
    "as_of": "2026-12-22",
    "licenses": [
     {
-     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
-     "path": "https://uranograph.com/data/#changes"
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to Uranograph. Anything quoted from others stays theirs.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "sources": [
@@ -2343,8 +2354,9 @@
    "as_of": "2026-12-22",
    "licenses": [
     {
-     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
-     "path": "https://uranograph.com/data/#scale"
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to Uranograph. Anything quoted from others stays theirs.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "sources": [
@@ -2449,8 +2461,9 @@
    "as_of": "2026-12-22",
    "licenses": [
     {
-     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
-     "path": "https://uranograph.com/data/#facts"
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to Uranograph. Anything quoted from others stays theirs.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "sources": [
@@ -2533,8 +2546,9 @@
    "as_of": "2026-12-22",
    "licenses": [
     {
-     "title": "No licence set. Facts gathered from public documents. Credit Uranograph and the source named.",
-     "path": "https://uranograph.com/data/#sources"
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to Uranograph. Anything quoted from others stays theirs.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
     }
    ],
    "sources": [
