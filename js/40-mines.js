@@ -285,12 +285,11 @@
       const f = U.frame(cHost, w, h, mg);
       f.svg.setAttribute('aria-label', 'Uranium mine cost curve: cost per pound against cumulative annual output');
       const total = d3.sum(rows, (r) => r.out);
-      const need = M.demand(now, { firstCores: false }).tu;
       const P = U.data.prices && U.data.prices.cited;
       const refs = [];
       if (P && P.spot) refs.push({ v: P.spot.v, t: 'Spot ' + U.usd(P.spot.v, 0) });
       if (P && P.term) refs.push({ v: P.term.v, t: 'Term ' + U.usd(P.term.v, 0) });
-      const x = d3.scaleLinear().domain([0, U.toUnit(Math.max(total, costSt.scope === 'all' ? need * 1.02 : 0))]).range([0, f.iw]);
+      const x = d3.scaleLinear().domain([0, U.toUnit(total)]).range([0, f.iw]);
       const ymax = Math.max(d3.max(rows, (r) => r.c.v) || 0, d3.max(refs, (r) => r.v) || 0) * 1.12;
       const y = d3.scaleLinear().domain([0, ymax]).nice(5).range([f.ih, 0]);
       U.yGrid(f, y, y.ticks(5), (t) => '$' + t);
@@ -319,11 +318,6 @@
         f.g.appendChild(U.el('line', { x1: 0, x2: f.iw, y1: yy, y2: yy, stroke: 'var(--market)', 'stroke-width': 1.5 }));
         if (w >= 640) f.g.appendChild(U.el('text', { class: 'direct', x: f.iw + 10, y: yy, dy: '0.32em', text: r.t }));
       });
-      if (need && U.toUnit(need) <= x.domain()[1]) {
-        const nx = Math.round(x(U.toUnit(need))) + 0.5;
-        f.g.appendChild(U.el('line', { x1: nx, x2: nx, y1: 0, y2: f.ih, stroke: 'var(--demand)', 'stroke-width': 2 }));
-        f.g.appendChild(U.el('text', { class: 'direct', x: nx - 6, y: 8, 'text-anchor': 'end', text: 'Reactors need ' + U.fmtU(need) }));
-      }
       const withCost = rows.length, all = mines.filter((m) => M.bucketOf(m) === 'operating' && prodIn(m, LY) > 0).length;
       U.$('#cost-note').textContent = 'Costs are as each owner reports them, on different bases and in different years, so read the shape and not the decimals. ' + (costSt.scope === 'operating' ? withCost + ' of ' + all + ' producing mines publish a cost; the rest are left out, so the curve is shorter than real supply.' : 'New mines use the figure in their latest study.') + (refs.length ? ' Price lines are the latest month-end industry averages.' : '');
     }
@@ -339,7 +333,7 @@
       U.$('#cost-block').hidden = false;
       const askCost = U.responsive(U.$('#cost-chart'), costChart);
       U.$('#cost-controls').appendChild(U.seg('Show', [{ v: 'operating', t: 'Producing mines' }, { v: 'all', t: 'With restarts and new mines' }], costSt.scope, (v) => { costSt.scope = v; askCost(); costTable(); }));
-      U.legend(U.$('#cost-legend'), [{ t: 'Producing', c: 'var(--supply)' }, { t: 'Restart', c: 'var(--supply-2)' }, { t: 'New mine', c: 'var(--supply-3)' }, { t: 'Reactor need', c: 'var(--demand)', kind: 'line' }, { t: 'Price', c: 'var(--market)', kind: 'line' }]);
+      U.legend(U.$('#cost-legend'), [{ t: 'Producing', c: 'var(--supply)' }, { t: 'Restart', c: 'var(--supply-2)' }, { t: 'New mine', c: 'var(--supply-3)' }, { t: 'Price', c: 'var(--market)', kind: 'line' }]);
       costTable(); U.on('units', costTable);
     }
 

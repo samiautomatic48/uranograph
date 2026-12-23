@@ -55,5 +55,12 @@
       const key = (x) => (x.iso2 + '-' + x.key.split('|')[1]).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
       const st = !m && U.model.sites.find((x) => key(x) === at[1]); if (st && U.globe && U.globe.focus) safe('focus', () => { window.scrollTo(0, 0); U.globe.focus(st); }); }
     document.documentElement.setAttribute('data-ready', '1');
+    // a link to a section must land on it even though the charts above are still growing; stop as soon as the reader moves
+    const to = /^#[a-z][a-z0-9-]*$/i.test(location.hash) && !at && document.getElementById(location.hash.slice(1));
+    if (to) {
+      const go = () => to.scrollIntoView({ block: 'start', behavior: 'instant' }), ro = window.ResizeObserver && new ResizeObserver(go), stop = () => { if (ro) ro.disconnect(); };
+      go(); if (ro) ro.observe(document.body); setTimeout(stop, 6000);
+      ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach((e) => addEventListener(e, stop, { once: true, passive: true }));
+    }
   });
 })();

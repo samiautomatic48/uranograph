@@ -17,5 +17,6 @@
 {"issue":"2026-12","kind":"Correction","change":"Russia's planned reactors now follow the government's own 2024 plan, which moves several dates.","url":null},
 {"issue":"2026-12","kind":"Correction","change":"The mines table left the planned output column blank, and the scale drawing labelled milliwatts as MW. Both are fixed.","url":null},
 {"issue":"2026-12","kind":"Correction","change":"Every mine record and every reactor being built, planned or idle was checked again at its source, which led to 584 corrections to dates, capacities, owners, locations and notes.","url":null},
-{"issue":"2026-12","kind":"Correction","change":"The balance held today's mines at a flat rate. It now follows owners' own published plans by year where they exist, which lowers mine supply in 2035 by about 11,800 tU (31 million lb).","url":null}
+{"issue":"2026-12","kind":"Correction","change":"The balance held today's mines at a flat rate. It now follows owners' own published plans by year where they exist, which lowers mine supply in 2035 by about 11,800 tU (31 million lb).","url":null},
+{"issue":"2026-12","kind":"Correction","change":"Two mines, Qizilkok and Rosita, were counted twice in the balance. Mine supply in 2026 is about 1,300 tU (3 million lb) lower without the repeat.","url":null}
 ]

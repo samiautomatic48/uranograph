@@ -315,7 +315,7 @@ table.data thead th {
 .key { display: inline-block; width: 0.62em; height: 0.62em; border-radius: 50%; margin-right: 0.3em; vertical-align: 0.02em; background: var(--c); }
 .globe { position: relative; min-width: 0; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
 .globe[data-drag="1"] { cursor: grabbing; }
-.globe canvas { position: absolute; left: -16%; top: -10%; width: 132%; height: 120%; }
+.globe canvas { max-width: none; position: absolute; left: -16%; top: -10%; width: 132%; height: 120%; }
 .globe::before { content: ""; display: block; padding-top: 100%; }
 .globe__hint { position: absolute; left: 50%; bottom: 6px; transform: translateX(-50%); pointer-events: none; white-space: nowrap; transition: opacity 400ms ease; }
 .globe[data-touched="1"] .globe__hint { opacity: 0; }
@@ -634,6 +634,7 @@ table.data td small { color: var(--ink-3); margin-left: 4px; }
 .play__globe canvas { width: 100%; height: 100%; display: block; cursor: crosshair; border-radius: 50%; }
 .play__zoom { position: absolute; right: 0; bottom: 0; display: grid; gap: 6px; } .play__zoom .btn { font-size: 18px; width: 40px; height: 40px; }
 .play__side { display: grid; gap: var(--s4); align-content: start; } .play__side p { color: var(--plate-ink-2); }
+@media (max-width: 699px) { .play__side { display: flex; flex-direction: column; } .play__side .play__go { order: -1; } }
 .play__side > .label { display: flex; justify-content: space-between; }
 .play__clues, .play__tries { list-style: none; margin: 0; padding: 0; }
 .play__clues li { padding: 10px 0; border-top: 1px solid var(--plate-rule); font-family: var(--f-serif); font-size: 1.15rem; line-height: 1.35; color: var(--plate-ink); }

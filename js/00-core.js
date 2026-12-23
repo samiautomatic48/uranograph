@@ -420,8 +420,9 @@
     opts = opts || {};
     const out = { operating: 0, restart: 0, development: 0, proposed: 0, other: 0, total: 0, mines: 0, actual: false };
     (U.data.mines || []).forEach((m) => {
+      if (m.counted_in) return; // already inside another row's figure
       const b = bucketOf(m); const r = M.mineOutput(m, y, opts);
-      if (r.v == null || !r.v) return;
+      if (r.v == null || !r.v || (M.worldProd[y] != null && !r.actual)) return; // a year with a reported world total takes reported figures only
       const key = r.actual ? 'operating' : b;
       if (!key) return;
       if (key === 'proposed' && !opts.proposed) return; // proposed mines only count when asked for

@@ -1765,7 +1765,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 29251,
+   "bytes": 29200,
    "rows": 72,
    "as_of": "2026-12-22",
    "licenses": [
@@ -2087,8 +2087,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 2392,
-   "rows": 19,
+   "bytes": 2560,
+   "rows": 20,
    "as_of": "2026-12-22",
    "licenses": [
     {

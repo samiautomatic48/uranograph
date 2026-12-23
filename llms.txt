@@ -7,13 +7,13 @@ Units: tU is tonnes of uranium metal. One tU is 2599.8 lb of U3O8, so 1 million 
 ## Key numbers, December 2026
 
 - In 2026, the world's 415 running power reactors (380 GWe) need about 179 million lb U3O8 (68,989 tU) a year, counting first cores for units about to start.
-- Uranium mines are modelled to produce about 189 million lb U3O8 (72,674 tU) in 2026, which covers 105% of that need before secondary supply.
+- Uranium mines are modelled to produce about 186 million lb U3O8 (71,372 tU) in 2026, which covers 103% of that need before secondary supply.
 - 82 reactors are under construction and 129 more are planned. The largest fleets in operation are in United States (94), China (66), France (57), Russia (34) and India (23). Most construction is in China (41), India (8) and Russia (7).
 - In 2025, mines produced 175 million lb U3O8 (67,504 tU). The largest producing countries were Kazakhstan (38%), Canada (20%), Namibia (13%) and Uzbekistan (10%).
 - The largest mines by 2025 output were Cigar Lake, Canada (7,347 tU), Navoiyuran, Uzbekistan (7,000 tU), McArthur River / Key Lake, Canada (5,808 tU), Husab, Namibia (4,605 tU) and KATCO, Kazakhstan (3,714 tU).
 - The atlas tracks 146 mines and projects, 59 of them producing or ramping up, and 877 reactor units from 1956 to 2040.
 - The industry month-end spot price for November 2026 was $89.78 per lb U3O8 and the long-term price was $98.50 (as published by Cameco). The IMF monthly average for November 2026 was $73.20.
-- Counting reactors under construction and planned, reactor need reaches about 224 million lb U3O8 (86,258 tU) in 2035. If every restart and new mine arrived on its owner's schedule and delivered its full plan, mine output that year would be about 255 million lb U3O8 (98,143 tU), not counting proposed mines. The page lets you test late and partial delivery. Nothing on the site is a price forecast.
+- Counting reactors under construction and planned, reactor need reaches about 224 million lb U3O8 (86,258 tU) in 2035. If every restart and new mine arrived on its owner's schedule and delivered its full plan, mine output that year would be about 251 million lb U3O8 (96,635 tU), not counting proposed mines. The page lets you test late and partial delivery. Nothing on the site is a price forecast.
 
 ## Pages
 
