@@ -1207,6 +1207,197 @@
   },
   {
    "profile": "tabular-data-resource",
+   "name": "production_history",
+   "title": "Output since 1945",
+   "description": "Uranium mined in each country, year by year since 1945. A year with no row is not known.",
+   "path": "production_history.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 185530,
+   "rows": 966,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to OECD-NEA and IAEA. The rows from US agencies are in the public domain. This is an adaptation of an original work by the OECD. The opinions expressed and arguments employed in this adaptation should not be reported as representing the official views of the OECD or of its Member countries.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "NEA, Sixty Years of Uranium (2026)",
+     "path": "https://doi.org/10.82155/3378-zd09"
+    },
+    {
+     "title": "NEA and IAEA Red Book",
+     "path": "https://www.oecd-nea.org/"
+    },
+    {
+     "title": "US EIA",
+     "path": "https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02"
+    },
+    {
+     "title": "US DOE",
+     "path": "https://www.osti.gov/servlets/purl/6109719"
+    },
+    {
+     "title": "USGS and US Bureau of Mines",
+     "path": "https://archive.org/details/pub_usgov-minerals-yearbook_1959_1"
+    },
+    {
+     "title": "US CIA",
+     "path": "https://archive.org/details/cia-readingroom-document-06851104"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "country",
+      "type": "string",
+      "description": "Country, by the name it had then"
+     },
+     {
+      "name": "year",
+      "type": "year",
+      "description": "Calendar year"
+     },
+     {
+      "name": "output_tu",
+      "type": "number",
+      "description": "Uranium mined. 0 means the source says none",
+      "unit": "tU"
+     },
+     {
+      "name": "output_million_lb",
+      "type": "number",
+      "description": "The same in pounds of oxide",
+      "unit": "million lb U3O8"
+     },
+     {
+      "name": "is_estimate",
+      "type": "boolean",
+      "description": "true if the source calls the figure an estimate. Blank where we have not noted it"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Where the figure comes from"
+     },
+     {
+      "name": "iso3",
+      "type": "string",
+      "description": "Three-letter country code. Blank for a country that no longer exists"
+     },
+     {
+      "name": "source_url",
+      "type": "string",
+      "format": "uri",
+      "description": "Where to check it"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
+   "name": "production_history_world",
+   "title": "World since 1945",
+   "description": "Uranium mined worldwide since 1945, and how much of it open sources give by country.",
+   "path": "production_history_world.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "bytes": 16575,
+   "rows": 81,
+   "as_of": "2026-12-22",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0",
+     "title": "CC BY 4.0. Creative Commons Attribution. Use it for anything, with credit to OECD-NEA and IAEA. This is an adaptation of an original work by the OECD. The opinions expressed and arguments employed in this adaptation should not be reported as representing the official views of the OECD or of its Member countries.",
+     "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+   ],
+   "sources": [
+    {
+     "title": "NEA, Sixty Years of Uranium (2026)",
+     "path": "https://doi.org/10.82155/3378-zd09"
+    },
+    {
+     "title": "NEA and IAEA Red Book",
+     "path": "https://www.oecd-nea.org/"
+    },
+    {
+     "title": "mines listed on this site, for the latest year",
+     "path": "https://uranograph.com/mines/"
+    }
+   ],
+   "dialect": {
+    "delimiter": ",",
+    "lineTerminator": "\n",
+    "quoteChar": "\"",
+    "doubleQuote": true,
+    "header": true
+   },
+   "schema": {
+    "missingValues": [
+     ""
+    ],
+    "fields": [
+     {
+      "name": "year",
+      "type": "year",
+      "description": "Calendar year"
+     },
+     {
+      "name": "output_tu",
+      "type": "number",
+      "description": "Uranium mined worldwide",
+      "unit": "tU"
+     },
+     {
+      "name": "output_million_lb",
+      "type": "number",
+      "description": "The same in pounds of oxide",
+      "unit": "million lb U3O8"
+     },
+     {
+      "name": "by_country_tu",
+      "type": "number",
+      "description": "The part listed by country in the table Output since 1945",
+      "unit": "tU"
+     },
+     {
+      "name": "not_broken_down_tu",
+      "type": "number",
+      "description": "The part no open source gives by country",
+      "unit": "tU"
+     },
+     {
+      "name": "source",
+      "type": "string",
+      "description": "Where the world total comes from"
+     },
+     {
+      "name": "source_url",
+      "type": "string",
+      "format": "uri",
+      "description": "Where to check it"
+     }
+    ]
+   }
+  },
+  {
+   "profile": "tabular-data-resource",
    "name": "mining_costs",
    "title": "Mining costs",
    "description": "What it costs producers to make a pound, in their own published figures.",

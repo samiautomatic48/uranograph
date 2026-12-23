@@ -1,0 +1,34 @@
+/* "Who mined the world's uranium" on /mines/. Drawn by scripts/lib/history-chart.mjs. */
+.hist { margin: 0 0 var(--s5); padding-right: var(--edge); --edge: 62px; } /* the edge holds names that have no room inside */
+.hist__say { margin-bottom: var(--s5); }
+/* the hatching shows through wherever nothing is drawn on top: under the world line, above the countries */
+.hist__plot { position: relative; height: 440px; border-bottom: 1px solid var(--ink); background: repeating-linear-gradient(135deg, var(--rule) 0 1px, transparent 1px 6px) var(--paper-2); }
+.hist__plot svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.hist__sky { fill: var(--paper); }
+.hist__grid { fill: none; stroke: var(--rule); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.hist__line { fill: none; stroke: var(--ink); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.hist__b { stroke: var(--paper); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.tone-0 { fill: var(--neutral-mark); }
+.tone-1 { fill: var(--supply); }
+.tone-2 { fill: color-mix(in srgb, var(--supply-2) 85%, var(--supply)); } /* a touch lighter, so small names on it read well */
+.tone-3 { fill: var(--supply-3); }
+.tone-4 { fill: color-mix(in srgb, var(--supply) 50%, var(--plate-ink)); }
+.hist__n { position: absolute; transform: translate(-50%, -50%); font-weight: 640; line-height: 1.1; letter-spacing: -0.01em; white-space: nowrap; text-align: center; color: var(--plate); display: none; }
+.on-3 { color: var(--plate-ink); }
+.on-x { color: var(--ink-2); background: var(--paper-2); padding: 5px 8px; font-weight: 560; letter-spacing: 0; }
+.on-edge { transform: translate(6px, -50%); color: var(--ink); font-weight: 560; letter-spacing: 0; }
+.on-out { color: var(--ink); background: var(--paper-2); padding: 3px 5px; font-weight: 560; letter-spacing: 0; }
+.on-sky { transform: translateY(-50%); text-align: left; color: var(--ink-2); background: var(--paper); padding-right: 4px; font-weight: 560; letter-spacing: 0; }
+.hist__stem { position: absolute; width: 1px; margin-left: -0.5px; background: var(--ink); box-shadow: 0 0 0 0.75px var(--paper); display: none; }
+.hist__stem::after { content: ""; position: absolute; left: -2px; bottom: -2px; width: 5px; height: 5px; border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 1.25px var(--paper); }
+.hist__y, .hist__x span { position: absolute; font-family: var(--f-mono); font-variation-settings: "wdth" 75; font-size: 10px; line-height: 1; color: var(--ink-3); }
+.hist__y { left: 0; transform: translateY(calc(-100% - 4px)); }
+.hist__x { position: relative; height: 22px; }
+.hist__x span { top: 8px; transform: translateX(-50%); }
+.hist__t { position: absolute; transform: translate(-50%, calc(-100% - 7px)); font-size: 12px; line-height: 1.1; white-space: nowrap; color: var(--ink); font-variant-numeric: tabular-nums; }
+.hist__t--end { transform: translateY(calc(-100% - 7px)); }
+@media (max-width: 599px) { .hist--n { display: block; } }
+@media (min-width: 600px) { .hist { --edge: 76px; } .hist__plot { height: 480px; } .hist__t { font-size: 13px; } }
+@media (min-width: 600px) and (max-width: 779px) { .hist--s { display: block; } }
+@media (min-width: 780px) and (max-width: 999px) { .hist--m { display: block; } }
+@media (min-width: 1000px) { .hist { --edge: 84px; } .hist--w { display: block; } .hist__plot { height: 560px; } .hist__t { font-size: 14px; } .hist__y, .hist__x span { font-size: 11px; } }

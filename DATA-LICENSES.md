@@ -7,6 +7,18 @@ This site reports public data. Each file under `data/` carries its sources in th
   licence: https://opendatacommons.org/licenses/odbl/1-0/
 - `data/production_by_country.json` and the Red Book ranges in `data/outlook.json`: OECD-NEA and IAEA,
   "Uranium: Resources, Production and Demand", CC BY 4.0. The latest year is the sum of the mines listed on this site.
+- `data/production_history.json`, and the chart and table drawn from it on `/mines/`: openly licensed figures only.
+  - The world to 2006, and Australia, Canada, Kazakhstan and Namibia to 2006: NEA (2026), Sixty Years of Uranium
+    Resources, Production and Demand in Perspective: The Red Book Retrospective, OECD Publishing, Paris,
+    https://doi.org/10.82155/3378-zd09, CC BY 4.0, read from its charts. This is an adaptation of an original work by the
+    OECD. The opinions expressed and arguments employed in this adaptation should not be reported as representing the
+    official views of the OECD or of its Member countries.
+  - The United States to 2006: US Energy Information Administration, Monthly Energy Review, Table 8.2, and Domestic
+    Uranium Production Report 2007; US Department of Energy, GJO-100, for 1947 and 1948. Public domain.
+  - Other countries to 2006: US Geological Survey and US Bureau of Mines, Minerals Yearbook. China and Poland in the
+    1950s: US Central Intelligence Agency, National Intelligence Estimate 11-2-61. Public domain. Converted to tonnes of
+    uranium.
+  - From 2007: as `data/production_by_country.json`.
 - US tables in `data/outlook.json` and the `eia` series in `data/prices.json`: US Energy Information Administration,
   public domain.
 - The `imf` series in `data/prices.json`: International Monetary Fund, Primary Commodity Price System. Non-commercial

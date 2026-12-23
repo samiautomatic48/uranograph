@@ -115,6 +115,21 @@ production_world,year,year,,Calendar year
 production_world,output_tu,number,tU,Uranium mined
 production_world,output_million_lb,number,million lb U3O8,The same in pounds of oxide
 production_world,basis,text,,"Red Book, or the sum of the mines listed on this site"
+production_history,country,text,,"Country, by the name it had then"
+production_history,year,year,,Calendar year
+production_history,output_tu,number,tU,Uranium mined. 0 means the source says none
+production_history,output_million_lb,number,million lb U3O8,The same in pounds of oxide
+production_history,is_estimate,yes/no,,true if the source calls the figure an estimate. Blank where we have not noted it
+production_history,source,text,,Where the figure comes from
+production_history,iso3,text,,Three-letter country code. Blank for a country that no longer exists
+production_history,source_url,link,,Where to check it
+production_history_world,year,year,,Calendar year
+production_history_world,output_tu,number,tU,Uranium mined worldwide
+production_history_world,output_million_lb,number,million lb U3O8,The same in pounds of oxide
+production_history_world,by_country_tu,number,tU,The part listed by country in the table Output since 1945
+production_history_world,not_broken_down_tu,number,tU,The part no open source gives by country
+production_history_world,source,text,,Where the world total comes from
+production_history_world,source_url,link,,Where to check it
 mining_costs,company,text,,Producer
 mining_costs,measure,text,,"Name of the cost measure. Companies define them differently, so compare with care"
 mining_costs,period,text,,"Year, or part of a year"

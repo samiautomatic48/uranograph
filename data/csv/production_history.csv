@@ -1,0 +1,967 @@
+country,year,output_tu,output_million_lb,is_estimate,source,iso3,source_url
+Canada,1945,190,0.494,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1946,240,0.624,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1947,240,0.624,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1948,110,0.286,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1949,190,0.494,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1950,180,0.468,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1951,160,0.416,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1952,190,0.494,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1953,290,0.754,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1954,680,1.768,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1955,730,1.898,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1956,1750,4.55,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1957,5100,13.259,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1958,10310,26.804,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1959,12220,31.77,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1960,9810,25.504,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1961,7420,19.291,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1962,6490,16.873,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1963,6430,16.717,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1964,5610,14.585,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1965,3410,8.865,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1966,3020,7.851,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1967,3240,8.423,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1968,3140,8.163,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1969,3410,8.865,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1970,3520,9.151,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1971,3820,9.931,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1972,4000,10.399,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1973,3710,9.645,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1974,3410,8.865,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1975,3560,9.255,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1976,4850,12.609,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1977,5780,15.027,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1978,6790,17.653,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1979,6820,17.731,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1980,7160,18.615,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1981,7720,20.07,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1982,8090,21.032,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1983,7140,18.563,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1984,11170,29.04,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1985,10880,28.286,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1986,11720,30.47,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1987,12450,32.368,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1988,12400,32.238,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1989,11320,29.43,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1990,8730,22.696,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1991,8170,21.24,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1992,9300,24.178,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1993,9160,23.814,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1994,9650,25.088,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1995,10470,27.22,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1996,11700,30.418,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1997,12030,31.276,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1998,10930,28.416,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,1999,8210,21.344,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,2000,10680,27.766,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,2001,12520,32.549,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,2002,11610,30.184,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,2003,10460,27.194,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,2004,11590,30.132,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,2005,11620,30.21,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,2006,9860,25.634,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",CAN,https://doi.org/10.82155/3378-zd09
+Canada,2007,9476,24.636,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2008,9000,23.398,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2009,10174,26.45,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2010,9775,25.413,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2011,9145,23.775,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2012,8998,23.393,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2013,9332,24.261,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2014,9136,23.752,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2015,13325,34.642,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2016,14039,36.499,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2017,13130,34.135,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2018,6996,18.188,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2019,6944,18.053,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2020,3878,10.082,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2021,4747,12.341,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2022,7380,19.187,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2023,10986,28.561,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2024,14327,37.247,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CAN,https://www.oecd-nea.org/
+Canada,2025,13404,34.848,false,Uranograph. Sum of the mines listed on this site,CAN,https://uranograph.com/mines/
+Kazakhstan,1992,2810,7.305,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",KAZ,https://doi.org/10.82155/3378-zd09
+Kazakhstan,1993,2700,7.019,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",KAZ,https://doi.org/10.82155/3378-zd09
+Kazakhstan,1994,2230,5.798,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",KAZ,https://doi.org/10.82155/3378-zd09
+Kazakhstan,1995,1630,4.238,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",KAZ,https://doi.org/10.82155/3378-zd09
+Kazakhstan,1996,1220,3.172,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",KAZ,https://doi.org/10.82155/3378-zd09
+Kazakhstan,1997,1090,2.834,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",KAZ,https://doi.org/10.82155/3378-zd09
+Kazakhstan,1998,1260,3.276,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",KAZ,https://doi.org/10.82155/3378-zd09
+Kazakhstan,1999,1560,4.056,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",KAZ,https://doi.org/10.82155/3378-zd09
+Kazakhstan,2000,1860,4.836,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",KAZ,https://doi.org/10.82155/3378-zd09
+Kazakhstan,2001,2120,5.512,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",KAZ,https://doi.org/10.82155/3378-zd09
+Kazakhstan,2002,2830,7.357,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",KAZ,https://doi.org/10.82155/3378-zd09
+Kazakhstan,2003,3330,8.657,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",KAZ,https://doi.org/10.82155/3378-zd09
+Kazakhstan,2004,3710,9.645,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",KAZ,https://doi.org/10.82155/3378-zd09
+Kazakhstan,2005,4360,11.335,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",KAZ,https://doi.org/10.82155/3378-zd09
+Kazakhstan,2006,5280,13.727,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",KAZ,https://doi.org/10.82155/3378-zd09
+Kazakhstan,2007,6633,17.244,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2008,8512,22.129,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2009,14020,36.449,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2010,17803,46.284,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2011,19450,50.566,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2012,21240,55.22,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2013,22513,58.529,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2014,22781,59.226,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2015,23806,61.891,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2016,24689,64.186,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2017,23391,60.812,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2018,21705,56.429,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2019,22808,59.296,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2020,19477,50.636,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2021,21834,56.764,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2022,21279,55.321,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2023,21112,54.887,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2024,23270,60.497,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",KAZ,https://www.oecd-nea.org/
+Kazakhstan,2025,25839,67.176,false,Uranograph. Sum of the mines listed on this site,KAZ,https://uranograph.com/mines/
+United States,1947,52,0.135,true,"US Department of Energy. GJO-100, government purchases of US concentrate, standing in for production",USA,https://www.osti.gov/servlets/purl/6109719
+United States,1948,78,0.203,true,"US Department of Energy. GJO-100, government purchases of US concentrate, standing in for production",USA,https://www.osti.gov/servlets/purl/6109719
+United States,1949,138,0.359,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1950,354,0.92,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1951,592,1.539,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1952,669,1.739,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1953,892,2.319,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1954,1308,3.401,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1955,2138,5.558,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1956,4584,11.917,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1957,6523,16.958,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1958,9569,24.877,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1959,12492,32.477,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1960,13569,35.277,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1961,13346,34.697,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1962,13084,34.016,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1963,10938,28.437,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1964,9115,23.697,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1965,8030,20.876,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1966,8146,21.178,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1967,8657,22.506,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1968,9515,24.737,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1969,8930,23.216,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1970,9927,25.808,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1971,9442,24.547,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1972,9923,25.798,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1973,10180,26.466,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1974,8869,23.058,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1975,8923,23.198,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1976,9803,25.486,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1977,11492,29.877,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1978,14219,36.967,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1979,14411,37.466,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1980,16807,43.695,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1981,14796,38.467,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1982,10334,26.866,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1983,8138,21.157,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1984,5723,14.879,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1985,4350,11.309,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1986,5196,13.509,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1987,4996,12.989,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1988,5050,13.129,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1989,5323,13.839,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1990,3419,8.889,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1991,3058,7.95,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1992,2173,5.649,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1993,1177,3.06,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1994,1288,3.349,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1995,2323,6.039,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1996,2431,6.32,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1997,2169,5.639,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1998,1808,4.7,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,1999,1773,4.609,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,2000,1531,3.98,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,2001,1015,2.639,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,2002,900,2.34,false,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,2003,769,1.999,true,"US Energy Information Administration. Monthly Energy Review, Table 8.2, uranium concentrate production",USA,https://www.eia.gov/totalenergy/data/browser/index.php?tbl=T08.02
+United States,2004,943,2.452,false,"US Energy Information Administration. Domestic Uranium Production Report 2007, total mine production",USA,https://www.eia.gov/uranium/production/annual/archive/dupr2007.pdf
+United States,2005,1171,3.044,false,"US Energy Information Administration. Domestic Uranium Production Report 2007, total mine production",USA,https://www.eia.gov/uranium/production/annual/archive/dupr2007.pdf
+United States,2006,1805,4.693,false,"US Energy Information Administration. Domestic Uranium Production Report 2007, total mine production",USA,https://www.eia.gov/uranium/production/annual/archive/dupr2007.pdf
+United States,2007,1747,4.542,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2008,1492,3.879,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2009,1594,4.144,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2010,1630,4.238,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2011,1582,4.113,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2012,1667,4.334,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2013,1792,4.659,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2014,1889,4.911,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2015,1427,3.71,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2016,979,2.545,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2017,442,1.149,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2018,277,0.72,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2019,67,0.174,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2020,76,0.198,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2021,8,0.021,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2022,75,0.195,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2023,19,0.049,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2024,260,0.676,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",USA,https://www.oecd-nea.org/
+United States,2025,833,2.166,false,Uranograph. Sum of the mines listed on this site,USA,https://uranograph.com/mines/
+Australia,1954,60,0.156,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1955,100,0.26,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1956,250,0.65,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1957,320,0.832,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1958,470,1.222,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1959,860,2.236,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1960,930,2.418,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1961,1200,3.12,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1962,1050,2.73,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1963,910,2.366,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1964,280,0.728,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1965,280,0.728,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1966,170,0.442,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1967,170,0.442,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1968,170,0.442,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1969,250,0.65,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1970,250,0.65,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1972,0,0,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1973,0,0,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1974,0,0,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1976,360,0.936,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1977,360,0.936,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1978,520,1.352,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1979,710,1.846,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1980,1560,4.056,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1981,2920,7.591,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1982,4420,11.491,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1983,3210,8.345,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1984,4320,11.231,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1985,3200,8.319,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1986,4150,10.789,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1987,3780,9.827,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1988,3540,9.203,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1989,3650,9.489,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1990,3530,9.177,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1991,3780,9.827,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1992,2330,6.058,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1993,2260,5.876,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1994,2210,5.746,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1995,3710,9.645,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1996,4970,12.921,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1997,5490,14.273,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1998,4910,12.765,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,1999,5980,15.547,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,2000,7580,19.706,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,2001,7720,20.07,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,2002,6850,17.809,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,2003,7580,19.706,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,2004,8990,23.372,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,2005,9510,24.724,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,2006,7590,19.732,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",AUS,https://doi.org/10.82155/3378-zd09
+Australia,2007,8602,22.363,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2008,8433,21.924,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2009,7934,20.627,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2010,5900,15.339,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2011,5967,15.513,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2012,7009,18.222,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2013,6432,16.722,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2014,5000,12.999,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2015,5636,14.652,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2016,6313,16.413,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2017,5882,15.292,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2018,6526,16.966,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2019,6613,17.192,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2020,6195,16.106,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2021,3798,9.874,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2022,4555,11.842,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2023,4686,12.183,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2024,4656,12.105,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",AUS,https://www.oecd-nea.org/
+Australia,2025,5337,13.875,false,Uranograph. Sum of the mines listed on this site,AUS,https://uranograph.com/mines/
+Namibia,1976,650,1.69,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1977,2340,6.084,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1978,2700,7.019,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1979,3840,9.983,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1980,4040,10.503,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1981,3970,10.321,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1982,3780,9.827,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1983,3720,9.671,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1984,3700,9.619,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1985,3400,8.839,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1986,3470,9.021,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1987,3540,9.203,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1988,3510,9.125,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1989,3080,8.007,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1990,3210,8.345,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1991,2450,6.37,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1992,1660,4.316,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1993,1680,4.368,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1994,1890,4.914,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1995,2010,5.226,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1996,2450,6.37,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1997,2900,7.539,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1998,2780,7.227,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,1999,2690,6.993,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,2000,2720,7.071,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,2001,2240,5.824,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,2002,2330,6.058,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,2003,2500,6.5,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,2004,3040,7.903,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,2005,3140,8.163,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,2006,3080,8.007,false,"OECD Nuclear Energy Agency and IAEA. NEA (2026), Sixty Years of Uranium Resources, Production and Demand in Perspective: The Red Book Retrospective",NAM,https://doi.org/10.82155/3378-zd09
+Namibia,2007,2832,7.363,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2008,4365,11.348,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2009,4626,12.027,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2010,4503,11.707,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2011,4078,10.602,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2012,4239,11.021,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2013,4264,11.086,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2014,3246,8.439,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2015,2992,7.779,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2016,3593,9.341,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2017,4221,10.974,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2018,5520,14.351,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2019,5103,13.267,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2020,5412,14.07,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2021,5754,14.959,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2022,5612,14.59,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2023,6986,18.162,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2024,7332,19.062,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NAM,https://www.oecd-nea.org/
+Namibia,2025,8860,23.034,false,Uranograph. Sum of the mines listed on this site,NAM,https://uranograph.com/mines/
+South Africa,1956,3357,8.728,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1957,4383,11.395,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1958,4802,12.484,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1959,4956,12.885,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1960,4929,12.814,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1961,4205,10.932,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1962,3863,10.043,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1963,3485,9.06,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1964,3418,8.886,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1965,2262,5.881,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1966,2527,6.57,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1967,2584,6.718,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1968,2985,7.76,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1969,3060,7.955,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1970,3168,8.236,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1971,3221,8.374,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1972,3076,7.997,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1973,2623,6.819,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1974,2711,7.048,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1975,2487,6.466,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1976,2759,7.173,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1977,3360,8.735,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1978,3962,10.3,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1979,4780,12.427,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1980,6186,16.082,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1981,6135,15.95,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1982,5794,15.063,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1983,6045,15.716,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1984,5734,14.907,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1985,4877,12.679,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1986,4630,12.037,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1987,4015,10.438,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1988,3886,10.103,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1989,2931,7.62,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1990,2438,6.338,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1991,1729,4.495,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1992,1884,4.898,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1993,1703,4.427,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1994,1755,4.563,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1995,1443,3.752,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1996,1447,3.762,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1997,1123,2.92,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1998,965,2.509,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,1999,919,2.389,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,2000,861,2.238,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,2001,903,2.348,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,2002,846,2.199,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,2003,758,1.971,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,2004,752,1.955,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,2005,674,1.752,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+South Africa,2006,542,1.409,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ZAF,https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/2008/myb3-2008-sf.pdf
+South Africa,2007,540,1.404,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2008,566,1.471,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2009,563,1.464,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2010,582,1.513,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2011,556,1.445,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2012,467,1.214,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2013,531,1.38,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2014,566,1.471,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2015,393,1.022,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2016,490,1.274,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2017,308,0.801,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2018,346,0.9,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2019,346,0.9,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2020,250,0.65,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2021,192,0.499,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2022,200,0.52,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2023,132,0.343,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2024,235,0.611,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ZAF,https://www.oecd-nea.org/
+South Africa,2025,190,0.494,true,Uranograph. Sum of the mines listed on this site,ZAF,https://uranograph.com/mines/
+Niger,1970,32,0.083,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1971,365,0.949,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1972,737,1.916,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1973,948,2.465,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1974,1120,2.912,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1975,1400,3.64,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1976,1460,3.796,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1987,2969,7.719,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1988,2965,7.708,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1989,2980,7.747,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1990,2832,7.363,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1991,2824,7.342,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1992,2970,7.721,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1993,2914,7.576,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1994,2975,7.734,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1995,2970,7.721,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1996,3320,8.631,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1997,3497,9.092,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1998,3731,9.7,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,1999,2916,7.581,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,2000,2898,7.534,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,2001,2920,7.591,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,2002,3076,7.997,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,2003,3143,8.171,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,2004,3282,8.533,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,2005,3093,8.041,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Niger,2006,3434,8.928,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",NER,https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/2008/myb3-2008-ml-ng.pdf
+Niger,2007,3193,8.301,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2008,2993,7.781,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2009,3245,8.436,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2010,4197,10.911,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2011,4264,11.086,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2012,4822,12.536,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2013,4528,11.772,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2014,4223,10.979,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2015,4116,10.701,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2016,3478,9.042,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2017,3484,9.058,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2018,2878,7.482,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2019,3053,7.937,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2020,2991,7.776,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2021,2248,5.844,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2022,2020,5.252,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2023,1130,2.938,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2024,959,2.493,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",NER,https://www.oecd-nea.org/
+Niger,2025,300,0.78,true,Uranograph. Sum of the mines listed on this site,NER,https://uranograph.com/mines/
+Uzbekistan,1993,2500,6.5,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UZB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Uzbekistan,1994,2000,5.2,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UZB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Uzbekistan,1995,1800,4.68,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UZB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Uzbekistan,1996,1459,3.793,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UZB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Uzbekistan,1997,1764,4.586,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UZB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Uzbekistan,1998,2000,5.2,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UZB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Uzbekistan,1999,2130,5.538,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UZB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Uzbekistan,2000,2350,6.11,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UZB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Uzbekistan,2001,1962,5.101,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UZB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Uzbekistan,2002,1860,4.836,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UZB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Uzbekistan,2003,1598,4.154,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UZB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Uzbekistan,2004,2016,5.241,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UZB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Uzbekistan,2005,2300,5.98,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UZB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Uzbekistan,2006,2270,5.902,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UZB,https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/2007/myb3-2007-uz.pdf
+Uzbekistan,2007,2270,5.902,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2008,2283,5.935,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2009,2657,6.908,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2010,2874,7.472,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2011,2500,6.5,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2012,2400,6.24,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2013,2400,6.24,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2014,2700,7.019,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2015,2400,6.24,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2016,3325,8.644,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2017,3400,8.839,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2018,3450,8.969,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2019,3500,9.099,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2020,3512,9.13,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2021,3526,9.167,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2022,3561,9.258,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2023,4050,10.529,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2024,5200,13.519,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UZB,https://www.oecd-nea.org/
+Uzbekistan,2025,7000,18.199,false,Uranograph. Sum of the mines listed on this site,UZB,https://uranograph.com/mines/
+Russia,2002,2900,7.539,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",RUS,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Russia,2003,3150,8.189,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",RUS,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Russia,2004,3200,8.319,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",RUS,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Russia,2005,3430,8.917,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",RUS,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Russia,2006,3262,8.481,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",RUS,https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/2007/myb3-2007-rs.pdf
+Russia,2007,3413,8.873,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2008,3521,9.154,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2009,3565,9.268,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2010,3563,9.263,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2011,2993,7.781,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2012,2862,7.441,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2013,3135,8.15,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2014,2991,7.776,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2015,3055,7.942,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2016,3005,7.812,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2017,2917,7.584,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2018,2904,7.55,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2019,2900,7.539,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2020,2846,7.399,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2021,2635,6.85,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2022,2508,6.52,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2023,2710,7.045,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2024,2738,7.118,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",RUS,https://www.oecd-nea.org/
+Russia,2025,2623,6.819,false,Uranograph. Sum of the mines listed on this site,RUS,https://uranograph.com/mines/
+France,1961,1245,3.237,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+France,1962,1521,3.954,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+France,1963,1528,3.972,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+France,1964,1024,2.662,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+France,1965,1093,2.842,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+France,1966,1186,3.083,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+France,1967,1224,3.182,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+France,1968,1250,3.25,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+France,1969,1361,3.538,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+France,1970,1495,3.887,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+France,1971,1488,3.869,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+France,1972,1492,3.879,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+France,1973,1522,3.957,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+France,1974,1540,4.004,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+France,1975,1730,4.498,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+France,1976,1813,4.713,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+France,1988,3420,8.891,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+France,1989,3218,8.366,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+France,1990,2816,7.321,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+France,1991,2486,6.463,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+France,1992,2119,5.509,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+France,1993,1774,4.612,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+France,1996,841,2.186,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+France,1997,579,1.505,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+France,1998,468,1.217,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+France,2000,318,0.827,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+France,2001,182,0.473,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",FRA,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+France,2007,2,0.005,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+France,2008,5,0.013,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+France,2009,8,0.021,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+France,2010,9,0.023,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+France,2011,6,0.016,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+France,2012,3,0.008,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+France,2013,5,0.013,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+France,2014,3,0.008,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+France,2015,2,0.005,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+France,2016,3,0.008,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+France,2017,2,0.005,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+France,2018,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+France,2019,2,0.005,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+France,2020,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+France,2021,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+France,2022,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+France,2023,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+France,2024,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",FRA,https://www.oecd-nea.org/
+China,1952,40,0.104,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",CHN,https://archive.org/details/cia-readingroom-document-06851104
+China,1953,40,0.104,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",CHN,https://archive.org/details/cia-readingroom-document-06851104
+China,1954,60,0.156,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",CHN,https://archive.org/details/cia-readingroom-document-06851104
+China,1955,60,0.156,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",CHN,https://archive.org/details/cia-readingroom-document-06851104
+China,1956,80,0.208,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",CHN,https://archive.org/details/cia-readingroom-document-06851104
+China,1957,100,0.26,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",CHN,https://archive.org/details/cia-readingroom-document-06851104
+China,1958,200,0.52,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",CHN,https://archive.org/details/cia-readingroom-document-06851104
+China,1959,400,1.04,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",CHN,https://archive.org/details/cia-readingroom-document-06851104
+China,1960,500,1.3,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",CHN,https://archive.org/details/cia-readingroom-document-06851104
+China,2007,710,1.846,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2008,770,2.002,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2009,1200,3.12,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2010,1350,3.51,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2011,1400,3.64,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2012,1450,3.77,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2013,1500,3.9,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2014,1550,4.03,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2015,1600,4.16,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2016,1650,4.29,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2017,1580,4.108,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2018,1620,4.212,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2019,1600,4.16,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2020,1600,4.16,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2021,1540,4.004,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2022,1550,4.03,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2023,1728,4.492,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2024,1956,5.085,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CHN,https://www.oecd-nea.org/
+China,2025,2160,5.616,true,Uranograph. Sum of the mines listed on this site,CHN,https://uranograph.com/mines/
+Ukraine,2001,750,1.95,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UKR,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Ukraine,2002,800,2.08,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UKR,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Ukraine,2003,800,2.08,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UKR,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Ukraine,2004,800,2.08,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UKR,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Ukraine,2005,800,2.08,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",UKR,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Ukraine,2007,800,2.08,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2008,830,2.158,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2009,815,2.119,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2010,837,2.176,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2011,873,2.27,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2012,1012,2.631,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2013,926,2.407,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2014,954,2.48,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2015,824,2.142,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2016,808,2.101,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2017,707,1.838,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2018,790,2.054,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2019,750,1.95,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2020,711,1.848,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2021,496,1.29,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2022,120,0.312,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2023,350,0.91,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2024,329,0.855,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",UKR,https://www.oecd-nea.org/
+Ukraine,2025,300,0.78,true,Uranograph. Sum of the mines listed on this site,UKR,https://uranograph.com/mines/
+East Germany,1987,4240,11.023,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+East Germany,1988,4240,11.023,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+East Germany,1989,3800,9.879,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+East Germany,1990,2972,7.727,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1961,329,0.855,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1962,395,1.027,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1963,448,1.165,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1964,451,1.173,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1965,557,1.448,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1966,474,1.232,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1967,481,1.251,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1968,450,1.17,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1969,412,1.071,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1970,320,0.832,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1971,462,1.201,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1987,792,2.059,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1988,928,2.413,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1989,888,2.309,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1990,702,1.825,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1992,545,1.417,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1993,592,1.539,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1995,653,1.698,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1996,623,1.62,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1997,472,1.227,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1998,731,1.9,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,1999,294,0.764,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,2000,0,0,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,2001,0,0,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Gabon,2002,0,0,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",GAB,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Czech Republic,1993,1018,2.647,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",CZE,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Czech Republic,1994,537,1.396,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",CZE,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Czech Republic,1995,611,1.588,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",CZE,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Czech Republic,1996,589,1.531,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",CZE,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Czech Republic,1997,624,1.622,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",CZE,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Czech Republic,1998,611,1.588,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",CZE,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Czech Republic,1999,605,1.573,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",CZE,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Czech Republic,2000,498,1.295,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",CZE,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Czech Republic,2001,490,1.274,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",CZE,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Czech Republic,2002,477,1.24,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",CZE,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Czech Republic,2003,458,1.191,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",CZE,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Czech Republic,2004,435,1.131,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",CZE,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Czech Republic,2005,420,1.092,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",CZE,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Czech Republic,2006,383,0.996,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",CZE,https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/2008/myb3-2008-ez.pdf
+Czech Republic,2007,307,0.798,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+Czech Republic,2008,275,0.715,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+Czech Republic,2009,258,0.671,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+Czech Republic,2010,254,0.66,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+Czech Republic,2011,229,0.595,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+Czech Republic,2012,228,0.593,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+Czech Republic,2013,215,0.559,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+Czech Republic,2014,154,0.4,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+Czech Republic,2015,152,0.395,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+Czech Republic,2016,138,0.359,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+Czech Republic,2017,64,0.166,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+Czech Republic,2018,34,0.088,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+Czech Republic,2019,39,0.101,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+Czech Republic,2020,34,0.088,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+Czech Republic,2021,34,0.088,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+Czech Republic,2022,26,0.068,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+Czech Republic,2023,24,0.062,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+Czech Republic,2024,17,0.044,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",CZE,https://www.oecd-nea.org/
+India,2007,250,0.65,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2008,250,0.65,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2009,290,0.754,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2010,400,1.04,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2011,400,1.04,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2012,385,1.001,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2013,385,1.001,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2014,385,1.001,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2015,385,1.001,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2016,385,1.001,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2017,400,1.04,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2018,400,1.04,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2019,400,1.04,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2020,540,1.404,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2021,450,1.17,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2022,488,1.269,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2023,485,1.261,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2024,485,1.261,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IND,https://www.oecd-nea.org/
+India,2025,485,1.261,true,Uranograph. Sum of the mines listed on this site,IND,https://uranograph.com/mines/
+Malawi,2007,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2008,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2009,90,0.234,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2010,681,1.77,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2011,842,2.189,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2012,1103,2.868,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2013,1132,2.943,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2014,369,0.959,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2015,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2016,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2017,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2018,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2019,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2020,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2021,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2022,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2023,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2024,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",MWI,https://www.oecd-nea.org/
+Malawi,2025,38,0.099,false,Uranograph. Sum of the mines listed on this site,MWI,https://uranograph.com/mines/
+Germany,1991,1207,3.138,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",DEU,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Germany,1992,232,0.603,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",DEU,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Germany,1993,116,0.302,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",DEU,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Germany,1994,47,0.122,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",DEU,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Germany,1995,35,0.091,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",DEU,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Germany,1997,27,0.07,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",DEU,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Germany,2000,28,0.073,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",DEU,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Germany,2001,27,0.07,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",DEU,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Germany,2002,221,0.575,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",DEU,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Germany,2003,150,0.39,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",DEU,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Germany,2004,77,0.2,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",DEU,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Germany,2005,94,0.244,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",DEU,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Germany,2006,65,0.169,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",DEU,https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/mineral-pubs/country/2008/myb3-2008-gm.pdf
+Germany,2007,41,0.107,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Germany,2008,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Germany,2009,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Germany,2010,8,0.021,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Germany,2011,51,0.133,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Germany,2012,50,0.13,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Germany,2013,27,0.07,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Germany,2014,33,0.086,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Germany,2015,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Germany,2016,45,0.117,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Germany,2017,34,0.088,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Germany,2018,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Germany,2019,30,0.078,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Germany,2020,7,0.018,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Germany,2021,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Germany,2022,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Germany,2023,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Germany,2024,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",DEU,https://www.oecd-nea.org/
+Portugal,1961,102,0.265,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1962,8.5,0.022,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1963,8.5,0.022,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1964,15,0.039,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1965,32,0.083,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1966,35,0.091,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1967,81,0.211,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1968,81,0.211,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1969,81,0.211,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1970,81,0.211,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1971,81,0.211,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1975,85,0.221,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1976,101,0.263,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1977,111,0.289,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1978,102,0.265,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1979,134,0.348,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1980,95,0.247,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1981,120,0.312,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1982,111,0.289,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1983,103,0.268,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1984,103,0.268,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1985,105,0.273,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1986,109,0.283,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1987,142,0.369,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1988,189,0.491,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1989,124,0.322,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1990,76,0.198,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1991,32,0.083,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1992,25,0.065,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1993,28,0.073,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1994,24,0.062,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1995,19,0.049,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1996,14,0.036,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1997,15,0.039,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1998,14,0.036,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,1999,10,0.026,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,2000,14,0.036,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,2001,4.2,0.011,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,2002,1.7,0.004,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,2003,0,0,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,2004,0,0,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Portugal,2005,0,0,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",PRT,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Argentina,1956,15,0.039,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1957,15,0.039,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1958,15,0.039,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1959,10,0.026,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1960,5.4,0.014,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1961,4.6,0.012,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1962,3.1,0.008,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1963,7.7,0.02,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1964,28,0.073,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1965,38,0.099,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1966,0,0,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1967,19,0.049,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1968,36,0.094,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1969,42,0.109,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1970,38,0.099,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1971,32,0.083,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1975,33,0.086,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1976,174,0.452,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1977,185,0.481,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1978,143,0.372,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1980,242,0.629,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1981,187,0.486,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1983,114,0.296,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1984,80,0.208,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1985,126,0.328,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1986,173,0.45,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1987,95,0.247,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1989,62,0.161,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1992,124,0.322,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1993,126,0.328,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1994,80,0.208,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1995,58,0.151,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1996,23,0.06,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1997,24,0.062,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1998,5.9,0.015,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,1999,3.4,0.009,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,2000,0,0,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Argentina,2001,0,0,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ARG,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Brazil,2007,300,0.78,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2008,330,0.858,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2009,347,0.902,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2010,148,0.385,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2011,265,0.689,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2012,326,0.848,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2013,192,0.499,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2014,55,0.143,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2015,44,0.114,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2016,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2017,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2018,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2019,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2020,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2021,29,0.075,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2022,43,0.112,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2023,91,0.237,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2024,85,0.221,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BRA,https://www.oecd-nea.org/
+Brazil,2025,64,0.166,true,Uranograph. Sum of the mines listed on this site,BRA,https://uranograph.com/mines/
+Hungary,1992,415,1.079,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",HUN,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Hungary,1993,423,1.1,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",HUN,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Hungary,1994,427,1.11,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",HUN,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Hungary,1995,235,0.611,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",HUN,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Hungary,1996,212,0.551,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",HUN,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Hungary,1997,170,0.442,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",HUN,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Hungary,2007,1,0.003,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+Hungary,2008,1,0.003,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+Hungary,2009,1,0.003,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+Hungary,2010,6,0.016,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+Hungary,2011,2,0.005,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+Hungary,2012,1,0.003,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+Hungary,2013,3,0.008,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+Hungary,2014,2,0.005,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+Hungary,2015,4,0.01,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+Hungary,2016,4,0.01,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+Hungary,2017,3,0.008,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+Hungary,2018,5,0.013,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+Hungary,2019,3,0.008,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+Hungary,2020,3,0.008,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+Hungary,2021,2,0.005,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+Hungary,2022,2,0.005,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+Hungary,2023,3,0.008,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+Hungary,2024,3,0.008,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",HUN,https://www.oecd-nea.org/
+DR Congo,1958,1769,4.599,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",COD,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Spain,1960,46,0.12,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ESP,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Spain,1961,42,0.109,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ESP,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Spain,1962,42,0.109,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ESP,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Spain,1964,59,0.153,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ESP,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Spain,1965,52,0.135,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ESP,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Spain,1966,51,0.133,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ESP,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Spain,1967,51,0.133,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ESP,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Spain,1968,46,0.12,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ESP,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Spain,1969,74,0.192,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ESP,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Spain,1970,51,0.133,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ESP,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Spain,1971,79,0.205,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",ESP,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Spain,1989,232,0.603,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ESP,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Spain,1991,189,0.491,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ESP,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Spain,1993,182,0.473,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ESP,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Spain,1994,255,0.663,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, rows that count uranium in mined ore, which can run above what the mill turns out",ESP,https://archive.org/details/pub_usgov-minerals-yearbook_1986_3
+Pakistan,2007,40,0.104,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2008,45,0.117,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2009,50,0.13,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2010,45,0.117,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2011,45,0.117,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2012,45,0.117,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2013,45,0.117,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2014,45,0.117,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2015,45,0.117,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2016,45,0.117,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2017,45,0.117,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2018,45,0.117,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2019,45,0.117,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2020,35,0.091,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2021,47,0.122,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2022,50,0.13,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2023,50,0.13,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2024,50,0.13,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",PAK,https://www.oecd-nea.org/
+Pakistan,2025,50,0.13,true,Uranograph. Sum of the mines listed on this site,PAK,https://uranograph.com/mines/
+Madagascar,1957,54,0.14,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",MDG,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Madagascar,1958,73,0.19,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",MDG,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Madagascar,1959,88,0.229,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",MDG,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Madagascar,1961,72,0.187,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",MDG,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Madagascar,1962,85,0.221,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",MDG,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Madagascar,1963,95,0.247,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",MDG,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Madagascar,1964,151,0.393,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",MDG,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Madagascar,1965,50,0.13,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",MDG,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Madagascar,1966,50,0.13,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",MDG,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Madagascar,1967,42,0.109,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",MDG,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Madagascar,1968,18,0.047,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",MDG,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Romania,2007,80,0.208,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Romania,2008,80,0.208,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Romania,2009,80,0.208,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Romania,2010,80,0.208,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Romania,2011,80,0.208,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Romania,2012,80,0.208,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Romania,2013,80,0.208,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Romania,2014,80,0.208,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Romania,2015,75,0.195,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Romania,2016,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Romania,2017,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Romania,2018,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Romania,2019,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Romania,2020,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Romania,2021,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Romania,2022,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Romania,2023,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Romania,2024,0.7,0.002,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",ROU,https://www.oecd-nea.org/
+Poland,1951,40,0.104,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",POL,https://archive.org/details/cia-readingroom-document-06851104
+Poland,1952,40,0.104,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",POL,https://archive.org/details/cia-readingroom-document-06851104
+Poland,1953,40,0.104,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",POL,https://archive.org/details/cia-readingroom-document-06851104
+Poland,1954,40,0.104,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",POL,https://archive.org/details/cia-readingroom-document-06851104
+Poland,1955,40,0.104,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",POL,https://archive.org/details/cia-readingroom-document-06851104
+Poland,1956,40,0.104,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",POL,https://archive.org/details/cia-readingroom-document-06851104
+Poland,1957,40,0.104,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",POL,https://archive.org/details/cia-readingroom-document-06851104
+Poland,1958,40,0.104,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",POL,https://archive.org/details/cia-readingroom-document-06851104
+Poland,1959,40,0.104,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",POL,https://archive.org/details/cia-readingroom-document-06851104
+Poland,1960,40,0.104,true,"US Central Intelligence Agency. National Intelligence Estimate 11-2-61 (1961), declassified. Every figure is an estimate",POL,https://archive.org/details/cia-readingroom-document-06851104
+Iran,2007,5,0.013,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2008,6,0.016,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2009,8,0.021,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2010,7,0.018,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2011,12,0.031,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2012,24,0.062,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2013,8,0.021,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2014,11,0.029,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2015,10,0.026,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2016,8,0.021,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2017,15,0.039,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2018,20,0.052,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2019,21,0.055,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2020,21,0.055,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2021,21,0.055,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2022,21,0.055,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2023,21,0.055,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2024,21,0.055,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",IRN,https://www.oecd-nea.org/
+Iran,2025,21,0.055,true,Uranograph. Sum of the mines listed on this site,IRN,https://uranograph.com/mines/
+Yugoslavia,1985,20,0.052,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Yugoslavia,1986,47,0.122,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Yugoslavia,1987,49,0.127,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Yugoslavia,1988,55,0.143,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Yugoslavia,1989,60,0.156,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Yugoslavia,1990,34,0.088,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Yugoslavia,1991,0,0,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+West Germany,1959,2.3,0.006,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+West Germany,1960,9.2,0.024,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+West Germany,1961,9.2,0.024,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+West Germany,1962,9.2,0.024,true,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+West Germany,1987,53,0.138,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+West Germany,1988,38,0.099,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+West Germany,1989,48,0.125,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+West Germany,1990,9.3,0.024,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Rhodesia and Nyasaland (now Zambia),1957,19,0.049,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Rhodesia and Nyasaland (now Zambia),1958,38,0.099,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Rhodesia and Nyasaland (now Zambia),1959,29,0.075,false,"US Geological Survey and US Bureau of Mines. Minerals Yearbook, world and country tables",,https://archive.org/details/pub_usgov-minerals-yearbook_1959_1
+Bulgaria,2007,2,0.005,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
+Bulgaria,2008,1,0.003,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
+Bulgaria,2009,1,0.003,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
+Bulgaria,2010,1,0.003,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
+Bulgaria,2011,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
+Bulgaria,2012,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
+Bulgaria,2013,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
+Bulgaria,2014,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
+Bulgaria,2015,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
+Bulgaria,2016,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
+Bulgaria,2017,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
+Bulgaria,2018,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
+Bulgaria,2019,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
+Bulgaria,2020,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
+Bulgaria,2021,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
+Bulgaria,2022,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
+Bulgaria,2023,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
+Bulgaria,2024,0,0,,"OECD Nuclear Energy Agency and IAEA. Uranium: Resources, Production and Demand (the Red Book), 2009 to 2026 editions",BGR,https://www.oecd-nea.org/
