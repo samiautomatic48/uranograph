@@ -5,8 +5,9 @@ This site reports public data. Each file under `data/` carries its sources in th
 ## Compiled by Uranograph: CC BY 4.0
 
 `data/mines.json`, `data/owners.json`, `data/companies.json`, `data/filings.json`, `data/mining_costs.json`,
-`data/funds.json`, `data/events.json`, `data/changes.json`, `data/scale.json`, `data/facts.json` and `data/sources.json`,
-and the same tables in `data/csv/` and `data/json/`, are offered under the Creative Commons Attribution 4.0 International
+`data/funds.json`, `data/events.json`, `data/changes.json`, `data/scale.json`, `data/facts.json`, `data/sources.json`,
+`data/delays.json`, `data/fuel_cycle_plants.json` and `data/words.json`, and the same tables in `data/csv/` and
+`data/json/`, are offered under the Creative Commons Attribution 4.0 International
 licence: https://creativecommons.org/licenses/by/4.0/
 
 - Use them for anything, including commercial work. Credit "Uranograph, https://uranograph.com", link to the licence and
@@ -49,10 +50,12 @@ licence: https://creativecommons.org/licenses/by/4.0/
 - `data/atlas.json`: a compact copy of the reactor, mine and country files, so the ODbL applies to its reactor part and
   CC BY 4.0 to the mines (credit Uranograph) and to national mine output (credit OECD-NEA and IAEA).
 - `data/owners.json`: CC BY 4.0, as above. Worked out from `data/mines.json`.
-- `data/fuel_cycle_plants.json`: compiled for this site, with a source for every plant (Euratom Supply Agency,
+- `data/fuel_cycle_plants.json`: CC BY 4.0, as above. Compiled for this site, with a source for every plant (Euratom Supply Agency,
   regulators, operators, OECD-NEA, International Panel on Fissile Materials, and World Nuclear Association figures cited
-  one by one).
-- `data/words.json`: definitions written for this site, with their sources.
+  one by one, which stay under its own terms).
+- `data/words.json`: CC BY 4.0, as above. Definitions written for this site, with their sources.
+- `data/delays.json`: CC BY 4.0, as above. Compiled from company reports, regulators and the trade press, with a source
+  for each date.
 - `data/mining_costs.json`, `data/funds.json`, `data/events.json`, `data/scale.json`, `data/facts.json`,
   `data/sources.json` and `data/changes.json`: CC BY 4.0, as above. Compiled from public documents, each linked in its row.
 - `data/csv/` and `data/json/`: the same data as flat tables, under the same terms.
