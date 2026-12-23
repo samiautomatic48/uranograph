@@ -18,15 +18,8 @@
       b.setAttribute('aria-pressed', String(b.dataset.unit === U.units.mode));
       b.addEventListener('click', () => U.setUnit(b.dataset.unit));
     });
-    const tt = U.$('#theme-toggle');
-    if (tt) tt.addEventListener('click', () => {
-      const next = U.isDark() ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
-      U.store.set('theme', next);
-    });
-
     // scroll spy
-    const links = U.$$('.nav a, .subnav--here a'), row = U.$('.subnav--here');
+    const links = U.$$('.subnav--here a'), row = U.$('.subnav--here');
     const byId = {}; links.forEach((a) => { const k = a.getAttribute('href').slice(1); (byId[k] = byId[k] || []).push(a); });
     const mark = (a) => { a.setAttribute('aria-current', 'true'); if (row && row.contains(a)) row.scrollTo({ left: a.offsetLeft - (row.clientWidth - a.offsetWidth) / 2, behavior: U.reducedMotion() ? 'auto' : 'smooth' }); };
     if (window.IntersectionObserver) {

@@ -18,7 +18,7 @@
     if (C && ((C.us && C.us.points.length > 2) || (C.eu && C.eu.points.length > 2))) contracting(bh, C);
     if (O.us_inventories && O.us_inventories.points && O.us_inventories.points.length > 2) inventories(bh, O.us_inventories, O.eu_inventories);
     if (O.us_origins && O.us_origins.rows && O.us_origins.rows.length > 2) origins(bh, O.us_origins);
-    if (bh.children.length) sec.hidden = false; else U.$$('.nav a[href="#buyers"], .subnav a[href="#buyers"]').forEach((a) => a.remove());
+    if (bh.children.length) sec.hidden = false; else U.$$('.subnav a[href="#buyers"]').forEach((a) => a.remove());
   }
 
   /* ----- newly contracted each year against uranium loaded into reactors ----- */

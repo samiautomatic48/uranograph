@@ -48,36 +48,24 @@
       <span class="brand__mark">Uranograph</span>
       <span class="brand__issue label">No. 02 · Dec 2026</span>
     </a>
-    <nav class="nav" aria-label="All pages">
-      <a href="https://uranograph.com/countries/">Countries</a>
+    <nav class="nav" aria-label="Main">
       <a href="https://uranograph.com/reactors/">Reactors</a>
       <a href="https://uranograph.com/mines/">Mines</a>
-      <a href="https://uranograph.com/balance/">Balance</a>
-      <a href="https://uranograph.com/price/">Price</a>
+      <a href="https://uranograph.com/balance/">Market</a>
+      <a href="https://uranograph.com/countries/">Countries</a>
       <a href="https://uranograph.com/play/">Play</a>
-      <a href="https://uranograph.com/calculator/">Calculator</a>
-      <a href="https://uranograph.com/">Atlas</a>
+      <a href="https://uranograph.com/film/">Watch</a>
+      <a href="https://uranograph.com/calculator/">Tools</a>
     </nav>
     <div class="mast__tools">
-      <button class="btn" type="button" id="theme-toggle" aria-label="Switch between light and dark">
-        <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" fill="currentColor"/></svg>
-      </button>
+      <a class="btn menu-btn" id="menu" href="#pages" data-root="https://uranograph.com/" aria-label="Menu"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" stroke-width="1.5"/></svg><span>Menu</span></a>
     </div>
   </div>
 </header>
 
 <main id="main">
 <article class="wrap doc">
-  <nav class="subnav" aria-label="Data pages">
-      <a href="https://uranograph.com/countries/">Countries</a>
-      <a href="https://uranograph.com/reactors/">Reactors</a>
-      <a href="https://uranograph.com/mines/">Mines</a>
-      <a href="https://uranograph.com/balance/">Balance</a>
-      <a href="https://uranograph.com/price/">Price</a>
-      <a href="https://uranograph.com/play/">Play</a>
-      <a href="https://uranograph.com/calculator/">Calculator</a>
-      <a href="https://uranograph.com/">Atlas</a>
-  </nav>
+  
   <header class="doc__head">
     <p class="label">No. 02 · Dec 2026 · as of 22 December 2026</p>
     <h1>Page not found</h1>
@@ -98,13 +86,17 @@
     <p class="foot__contact" id="contact"><span>Corrections or ideas?</span> <a class="btn" href="https://www.linkedin.com/in/samir-almokhamad/" target="_blank" rel="me noopener">Contact me on LinkedIn</a></p>
     <p class="note">Visits are counted with Google Analytics, unless your browser sends a Do Not Track or Global Privacy Control signal. <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses this data</a>.</p>
   </div>
-  <nav class="foot__pages" aria-label="Data pages">
-    <p><span class="label">Look up</span> <a href="https://uranograph.com/countries/">Countries</a> <a href="https://uranograph.com/compare/">Compare</a> <a href="https://uranograph.com/reactors/">Reactors</a> <a href="https://uranograph.com/stations/">Stations</a> <a href="https://uranograph.com/build-times/">Build times</a> <a href="https://uranograph.com/mines/">Mines</a> <a href="https://uranograph.com/delays/">Mine delays</a> <a href="https://uranograph.com/owners/">Owners</a> <a href="https://uranograph.com/plants/">Fuel plants</a> <a href="https://uranograph.com/balance/">Balance</a> <a href="https://uranograph.com/price/">Price</a></p>
-    <p><span class="label">Play and watch</span> <a href="https://uranograph.com/film/">Film</a> <a href="https://uranograph.com/pound/">Follow a pound</a> <a href="https://uranograph.com/you/">Your lifetime</a> <a href="https://uranograph.com/play/">Daily puzzle</a> <a href="https://uranograph.com/play/fuel/">Keep the lights on</a> <a href="https://uranograph.com/play/reactor/">Hold it at critical</a> <a href="https://uranograph.com/play/higher/">Which is more?</a></p>
-    <p><span class="label">Use</span> <a href="https://uranograph.com/calculator/">Calculator</a> <a href="https://uranograph.com/facts/">Facts</a> <a href="https://uranograph.com/words/">Words</a> <a href="https://uranograph.com/data/">Data</a> <a href="https://uranograph.com/changes/">Changes</a> <a href="https://uranograph.com/feed.xml">RSS</a> <a href="https://uranograph.com/llms.txt">llms.txt</a> <a href="https://uranograph.com/DATA-LICENSES.md">Licences</a></p>
-    <p><a href="https://uranograph.com/">Interactive atlas</a></p>
+  <nav class="foot__pages" id="pages" aria-label="All pages">
+    <div class="idx" data-g="reactors"><p class="label">Reactors</p><ul><li><a href="https://uranograph.com/reactors/">Reactors</a></li><li><a href="https://uranograph.com/stations/">Stations</a></li><li><a href="https://uranograph.com/build-times/">Build times</a></li></ul></div>
+    <div class="idx" data-g="mines"><p class="label">Mines</p><ul><li><a href="https://uranograph.com/mines/">Mines</a></li><li><a href="https://uranograph.com/owners/">Owners</a></li><li><a href="https://uranograph.com/delays/">Mine delays</a></li><li><a href="https://uranograph.com/plants/">Fuel plants</a></li></ul></div>
+    <div class="idx" data-g="market"><p class="label">Market</p><ul><li><a href="https://uranograph.com/balance/">Balance</a></li><li><a href="https://uranograph.com/price/">Price</a></li><li><a href="https://uranograph.com/changes/">Changes</a></li></ul></div>
+    <div class="idx" data-g="countries"><p class="label">Countries</p><ul><li><a href="https://uranograph.com/countries/">Countries</a></li><li><a href="https://uranograph.com/compare/">Compare</a></li></ul></div>
+    <div class="idx" data-g="play"><p class="label">Play</p><ul><li><a href="https://uranograph.com/play/">Daily puzzle</a></li><li><a href="https://uranograph.com/play/fuel/">Keep the lights on</a></li><li><a href="https://uranograph.com/play/reactor/">Hold it at critical</a></li><li><a href="https://uranograph.com/play/higher/">Which is more?</a></li></ul></div>
+    <div class="idx" data-g="watch"><p class="label">Watch</p><ul><li><a href="https://uranograph.com/film/">Film</a></li><li><a href="https://uranograph.com/pound/">Follow a pound</a></li><li><a href="https://uranograph.com/you/">Your lifetime</a></li></ul></div>
+    <div class="idx" data-g="use"><p class="label">Tools</p><ul><li><a href="https://uranograph.com/calculator/">Calculator</a></li><li><a href="https://uranograph.com/facts/">Facts</a></li><li><a href="https://uranograph.com/words/">Words</a></li><li><a href="https://uranograph.com/data/">Data</a></li></ul></div>
+    <p class="foot__files"><a href="https://uranograph.com/feed.xml">RSS</a> <a href="https://uranograph.com/llms.txt">llms.txt</a> <a href="https://uranograph.com/DATA-LICENSES.md">Licences</a></p>
   </nav>
 </footer>
-<script>(function(){var b=document.getElementById('theme-toggle');if(!b)return;b.addEventListener('click',function(){var r=document.documentElement,c=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),n=c==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('u.theme',n)}catch(e){}})})()</script>
+<script src="https://uranograph.com/js/nav.js"></script>
 </body>
 </html>

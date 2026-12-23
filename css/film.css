@@ -4,7 +4,7 @@ body:has(.film)::before { background: var(--plate); }
 body:has(.film) .mast { position: absolute; inset: 0 0 auto; background: none; backdrop-filter: none; -webkit-backdrop-filter: none; border-color: var(--plate-rule); color: var(--plate-ink); }
 body:has(.film) .mast .label { color: var(--plate-ink-3); }
 body:has(.film) .mast .nav a { color: var(--plate-ink-2); }
-body:has(.film) .mast .nav a[aria-current="page"] { color: var(--plate-ink); border-bottom-color: var(--plate-ink); }
+body:has(.film) .mast .nav a[aria-current] { color: var(--plate-ink); border-bottom-color: var(--plate-ink); }
 body:has(.film) .mast .btn { background: var(--plate-2); border-color: var(--plate-rule); color: var(--plate-ink-2); }
 body:has(.film) .mast :focus-visible, .doc:has(.film) > .doc__head :focus-visible, .doc:has(.film) > .subnav :focus-visible { outline-color: var(--glow-supply); }
 @media (hover: hover) and (pointer: fine) { body:has(.film) .mast .nav a:hover, body:has(.film) .mast .btn:hover { color: var(--plate-ink); background: none; } }
@@ -12,7 +12,7 @@ body:has(.film) .mast :focus-visible, .doc:has(.film) > .doc__head :focus-visibl
 .doc:has(> .film) { --stage: max(520px, min(100svh - 60px, 1400px)); /* a strip of the page below shows, so nobody takes the globe for all there is */ position: relative; max-width: none; padding-inline: 0; }
 .doc:has(> .film) > .subnav { position: absolute; inset: 57px 0 auto; z-index: 3; margin: 0; padding: var(--s3) var(--gutter-r) 0 var(--gutter-l); }
 .doc:has(> .film) > .subnav a { background: var(--plate); border-color: var(--plate-rule); color: var(--plate-ink-2); }
-.doc:has(> .film) > .subnav a[aria-current="page"] { background: var(--plate-ink); color: var(--plate); border-color: var(--plate-ink); }
+.doc:has(> .film) > .subnav a[aria-current] { background: var(--plate-ink); color: var(--plate); border-color: var(--plate-ink); }
 .doc:has(> .film) > .doc__head { position: absolute; inset: 0 0 auto; z-index: 2; pointer-events: none; padding: 122px var(--gutter-r) 0 var(--gutter-l); color: var(--plate-ink); max-width: 560px; gap: var(--s3); transition: opacity 500ms ease; }
 .doc:has(> .film) > .doc__head > * { pointer-events: auto; }
 .doc:has(> .film) > .doc__head .label { color: var(--plate-ink-3); }
