@@ -2,10 +2,10 @@
 // The page and its data come from the network when there is one. Scripts, styles and icons come from the copy, which is
 // renewed when any of them changes. Nothing else is touched: not the rest of the site, not analytics.
 'use strict';
-const COPY = 'split-8d1781da90', FONTS = 'split-fonts', WAIT = 4000;
+const COPY = 'split-35faa41009', FONTS = 'split-fonts', WAIT = 4000;
 const at = (p) => new URL(p, self.registration.scope).href, bare = (u) => u.split(/[?#]/)[0];
 const PAGE = at('./'), DATA = at('../../data/split.json');
-const FILES = ["../../css/app.css?v=8d1781da90","../../css/split.css?v=8d1781da90","../../js/split-core.js?v=8d1781da90","../../js/split.js?v=8d1781da90","../../img/split-192.png","../../img/split-512.png","../../img/split-maskable-512.png","../../img/split-180.png","manifest.webmanifest"].map(at), KNOWN = new Set(FILES.map(bare));
+const FILES = ["../../css/app.css?v=35faa41009","../../css/split.css?v=35faa41009","../../js/split-core.js?v=35faa41009","../../js/chain-core.js?v=35faa41009","../../js/chain.js?v=35faa41009","../../js/split.js?v=35faa41009","../../img/split-192.png","../../img/split-512.png","../../img/split-maskable-512.png","../../img/split-180.png","manifest.webmanifest"].map(at), KNOWN = new Set(FILES.map(bare));
 const isFont = (u) => /^https:\/\/fonts\.(googleapis|gstatic)\.com\//.test(u);
 
 self.addEventListener('install', (e) => e.waitUntil((async () => {

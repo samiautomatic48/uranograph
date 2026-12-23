@@ -30,7 +30,7 @@ Units: tU is tonnes of uranium metal. One tU is 2599.8 lb of U3O8, so 1 million 
 - [Countries](https://uranograph.com/countries/): Uranium mined, reactors running and uranium needed in every country, with a page for each.
 - [Compare](https://uranograph.com/compare/): Any two countries side by side: uranium mined each year, reactors running, being built and planned, uranium needed, and build times.
 - [Daily puzzle](https://uranograph.com/play/): A daily puzzle: find the uranium mine or power station on the globe in five tries.
-- [Split](https://uranograph.com/play/split/): A puzzle game for phones and computers: turn the atoms so that one neutron splits them all. Every level is a real running reactor.
+- [Split](https://uranograph.com/play/split/): A chain-reaction game for phones and computers: split one atom and watch the rest go. Every core is a real running reactor.
 - [Keep the lights on](https://uranograph.com/play/fuel/): A strategy game with real mine projects: approve mines year by year and keep every reactor fueled while mines run late, fall through or flood at the rates real ones have.
 - [Hold it at critical](https://uranograph.com/play/reactor/): A toy about how a nuclear reactor stays steady: slide the control rods and hold the power on the band for 60 seconds.
 - [Which is more?](https://uranograph.com/play/higher/): A streak game with real numbers: pick the bigger of two mines, countries, power stations or reactors.
