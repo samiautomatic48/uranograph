@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -98,8 +99,8 @@
   </div>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 154" role="img" aria-label="A person beside a cube 2.5 metres on a side"><g class="man"><circle cx="34" cy="69" r="6"/><path d="M27 78h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 136v-106.3h106.3v106.3z"/><path class="f2" d="M74 29.7l36.1 -25.5h106.3l-36.1 25.5z"/><path class="f3" d="M180.3 136l36.1 -25.5v-106.3l-36.1 25.5z"/></g><path class="gl" d="M0 136.5H260"/><text x="127.1" y="150">2.5 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 800,000<small>lb U₃O₈</small></p><p class="st-mid">309 tonnes of uranium (tU)</p><ul><li>About 0.5% of what the world’s running reactors need.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 152" role="img" aria-label="A person beside a cube 2.5 metres on a side"><g class="man"><circle cx="34" cy="67" r="6"/><path d="M27 76h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 134v-104.4h104.4v104.4z"/><path class="f2" d="M74 29.6l35.5 -25.1h104.4l-35.5 25.1z"/><path class="f3" d="M178.4 134l35.5 -25.1v-104.4l-35.5 25.1z"/></g><path class="gl" d="M0 134.5H260"/><text x="126.2" y="148">2.5 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 760,000<small>lb U₃O₈</small></p><p class="st-mid">293 tonnes of uranium (tU)</p><ul><li>About 0.5% of what the world’s running reactors need.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -111,12 +112,12 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Mochovce">
 <table class="data">
 <caption>Reactors at Mochovce</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Mochovce 1</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-213</td><td>467</td><td>Oct 1983</td><td>Jul 1998</td><td>79</td></tr>
-<tr><th scope="row" class="w">Mochovce 2</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-213</td><td>469</td><td>Oct 1983</td><td>Dec 1999</td><td>80</td></tr>
-<tr><th scope="row" class="w">Mochovce 3</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-213</td><td>438</td><td>Jan 1987</td><td>Jan 2023</td><td>75</td></tr>
-<tr><th scope="row" class="w">Mochovce 4</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-213</td><td>440</td><td>Jan 1987</td><td>Oct 2026</td><td>75</td></tr>
+<tr><th scope="row" class="w">Mochovce 1</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-213</td><td>467</td><td>Oct 1983</td><td>Jul 1998</td><td>75</td></tr>
+<tr><th scope="row" class="w">Mochovce 2</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-213</td><td>469</td><td>Oct 1983</td><td>Dec 1999</td><td>76</td></tr>
+<tr><th scope="row" class="w">Mochovce 3</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-213</td><td>438</td><td>Jan 1987</td><td>Jan 2023</td><td>71</td></tr>
+<tr><th scope="row" class="w">Mochovce 4</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-213</td><td>440</td><td>Jan 1987</td><td>Oct 2026</td><td>71</td></tr>
 </tbody>
 </table>
 </div>

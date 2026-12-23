@@ -51,11 +51,16 @@
     const lo = Math.floor(Math.log10(rungs[0].w)), hi = Math.ceil(Math.log10(rungs[rungs.length - 1].w));
     // Cards alternate between two lanes and are at least half a card apart, so an upper card's leader always
     // drops through the gap between its lower neighbours. Leaders only slant inside the strip above the ruler.
-    const CARD = 196, SLOT = 108, PAD = 130, PX = 236; // px per decade
+    const CARD = 196, SLOT = 108, PAD = 130, PX = U.phone() ? 110 : 150; // px per decade
     const xOf = (w) => PAD + (Math.log10(w) - lo) * PX;
-    let prev = -Infinity;
-    rungs.forEach((r, i) => { r.x = xOf(r.w); r.cx = Math.max(r.x, prev + SLOT); prev = r.cx; r.lane = i % 2; });
-    const width = Math.max(xOf(Math.pow(10, hi)) + PAD, prev + CARD / 2 + 40);
+    // Where the sources crowd together, the cards spread evenly to both sides of their place on the ruler.
+    const runs = [];
+    rungs.forEach((r, i) => {
+      r.x = xOf(r.w); r.lane = i % 2; runs.push({ at: r.x - i * SLOT, n: 1 });
+      while (runs.length > 1 && runs[runs.length - 2].at > runs[runs.length - 1].at) { const b = runs.pop(), a = runs.pop(); runs.push({ at: (a.at * a.n + b.at * b.n) / (a.n + b.n), n: a.n + b.n }); }
+    });
+    runs.flatMap((g) => Array(g.n).fill(g.at)).forEach((at, i) => { rungs[i].cx = at + i * SLOT; });
+    const width = Math.max(xOf(Math.pow(10, hi)) + PAD, rungs[rungs.length - 1].cx + CARD / 2 + 40);
     const RULER = 56, STRIP = 46, LANE_H = 236, H = RULER + STRIP + LANE_H * 2 + 28;
     const LANE_BOTTOM = [RULER + STRIP, RULER + STRIP + LANE_H + 16];
     rail.style.width = width + 'px'; rail.style.height = H + 'px';
@@ -113,13 +118,16 @@
     // fade where there is more, and an arrow in each fade.
     const fig = scroll.closest('.ladder'), map = U.$('#ladder-map'), prevB = U.$('#ladder-prev'), nextB = U.$('#ladder-next');
     const marks = []; let win = null;
+    // the strip follows the cards, so each power mark sits between the cards it belongs between
+    const stops = [{ x: 0, cx: 0 }].concat(rungs, [{ x: xOf(Math.pow(10, hi)) + PAD, cx: width }]);
+    const along = (x) => { const i = Math.max(1, stops.findIndex((p) => p.x >= x)), a = stops[i - 1], b = stops[i]; return a.cx + (b.cx - a.cx) * (x - a.x) / ((b.x - a.x) || 1); };
     if (map) {
       U.clear(map);
       for (let e = lo; e <= hi; e++) {
         if (((e % 3) + 3) % 3 !== 0) continue;
-        const x = xOf(Math.pow(10, e));
+        const x = along(xOf(Math.pow(10, e)));
         marks.push({ x, node: map.appendChild(U.el('span', { class: 'ladder__tick' })) });
-        marks.push({ x, node: map.appendChild(U.el('span', { class: 'ladder__tl label', text: U.power(Math.pow(10, e)) })) });
+        if (!U.phone() || e % 6 === 0) marks.push({ x, node: map.appendChild(U.el('span', { class: 'ladder__tl label', text: U.power(Math.pow(10, e)) })) });
       }
       rungs.forEach((r) => marks.push({ x: r.cx, node: map.appendChild(U.el('span', { class: 'ladder__dot' })) }));
       win = map.appendChild(U.el('div', { class: 'ladder__win' }));
@@ -185,18 +193,21 @@
         const src = (f.sources || []).find((x) => /^https?:\/\//.test(x));
         featHost.appendChild(U.el('div', { class: 'feat__c' }, box,
           U.el('div', { class: 'fact__v' }, String(f.display != null ? f.display : f.value), f.unit ? U.el('small', { text: f.unit }) : null),
-          U.el('p', { class: 'fact__s', text: f.statement }), f.detail ? U.el('p', { class: 'fact__d', text: f.detail }) : null,
+          U.el('p', { class: 'fact__s', text: f.statement }),
           src ? U.el('a', { class: 'fact__src', href: src, target: '_blank', rel: 'noopener noreferrer', text: host(src) || 'source' }) : null));
       });
-      featHost.hidden = false;
+      featHost.hidden = false; if (U.phone()) featHost.tabIndex = 0; featHost.setAttribute('role', 'group'); featHost.setAttribute('aria-label', 'Facts with drawings'); // scrolls sideways on a phone
     }
     const featIds = new Set(featHost && !featHost.hidden ? featured.map((f) => f.id) : []);
+    const rows = U.more(grid, 'facts', () => draw());
+    U.onPhone(() => draw());
     function draw() {
       U.clear(grid);
-      all.filter((f) => st.g === 'all' || (st.g === 'top' ? f.top && !featIds.has(f.id) : f.group === st.g)).forEach((f) => {
+      const list = all.filter((f) => st.g === 'all' || (st.g === 'top' ? f.top && !featIds.has(f.id) : f.group === st.g));
+      list.slice(0, rows(list.length, U.phone() ? 4 : 8)).forEach((f) => {
         const src = (f.sources || []).find((s) => /^https?:\/\//.test(s));
         const v = U.el('div', { class: 'fact__v' }, String(f.display != null ? f.display : f.value), f.unit ? U.el('small', { text: f.unit }) : null);
-        const node = U.el('div', { class: 'fact' }, v, U.el('p', { class: 'fact__s', text: f.statement }), f.detail ? U.el('p', { class: 'fact__d', text: f.detail }) : null,
+        const node = U.el('div', { class: 'fact' }, v, U.el('p', { class: 'fact__s', text: f.statement }),
           src ? U.el('a', { class: 'fact__src', href: src, target: '_blank', rel: 'noopener noreferrer', text: host(src) || 'source' }) : null);
         grid.appendChild(node);
       });

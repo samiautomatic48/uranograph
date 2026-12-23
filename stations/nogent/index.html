@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -98,8 +99,8 @@
   </div>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 171" role="img" aria-label="A person beside a cube 2.9 metres on a side"><g class="man"><circle cx="34" cy="86" r="6"/><path d="M27 95h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 153v-120.1h120.1v120.1z"/><path class="f2" d="M74 32.9l40.8 -28.8h120.1l-40.8 28.8z"/><path class="f3" d="M194.1 153l40.8 -28.8v-120.1l-40.8 28.8z"/></g><path class="gl" d="M0 153.5H260"/><text x="134.1" y="167">2.9 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 1.2<small>million lb U₃O₈</small></p><p class="st-mid">446 tonnes of uranium (tU)</p><ul><li>About 0.7% of what the world’s running reactors need.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 160" role="img" aria-label="A person beside a cube 2.6 metres on a side"><g class="man"><circle cx="34" cy="75" r="6"/><path d="M27 84h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 142v-110.7h110.7v110.7z"/><path class="f2" d="M74 31.3l37.6 -26.6h110.7l-37.6 26.6z"/><path class="f3" d="M184.7 142l37.6 -26.6v-110.7l-37.6 26.6z"/></g><path class="gl" d="M0 142.5H260"/><text x="129.3" y="156">2.6 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 910,000<small>lb U₃O₈</small></p><p class="st-mid">349 tonnes of uranium (tU)</p><ul><li>About 0.5% of what the world’s running reactors need.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -111,10 +112,10 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Nogent">
 <table class="data">
 <caption>Reactors at Nogent</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Nogent 1</th><td class="l">Running</td><td class="l w">Pressurized water, P4 REP 1300</td><td>1,310</td><td>May 1981</td><td>Oct 1987</td><td>223</td></tr>
-<tr><th scope="row" class="w">Nogent 2</th><td class="l">Running</td><td class="l w">Pressurized water, P4 REP 1300</td><td>1,310</td><td>Jan 1982</td><td>Dec 1988</td><td>223</td></tr>
+<tr><th scope="row" class="w">Nogent 1</th><td class="l">Running</td><td class="l w">Pressurized water, P4 REP 1300</td><td>1,310</td><td>May 1981</td><td>Oct 1987</td><td>174</td></tr>
+<tr><th scope="row" class="w">Nogent 2</th><td class="l">Running</td><td class="l w">Pressurized water, P4 REP 1300</td><td>1,310</td><td>Jan 1982</td><td>Dec 1988</td><td>174</td></tr>
 </tbody>
 </table>
 </div>

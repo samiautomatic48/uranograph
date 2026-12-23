@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -101,8 +102,8 @@
   </ul>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 128" role="img" aria-label="A person beside a cube 2.0 metres on a side"><g class="man"><circle cx="34" cy="43" r="6"/><path d="M27 52h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 110v-85.3h85.3v85.3z"/><path class="f2" d="M74 24.7l29 -20.5h85.3l-29 20.5z"/><path class="f3" d="M159.3 110l29 -20.5v-85.3l-29 20.5z"/></g><path class="gl" d="M0 110.5H260"/><text x="116.6" y="124">2.0 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 410,000<small>lb U₃O₈</small></p><p class="st-mid">159 tonnes of uranium (tU)</p><ul><li>About 0.3% of what the world’s running reactors need.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 134" role="img" aria-label="A person beside a cube 2.1 metres on a side"><g class="man"><circle cx="34" cy="49" r="6"/><path d="M27 58h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 116v-89.9h89.9v89.9z"/><path class="f2" d="M74 26.1l30.6 -21.6h89.9l-30.6 21.6z"/><path class="f3" d="M163.9 116l30.6 -21.6v-89.9l-30.6 21.6z"/></g><path class="gl" d="M0 116.5H260"/><text x="119" y="130">2.1 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 490,000<small>lb U₃O₈</small></p><p class="st-mid">187 tonnes of uranium (tU)</p><ul><li>About 0.3% of what the world’s running reactors need.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -114,12 +115,12 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Wolsong">
 <table class="data">
 <caption>Reactors at Wolsong</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
 <tr><th scope="row" class="w">Wolsong 1</th><td class="l">Closed 2019</td><td class="l w">Heavy water, CANDU 6</td><td>661</td><td>Oct 1977</td><td>Dec 1982</td><td>–</td></tr>
-<tr><th scope="row" class="w">Wolsong 2</th><td class="l">Idle since 2026</td><td class="l w">Heavy water, CANDU 6</td><td>571</td><td>Sep 1992</td><td>Apr 1997</td><td>78</td></tr>
-<tr><th scope="row" class="w">Wolsong 3</th><td class="l">Running</td><td class="l w">Heavy water, CANDU 6</td><td>595</td><td>Mar 1994</td><td>Mar 1998</td><td>81</td></tr>
-<tr><th scope="row" class="w">Wolsong 4</th><td class="l">Running</td><td class="l w">Heavy water, CANDU 6</td><td>569</td><td>Jul 1994</td><td>May 1999</td><td>78</td></tr>
+<tr><th scope="row" class="w">Wolsong 2</th><td class="l">Idle since 2026</td><td class="l w">Heavy water, CANDU 6</td><td>571</td><td>Sep 1992</td><td>Apr 1997</td><td>92</td></tr>
+<tr><th scope="row" class="w">Wolsong 3</th><td class="l">Running</td><td class="l w">Heavy water, CANDU 6</td><td>595</td><td>Mar 1994</td><td>Mar 1998</td><td>96</td></tr>
+<tr><th scope="row" class="w">Wolsong 4</th><td class="l">Running</td><td class="l w">Heavy water, CANDU 6</td><td>569</td><td>Jul 1994</td><td>May 1999</td><td>91</td></tr>
 </tbody>
 </table>
 </div>

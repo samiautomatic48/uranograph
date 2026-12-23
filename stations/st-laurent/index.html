@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -98,8 +99,8 @@
   </div>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 155" role="img" aria-label="A person beside a cube 2.5 metres on a side"><g class="man"><circle cx="34" cy="70" r="6"/><path d="M27 79h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 137v-106.6h106.6v106.6z"/><path class="f2" d="M74 30.4l36.2 -25.6h106.6l-36.2 25.6z"/><path class="f3" d="M180.6 137l36.2 -25.6v-106.6l-36.2 25.6z"/></g><path class="gl" d="M0 137.5H260"/><text x="127.3" y="151">2.5 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 810,000<small>lb U₃O₈</small></p><p class="st-mid">311 tonnes of uranium (tU)</p><ul><li>About 0.5% of what the world’s running reactors need.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 144" role="img" aria-label="A person beside a cube 2.3 metres on a side"><g class="man"><circle cx="34" cy="59" r="6"/><path d="M27 68h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 126v-98.2h98.2v98.2z"/><path class="f2" d="M74 27.8l33.4 -23.6h98.2l-33.4 23.6z"/><path class="f3" d="M172.2 126l33.4 -23.6v-98.2l-33.4 23.6z"/></g><path class="gl" d="M0 126.5H260"/><text x="123.1" y="140">2.3 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 630,000<small>lb U₃O₈</small></p><p class="st-mid">244 tonnes of uranium (tU)</p><ul><li>About 0.4% of what the world’s running reactors need.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -111,12 +112,12 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at St. Laurent">
 <table class="data">
 <caption>Reactors at St. Laurent</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
 <tr><th scope="row" class="w">St. Laurent A 1</th><td class="l">Closed 1990</td><td class="l w">Gas-cooled, UNGG</td><td>390</td><td>Oct 1963</td><td>Mar 1969</td><td>–</td></tr>
 <tr><th scope="row" class="w">St. Laurent A 2</th><td class="l">Closed 1992</td><td class="l w">Gas-cooled, UNGG</td><td>465</td><td>Jan 1966</td><td>Aug 1971</td><td>–</td></tr>
-<tr><th scope="row" class="w">St. Laurent B 1</th><td class="l">Running</td><td class="l w">Pressurized water, CP2</td><td>915</td><td>May 1976</td><td>Jan 1981</td><td>156</td></tr>
-<tr><th scope="row" class="w">St. Laurent B 2</th><td class="l">Running</td><td class="l w">Pressurized water, CP2</td><td>915</td><td>Jul 1976</td><td>Jun 1981</td><td>156</td></tr>
+<tr><th scope="row" class="w">St. Laurent B 1</th><td class="l">Running</td><td class="l w">Pressurized water, CP2</td><td>915</td><td>May 1976</td><td>Jan 1981</td><td>122</td></tr>
+<tr><th scope="row" class="w">St. Laurent B 2</th><td class="l">Running</td><td class="l w">Pressurized water, CP2</td><td>915</td><td>Jul 1976</td><td>Jun 1981</td><td>122</td></tr>
 </tbody>
 </table>
 </div>

@@ -50,7 +50,8 @@
 }
 .rx__no { grid-column: 1 / -1; }
 .rx__no:empty { display: none; }
-.rx .rx__acts #rx-save { grid-column: 1 / -1; }
+.rx[data-phase="done"] .rx__acts--run { grid-template-columns: repeat(3, auto); } .rx .rx__done { padding-inline: 8px; }
+.rx .rx__acts .rx__next { grid-column: 1 / -1; background: var(--plate-ink); border-color: var(--plate-ink); color: var(--plate); }
 @media (hover: hover) and (pointer: fine) { .rx:not([data-going]) .rx__go:hover { background: var(--plate-ink); border-color: var(--plate-ink); color: var(--plate); } .rx .btn:not(.rx__go):not([aria-pressed="true"]):hover { background: var(--plate-rule); color: var(--plate-ink); } }
 
 @media (min-width: 900px), (min-width: 640px) and (max-height: 500px) { /* side by side: wide screens, and phones held sideways */

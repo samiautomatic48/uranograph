@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -70,13 +71,13 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
+      <a href="../plants/" aria-current="page">Fuel plants</a>
       <a href="../countries/">Countries</a>
       <a href="../reactors/">Reactors</a>
       <a href="../mines/">Mines</a>
-      <a href="../plants/" aria-current="page">Fuel plants</a>
       <a href="../balance/">Balance</a>
       <a href="../price/">Price</a>
       <a href="../play/">Play</a>
@@ -172,10 +173,10 @@
     <h2>Every plant</h2>
 <details class="fold">
 <summary>Conversion, 5 entries</summary>
-<div class="pl__tab"><div class="tablewrap" tabindex="0" role="region" aria-label="Conversion plants">
+<div class="pl__tab"><div class="tablewrap tablewrap--slim" tabindex="0" role="region" aria-label="Conversion plants">
 <table class="data">
 <caption>Conversion plants</caption>
-<thead><tr><th scope="col">Plant</th><th scope="col">tU a year</th><th scope="col" class="l">Source</th></tr></thead>
+<thead><tr><th scope="col">Plant</th><th scope="col"><span class="u-case">tU</span> a year</th><th scope="col" class="l">Source</th></tr></thead>
 <tbody>
 <tr><th scope="row">Tricastin and Malvési<small>Orano, <a href="../countries/france/">France</a></small><small>Malvési makes UF4, Tricastin turns it into UF6. Licensed for 15,000 tU a year, with about 10,500 installed in 2024. Orano rates it at 14,000.</small></th><td><span class="pl__nb">15,000</span><small><span class="pl__nb">10,500–15,000</span></small><small>Licence limit</small></td><td class="l"><a href="https://euratom-supply.ec.europa.eu/document/download/f5fd9141-e7ae-4074-8c83-9a57f55446a7_en?filename=ESA_Annual_Report_2025.pdf" rel="noopener">Euratom Supply Agency</a> <small>2024</small><small>and <a href="https://www.orano.group/finance-raa/2025/en/235/" rel="noopener">Orano</a></small></td></tr>
 <tr><th scope="row">Lanzhou and Hengyang<small>CNNC, <a href="../countries/china/">China</a></small><small>One estimate for the whole country. The split between sites is not known.</small></th><td><span class="pl__nb">15,000</span><small>Estimate</small></td><td class="l"><a href="https://euratom-supply.ec.europa.eu/document/download/f5fd9141-e7ae-4074-8c83-9a57f55446a7_en?filename=ESA_Annual_Report_2025.pdf" rel="noopener">Euratom Supply Agency</a> <small>2024</small></td></tr>
@@ -187,7 +188,7 @@
 </div></div>
 </details><details class="fold">
 <summary>Enrichment, 15 plants</summary>
-<div class="pl__tab"><div class="tablewrap" tabindex="0" role="region" aria-label="Enrichment plants">
+<div class="pl__tab"><div class="tablewrap tablewrap--slim" tabindex="0" role="region" aria-label="Enrichment plants">
 <table class="data">
 <caption>Enrichment plants</caption>
 <thead><tr><th scope="col">Plant</th><th scope="col">SWU a year</th><th scope="col" class="l">Source</th></tr></thead>
@@ -212,10 +213,10 @@
 </div></div>
 </details><details class="fold">
 <summary>Fuel for light-water reactors, 22 entries</summary>
-<div class="pl__tab"><div class="tablewrap" tabindex="0" role="region" aria-label="Fuel plants for light-water reactors">
+<div class="pl__tab"><div class="tablewrap tablewrap--slim" tabindex="0" role="region" aria-label="Fuel plants for light-water reactors">
 <table class="data">
 <caption>Fuel plants for light-water reactors</caption>
-<thead><tr><th scope="col">Plant</th><th scope="col">tU a year</th><th scope="col" class="l">Source</th></tr></thead>
+<thead><tr><th scope="col">Plant</th><th scope="col"><span class="u-case">tU</span> a year</th><th scope="col" class="l">Source</th></tr></thead>
 <tbody>
 <tr><th scope="row">Elektrostal<small>Rosatom, <a href="../countries/russia/">Russia</a></small><small>Includes about 220 for older graphite reactors.</small></th><td><span class="pl__nb">1,560</span><small>Industry source</small></td><td class="l"><a href="https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/fuel-fabrication" rel="noopener">World Nuclear Association</a> <small>2025</small></td></tr>
 <tr><th scope="row">Columbia<small>Westinghouse, <a href="../countries/united-states/">United States</a></small></th><td><span class="pl__nb">1,500</span><small><span class="pl__nb">1,500–1,600</span></small><small>Regulator</small></td><td class="l"><a href="https://www.nrc.gov/docs/ML2218/ML22180A221.pdf" rel="noopener">US regulator</a> <small>2022</small></td></tr>
@@ -244,10 +245,10 @@
 </div></div>
 </details><details class="fold">
 <summary>Fuel for heavy-water reactors, 8 entries</summary>
-<div class="pl__tab"><div class="tablewrap" tabindex="0" role="region" aria-label="Fuel plants for heavy-water reactors">
+<div class="pl__tab"><div class="tablewrap tablewrap--slim" tabindex="0" role="region" aria-label="Fuel plants for heavy-water reactors">
 <table class="data">
 <caption>Fuel plants for heavy-water reactors</caption>
-<thead><tr><th scope="col">Plant</th><th scope="col">tU a year</th><th scope="col" class="l">Source</th></tr></thead>
+<thead><tr><th scope="col">Plant</th><th scope="col"><span class="u-case">tU</span> a year</th><th scope="col" class="l">Source</th></tr></thead>
 <tbody>
 <tr><th scope="row">Port Hope<small>Cameco, <a href="../countries/canada/">Canada</a></small></th><td><span class="pl__nb">1,650</span><small>Licence limit</small></td><td class="l"><a href="https://www.world-nuclear-news.org/Articles/Candu-fuel-plant-relicensed-to-2043" rel="noopener">World Nuclear News</a> <small>2023</small></td></tr>
 <tr><th scope="row">Hyderabad<small>Nuclear Fuel Complex, <a href="../countries/india/">India</a></small></th><td><span class="pl__nb">1,500</span><small><span class="pl__nb">1,000–1,500</span></small><small>Industry source</small></td><td class="l"><a href="https://world-nuclear-news.org/articles/second-indian-fuel-cycle-complex-gets-operating-licence" rel="noopener">World Nuclear News</a> <small>2026</small><small>and <a href="https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/fuel-fabrication" rel="noopener">World Nuclear Association</a></small></td></tr>
@@ -262,7 +263,7 @@
 </div></div>
 </details><details class="fold">
 <summary>Enrichment announced: 7.4 million SWU being built, 7.4 million under review</summary>
-<div class="pl__tab"><div class="tablewrap" tabindex="0" role="region" aria-label="Announced additions with a published size">
+<div class="pl__tab"><div class="tablewrap tablewrap--slim" tabindex="0" role="region" aria-label="Announced additions with a published size">
 <table class="data">
 <caption>Announced additions with a published size</caption>
 <thead><tr><th scope="col">Plant</th><th scope="col">Adds, SWU a year</th><th scope="col" class="l">Source</th></tr></thead>
@@ -279,6 +280,7 @@
 </details>
     <p class="note">Plant figures checked December 2026. Every figure and source is in <a href="../data/fuel_cycle_plants.json" rel="noopener">fuel_cycle_plants.json</a>.</p>
   </section>
+  <p class="note doc__units"><a href="../words/">tU: tonnes of uranium.</a></p>
 </article>
 </main>
 

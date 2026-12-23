@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -104,8 +105,8 @@
   </ul>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 163" role="img" aria-label="A person beside a cube 2.7 metres on a side"><g class="man"><circle cx="34" cy="78" r="6"/><path d="M27 87h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 145v-113.6h113.6v113.6z"/><path class="f2" d="M74 31.4l38.6 -27.3h113.6l-38.6 27.3z"/><path class="f3" d="M187.6 145l38.6 -27.3v-113.6l-38.6 27.3z"/></g><path class="gl" d="M0 145.5H260"/><text x="130.8" y="159">2.7 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 1.0<small>million lb U₃O₈</small></p><p class="st-mid">377 tonnes of uranium (tU)</p><ul><li>About 0.6% of what the world’s running reactors need.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 154" role="img" aria-label="A person beside a cube 2.5 metres on a side"><g class="man"><circle cx="34" cy="69" r="6"/><path d="M27 78h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 136v-106h106v106z"/><path class="f2" d="M74 30l36 -25.4h106l-36 25.4z"/><path class="f3" d="M180 136l36 -25.4v-106l-36 25.4z"/></g><path class="gl" d="M0 136.5H260"/><text x="127" y="150">2.5 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 800,000<small>lb U₃O₈</small></p><p class="st-mid">306 tonnes of uranium (tU)</p><ul><li>About 0.5% of what the world’s running reactors need.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -117,15 +118,15 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Ringhals">
 <table class="data">
 <caption>Reactors at Ringhals</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
 <tr><th scope="row" class="w">Ringhals 1</th><td class="l">Closed 2020</td><td class="l w">Boiling water, AA-I</td><td>881</td><td>Feb 1969</td><td>Oct 1974</td><td>–</td></tr>
 <tr><th scope="row" class="w">Ringhals 2</th><td class="l">Closed 2019</td><td class="l w">Pressurized water, Westinghouse, 3 loops</td><td>852</td><td>Oct 1970</td><td>Aug 1974</td><td>–</td></tr>
-<tr><th scope="row" class="w">Ringhals 3</th><td class="l">Running</td><td class="l w">Pressurized water, Westinghouse, 3 loops</td><td>1,084</td><td>Sep 1972</td><td>Sep 1980</td><td>184</td></tr>
-<tr><th scope="row" class="w">Ringhals 4</th><td class="l">Running</td><td class="l w">Pressurized water, Westinghouse, 3 loops</td><td>1,134</td><td>Nov 1973</td><td>Jun 1982</td><td>193</td></tr>
-<tr><th scope="row" class="w">Ringhals (Värö) SMR 1</th><td class="l">Planned</td><td class="l w">Small pressurized water, Rolls-Royce SMR</td><td>470</td><td>–</td><td>due about 2035</td><td>88</td></tr>
-<tr><th scope="row" class="w">Ringhals (Värö) SMR 2</th><td class="l">Planned</td><td class="l w">Small pressurized water, Rolls-Royce SMR</td><td>470</td><td>–</td><td>–</td><td>88</td></tr>
-<tr><th scope="row" class="w">Ringhals (Värö) SMR 3</th><td class="l">Planned</td><td class="l w">Small pressurized water, Rolls-Royce SMR</td><td>470</td><td>–</td><td>–</td><td>88</td></tr>
+<tr><th scope="row" class="w">Ringhals 3</th><td class="l">Running</td><td class="l w">Pressurized water, Westinghouse, 3 loops</td><td>1,084</td><td>Sep 1972</td><td>Sep 1980</td><td>150</td></tr>
+<tr><th scope="row" class="w">Ringhals 4</th><td class="l">Running</td><td class="l w">Pressurized water, Westinghouse, 3 loops</td><td>1,134</td><td>Nov 1973</td><td>Jun 1982</td><td>157</td></tr>
+<tr><th scope="row" class="w">Ringhals (Värö) SMR 1</th><td class="l">Planned</td><td class="l w">Small pressurized water, Rolls-Royce SMR</td><td>470</td><td>–</td><td>due about 2035</td><td>71</td></tr>
+<tr><th scope="row" class="w">Ringhals (Värö) SMR 2</th><td class="l">Planned</td><td class="l w">Small pressurized water, Rolls-Royce SMR</td><td>470</td><td>–</td><td>–</td><td>71</td></tr>
+<tr><th scope="row" class="w">Ringhals (Värö) SMR 3</th><td class="l">Planned</td><td class="l w">Small pressurized water, Rolls-Royce SMR</td><td>470</td><td>–</td><td>–</td><td>71</td></tr>
 </tbody>
 </table>
 </div>

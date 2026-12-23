@@ -9,12 +9,13 @@
   function show() {
     const fig = U.share.figureOf(c), stage = document.getElementById('embed-stage');
     if (!fig || !stage) return;
+    document.getElementById('embed-title').textContent = shot && c.k === 'scale' ? 'The large end of nuclear power' : c.t; // the picture shows one end of the ruler
+    if (!window.d3 || !window.topojson) { stage.appendChild(U.el('img', { src: 'img/charts/' + c.k + (innerWidth < 600 ? '-s' : '') + '.png', alt: c.t })); document.querySelector('.embed__head').hidden = true; document.body.classList.add('is-ready'); return; } // no chart library: show the picture
     stage.appendChild(fig); fig.hidden = false;
-    document.getElementById('embed-title').textContent = c.t;
     const rest = document.querySelector('body > main'); if (rest) rest.hidden = true;
     document.body.classList.add('is-ready');
     window.dispatchEvent(new Event('resize'));
-    const rail = shot && document.getElementById('ladder-scroll'); if (rail) setTimeout(() => { rail.scrollLeft = rail.scrollWidth; }, 200); // the busy end of the ruler
+    const rail = shot && document.getElementById('ladder-scroll'); if (rail) setTimeout(() => { rail.scrollLeft = rail.scrollWidth; const b = rail.getBoundingClientRect(); U.$$('.rung, .ruler__l', rail).forEach((r) => { const x = r.getBoundingClientRect(); if (x.left < b.left || x.right > b.right) r.style.visibility = 'hidden'; }); }, 200); // the busy end of the ruler, whole cards only
     if (shot && U.globe.state) U.globe.state.auto = false; // hold the globe still for the picture
     if (shot) setTimeout(() => { root.setAttribute('data-h', String(Math.ceil(document.getElementById('embed-root').getBoundingClientRect().height))); }, 700);
   }

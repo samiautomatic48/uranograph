@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -70,9 +71,10 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
+      <a href="../words/" aria-current="page">Words</a>
       <a href="../countries/">Countries</a>
       <a href="../reactors/">Reactors</a>
       <a href="../mines/">Mines</a>
@@ -80,7 +82,6 @@
       <a href="../price/">Price</a>
       <a href="../play/">Play</a>
       <a href="../calculator/">Calculator</a>
-      <a href="../words/" aria-current="page">Words</a>
       <a href="../">Atlas</a>
   </nav>
   <header class="doc__head">

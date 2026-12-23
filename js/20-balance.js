@@ -22,7 +22,8 @@
     ];
 
     /* controls */
-    const ctl = U.$('#balance-controls');
+    const ctl = U.$('#balance-controls'), fold = ctl.closest('details'), unfold = () => { if (fold) fold.open = !U.phone(); };
+    unfold(); U.onPhone(unfold);
     ctl.appendChild(U.seg('Mine output', [{ v: 'low', t: 'Low' }, { v: 'base', t: 'Base' }, { v: 'high', t: 'High' }], st.kase, (v) => { st.kase = v; update(); }));
     ctl.appendChild(U.seg('New mines arrive', [{ v: 0, t: 'On owners’ dates' }, { v: 1, t: '1 yr late' }, { v: 2, t: '2 yr late' }, { v: 3, t: '3 yr late' }], st.slip, (v) => { st.slip = v; update(); }));
     ctl.appendChild(U.seg('New mines deliver', [{ v: 1, t: 'All of plan' }, { v: 0.75, t: 'Three quarters' }, { v: 0.5, t: 'Half' }], st.deliver, (v) => { st.deliver = v; update(); }));
@@ -210,11 +211,8 @@
     }
 
     // one plain caution under the figure; it states how the base case is built, not what will happen
-    const LYb = M.lastActualYear, capMines = (U.data.mines || []).filter((m) => m.capacity_tu > 0 && (m.production_tu || {})[LYb] > 0);
-    const capSum = d3.sum(capMines, (m) => m.capacity_tu), outSum = d3.sum(capMines, (m) => m.production_tu[LYb]);
-    const utilNote = capSum > 0 ? 'In ' + LYb + ' the mines already producing made ' + U.pct(outSum / capSum) + ' of their nameplate. ' : '';
     const figEl = host.closest('.fig');
-    if (figEl) figEl.insertBefore(U.el('p', { class: 'note', text: 'The base case takes every restart and new mine at its owner’s date and planned output, and counts only reactors that are running, being built or planned at a named site. ' + utilNote + (document.documentElement.hasAttribute('data-embed') ? '' : 'Use the controls to test a slip, a shortfall or a different demand outlook.') }), U.$('.fig__tools', figEl));
+    if (figEl) figEl.insertBefore(U.el('p', { class: 'note', text: 'The base case puts every restart and new mine on its owner’s date, at full plan. It counts only reactors that are running, being built or planned at a named site.' }), U.$('.fig__tools', figEl));
 
     let ask = null;
     function update() { compute(); stats(); legend(); table(); if (ask) ask(); }

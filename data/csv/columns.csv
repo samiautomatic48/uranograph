@@ -98,7 +98,7 @@ mines_output,country,text,,Country
 mines_output,output_million_lb,number,million lb U3O8,The same in pounds of oxide
 mines_output,id,text,,Same id as in the Mines table
 mines_output,iso3,text,,"Three-letter country code. Use it to join tables, since names can differ"
-mines_output,is_expected,yes/no,,"true if the source gave an expected figure, not a final one"
+mines_output,is_expected,yes/no,,"true if the latest figure is an estimate or an expected figure, not a final one. Blank for earlier years"
 mines_owners,mine,text,,Name of the mine or project
 mines_owners,owner,text,,Company or state body
 mines_owners,share_pct,number,%,Share it owns. Blank means not published

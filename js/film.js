@@ -294,6 +294,10 @@
     function hear(v) { sound.set(v); bSound.setAttribute('aria-pressed', String(v)); }
     const loop = (v) => { S.loop = v; bLoop.setAttribute('aria-pressed', String(v)); if (v && S.mode === 'end') back(); };
     bPlay.addEventListener('click', toggle); $('film-again').addEventListener('click', () => { back(); bPlay.focus({ preventScroll: true }); }); $('film-close').addEventListener('click', close);
+    $('film-share').addEventListener('click', (e) => {
+      const b = e.currentTarget, url = 'https://uranograph.com/film/', ok = (t) => { b.textContent = t; setTimeout(() => { b.textContent = 'Share'; }, 1600); };
+      if (navigator.share && matchMedia('(pointer: coarse)').matches) navigator.share({ title: document.title, url }).catch(() => {}); else if (navigator.clipboard) navigator.clipboard.writeText(url).then(() => ok('Copied'), () => ok('Could not copy'));
+    });
     $('film-table').addEventListener('click', (e) => { e.preventDefault(); opener = null; close(); const h = $('numbers'); h.tabIndex = -1; h.focus({ preventScroll: true }); h.scrollIntoView(); }); bSound.addEventListener('click', () => hear(!sound.on)); bLoop.addEventListener('click', () => loop(!S.loop));
     if (!stage.requestFullscreen) bFull.hidden = true; bFull.addEventListener('click', () => { if (document.fullscreenElement) document.exitFullscreen(); else stage.requestFullscreen().catch(() => {}); });
     document.addEventListener('fullscreenchange', () => { const v = !!document.fullscreenElement; bFull.setAttribute('aria-pressed', String(v)); size(); });

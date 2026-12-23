@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -101,8 +102,8 @@
   </ul>
   <section class="doc__sec">
     <h2>Uranium it would need each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 100" role="img" aria-label="A person beside a cube 1.0 metres on a side"><g class="man"><circle cx="34" cy="15" r="6"/><path d="M27 24h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube cube--later"><path class="f1" d="M74 82v-41.7h41.7v41.7z"/><path class="f2" d="M74 40.3l14.2 -10h41.7l-14.2 10z"/><path class="f3" d="M115.7 82l14.2 -10v-41.7l-14.2 10z"/></g><path class="gl" d="M0 82.5H260"/><text x="94.9" y="96">1.0 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 49,000<small>lb U₃O₈</small></p><p class="st-mid">19 tonnes of uranium (tU)</p><p class="st-if">Once both are running.</p><ul><li><a href="../../mines/cigar-lake/">Cigar Lake</a>, the largest mine, makes that much in about a day at its 2025 pace.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 100" role="img" aria-label="A person beside a cube 1.1 metres on a side"><g class="man"><circle cx="34" cy="15" r="6"/><path d="M27 24h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube cube--later"><path class="f1" d="M74 82v-45.6h45.6v45.6z"/><path class="f2" d="M74 36.4l15.5 -10.9h45.6l-15.5 10.9z"/><path class="f3" d="M119.6 82l15.5 -10.9v-45.6l-15.5 10.9z"/></g><path class="gl" d="M0 82.5H260"/><text x="96.8" y="96">1.1 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 63,000<small>lb U₃O₈</small></p><p class="st-mid">24 tonnes of uranium (tU)</p><p class="st-if">Once both are running.</p><ul><li><a href="../../mines/cigar-lake/">Cigar Lake</a>, the largest mine, makes that much in about a day at its 2025 pace.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years in construction</h2>
@@ -114,10 +115,10 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Cape Nagloynyn">
 <table class="data">
 <caption>Reactors at Cape Nagloynyn</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Cape Nagloynyn 1</th><td class="l">Being built</td><td class="l w">Small pressurized water, floating, RITM-200S</td><td>50</td><td>Aug 2022</td><td>due 2028</td><td>9</td></tr>
-<tr><th scope="row" class="w">Cape Nagloynyn 2</th><td class="l">Being built</td><td class="l w">Small pressurized water, floating, RITM-200S</td><td>50</td><td>Aug 2022</td><td>due 2028</td><td>9</td></tr>
+<tr><th scope="row" class="w">Cape Nagloynyn 1</th><td class="l">Being built</td><td class="l w">Small pressurized water, floating, RITM-200S</td><td>50</td><td>Aug 2022</td><td>due 2028</td><td>12</td></tr>
+<tr><th scope="row" class="w">Cape Nagloynyn 2</th><td class="l">Being built</td><td class="l w">Small pressurized water, floating, RITM-200S</td><td>50</td><td>Aug 2022</td><td>due 2028</td><td>12</td></tr>
 </tbody>
 </table>
 </div>
@@ -129,7 +130,7 @@
       <li><a href="../ust-kuyga/"><b>Ust-Kuyga</b><span>1,360 km</span><span class="cl" aria-hidden="true"><i class="cl--planned"></i><i class="cl--planned"></i></span></a></li>
       <li><a href="../khabarovsk/"><b>Khabarovsk</b><span>2,720 km</span><span class="cl" aria-hidden="true"><i class="cl--planned"></i><i class="cl--planned"></i></span></a></li>
       <li><a href="../tomari/"><b>Tomari</b><span>Japan, 3,380 km</span><span class="cl" aria-hidden="true"><i class="cl--idle"></i><i class="cl--idle"></i><i class="cl--idle"></i></span></a></li>
-      <li><a href="../ohma/"><b>Ohma</b><span>Japan, 3,520 km</span><span class="cl" aria-hidden="true"><i class="cl--hold"></i></span></a></li>
+      <li><a href="../ohma/"><b>Ohma</b><span>Japan, 3,520 km</span><span class="cl" aria-hidden="true"><i class="cl--construction"></i></span></a></li>
       <li><a href="../higashidori/"><b>Higashidori</b><span>Japan, 3,540 km</span><span class="cl" aria-hidden="true"><i class="cl--idle"></i></span></a></li>
     </ul>
     <p class="linklist st-links"><a href="../../countries/russia/">Nuclear power in Russia</a> <a href="../">All stations</a></p>

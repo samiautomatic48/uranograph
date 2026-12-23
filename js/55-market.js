@@ -18,7 +18,7 @@
     if (C && ((C.us && C.us.points.length > 2) || (C.eu && C.eu.points.length > 2))) contracting(bh, C);
     if (O.us_inventories && O.us_inventories.points && O.us_inventories.points.length > 2) inventories(bh, O.us_inventories, O.eu_inventories);
     if (O.us_origins && O.us_origins.rows && O.us_origins.rows.length > 2) origins(bh, O.us_origins);
-    if (bh.children.length) sec.hidden = false; else { const a = U.$('.nav a[href="#buyers"]'); if (a) a.remove(); }
+    if (bh.children.length) sec.hidden = false; else U.$$('.nav a[href="#buyers"], .subnav a[href="#buyers"]').forEach((a) => a.remove());
   }
 
   /* ----- newly contracted each year against uranium loaded into reactors ----- */
@@ -28,7 +28,7 @@
     const sets = [['us', 'United States', C.us], ['eu', 'European Union', C.eu]].filter((x) => x[2] && x[2].points && x[2].points.filter((p) => p.new_tu != null && p.year >= latest - 2).length > 0);
     if (!sets.length) return;
     sets.forEach((x) => { x[2] = { ...x[2], points: x[2].points.filter((p) => p.new_tu != null || p.loaded_tu != null) }; });
-    const fig = block(host, 'What they sign each year', 'Uranium US reactor operators newly contracted each year, against the uranium they loaded. Signing less than is loaded means running down earlier contracts and stock.');
+    const fig = block(host, 'What they sign each year', 'Uranium US reactor operators signed for each year, against what they loaded. Signing less means running down earlier contracts and stock.');
     fig.appendChild(U.el('div', { class: 'legend', id: 'con-legend' }));
     const grid = U.el('div', { style: { display: 'grid', gap: '32px', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 420px), 1fr))' } });
     fig.appendChild(grid);
@@ -90,8 +90,7 @@
         const L = both[both.length - 1], five = both.slice(-5);
         return label + ', ' + L.year + ': up to ' + U.fmtUu(L.new_tu) + ' signed against ' + U.fmtUu(L.loaded_tu) + ' loaded, ' + U.pct(L.new_tu / L.loaded_tu) + '. Over the last ' + five.length + ' years, ' + U.pct(d3.sum(five, (p) => p.new_tu) / d3.sum(five, (p) => p.loaded_tu)) + '.';
       }).filter(Boolean).join(' ');
-      note.appendChild(document.createTextNode(text + ' Contracts signed in one year deliver over the following decade, so this is a pace check and not a balance. '));
-      if (!sets.find((x) => x[0] === 'eu')) note.appendChild(document.createTextNode('The EU’s supply agency stopped publishing the tonnage of new contracts after 2008, so there is no comparable EU series. '));
+      note.appendChild(document.createTextNode(text + ' Contracts signed in one year deliver over the following decade. '));
       const W = C.world;
       if (W && W.contracted_mlb && W.consumed_mlb) {
         note.appendChild(document.createTextNode('Worldwide, ' + U.n(W.contracted_mlb) + ' Mlb went under long-term contract in ' + (W.period || 'the last five years') + ' against ' + U.n(W.consumed_mlb) + ' Mlb used in reactors, ' + U.pct(W.contracted_mlb / W.consumed_mlb) + ' (' + (W.attributed_to || 'industry estimate') + ', '));
@@ -199,20 +198,20 @@
         f.g.appendChild(U.el('text', { class: 'ax-label', x: px, y: -10, 'text-anchor': 'middle', text: t === 0 ? '0' : t + '×' }));
       });
       const one = Math.round(x(1)) + 0.5;
-      f.g.appendChild(U.el('line', { x1: one, x2: one, y1: -4, y2: steps.length * rowH, stroke: 'var(--ink-3)', 'stroke-width': 1 }));
       steps.forEach((d, i) => {
         const y = i * rowH, by = narrow ? y + 24 : y + 12, bw = x(d.mult), r = Math.min(4, bw, bh / 2);
         const detail = U.usd(d.from.v) + ' in ' + when(d.from.d) + ', ' + U.usd(d.to.v) + ' in ' + when(d.to.d) + ', ' + d.unit;
         const g = U.el('g', { tabindex: 0, 'aria-label': d.name + ': ' + U.n(d.mult, 1) + ' times its low. ' + detail });
         if (narrow) {
-          g.appendChild(U.el('text', { class: 'direct', x: 0, y: y + 14, text: d.name }));
-          g.appendChild(U.el('text', { class: 'ax-label', x: 0, y: by + bh + 16, text: U.usd(d.from.v) + ' ' + when(d.from.d) + ' → ' + U.usd(d.to.v) + ' ' + when(d.to.d) }));
-          g.appendChild(U.el('text', { class: 'ax-label', x: 0, y: by + bh + 30, text: d.unit }));
+          g.appendChild(U.el('text', { class: 'direct', x: 6, y: y + 14, text: d.name }));
+          g.appendChild(U.el('text', { class: 'ax-label', x: 6, y: by + bh + 18, text: U.usd(d.from.v) + ' ' + when(d.from.d) + ' → ' + U.usd(d.to.v) + ' ' + when(d.to.d) }));
+          g.appendChild(U.el('text', { class: 'ax-label', x: 6, y: by + bh + 32, text: d.unit }));
         } else {
           g.appendChild(U.el('text', { class: 'direct', x: -12, y: by + bh / 2, dy: '0.32em', 'text-anchor': 'end', text: d.name }));
           g.appendChild(U.el('text', { class: 'ax-label', x: 6, y: by + bh + 15, text: detail }));
         }
         g.appendChild(U.el('path', { d: 'M0,' + by + 'h' + (bw - r) + 'a' + r + ',' + r + ' 0 0 1 ' + r + ',' + r + 'v' + (bh - 2 * r) + 'a' + r + ',' + r + ' 0 0 1 ' + -r + ',' + r + 'h' + -(bw - r) + 'z', fill: 'var(--market)' }));
+        g.appendChild(U.el('line', { x1: one, x2: one, y1: by - 4, y2: by + bh + 4, stroke: 'var(--ink)', 'stroke-width': 1 })); // the low itself
         g.appendChild(U.el('text', { class: 'direct num', x: bw + 8, y: by + bh / 2, dy: '0.32em', text: U.n(d.mult, 1) + '×' }));
         const hit = U.el('rect', { x: -labelW, y: y, width: w, height: rowH, fill: 'transparent' });
         g.appendChild(hit);
@@ -225,9 +224,8 @@
       });
     });
     const note = U.$('#services-note'), paid = FC.swu_paid_latest;
-    note.textContent = 'Each bar compares the latest published figure with that series’ own low, so the dates differ by row. '
-      + (paid ? 'US utilities paid an average of ' + U.usd(paid.v) + ' per SWU for enrichment in ' + String(paid.d).slice(0, 4) + ', because most of it is bought under older contracts. ' : '')
-      + (FC.series ? '' : 'The quarter-by-quarter history behind these figures is licensed and is not reproduced here.');
+    note.textContent = 'Each bar compares the latest figure with that series’ own low. '
+      + (paid ? 'US utilities paid an average of ' + U.usd(paid.v) + ' per SWU for enrichment in ' + String(paid.d).slice(0, 4) + ', because most of it is bought under older contracts.' : '');
     const srcs = []; steps.forEach((d) => { if (d.source && !srcs.find((x) => x.t === d.source.t)) srcs.push(d.source); });
     if (paid) srcs.push({ t: 'EIA Uranium Marketing Annual Report', url: 'https://www.eia.gov/uranium/marketing/' });
     U.titleblock('tb-services', { title: 'Uranium, conversion and enrichment: latest price against each one’s low', unit: 'multiple of the low; USD per lb, per kgU, per SWU', asof: steps[0].to.d, sources: srcs });
@@ -381,12 +379,13 @@
       const Yv = (tu) => y(U.toUnit(tu));
       U.yGrid(f, y, y.ticks(4), U.axisNum);
       f.g.appendChild(U.el('text', { class: 'ax-label', x: -m.l + 2, y: -16, text: U.unitName() + ' per year' }));
+      const every = w < 420 ? 3 : 1, lastY = pts[pts.length - 1].y;
       pts.forEach((p) => {
         const c = p.contracted || 0;
         if (c) f.g.appendChild(U.el('rect', { x: x(p.y) + off, y: Yv(c), width: bw, height: Yv(0) - Yv(c), fill: 'var(--demand)' }));
         const g = U.el('rect', { x: x(p.y) + off + 0.75, y: Yv(c + p.unfilled), width: bw - 1.5, height: Math.max(1, Yv(c) - Yv(c + p.unfilled) - (c ? 2 : 0)), fill: 'none', stroke: 'var(--demand)', 'stroke-width': 1.5 });
         f.g.appendChild(g);
-        f.g.appendChild(U.el('text', { class: 'ax-label', x: x(p.y) + x.bandwidth() / 2, y: f.ih + 18, 'text-anchor': 'middle', text: String(p.y) }));
+        if ((lastY - p.y) % every === 0) f.g.appendChild(U.el('text', { class: 'ax-label', x: x(p.y) + x.bandwidth() / 2, y: f.ih + 18, 'text-anchor': 'middle', text: String(p.y) }));
         const hit = U.el('rect', { x: x(p.y), y: 0, width: x.bandwidth(), height: f.ih, fill: 'transparent' });
         hit.addEventListener('pointermove', (e) => U.tip.show(e.clientX, e.clientY, U.tip.card(String(p.y), null, [['Still to buy', U.fmtUu(p.unfilled)], hasC ? ['Under contract', U.fmtUu(c), U.css('--demand')] : null, c + p.unfilled ? ['Share still open', U.pct(p.unfilled / (c + p.unfilled))] : null])));
         hit.addEventListener('pointerleave', () => U.tip.hide());

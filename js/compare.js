@@ -9,8 +9,9 @@
   const inn = (c) => (c.the ? 'the ' : '') + c.n, up = (s) => s.charAt(0).toUpperCase() + s.slice(1), plural = (n, w) => nf(n) + ' ' + w + (n === 1 ? '' : 's');
   const RUN = 0, IDLE = 1, BUILD = 2, PLAN = 3, SHUT = 4, count = (c, k) => c.u.filter((u) => u[2] === k).length;
 
+  const guess = (c, i) => (c.g && c.g.includes(i) ? 'about ' : ''); // that year's figure is somebody's estimate
   // the newest year on record for a country, and what it mined then
-  function last(data, c) { if (c.m) for (let i = c.m.length - 1; i >= 0; i--) if (c.m[i] != null) return { v: c.m[i], y: data.years[i] }; return { v: 0, y: null }; }
+  function last(data, c) { if (c.m) for (let i = c.m.length - 1; i >= 0; i--) if (c.m[i] != null) return { v: c.m[i], y: data.years[i], g: guess(c, i) }; return { v: 0, y: null, g: '' }; }
   const amount = (tu, unit) => { if (unit !== 'lb') return tu > 0 && tu < 1 ? 'under 1' : nf(tu); const v = (tu * LB) / 1e6; return v > 0 && v < 0.01 ? 'under 0.01' : nf(v, v >= 10 ? 1 : 2); };
   const word = (unit) => (unit === 'lb' ? 'million lb' : 'tonnes');
   // what the reactors need is a model, so it is said with two figures, or three when the first one is a 1
@@ -42,9 +43,9 @@
     const l = last(data, c), n = c.need, w = word(unit), r = n ? l.v / n : 0, needs = 'needs ' + about(n, unit) + ' ' + w + ' a year';
     if (c.q) return { big: n ? 'Not known' : 'No reactors to feed', sub: n ? needs : 'mines uranium, amount not published' };
     if (!(l.v > 0)) return { big: n ? 'No, it mines none' : 'No reactors to feed', sub: n ? needs : sites(c) || 'and no uranium mined', more: n ? sites(c) : '' };
-    if (!n) return { big: 'No reactors to feed', sub: 'mines ' + amount(l.v, unit) + ' ' + w + ' a year' };
+    if (!n) return { big: 'No reactors to feed', sub: 'mines ' + l.g + amount(l.v, unit) + ' ' + w + ' a year' };
     const old = l.y !== data.years[data.years.length - 1]; // the newest figure can be a year behind
-    const sub = (old ? 'mined ' : 'mines ') + amount(l.v, unit) + (old ? ' in ' + l.y : '') + ', ' + needs;
+    const sub = (old ? 'mined ' : 'mines ') + l.g + amount(l.v, unit) + (old ? ' in ' + l.y : '') + ', ' + needs;
     if (r >= 1.95) return { big: 'Yes, about ' + nf(r) + ' times over', sub, yes: 1 };
     if (r >= 1) return { big: r < 1.02 ? 'Yes, just' : 'Yes, with ' + nf((r - 1) * 100) + '% to spare', sub, yes: 1 };
     return { big: r < 0.005 ? 'No, under 1% of its need' : 'No, about ' + nf(r * 100) + '% of its need', sub };
@@ -113,7 +114,7 @@
     const need = two((c, s) => { if (!c.need) return ''; const t = 'needs ' + about(c.need, unit); return '<div class="need need--' + s + '" style="--v:' + (c.need / max).toFixed(4) + ';--ch:' + t.length + '"><i></i><span>' + t + '</span></div>'; }, a, b);
     const cell = (c, i) => {
       const v = c.m ? c.m[i] : null, part = (v || 0) / max;
-      return '<div class="lay__s" role="cell" style="--v:' + part.toFixed(4) + '">' + (v > 0 ? '<i></i>' : '') + '<b' + (part > 0.62 ? ' class="in"' : '') + '>' + (v == null ? (dug(c) ? 'no figure yet' : '') : amount(v, unit)) + '</b></div>';
+      return '<div class="lay__s" role="cell" style="--v:' + part.toFixed(4) + '">' + (v > 0 ? '<i></i>' : '') + '<b' + (part > 0.62 ? ' class="in"' : '') + '>' + (v == null ? (dug(c) ? 'no figure yet' : '') : (v > 0 ? guess(c, i) : '') + amount(v, unit)) + '</b></div>';
     };
     // a side with nothing to see gets a line of text instead: no mining, no figure, or too little to show at this scale
     const quiet = (c) => { if (c.q) return 'Mines uranium, but publishes no figure.'; if (!dug(c)) return 'No uranium mined from ' + ys[0] + ' to ' + ys[ys.length - 1] + '.'; const m = Math.max(...c.m); return m / max < 0.02 ? 'Never more than ' + amount(m, unit) + ' ' + (unit === 'lb' ? w : m === 1 ? 'tonne' : w) + ' a year since ' + ys[0] + '.' : ''; };

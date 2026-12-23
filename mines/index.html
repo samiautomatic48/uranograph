@@ -43,6 +43,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -68,12 +69,12 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
+      <a href="../mines/" aria-current="page">Mines</a>
       <a href="../countries/">Countries</a>
       <a href="../reactors/">Reactors</a>
-      <a href="../mines/" aria-current="page">Mines</a>
       <a href="../balance/">Balance</a>
       <a href="../price/">Price</a>
       <a href="../play/">Play</a>
@@ -84,7 +85,7 @@
     <p class="label">No. 02 · Dec 2026 · as of 22 December 2026</p>
     <h1>Uranium mines and production by country</h1>
     <p class="lede">The world's mines produced 175 million lb U₃O₈ (67,504 tU) in 2025. Kazakhstan, Canada, Namibia and Uzbekistan produced 82% of it.</p>
-    <p class="doc__go"><a class="btn" href="../#mines">Open the interactive figures</a></p>
+    <p class="doc__go"><a class="btn" href="../#mines">Open the interactive figures</a> <a class="btn" href="../owners/">Who owns the uranium?</a></p>
   </header>
   <div class="stats">
     <div class="stat"><div class="stat__v">175<small>Mlb U₃O₈</small></div><div class="stat__l">mined worldwide in 2025</div><div class="stat__d">67,504 tU</div></div>
@@ -92,197 +93,245 @@
     <div class="stat"><div class="stat__v">59</div><div class="stat__l">mines producing or ramping up</div></div>
     <div class="stat"><div class="stat__v">35</div><div class="stat__l">restarts and mines in development</div><div class="stat__d">47 more proposed</div></div>
   </div>
-  <figure class="doc__fig"><a href="../#mines"><img src="../img/charts/mines.png" width="1800" height="1362" loading="lazy" alt="Bar chart of the largest uranium mines by output, with each mine’s capacity marked"></a></figure>
+  <figure class="doc__fig"><a href="../#mines"><picture><source media="(max-width: 699px)" srcset="../img/charts/mines-s.png" width="750" height="1378"><img src="../img/charts/mines.png" width="1800" height="1362" loading="lazy" alt="Bar chart of the largest uranium mines by output, with each mine’s capacity marked"></picture></a></figure>
   <section class="doc__sec">
     <h2>By country</h2>
 <div class="tablewrap" tabindex="0" role="region" aria-label="Uranium mine production by country, 2025">
 <table class="data">
 <caption>Uranium mine production by country, 2025</caption>
-<thead><tr><th scope="col">Country</th><th scope="col">2025, tU</th><th scope="col">2025, Mlb U₃O₈</th><th scope="col">Share of world</th><th scope="col">2024, tU</th></tr></thead>
+<thead><tr><th scope="col">Country</th><th scope="col">2025, <span class="u-case">tU</span></th><th scope="col">Share of world</th><th scope="col">2025, <span class="u-case">Mlb</span>&nbsp;U₃O₈</th><th scope="col">2024, <span class="u-case">tU</span></th></tr></thead>
 <tbody>
-<tr><th scope="row"><a href="../countries/kazakhstan/">Kazakhstan</a></th><td>25,839</td><td>67.2</td><td>38%</td><td>23,270</td></tr>
-<tr><th scope="row"><a href="../countries/canada/">Canada</a></th><td>13,404</td><td>34.8</td><td>20%</td><td>14,327</td></tr>
-<tr><th scope="row"><a href="../countries/namibia/">Namibia</a></th><td>8,860</td><td>23.0</td><td>13%</td><td>7,332</td></tr>
-<tr><th scope="row"><a href="../countries/uzbekistan/">Uzbekistan</a></th><td>7,000</td><td>18.2</td><td>10%</td><td>5,200</td></tr>
-<tr><th scope="row"><a href="../countries/australia/">Australia</a></th><td>5,337</td><td>13.9</td><td>8%</td><td>4,656</td></tr>
-<tr><th scope="row"><a href="../countries/russia/">Russia</a></th><td>2,623</td><td>6.8</td><td>4%</td><td>2,738</td></tr>
-<tr><th scope="row"><a href="../countries/china/">China</a></th><td>2,160</td><td>5.6</td><td>3%</td><td>1,956</td></tr>
-<tr><th scope="row"><a href="../countries/united-states/">United States</a></th><td>833</td><td>2.2</td><td>1%</td><td>260</td></tr>
-<tr><th scope="row"><a href="../countries/india/">India</a></th><td>485</td><td>1.3</td><td>1%</td><td>485</td></tr>
-<tr><th scope="row"><a href="../countries/niger/">Niger</a></th><td>300</td><td>0.8</td><td>0%</td><td>959</td></tr>
-<tr><th scope="row"><a href="../countries/ukraine/">Ukraine</a></th><td>300</td><td>0.8</td><td>0%</td><td>329</td></tr>
-<tr><th scope="row"><a href="../countries/south-africa/">South Africa</a></th><td>190</td><td>0.5</td><td>0%</td><td>235</td></tr>
-<tr><th scope="row"><a href="../countries/brazil/">Brazil</a></th><td>64</td><td>0.2</td><td>0%</td><td>85</td></tr>
-<tr><th scope="row"><a href="../countries/pakistan/">Pakistan</a></th><td>50</td><td>0.1</td><td>0%</td><td>50</td></tr>
-<tr><th scope="row">Malawi</th><td>38</td><td>0.1</td><td>0%</td><td>0</td></tr>
-<tr><th scope="row"><a href="../countries/iran/">Iran</a></th><td>21</td><td>0.1</td><td>0%</td><td>21</td></tr>
-<tr><th scope="row"><a href="../countries/czech-republic/">Czechia</a></th><td>0</td><td>0.0</td><td>0%</td><td>17</td></tr>
-<tr><th scope="row"><a href="../countries/hungary/">Hungary</a></th><td>0</td><td>0.0</td><td>0%</td><td>3</td></tr>
-<tr><th scope="row"><a href="../countries/romania/">Romania</a></th><td>0</td><td>0.0</td><td>0%</td><td>1</td></tr>
+<tr><th scope="row"><a href="../countries/kazakhstan/">Kazakhstan</a></th><td>25,839</td><td>38%</td><td>67.2</td><td>23,270</td></tr>
+<tr><th scope="row"><a href="../countries/canada/">Canada</a></th><td>13,404</td><td>20%</td><td>34.8</td><td>14,327</td></tr>
+<tr><th scope="row"><a href="../countries/namibia/">Namibia</a></th><td>8,860</td><td>13%</td><td>23.0</td><td>7,332</td></tr>
+<tr><th scope="row"><a href="../countries/uzbekistan/">Uzbekistan</a></th><td>7,000</td><td>10%</td><td>18.2</td><td>5,200</td></tr>
+<tr><th scope="row"><a href="../countries/australia/">Australia</a></th><td>5,337</td><td>8%</td><td>13.9</td><td>4,656</td></tr>
+<tr><th scope="row"><a href="../countries/russia/">Russia</a></th><td>2,623</td><td>4%</td><td>6.8</td><td>2,738</td></tr>
+<tr><th scope="row"><a href="../countries/china/">China</a></th><td>about 2,160</td><td>3%</td><td>5.6</td><td>1,956</td></tr>
+<tr><th scope="row"><a href="../countries/united-states/">United States</a></th><td>833</td><td>1%</td><td>2.2</td><td>260</td></tr>
+<tr><th scope="row"><a href="../countries/india/">India</a></th><td>about 485</td><td>1%</td><td>1.3</td><td>485</td></tr>
+<tr><th scope="row"><a href="../countries/niger/">Niger</a></th><td>about 300</td><td>under 1%</td><td>0.8</td><td>959</td></tr>
+<tr><th scope="row"><a href="../countries/ukraine/">Ukraine</a></th><td>about 300</td><td>under 1%</td><td>0.8</td><td>329</td></tr>
+<tr><th scope="row"><a href="../countries/south-africa/">South Africa</a></th><td>about 190</td><td>under 1%</td><td>0.5</td><td>235</td></tr>
+<tr><th scope="row"><a href="../countries/brazil/">Brazil</a></th><td>about 64</td><td>under 1%</td><td>0.2</td><td>85</td></tr>
+<tr><th scope="row"><a href="../countries/pakistan/">Pakistan</a></th><td>about 50</td><td>under 1%</td><td>0.1</td><td>50</td></tr>
+<tr><th scope="row">Malawi</th><td>38</td><td>under 1%</td><td>0.1</td><td>0</td></tr>
+<tr><th scope="row"><a href="../countries/iran/">Iran</a></th><td>about 21</td><td>under 1%</td><td>0.1</td><td>21</td></tr>
+<tr><th scope="row"><a href="../countries/czech-republic/">Czech Republic</a></th><td>0</td><td>0%</td><td>0.0</td><td>17</td></tr>
+<tr><th scope="row"><a href="../countries/hungary/">Hungary</a></th><td>0</td><td>0%</td><td>0.0</td><td>3</td></tr>
+<tr><th scope="row"><a href="../countries/romania/">Romania</a></th><td>0</td><td>0%</td><td>0.0</td><td>1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">World</th><td>67,504</td><td>175.5</td><td>100%</td><td>61,924</td></tr></tfoot>
+<tfoot><tr><th scope="row">World</th><td>67,504</td><td>100%</td><td>175.5</td><td>61,924</td></tr></tfoot>
 </table>
 </div>
     <p class="note">OECD-NEA / IAEA, Uranium: Resources, Production and Demand (Red Book), CC BY 4.0; latest year: sum of the mines listed on this site.</p>
   </section>
   <section class="doc__sec">
     <h2>Mines and projects</h2>
-<div class="tablewrap" tabindex="0" role="region" aria-label="Uranium mines and projects, with 2025 output and plans">
+<details class="fold" open>
+<summary>Producing or ramping up, 59</summary>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Producing or ramping up, 59 mines and projects">
 <table class="data">
-<caption>Uranium mines and projects, with 2025 output and plans</caption>
-<thead><tr><th scope="col" class="w">Mine</th><th scope="col" class="l">Country</th><th scope="col" class="l w">Operator</th><th scope="col" class="l">Status</th><th scope="col" class="l">Method</th><th scope="col">2025 output, tU</th><th scope="col">Capacity, tU / yr</th><th scope="col">First output</th><th scope="col">Planned output, tU / yr</th></tr></thead>
+<caption>Producing or ramping up, 59 mines and projects</caption>
+<thead><tr><th scope="col" class="w">Mine</th><th scope="col">2025, <span class="u-case">tU</span></th><th scope="col">Plan, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th><th scope="col" class="l">Country</th><th scope="col" class="l">Status</th><th scope="col">First output</th><th scope="col">Capacity, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th><th scope="col" class="l">Method</th><th scope="col" class="l w">Operator</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w"><a href="cigar-lake/">Cigar Lake</a></th><td class="l">Canada</td><td class="l w">Cameco</td><td class="l">Operating</td><td class="l">Underground</td><td>7,347</td><td>6,924</td><td>2014</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="navoiyuran-isr-operations/">Navoiyuran ISR operations (national aggregate; Navoi hydrometallurgical plant)</a></th><td class="l">Uzbekistan</td><td class="l w">Navoiyuran</td><td class="l">Operating</td><td class="l">ISR</td><td>7,000</td><td>–</td><td>1964</td><td>8,900</td></tr>
-<tr><th scope="row" class="w"><a href="mcarthur-river-key-lake/">McArthur River / Key Lake</a></th><td class="l">Canada</td><td class="l w">Cameco</td><td class="l">Operating</td><td class="l">Underground</td><td>5,808</td><td>9,616</td><td>1999</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="husab/">Husab</a></th><td class="l">Namibia</td><td class="l w">Swakop Uranium</td><td class="l">Operating</td><td class="l">Open-pit</td><td>4,605</td><td>5,770</td><td>2016</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="katco-moinkum-tortkuduk/">KATCO (Moinkum / Tortkuduk / South Tortkuduk)</a></th><td class="l">Kazakhstan</td><td class="l w">JV KATCO LLP</td><td class="l">Operating</td><td class="l">ISR</td><td>3,714</td><td>4,000</td><td>2006</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="karatau-budenovskoye-2/">Karatau (Budenovskoye block 2)</a></th><td class="l">Kazakhstan</td><td class="l w">Karatau LLP</td><td class="l">Operating</td><td class="l">ISR</td><td>3,622</td><td>–</td><td>2008</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="inkai/">Inkai (JV Inkai, block 1)</a></th><td class="l">Kazakhstan</td><td class="l w">JV Inkai LLP</td><td class="l">Operating</td><td class="l">ISR</td><td>3,215</td><td>4,000</td><td>2009</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="olympic-dam/">Olympic Dam</a></th><td class="l">Australia</td><td class="l w">BHP</td><td class="l">Operating</td><td class="l">Byproduct</td><td>2,950</td><td>3,901</td><td>1988</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="smcc-south-inkai-akdala/">SMCC (South Inkai; Akdala to March 2026)</a></th><td class="l">Kazakhstan</td><td class="l w">JV South Mining Chemical Company LLP (SMCC)</td><td class="l">Operating</td><td class="l">ISR</td><td>2,845</td><td>3,000</td><td>2006</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="rossing/">Rössing</a></th><td class="l">Namibia</td><td class="l w">Rössing Uranium Ltd (CNNC / China National Uranium Corp)</td><td class="l">Operating</td><td class="l">Open-pit</td><td>2,701</td><td>3,816</td><td>1976</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="akbastau-budenovskoye-1-3-4/">Akbastau (Budenovskoye blocks 1, 3, 4)</a></th><td class="l">Kazakhstan</td><td class="l w">JV Akbastau JSC</td><td class="l">Operating</td><td class="l">ISR</td><td>2,227</td><td>3,000</td><td>2009</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="turanium-kharasan-1/">Turanium (ex Khorasan-U; North Kharasan block 1)</a></th><td class="l">Kazakhstan</td><td class="l w">Turanium LLP</td><td class="l">Operating</td><td class="l">ISR</td><td>2,154</td><td>3,000</td><td>2008</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="four-mile-beverley/">Four Mile (Beverley plant)</a></th><td class="l">Australia</td><td class="l w">Heathgate Resources</td><td class="l">Operating</td><td class="l">ISR</td><td>1,815</td><td>2,250</td><td>2014</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="ortalyk-central-mynkuduk/">Ortalyk (Central Mynkuduk)</a></th><td class="l">Kazakhstan</td><td class="l w">MC Ortalyk LLP</td><td class="l">Operating</td><td class="l">ISR</td><td>1,789</td><td>2,000</td><td>2007</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="langer-heinrich/">Langer Heinrich</a></th><td class="l">Namibia</td><td class="l w">Paladin Energy</td><td class="l">Operating</td><td class="l">Open-pit</td><td>1,554</td><td>2,308</td><td>2007</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="baiken-u-kharasan-2/">Baiken-U (North Kharasan block 2)</a></th><td class="l">Kazakhstan</td><td class="l w">Baiken-U LLP</td><td class="l">Operating</td><td class="l">ISR</td><td>1,203</td><td>2,000</td><td>2010</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="yining-yili-isl/">Yining (Yili basin ISL complex; Kujieertai, Mengqiguer)</a></th><td class="l">China</td><td class="l w">China National Uranium Corporation (CNNC)</td><td class="l">Operating</td><td class="l">ISR</td><td>1,196</td><td>920</td><td>1993</td><td>1,000</td></tr>
-<tr><th scope="row" class="w"><a href="khiagda/">Khiagda (Vitim district ISL)</a></th><td class="l">Russia</td><td class="l w">JSC Khiagda</td><td class="l">Operating</td><td class="l">ISR</td><td>1,090</td><td>1,300</td><td>2010</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="priargunsky-pimcu/">Priargunsky (PIMCU; Streltsovsk mines No. 1 and No. 8)</a></th><td class="l">Russia</td><td class="l w">PJSC Priargunsky Industrial Mining and Chemical Union (PIMCU)</td><td class="l">Operating</td><td class="l">Underground</td><td>943</td><td>1,200</td><td>1968</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="semizbay-u-irkol-semizbay/">Semizbay-U (Irkol &amp; Semizbay)</a></th><td class="l">Kazakhstan</td><td class="l w">Semizbay-U LLP</td><td class="l">Operating</td><td class="l">ISR</td><td>855</td><td>1,200</td><td>2008</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="ru-6-karamurun/">RU-6 (North &amp; South Karamurun)</a></th><td class="l">Kazakhstan</td><td class="l w">RU-6 LLP</td><td class="l">Operating</td><td class="l">ISR</td><td>833</td><td>1,000</td><td>–</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="sauran/">Kazatomprom-SaUran (Kanzhugan, Central Moinkum, East Mynkuduk; Akdala from April 2026)</a></th><td class="l">Kazakhstan</td><td class="l w">Kazatomprom-SaUran LLP</td><td class="l">Operating</td><td class="l">ISR</td><td>821</td><td>–</td><td>–</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="appak-west-mynkuduk/">Appak (West Mynkuduk)</a></th><td class="l">Kazakhstan</td><td class="l w">APPAK LLP</td><td class="l">Operating</td><td class="l">ISR</td><td>805</td><td>1,000</td><td>2008</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="dalur/">Dalur (Dalmatovskoye, Khokhlovskoye, Dobrovolnoye ISL)</a></th><td class="l">Russia</td><td class="l w">JSC Dalur</td><td class="l">Operating</td><td class="l">ISR</td><td>590</td><td>600</td><td>2004</td><td>700</td></tr>
-<tr><th scope="row" class="w"><a href="honeymoon/">Honeymoon</a></th><td class="l">Australia</td><td class="l w">Boss Energy</td><td class="l">Operating</td><td class="l">ISR</td><td>572</td><td>942</td><td>2011</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="zarechnoye/">Zarechnoye</a></th><td class="l">Kazakhstan</td><td class="l w">JV Zarechnoye JSC</td><td class="l">Operating</td><td class="l">ISR</td><td>546</td><td>1,000</td><td>2007</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="tongliao-qianjiadian/">Tongliao (Qianjiadian ISL, Songliao basin)</a></th><td class="l">China</td><td class="l w">CNNC Tongliao Uranium Co. (50:50 joint venture of CNNC and CNPC)</td><td class="l">Operating</td><td class="l">ISR</td><td>494</td><td>380</td><td>2009</td><td>1,000</td></tr>
-<tr><th scope="row" class="w"><a href="white-mesa-mill/">White Mesa Mill</a></th><td class="l">United States</td><td class="l w">Energy Fuels</td><td class="l">Operating</td><td class="l">Underground</td><td>390</td><td>3,000</td><td>1980</td><td>770</td></tr>
-<tr><th scope="row" class="w"><a href="singhbhum-jaduguda-turamdih/">Singhbhum complex (Jaduguda and Turamdih mills; seven mines)</a></th><td class="l">India</td><td class="l w">Uranium Corporation of India Ltd (UCIL)</td><td class="l">Operating</td><td class="l">Underground</td><td>310</td><td>390</td><td>1967</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="somair/">SOMAÏR (Arlit) / TSUMCO</a></th><td class="l">Niger</td><td class="l w">TSUMCO SA (Niger state; replaced nationalised SOMAÏR in 2026)</td><td class="l">Operating</td><td class="l">Open-pit</td><td>300</td><td>2,000</td><td>1971</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="erenhot-bayanwula/">Erenhot / Erlian (Bayanwula ISL)</a></th><td class="l">China</td><td class="l w">China National Uranium Corporation (CNNC)</td><td class="l">Operating</td><td class="l">ISR</td><td>260</td><td>200</td><td>2022</td><td>1,000</td></tr>
-<tr><th scope="row" class="w"><a href="mcclean-lake/">McClean Lake (mill; McClean North SABRE mining)</a></th><td class="l">Canada</td><td class="l w">Orano Canada</td><td class="l">Operating</td><td class="l">Underground</td><td>249</td><td>–</td><td>1999</td><td>–</td></tr>
-<tr><th scope="row" class="w">Moab Khotsong (Vaal River by-product uranium)</th><td class="l">South Africa</td><td class="l w">Harmony Gold</td><td class="l">Operating</td><td class="l">Byproduct</td><td>190</td><td>–</td><td>–</td><td>–</td></tr>
-<tr><th scope="row" class="w">Tummalapalle</th><td class="l">India</td><td class="l w">Uranium Corporation of India Ltd (UCIL)</td><td class="l">Operating</td><td class="l">Underground</td><td>175</td><td>220</td><td>2012</td><td>330</td></tr>
-<tr><th scope="row" class="w">Shaoguan (Xiazhuang / Zhuguang granite deposits)</th><td class="l">China</td><td class="l w">China National Uranium Corporation (CNNC)</td><td class="l">Operating</td><td class="l">Underground</td><td>160</td><td>200</td><td>1967</td><td>–</td></tr>
-<tr><th scope="row" class="w">Lost Creek</th><td class="l">United States</td><td class="l w">Ur-Energy (Lost Creek ISR LLC)</td><td class="l">Operating</td><td class="l">ISR</td><td>158</td><td>846</td><td>2013</td><td>230</td></tr>
-<tr><th scope="row" class="w">Novokostiantynivska mine</th><td class="l">Ukraine</td><td class="l w">SkhidGZK (VostGOK)</td><td class="l">Operating</td><td class="l">Underground</td><td>150</td><td>1,500</td><td>2011</td><td>800</td></tr>
-<tr><th scope="row" class="w">Ingulska mine (Michurinske and Tsentralne deposits)</th><td class="l">Ukraine</td><td class="l w">SkhidGZK (VostGOK)</td><td class="l">Operating</td><td class="l">Underground</td><td>150</td><td>450</td><td>1969</td><td>–</td></tr>
-<tr><th scope="row" class="w">Caetité / Lagoa Real (Engenho mine)</th><td class="l">Brazil</td><td class="l w">Indústrias Nucleares do Brasil (INB)</td><td class="l">Operating</td><td class="l">Open-pit</td><td>64</td><td>220</td><td>1999</td><td>–</td></tr>
-<tr><th scope="row" class="w">Dera Ghazi Khan (Baghalchur mill; Sulaiman Range mines) - PAEC national aggregate</th><td class="l">Pakistan</td><td class="l w">Pakistan Atomic Energy Commission (PAEC)</td><td class="l">Operating</td><td class="l">ISR</td><td>50</td><td>–</td><td>–</td><td>–</td></tr>
-<tr><th scope="row" class="w">Saghand mine and Ardakan yellowcake plant</th><td class="l">Iran</td><td class="l w">Atomic Energy Organization of Iran (AEOI)</td><td class="l">Operating</td><td class="l">Underground</td><td>21</td><td>50</td><td>2017</td><td>–</td></tr>
-<tr><th scope="row" class="w">La Sal Complex (La Sal, Pandora, Beaver, Energy Queen)</th><td class="l">United States</td><td class="l w">Energy Fuels</td><td class="l">Operating</td><td class="l">Underground</td><td>–</td><td>–</td><td>2023</td><td>–</td></tr>
-<tr><th scope="row" class="w">Nurabad Mining Unit (Southern; Sabyrsay, Ingichki, Agron)</th><td class="l">Uzbekistan</td><td class="l w">Navoiyuran</td><td class="l">Operating</td><td class="l">ISR</td><td>–</td><td>–</td><td>1966</td><td>–</td></tr>
-<tr><th scope="row" class="w">Pinyon Plain (formerly Canyon Mine)</th><td class="l">United States</td><td class="l w">Energy Fuels</td><td class="l">Operating</td><td class="l">Underground</td><td>–</td><td>–</td><td>2023</td><td>–</td></tr>
-<tr><th scope="row" class="w">Qabul Khel / Shanawa ISL (Bannu Basin - Kohat Plateau)</th><td class="l">Pakistan</td><td class="l w">Pakistan Atomic Energy Commission (PAEC)</td><td class="l">Operating</td><td class="l">ISR</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
-<tr><th scope="row" class="w">Uchkuduk Mining Unit (Northern; Uchkuduk, Meylisay)</th><td class="l">Uzbekistan</td><td class="l w">Navoiyuran</td><td class="l">Operating</td><td class="l">ISR</td><td>–</td><td>–</td><td>1964</td><td>–</td></tr>
-<tr><th scope="row" class="w">Zafarabad Mining Unit (former Mining Directorate No. 5; Bukinay group, Sugraly, Kanimekh)</th><td class="l">Uzbekistan</td><td class="l w">Navoiyuran</td><td class="l">Operating</td><td class="l">ISR</td><td>–</td><td>–</td><td>1970</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="budenovskoye-6-7/">JV Budenovskoye (blocks 6 &amp; 7)</a></th><td class="l">Kazakhstan</td><td class="l w">JV Budenovskoye LLP</td><td class="l">Ramping up</td><td class="l">ISR</td><td>1,210</td><td>6,000</td><td>2023</td><td>6,000</td></tr>
-<tr><th scope="row" class="w"><a href="alta-mesa/">Alta Mesa CPP &amp; wellfields</a></th><td class="l">United States</td><td class="l w">enCore Energy (enCore Alta Mesa LLC)</td><td class="l">Ramping up</td><td class="l">ISR</td><td>230</td><td>577</td><td>2005</td><td>230</td></tr>
-<tr><th scope="row" class="w"><a href="ordos-national-uranium-no1/">National Uranium No. 1 (Ordos ISL demonstration project)</a></th><td class="l">China</td><td class="l w">China National Uranium Corporation (CNNC)</td><td class="l">Ramping up</td><td class="l">ISR</td><td>50</td><td>–</td><td>2025</td><td>1,000</td></tr>
-<tr><th scope="row" class="w"><a href="kayelekera/">Kayelekera</a></th><td class="l">Malawi</td><td class="l w">Lotus Resources (Lotus Africa)</td><td class="l">Ramping up</td><td class="l">Open-pit</td><td>38</td><td>923</td><td>2009</td><td>923</td></tr>
-<tr><th scope="row" class="w">Christensen Ranch / Irigaray CPP (Willow Creek)</th><td class="l">United States</td><td class="l w">Uranium Energy Corp</td><td class="l">Ramping up</td><td class="l">ISR</td><td>37</td><td>500</td><td>2011</td><td>190</td></tr>
-<tr><th scope="row" class="w">Lance (Ross CPP)</th><td class="l">United States</td><td class="l w">Peninsula Energy (Strata Energy Inc.)</td><td class="l">Ramping up</td><td class="l">ISR</td><td>5</td><td>769</td><td>2016</td><td>231</td></tr>
-<tr><th scope="row" class="w"><a href="qizilkok/">Qizilkok (Kyzylkok)</a></th><td class="l">Uzbekistan</td><td class="l w">Navoiyuran</td><td class="l">Ramping up</td><td class="l">ISR</td><td>–</td><td>1,200</td><td>2024</td><td>1,200</td></tr>
-<tr><th scope="row" class="w"><a href="zhalpak/">Zhalpak (Ortalyk expansion)</a></th><td class="l">Kazakhstan</td><td class="l w">MC Ortalyk LLP</td><td class="l">Ramping up</td><td class="l">ISR</td><td>–</td><td>900</td><td>2026</td><td>900</td></tr>
-<tr><th scope="row" class="w">Shirley Basin</th><td class="l">United States</td><td class="l w">Ur-Energy (Pathfinder Mines Corp.)</td><td class="l">Ramping up</td><td class="l">ISR</td><td>–</td><td>385</td><td>2026</td><td>300</td></tr>
-<tr><th scope="row" class="w">Upper Spring Creek (Brown / Brevard areas)</th><td class="l">United States</td><td class="l w">enCore Energy</td><td class="l">Ramping up</td><td class="l">ISR</td><td>–</td><td>385</td><td>2026</td><td>207</td></tr>
-<tr><th scope="row" class="w">Burke Hollow</th><td class="l">United States</td><td class="l w">Uranium Energy Corp</td><td class="l">Ramping up</td><td class="l">ISR</td><td>–</td><td>385</td><td>2026</td><td>190</td></tr>
-<tr><th scope="row" class="w">Terrafame Sotkamo (uranium recovery plant)</th><td class="l">Finland</td><td class="l w">Terrafame</td><td class="l">Ramping up</td><td class="l">Byproduct</td><td>–</td><td>200</td><td>2024</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="smith-ranch-highland/">Smith Ranch-Highland (incl. North Butte)</a></th><td class="l">United States</td><td class="l w">Cameco Resources (Power Resources Inc.)</td><td class="l">Care and maintenance</td><td class="l">ISR</td><td>9</td><td>2,116</td><td>2029–2035</td><td>600</td></tr>
-<tr><th scope="row" class="w">Crow Butte</th><td class="l">United States</td><td class="l w">Cameco Resources (Crow Butte Resources Inc.)</td><td class="l">Care and maintenance</td><td class="l">ISR</td><td>2</td><td>769</td><td>2029–2035</td><td>200</td></tr>
-<tr><th scope="row" class="w">Rosita CPP</th><td class="l">United States</td><td class="l w">enCore Energy</td><td class="l">Care and maintenance</td><td class="l">ISR</td><td>2</td><td>308</td><td>2026</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="rabbit-lake/">Rabbit Lake (Eagle Point)</a></th><td class="l">Canada</td><td class="l w">Cameco</td><td class="l">Care and maintenance</td><td class="l">Underground</td><td>–</td><td>4,231</td><td>2030–2037</td><td>1,540</td></tr>
-<tr><th scope="row" class="w"><a href="trekkopje/">Trekkopje</a></th><td class="l">Namibia</td><td class="l w">Orano Mining Namibia</td><td class="l">Care and maintenance</td><td class="l">Heap-leach</td><td>–</td><td>–</td><td>2031–2036</td><td>1,000</td></tr>
-<tr><th scope="row" class="w"><a href="azelik/">Azelik (SOMINA)</a></th><td class="l">Niger</td><td class="l w">SOMINA (CNNC-led)</td><td class="l">Care and maintenance</td><td class="l">Open-pit</td><td>–</td><td>700</td><td>2029–2034</td><td>700</td></tr>
-<tr><th scope="row" class="w"><a href="shootaring-canyon-mill/">Shootaring Canyon Mill</a></th><td class="l">United States</td><td class="l w">Anfield Energy</td><td class="l">Care and maintenance</td><td class="l">Underground</td><td>–</td><td>385</td><td>2028</td><td>500</td></tr>
-<tr><th scope="row" class="w">Nichols Ranch (incl. Jane Dough, Hank)</th><td class="l">United States</td><td class="l w">Energy Fuels (Uranerz Energy Corp.)</td><td class="l">Care and maintenance</td><td class="l">ISR</td><td>–</td><td>769</td><td>2027–2030</td><td>115</td></tr>
-<tr><th scope="row" class="w">Palangana ISR / Hobson CPP</th><td class="l">United States</td><td class="l w">Uranium Energy Corp</td><td class="l">Care and maintenance</td><td class="l">ISR</td><td>–</td><td>385</td><td>2027–2031</td><td>40</td></tr>
-<tr><th scope="row" class="w">Chongyi (Lujing / Taoshan granite deposits)</th><td class="l">China</td><td class="l w">China National Uranium Corporation (CNNC)</td><td class="l">Care and maintenance</td><td class="l">Underground</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
-<tr><th scope="row" class="w">Fuzhou (Xiangshan volcanic deposits)</th><td class="l">China</td><td class="l w">CNNC Fuzhou Jin'an Uranium Co. (CNNC)</td><td class="l">Care and maintenance</td><td class="l">Underground</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
-<tr><th scope="row" class="w">Kingsville Dome CPP</th><td class="l">United States</td><td class="l w">enCore Energy</td><td class="l">Care and maintenance</td><td class="l">ISR</td><td>–</td><td>308</td><td>–</td><td>–</td></tr>
-<tr><th scope="row" class="w">Qinglong (volcanic deposit)</th><td class="l">China</td><td class="l w">CNNC North Uranium Co., Ltd. (CNNC)</td><td class="l">Care and maintenance</td><td class="l">Underground</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
-<tr><th scope="row" class="w">Sunday Mine Complex</th><td class="l">United States</td><td class="l w">Western Uranium &amp; Vanadium</td><td class="l">Care and maintenance</td><td class="l">Underground</td><td>–</td><td>–</td><td>–</td><td>–</td></tr>
-<tr><th scope="row" class="w">Tony M</th><td class="l">United States</td><td class="l w">DISA Uranium</td><td class="l">Care and maintenance</td><td class="l">Underground</td><td>–</td><td>–</td><td>2027–2030</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="rook-i-arrow/">Rook I (Arrow)</a></th><td class="l">Canada</td><td class="l w">NexGen Energy</td><td class="l">In development</td><td class="l">Underground</td><td>–</td><td>11,539</td><td>2030</td><td>11,078</td></tr>
-<tr><th scope="row" class="w"><a href="inkai-3/">Inkai block 3 (Kazatomprom-SaUran)</a></th><td class="l">Kazakhstan</td><td class="l w">Kazatomprom-SaUran LLP</td><td class="l">In development</td><td class="l">ISR</td><td>–</td><td>–</td><td>2027–2031</td><td>4,000</td></tr>
-<tr><th scope="row" class="w"><a href="patterson-lake-south/">Patterson Lake South (Triple R)</a></th><td class="l">Canada</td><td class="l w">Paladin Energy (Paladin Canada, ex-Fission Uranium)</td><td class="l">In development</td><td class="l">Underground</td><td>–</td><td>–</td><td>2031</td><td>3,462</td></tr>
-<tr><th scope="row" class="w"><a href="mkuju-river/">Mkuju River (Nyota)</a></th><td class="l">Tanzania</td><td class="l w">Mantra Tanzania (Uranium One / Rosatom)</td><td class="l">In development</td><td class="l">Open-pit</td><td>–</td><td>3,000</td><td>2029</td><td>3,000</td></tr>
-<tr><th scope="row" class="w"><a href="zuuvch-ovoo/">Zuuvch-Ovoo and Dulaan Uul (Badrakh Energy)</a></th><td class="l">Mongolia</td><td class="l w">Badrakh Energy LLC (Orano)</td><td class="l">In development</td><td class="l">ISR</td><td>–</td><td>–</td><td>2030</td><td>2,500</td></tr>
-<tr><th scope="row" class="w"><a href="wheeler-river-phoenix/">Wheeler River - Phoenix (ISR)</a></th><td class="l">Canada</td><td class="l w">Denison Mines</td><td class="l">In development</td><td class="l">ISR</td><td>–</td><td>–</td><td>2028</td><td>2,180</td></tr>
-<tr><th scope="row" class="w"><a href="tumas/">Tumas</a></th><td class="l">Namibia</td><td class="l w">Deep Yellow (Reptile Uranium Namibia)</td><td class="l">In development</td><td class="l">Open-pit</td><td>–</td><td>1,385</td><td>2029–2032</td><td>1,385</td></tr>
-<tr><th scope="row" class="w"><a href="etango/">Etango (Etango-8)</a></th><td class="l">Namibia</td><td class="l w">Bannerman Energy (Etango JV with CNNC Overseas)</td><td class="l">In development</td><td class="l">Heap-leach</td><td>–</td><td>1,346</td><td>2028</td><td>1,346</td></tr>
-<tr><th scope="row" class="w"><a href="priargunsky-mine-6/">Priargunsky Mine No. 6 (Argunskoye and Zherlovoye deposits)</a></th><td class="l">Russia</td><td class="l w">PJSC Priargunsky Industrial Mining and Chemical Union (PIMCU)</td><td class="l">In development</td><td class="l">Underground</td><td>–</td><td>–</td><td>2030</td><td>1,300</td></tr>
-<tr><th scope="row" class="w"><a href="dasa/">Dasa</a></th><td class="l">Niger</td><td class="l w">SOMIDA (Global Atomic)</td><td class="l">In development</td><td class="l">Underground</td><td>–</td><td>–</td><td>2028</td><td>1,103</td></tr>
-<tr><th scope="row" class="w"><a href="tiris/">Tiris</a></th><td class="l">Mauritania</td><td class="l w">Aura Energy</td><td class="l">In development</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2029–2032</td><td>692</td></tr>
-<tr><th scope="row" class="w"><a href="south-djengeldi-nurlikum/">South Djengeldi (Nurlikum Mining JV)</a></th><td class="l">Uzbekistan</td><td class="l w">Navoiyuran (project operator for Nurlikum Mining LLC)</td><td class="l">In development</td><td class="l">ISR</td><td>–</td><td>–</td><td>2026</td><td>500</td></tr>
-<tr><th scope="row" class="w"><a href="shirondukuyskoye/">Shirondukuyskoye (PIMCU molybdenum-uranium deposit)</a></th><td class="l">Russia</td><td class="l w">PJSC Priargunsky Industrial Mining and Chemical Union (PIMCU)</td><td class="l">In development</td><td class="l">Underground</td><td>–</td><td>–</td><td>2028</td><td>400</td></tr>
-<tr><th scope="row" class="w">Sweetwater mill &amp; ISR complex (incl. JAB/Antelope)</th><td class="l">United States</td><td class="l w">Uranium Energy Corp</td><td class="l">In development</td><td class="l">ISR</td><td>–</td><td>1,577</td><td>2028–2031</td><td>385</td></tr>
-<tr><th scope="row" class="w">Dewey Burdock</th><td class="l">United States</td><td class="l w">enCore Energy</td><td class="l">In development</td><td class="l">ISR</td><td>–</td><td>385</td><td>2029–2032</td><td>300</td></tr>
-<tr><th scope="row" class="w">Ludeman</th><td class="l">United States</td><td class="l w">Uranium Energy Corp</td><td class="l">In development</td><td class="l">ISR</td><td>–</td><td>–</td><td>2027</td><td>200</td></tr>
-<tr><th scope="row" class="w">Arnasay (Arnasoy)</th><td class="l">Uzbekistan</td><td class="l w">Navoiyuran</td><td class="l">In development</td><td class="l">ISR</td><td>–</td><td>–</td><td>2027–2030</td><td>–</td></tr>
-<tr><th scope="row" class="w">Narigan uranium-molybdenum project</th><td class="l">Iran</td><td class="l w">Atomic Energy Organization of Iran (AEOI)</td><td class="l">In development</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2026–2030</td><td>–</td></tr>
-<tr><th scope="row" class="w">Velvet-Wood</th><td class="l">United States</td><td class="l w">Anfield Energy</td><td class="l">In development</td><td class="l">Underground</td><td>–</td><td>–</td><td>2027–2029</td><td>–</td></tr>
-<tr><th scope="row" class="w">Whirlwind</th><td class="l">United States</td><td class="l w">Energy Fuels</td><td class="l">In development</td><td class="l">Underground</td><td>–</td><td>–</td><td>2028</td><td>–</td></tr>
-<tr><th scope="row" class="w"><a href="yeelirrie/">Yeelirrie</a></th><td class="l">Australia</td><td class="l w">Cameco</td><td class="l">Proposed</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2036–2045</td><td>5,280</td></tr>
-<tr><th scope="row" class="w"><a href="imouraren/">Imouraren</a></th><td class="l">Niger</td><td class="l w">None (permit withdrawn from Orano's Imouraren SA; reverted to the State of Niger)</td><td class="l">Proposed</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2034–2040</td><td>5,000</td></tr>
-<tr><th scope="row" class="w"><a href="wings-leonardville/">Wings (Leonardville) ISL project</a></th><td class="l">Namibia</td><td class="l w">Headspring Investments (Uranium One / Rosatom)</td><td class="l">Proposed</td><td class="l">ISR</td><td>–</td><td>–</td><td>2029</td><td>3,000</td></tr>
-<tr><th scope="row" class="w"><a href="wheeler-river-gryphon/">Wheeler River - Gryphon</a></th><td class="l">Canada</td><td class="l w">Denison Mines</td><td class="l">Proposed</td><td class="l">Underground</td><td>–</td><td>–</td><td>2038–2040</td><td>2,900</td></tr>
-<tr><th scope="row" class="w"><a href="millennium/">Millennium</a></th><td class="l">Canada</td><td class="l w">Cameco</td><td class="l">Proposed</td><td class="l">Underground</td><td>–</td><td>–</td><td>2034–2042</td><td>2,500</td></tr>
-<tr><th scope="row" class="w"><a href="midwest/">Midwest (Main &amp; A)</a></th><td class="l">Canada</td><td class="l w">Orano Canada</td><td class="l">Proposed</td><td class="l">ISR</td><td>–</td><td>–</td><td>2031–2037</td><td>2,346</td></tr>
-<tr><th scope="row" class="w"><a href="macusani/">Macusani</a></th><td class="l">Peru</td><td class="l w">American Lithium (Macusani Yellowcake)</td><td class="l">Proposed</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2033–2040</td><td>2,300</td></tr>
-<tr><th scope="row" class="w"><a href="kintyre/">Kintyre</a></th><td class="l">Australia</td><td class="l w">Cameco</td><td class="l">Proposed</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2036–2045</td><td>2,290</td></tr>
-<tr><th scope="row" class="w"><a href="elkon/">Elkon</a></th><td class="l">Russia</td><td class="l w">JSC Elkon Mining and Metallurgical Combine (EMMC)</td><td class="l">Proposed</td><td class="l">Underground</td><td>–</td><td>–</td><td>2040</td><td>2,000</td></tr>
-<tr><th scope="row" class="w"><a href="norasa/">Norasa (Valencia + Namibplaas)</a></th><td class="l">Namibia</td><td class="l w">Asarian Energy (formerly Forsys Metals)</td><td class="l">Proposed</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2032–2038</td><td>2,000</td></tr>
-<tr><th scope="row" class="w"><a href="santa-quiteria/">Santa Quitéria (Itataia)</a></th><td class="l">Brazil</td><td class="l w">Consórcio Santa Quitéria (Galvani / INB)</td><td class="l">Proposed</td><td class="l">Byproduct</td><td>–</td><td>–</td><td>2031</td><td>1,950</td></tr>
-<tr><th scope="row" class="w"><a href="westmoreland/">Westmoreland</a></th><td class="l">Australia</td><td class="l w">Laramide Resources</td><td class="l">Proposed</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2034–2042</td><td>1,885</td></tr>
-<tr><th scope="row" class="w"><a href="salamanca-retortillo/">Salamanca (Retortillo)</a></th><td class="l">Spain</td><td class="l w">Berkeley Energia (Berkeley Minera España)</td><td class="l">Proposed</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2031–2040</td><td>1,692</td></tr>
-<tr><th scope="row" class="w"><a href="mulga-rock/">Mulga Rock</a></th><td class="l">Australia</td><td class="l w">Deep Yellow</td><td class="l">Proposed</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2031–2035</td><td>1,346</td></tr>
-<tr><th scope="row" class="w"><a href="viken/">Viken</a></th><td class="l">Sweden</td><td class="l w">District Metals</td><td class="l">Proposed</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2034–2040</td><td>1,269</td></tr>
-<tr><th scope="row" class="w"><a href="letlhakane/">Letlhakane</a></th><td class="l">Botswana</td><td class="l w">Lotus Resources</td><td class="l">Proposed</td><td class="l">Heap-leach</td><td>–</td><td>–</td><td>2032–2037</td><td>1,115</td></tr>
-<tr><th scope="row" class="w"><a href="madaouela/">Madaouela</a></th><td class="l">Niger</td><td class="l w">MAMICO (Atomic Eagle, formerly GoviEx Uranium)</td><td class="l">Proposed</td><td class="l">Underground</td><td>–</td><td>–</td><td>2031–2036</td><td>1,027</td></tr>
-<tr><th scope="row" class="w"><a href="roca-honda/">Roca Honda</a></th><td class="l">United States</td><td class="l w">Energy Fuels</td><td class="l">Proposed</td><td class="l">Underground</td><td>–</td><td>–</td><td>2031–2037</td><td>1,000</td></tr>
-<tr><th scope="row" class="w">Muntanga</th><td class="l">Zambia</td><td class="l w">Atomic Eagle (formerly GoviEx Uranium)</td><td class="l">Proposed</td><td class="l">Heap-leach</td><td>–</td><td>–</td><td>2030–2034</td><td>846</td></tr>
-<tr><th scope="row" class="w">Gurvanbulag (Emeelt Mines)</th><td class="l">Mongolia</td><td class="l w">Emeelt Mines LLC (CNNC International)</td><td class="l">Proposed</td><td class="l">Underground</td><td>–</td><td>–</td><td>2032–2038</td><td>700</td></tr>
-<tr><th scope="row" class="w">Tthe Heldeth Tue (Waterbury Lake)</th><td class="l">Canada</td><td class="l w">Denison Mines</td><td class="l">Proposed</td><td class="l">ISR</td><td>–</td><td>–</td><td>2033–2040</td><td>620</td></tr>
-<tr><th scope="row" class="w">Ivana (Amarillo Grande)</th><td class="l">Argentina</td><td class="l w">Ivana Minerales S.A. (Blue Sky Uranium / COAM JV)</td><td class="l">Proposed</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2030–2034</td><td>577</td></tr>
-<tr><th scope="row" class="w">Sheep Mountain</th><td class="l">United States</td><td class="l w">Energy Fuels</td><td class="l">Proposed</td><td class="l">Heap-leach</td><td>–</td><td>–</td><td>2031–2037</td><td>540</td></tr>
-<tr><th scope="row" class="w">Reno Creek</th><td class="l">United States</td><td class="l w">Uranium Energy Corp</td><td class="l">Proposed</td><td class="l">ISR</td><td>–</td><td>769</td><td>2029–2033</td><td>500</td></tr>
-<tr><th scope="row" class="w">Wiluna / Lake Maitland</th><td class="l">Australia</td><td class="l w">IsoEnergy (ex-Toro Energy)</td><td class="l">Proposed</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2033–2040</td><td>500</td></tr>
-<tr><th scope="row" class="w">Samphire (Blackbush / Plumbush)</th><td class="l">Australia</td><td class="l w">Alligator Energy</td><td class="l">Proposed</td><td class="l">ISR</td><td>–</td><td>–</td><td>2030</td><td>462</td></tr>
-<tr><th scope="row" class="w">Häggån</th><td class="l">Sweden</td><td class="l w">Aura Energy (Vanadis Battery Metals AB)</td><td class="l">Proposed</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2036–2045</td><td>390</td></tr>
-<tr><th scope="row" class="w">Crownpoint-Churchrock ISR</th><td class="l">United States</td><td class="l w">Laramide Resources (NuFuels / Hydro Resources Inc.)</td><td class="l">Proposed</td><td class="l">ISR</td><td>–</td><td>1,154</td><td>2031–2038</td><td>385</td></tr>
-<tr><th scope="row" class="w">Gas Hills (enCore)</th><td class="l">United States</td><td class="l w">enCore Energy</td><td class="l">Proposed</td><td class="l">ISR</td><td>–</td><td>–</td><td>2030–2035</td><td>385</td></tr>
-<tr><th scope="row" class="w">Beisa (Beatrix 4 Shaft)</th><td class="l">South Africa</td><td class="l w">Neo Energy Metals (acquisition from Sibanye-Stillwater pending)</td><td class="l">Proposed</td><td class="l">Underground</td><td>–</td><td>–</td><td>2029–2033</td><td>312</td></tr>
-<tr><th scope="row" class="w">Bullfrog (Henry Mountains)</th><td class="l">United States</td><td class="l w">Energy Fuels</td><td class="l">Proposed</td><td class="l">Underground</td><td>–</td><td>–</td><td>2029–2034</td><td>300</td></tr>
-<tr><th scope="row" class="w">Cerro Solo</th><td class="l">Argentina</td><td class="l w">CNEA</td><td class="l">Proposed</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2033–2040</td><td>250</td></tr>
-<tr><th scope="row" class="w">Honeymoon satellites (Jason's Deposit &amp; Gould's Dam)</th><td class="l">Australia</td><td class="l w">Boss Energy</td><td class="l">Proposed</td><td class="l">ISR</td><td>–</td><td>–</td><td>2029–2033</td><td>231</td></tr>
-<tr><th scope="row" class="w">Goliad</th><td class="l">United States</td><td class="l w">Uranium Energy Corp</td><td class="l">Proposed</td><td class="l">ISR</td><td>–</td><td>385</td><td>2028–2032</td><td>190</td></tr>
-<tr><th scope="row" class="w">Moore Ranch</th><td class="l">United States</td><td class="l w">Uranium Energy Corp</td><td class="l">Proposed</td><td class="l">ISR</td><td>–</td><td>1,154</td><td>2029–2034</td><td>150</td></tr>
-<tr><th scope="row" class="w">Safonivske (Safonovka) ISL project</th><td class="l">Ukraine</td><td class="l w">Nuclear Energy Systems of Ukraine LLC (BGV Group; would-be developer, no current licence)</td><td class="l">Proposed</td><td class="l">ISR</td><td>–</td><td>150</td><td>2028–2033</td><td>150</td></tr>
-<tr><th scope="row" class="w">Sierra Pintada (San Rafael complex)</th><td class="l">Argentina</td><td class="l w">CNEA</td><td class="l">Proposed</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2030–2037</td><td>150</td></tr>
-<tr><th scope="row" class="w">Bigrlyi</th><td class="l">Australia</td><td class="l w">Energy Metals</td><td class="l">Proposed</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2034–2042</td><td>–</td></tr>
-<tr><th scope="row" class="w">Cooke Uranium Project (tailings retreatment)</th><td class="l">South Africa</td><td class="l w">Sibanye-Stillwater (Rand Uranium)</td><td class="l">Proposed</td><td class="l">Byproduct</td><td>–</td><td>–</td><td>2030–2035</td><td>–</td></tr>
-<tr><th scope="row" class="w">Grants Precision ISR (Mt Taylor)</th><td class="l">United States</td><td class="l w">Grants Energy (Rio Grande Resources / General Atomics)</td><td class="l">Proposed</td><td class="l">ISR</td><td>–</td><td>–</td><td>2032–2038</td><td>–</td></tr>
-<tr><th scope="row" class="w">Kvanefjeld (Kuannersuit)</th><td class="l">Greenland</td><td class="l w">Energy Transition Minerals</td><td class="l">Proposed</td><td class="l">Byproduct</td><td>–</td><td>–</td><td>2036–2045</td><td>–</td></tr>
-<tr><th scope="row" class="w">Kyzyl-Ompol (Tash-Bulak / Kok-Moinok)</th><td class="l">Kyrgyzstan</td><td class="l w">Kyrgyzaltyn OJSC</td><td class="l">Proposed</td><td class="l">Byproduct</td><td>–</td><td>–</td><td>2028–2034</td><td>–</td></tr>
-<tr><th scope="row" class="w">Laguna Salada</th><td class="l">Argentina</td><td class="l w">Jaguar Uranium</td><td class="l">Proposed</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2034–2040</td><td>–</td></tr>
-<tr><th scope="row" class="w">Manyingee / Carley Bore</th><td class="l">Australia</td><td class="l w">Paladin Energy</td><td class="l">Proposed</td><td class="l">ISR</td><td>–</td><td>–</td><td>2034–2042</td><td>–</td></tr>
-<tr><th scope="row" class="w">OCP / Uranext uranium-from-phosphoric-acid (Jorf Lasfar)</th><td class="l">Morocco</td><td class="l w">Uranext (OCP Group / UM6P)</td><td class="l">Proposed</td><td class="l">Byproduct</td><td>–</td><td>–</td><td>2028</td><td>–</td></tr>
-<tr><th scope="row" class="w">Rohil</th><td class="l">India</td><td class="l w">Uranium Corporation of India Ltd (UCIL)</td><td class="l">Proposed</td><td class="l">Underground</td><td>–</td><td>–</td><td>2030</td><td>–</td></tr>
-<tr><th scope="row" class="w">Valhalla / Mount Isa</th><td class="l">Australia</td><td class="l w">Paladin Energy</td><td class="l">Proposed</td><td class="l">Open-pit</td><td>–</td><td>–</td><td>2037–2045</td><td>–</td></tr>
-<tr><th scope="row" class="w">COMINAK (Akouta)</th><td class="l">Niger</td><td class="l w">COMINAK (closed; Orano declared loss of operational control in Dec 2024)</td><td class="l">Closed</td><td class="l">Underground</td><td>–</td><td>–</td><td>1978</td><td>–</td></tr>
-<tr><th scope="row" class="w">Gchine (Gachin) mine and Bandar Abbas uranium plant</th><td class="l">Iran</td><td class="l w">Atomic Energy Organization of Iran (AEOI)</td><td class="l">Closed</td><td class="l">Open-pit</td><td>–</td><td>21</td><td>2006</td><td>–</td></tr>
-<tr><th scope="row" class="w">Kara-Balta hydrometallurgical plant (Kara Balta Mining Combine)</th><td class="l">Kyrgyzstan</td><td class="l w">Kyrgyzaltyn OJSC (Karabalta Mining Company)</td><td class="l">Closed</td><td class="l">ISR</td><td>–</td><td>–</td><td>1951</td><td>–</td></tr>
-<tr><th scope="row" class="w">Ranger</th><td class="l">Australia</td><td class="l w">Energy Resources of Australia (ERA)</td><td class="l">Closed</td><td class="l">Open-pit</td><td>–</td><td>4,664</td><td>1981</td><td>–</td></tr>
-<tr><th scope="row" class="w">Smolinska mine (Vatutinske deposit)</th><td class="l">Ukraine</td><td class="l w">SkhidGZK (VostGOK)</td><td class="l">Closed</td><td class="l">Underground</td><td>–</td><td>500</td><td>1975</td><td>–</td></tr>
+<tr><th scope="row" class="w"><a href="cigar-lake/">Cigar Lake</a></th><td>7,347</td><td>–</td><td class="l">Canada</td><td class="l">Operating</td><td>2014</td><td>6,924</td><td class="l">Underground</td><td class="l w">Cameco</td></tr>
+<tr><th scope="row" class="w"><a href="navoiyuran-isr-operations/">Navoiyuran mines</a></th><td>7,000</td><td>8,900</td><td class="l">Uzbekistan</td><td class="l">Operating</td><td>1964</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Navoiyuran</td></tr>
+<tr><th scope="row" class="w"><a href="mcarthur-river-key-lake/">McArthur River / Key Lake</a></th><td>5,808</td><td>–</td><td class="l">Canada</td><td class="l">Operating</td><td>1999</td><td>9,616</td><td class="l">Underground</td><td class="l w">Cameco</td></tr>
+<tr><th scope="row" class="w"><a href="husab/">Husab</a></th><td>4,605</td><td>–</td><td class="l">Namibia</td><td class="l">Operating</td><td>2016</td><td>5,770</td><td class="l">Open pit</td><td class="l w">Swakop Uranium</td></tr>
+<tr><th scope="row" class="w"><a href="katco-moinkum-tortkuduk/">KATCO</a></th><td>3,714</td><td>–</td><td class="l">Kazakhstan</td><td class="l">Operating</td><td>2006</td><td>4,000</td><td class="l">In-situ recovery</td><td class="l w">JV KATCO LLP</td></tr>
+<tr><th scope="row" class="w"><a href="karatau-budenovskoye-2/">Karatau</a></th><td>3,622</td><td>–</td><td class="l">Kazakhstan</td><td class="l">Operating</td><td>2008</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Karatau LLP</td></tr>
+<tr><th scope="row" class="w"><a href="inkai/">Inkai</a></th><td>3,215</td><td>–</td><td class="l">Kazakhstan</td><td class="l">Operating</td><td>2009</td><td>4,000</td><td class="l">In-situ recovery</td><td class="l w">JV Inkai LLP</td></tr>
+<tr><th scope="row" class="w"><a href="olympic-dam/">Olympic Dam</a></th><td>2,950</td><td>–</td><td class="l">Australia</td><td class="l">Operating</td><td>1988</td><td>3,901</td><td class="l">By-product</td><td class="l w">BHP</td></tr>
+<tr><th scope="row" class="w"><a href="smcc-south-inkai-akdala/">South Inkai and Akdala (SMCC)</a></th><td>2,845</td><td>–</td><td class="l">Kazakhstan</td><td class="l">Operating</td><td>2006</td><td>3,000</td><td class="l">In-situ recovery</td><td class="l w">JV South Mining Chemical Company LLP</td></tr>
+<tr><th scope="row" class="w"><a href="rossing/">Rössing</a></th><td>2,701</td><td>–</td><td class="l">Namibia</td><td class="l">Operating</td><td>1976</td><td>3,816</td><td class="l">Open pit</td><td class="l w">Rössing Uranium Ltd</td></tr>
+<tr><th scope="row" class="w"><a href="akbastau-budenovskoye-1-3-4/">Akbastau</a></th><td>2,227</td><td>–</td><td class="l">Kazakhstan</td><td class="l">Operating</td><td>2009</td><td>3,000</td><td class="l">In-situ recovery</td><td class="l w">JV Akbastau JSC</td></tr>
+<tr><th scope="row" class="w"><a href="turanium-kharasan-1/">Turanium</a></th><td>2,154</td><td>–</td><td class="l">Kazakhstan</td><td class="l">Operating</td><td>2008</td><td>3,000</td><td class="l">In-situ recovery</td><td class="l w">Turanium LLP</td></tr>
+<tr><th scope="row" class="w"><a href="four-mile-beverley/">Four Mile</a></th><td>1,815</td><td>–</td><td class="l">Australia</td><td class="l">Operating</td><td>2014</td><td>2,250</td><td class="l">In-situ recovery</td><td class="l w">Heathgate Resources</td></tr>
+<tr><th scope="row" class="w"><a href="ortalyk-central-mynkuduk/">Ortalyk</a></th><td>1,789</td><td>–</td><td class="l">Kazakhstan</td><td class="l">Operating</td><td>2007</td><td>2,000</td><td class="l">In-situ recovery</td><td class="l w">MC Ortalyk LLP</td></tr>
+<tr><th scope="row" class="w"><a href="langer-heinrich/">Langer Heinrich</a></th><td>1,554</td><td>–</td><td class="l">Namibia</td><td class="l">Operating</td><td>2007</td><td>2,308</td><td class="l">Open pit</td><td class="l w">Paladin Energy</td></tr>
+<tr><th scope="row" class="w"><a href="baiken-u-kharasan-2/">Baiken-U</a></th><td>1,203</td><td>–</td><td class="l">Kazakhstan</td><td class="l">Operating</td><td>2010</td><td>2,000</td><td class="l">In-situ recovery</td><td class="l w">Baiken-U LLP</td></tr>
+<tr><th scope="row" class="w"><a href="yining-yili-isl/">Yining</a></th><td>about 1,196</td><td>1,000</td><td class="l">China</td><td class="l">Operating</td><td>1993</td><td>920</td><td class="l">In-situ recovery</td><td class="l w">China National Uranium Corporation</td></tr>
+<tr><th scope="row" class="w"><a href="khiagda/">Khiagda</a></th><td>1,090</td><td>–</td><td class="l">Russia</td><td class="l">Operating</td><td>2010</td><td>1,300</td><td class="l">In-situ recovery</td><td class="l w">JSC Khiagda</td></tr>
+<tr><th scope="row" class="w"><a href="priargunsky-pimcu/">Priargunsky</a></th><td>943</td><td>–</td><td class="l">Russia</td><td class="l">Operating</td><td>1968</td><td>1,200</td><td class="l">Underground</td><td class="l w">PJSC Priargunsky Industrial Mining and Chemical Union</td></tr>
+<tr><th scope="row" class="w"><a href="semizbay-u-irkol-semizbay/">Semizbay-U</a></th><td>855</td><td>–</td><td class="l">Kazakhstan</td><td class="l">Operating</td><td>2008</td><td>1,200</td><td class="l">In-situ recovery</td><td class="l w">Semizbay-U LLP</td></tr>
+<tr><th scope="row" class="w"><a href="ru-6-karamurun/">RU-6</a></th><td>833</td><td>–</td><td class="l">Kazakhstan</td><td class="l">Operating</td><td>–</td><td>1,000</td><td class="l">In-situ recovery</td><td class="l w">RU-6 LLP</td></tr>
+<tr><th scope="row" class="w"><a href="sauran/">Kazatomprom-SaUran</a></th><td>821</td><td>–</td><td class="l">Kazakhstan</td><td class="l">Operating</td><td>–</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Kazatomprom-SaUran LLP</td></tr>
+<tr><th scope="row" class="w"><a href="appak-west-mynkuduk/">Appak</a></th><td>805</td><td>–</td><td class="l">Kazakhstan</td><td class="l">Operating</td><td>2008</td><td>1,000</td><td class="l">In-situ recovery</td><td class="l w">APPAK LLP</td></tr>
+<tr><th scope="row" class="w"><a href="dalur/">Dalur</a></th><td>590</td><td>700</td><td class="l">Russia</td><td class="l">Operating</td><td>2004</td><td>600</td><td class="l">In-situ recovery</td><td class="l w">JSC Dalur</td></tr>
+<tr><th scope="row" class="w"><a href="honeymoon/">Honeymoon</a></th><td>572</td><td>–</td><td class="l">Australia</td><td class="l">Operating</td><td>2011</td><td>942</td><td class="l">In-situ recovery</td><td class="l w">Boss Energy</td></tr>
+<tr><th scope="row" class="w"><a href="zarechnoye/">Zarechnoye</a></th><td>546</td><td>–</td><td class="l">Kazakhstan</td><td class="l">Operating</td><td>2007</td><td>1,000</td><td class="l">In-situ recovery</td><td class="l w">JV Zarechnoye JSC</td></tr>
+<tr><th scope="row" class="w"><a href="tongliao-qianjiadian/">Tongliao</a></th><td>about 494</td><td>1,000</td><td class="l">China</td><td class="l">Operating</td><td>2009</td><td>380</td><td class="l">In-situ recovery</td><td class="l w">CNNC Tongliao Uranium Co.</td></tr>
+<tr><th scope="row" class="w"><a href="white-mesa-mill/">White Mesa Mill</a></th><td>390</td><td>770</td><td class="l">United States</td><td class="l">Operating</td><td>1980</td><td>3,000</td><td class="l">Mill</td><td class="l w">Energy Fuels</td></tr>
+<tr><th scope="row" class="w"><a href="singhbhum-jaduguda-turamdih/">Singhbhum mines</a></th><td>about 310</td><td>–</td><td class="l">India</td><td class="l">Operating</td><td>1967</td><td>390</td><td class="l">Underground</td><td class="l w">Uranium Corporation of India Ltd</td></tr>
+<tr><th scope="row" class="w"><a href="somair/">SOMAÏR (Arlit)</a></th><td>about 300</td><td>–</td><td class="l">Niger</td><td class="l">Operating</td><td>1971</td><td>2,000</td><td class="l">Open pit</td><td class="l w">TSUMCO SA</td></tr>
+<tr><th scope="row" class="w"><a href="erenhot-bayanwula/">Erenhot / Erlian</a></th><td>about 260</td><td>1,000</td><td class="l">China</td><td class="l">Operating</td><td>2022</td><td>200</td><td class="l">In-situ recovery</td><td class="l w">China National Uranium Corporation</td></tr>
+<tr><th scope="row" class="w"><a href="mcclean-lake/">McClean Lake</a></th><td>249</td><td>–</td><td class="l">Canada</td><td class="l">Operating</td><td>1999</td><td>–</td><td class="l">Underground</td><td class="l w">Orano Canada</td></tr>
+<tr><th scope="row" class="w">Moab Khotsong</th><td>about 190</td><td>–</td><td class="l">South Africa</td><td class="l">Operating</td><td>–</td><td>–</td><td class="l">By-product</td><td class="l w">Harmony Gold</td></tr>
+<tr><th scope="row" class="w">Tummalapalle</th><td>about 175</td><td>330</td><td class="l">India</td><td class="l">Operating</td><td>2012</td><td>220</td><td class="l">Underground</td><td class="l w">Uranium Corporation of India Ltd</td></tr>
+<tr><th scope="row" class="w">Shaoguan</th><td>about 160</td><td>–</td><td class="l">China</td><td class="l">Operating</td><td>1967</td><td>200</td><td class="l">Underground</td><td class="l w">China National Uranium Corporation</td></tr>
+<tr><th scope="row" class="w">Lost Creek</th><td>158</td><td>230</td><td class="l">United States</td><td class="l">Operating</td><td>2013</td><td>846</td><td class="l">In-situ recovery</td><td class="l w">Ur-Energy</td></tr>
+<tr><th scope="row" class="w">Novokostiantynivska mine</th><td>about 150</td><td>800</td><td class="l">Ukraine</td><td class="l">Operating</td><td>2011</td><td>1,500</td><td class="l">Underground</td><td class="l w">SkhidGZK</td></tr>
+<tr><th scope="row" class="w">Ingulska mine</th><td>about 150</td><td>–</td><td class="l">Ukraine</td><td class="l">Operating</td><td>1969</td><td>450</td><td class="l">Underground</td><td class="l w">SkhidGZK</td></tr>
+<tr><th scope="row" class="w">Caetité / Lagoa Real</th><td>about 64</td><td>–</td><td class="l">Brazil</td><td class="l">Operating</td><td>1999</td><td>220</td><td class="l">Open pit</td><td class="l w">Indústrias Nucleares do Brasil</td></tr>
+<tr><th scope="row" class="w">Dera Ghazi Khan</th><td>about 50</td><td>–</td><td class="l">Pakistan</td><td class="l">Operating</td><td>–</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Pakistan Atomic Energy Commission</td></tr>
+<tr><th scope="row" class="w">Saghand and Ardakan</th><td>about 21</td><td>–</td><td class="l">Iran</td><td class="l">Operating</td><td>2017</td><td>50</td><td class="l">Underground</td><td class="l w">Atomic Energy Organization of Iran</td></tr>
+<tr><th scope="row" class="w">La Sal Complex</th><td>–</td><td>–</td><td class="l">United States</td><td class="l">Operating</td><td>2023</td><td>–</td><td class="l">Underground</td><td class="l w">Energy Fuels</td></tr>
+<tr><th scope="row" class="w">Nurabad</th><td>–</td><td>–</td><td class="l">Uzbekistan</td><td class="l">Operating</td><td>1966</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Navoiyuran</td></tr>
+<tr><th scope="row" class="w">Pinyon Plain</th><td>–</td><td>–</td><td class="l">United States</td><td class="l">Operating</td><td>2023</td><td>–</td><td class="l">Underground</td><td class="l w">Energy Fuels</td></tr>
+<tr><th scope="row" class="w">Qabul Khel / Shanawa ISL</th><td>–</td><td>–</td><td class="l">Pakistan</td><td class="l">Operating</td><td>–</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Pakistan Atomic Energy Commission</td></tr>
+<tr><th scope="row" class="w">Uchkuduk</th><td>–</td><td>–</td><td class="l">Uzbekistan</td><td class="l">Operating</td><td>1964</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Navoiyuran</td></tr>
+<tr><th scope="row" class="w">Zafarabad</th><td>–</td><td>–</td><td class="l">Uzbekistan</td><td class="l">Operating</td><td>1970</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Navoiyuran</td></tr>
+<tr><th scope="row" class="w"><a href="budenovskoye-6-7/">JV Budenovskoye</a></th><td>1,210</td><td>6,000</td><td class="l">Kazakhstan</td><td class="l">Ramping up</td><td>2023</td><td>6,000</td><td class="l">In-situ recovery</td><td class="l w">JV Budenovskoye LLP</td></tr>
+<tr><th scope="row" class="w"><a href="alta-mesa/">Alta Mesa</a></th><td>230</td><td>230</td><td class="l">United States</td><td class="l">Ramping up</td><td>2005</td><td>577</td><td class="l">In-situ recovery</td><td class="l w">enCore Energy</td></tr>
+<tr><th scope="row" class="w"><a href="ordos-national-uranium-no1/">National Uranium No. 1</a></th><td>about 50</td><td>1,000</td><td class="l">China</td><td class="l">Ramping up</td><td>2025</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">China National Uranium Corporation</td></tr>
+<tr><th scope="row" class="w"><a href="kayelekera/">Kayelekera</a></th><td>38</td><td>923</td><td class="l">Malawi</td><td class="l">Ramping up</td><td>2009</td><td>923</td><td class="l">Open pit</td><td class="l w">Lotus Resources</td></tr>
+<tr><th scope="row" class="w">Christensen Ranch</th><td>37</td><td>190</td><td class="l">United States</td><td class="l">Ramping up</td><td>2011</td><td>500</td><td class="l">In-situ recovery</td><td class="l w">Uranium Energy Corp</td></tr>
+<tr><th scope="row" class="w">Lance (Ross CPP)</th><td>5</td><td>231</td><td class="l">United States</td><td class="l">Ramping up</td><td>2016</td><td>769</td><td class="l">In-situ recovery</td><td class="l w">Peninsula Energy</td></tr>
+<tr><th scope="row" class="w"><a href="qizilkok/">Qizilkok (Kyzylkok)</a></th><td>–</td><td>1,200</td><td class="l">Uzbekistan</td><td class="l">Ramping up</td><td>2024</td><td>1,200</td><td class="l">In-situ recovery</td><td class="l w">Navoiyuran</td></tr>
+<tr><th scope="row" class="w"><a href="zhalpak/">Zhalpak</a></th><td>–</td><td>900</td><td class="l">Kazakhstan</td><td class="l">Ramping up</td><td>2026</td><td>900</td><td class="l">In-situ recovery</td><td class="l w">MC Ortalyk LLP</td></tr>
+<tr><th scope="row" class="w">Shirley Basin</th><td>–</td><td>300</td><td class="l">United States</td><td class="l">Ramping up</td><td>2026</td><td>385</td><td class="l">In-situ recovery</td><td class="l w">Ur-Energy</td></tr>
+<tr><th scope="row" class="w">Upper Spring Creek</th><td>–</td><td>207</td><td class="l">United States</td><td class="l">Ramping up</td><td>2026</td><td>385</td><td class="l">In-situ recovery</td><td class="l w">enCore Energy</td></tr>
+<tr><th scope="row" class="w">Burke Hollow</th><td>–</td><td>190</td><td class="l">United States</td><td class="l">Ramping up</td><td>2026</td><td>385</td><td class="l">In-situ recovery</td><td class="l w">Uranium Energy Corp</td></tr>
+<tr><th scope="row" class="w">Terrafame Sotkamo</th><td>–</td><td>–</td><td class="l">Finland</td><td class="l">Ramping up</td><td>2024</td><td>200</td><td class="l">By-product</td><td class="l w">Terrafame</td></tr>
 </tbody>
 </table>
 </div>
-    <p class="note">First output is the actual year for mines that have produced and the owner's planned year for the rest. A range is this site's working estimate. Compiled from company reports and regulatory filings. The full dataset, with owners and yearly production, is <a href="../data/mines.json" rel="noopener">mines.json</a>.</p>
+</details>
+<details class="fold">
+<summary>Idle, 15</summary>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Idle, 15 mines and projects">
+<table class="data">
+<caption>Idle, 15 mines and projects</caption>
+<thead><tr><th scope="col" class="w">Mine</th><th scope="col">2025, <span class="u-case">tU</span></th><th scope="col">Plan, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th><th scope="col" class="l">Country</th><th scope="col">First output</th><th scope="col">Capacity, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th><th scope="col" class="l">Method</th><th scope="col" class="l w">Operator</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="w"><a href="smith-ranch-highland/">Smith Ranch-Highland</a></th><td>9</td><td>600</td><td class="l">United States</td><td>1975</td><td>2,116</td><td class="l">In-situ recovery</td><td class="l w">Cameco Resources</td></tr>
+<tr><th scope="row" class="w">Crow Butte</th><td>2</td><td>200</td><td class="l">United States</td><td>1991</td><td>769</td><td class="l">In-situ recovery</td><td class="l w">Cameco Resources</td></tr>
+<tr><th scope="row" class="w">Rosita CPP</th><td>2</td><td>–</td><td class="l">United States</td><td>1990</td><td>308</td><td class="l">In-situ recovery</td><td class="l w">enCore Energy</td></tr>
+<tr><th scope="row" class="w"><a href="rabbit-lake/">Rabbit Lake</a></th><td>–</td><td>1,540</td><td class="l">Canada</td><td>1975</td><td>4,231</td><td class="l">Underground</td><td class="l w">Cameco</td></tr>
+<tr><th scope="row" class="w"><a href="trekkopje/">Trekkopje</a></th><td>–</td><td>1,000</td><td class="l">Namibia</td><td>2011</td><td>–</td><td class="l">Heap leach</td><td class="l w">Orano Mining Namibia</td></tr>
+<tr><th scope="row" class="w"><a href="azelik/">Azelik (SOMINA)</a></th><td>–</td><td>700</td><td class="l">Niger</td><td>2010</td><td>700</td><td class="l">Open pit</td><td class="l w">SOMINA</td></tr>
+<tr><th scope="row" class="w"><a href="shootaring-canyon-mill/">Shootaring Canyon Mill</a></th><td>–</td><td>500</td><td class="l">United States</td><td>1982</td><td>385</td><td class="l">Mill</td><td class="l w">Anfield Energy</td></tr>
+<tr><th scope="row" class="w">Nichols Ranch</th><td>–</td><td>115</td><td class="l">United States</td><td>2014</td><td>769</td><td class="l">In-situ recovery</td><td class="l w">Energy Fuels</td></tr>
+<tr><th scope="row" class="w">Palangana</th><td>–</td><td>40</td><td class="l">United States</td><td>2010</td><td>385</td><td class="l">In-situ recovery</td><td class="l w">Uranium Energy Corp</td></tr>
+<tr><th scope="row" class="w">Chongyi</th><td>–</td><td>–</td><td class="l">China</td><td>1979</td><td>–</td><td class="l">Underground</td><td class="l w">China National Uranium Corporation</td></tr>
+<tr><th scope="row" class="w">Fuzhou</th><td>–</td><td>–</td><td class="l">China</td><td>1966</td><td>–</td><td class="l">Underground</td><td class="l w">CNNC Fuzhou Jin'an Uranium Co.</td></tr>
+<tr><th scope="row" class="w">Kingsville Dome CPP</th><td>–</td><td>–</td><td class="l">United States</td><td>1988</td><td>308</td><td class="l">In-situ recovery</td><td class="l w">enCore Energy</td></tr>
+<tr><th scope="row" class="w">Qinglong</th><td>–</td><td>–</td><td class="l">China</td><td>2007</td><td>–</td><td class="l">Underground</td><td class="l w">CNNC North Uranium Co., Ltd.</td></tr>
+<tr><th scope="row" class="w">Sunday Mine Complex</th><td>–</td><td>–</td><td class="l">United States</td><td>–</td><td>–</td><td class="l">Underground</td><td class="l w">Western Uranium &amp; Vanadium</td></tr>
+<tr><th scope="row" class="w">Tony M</th><td>–</td><td>–</td><td class="l">United States</td><td>1979</td><td>–</td><td class="l">Underground</td><td class="l w">DISA Uranium</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+<details class="fold">
+<summary>In development, 20</summary>
+<div class="tablewrap" tabindex="0" role="region" aria-label="In development, 20 mines and projects">
+<table class="data">
+<caption>In development, 20 mines and projects</caption>
+<thead><tr><th scope="col" class="w">Mine</th><th scope="col">Plan, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th><th scope="col" class="l">Country</th><th scope="col">First output</th><th scope="col">Capacity, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th><th scope="col" class="l">Method</th><th scope="col" class="l w">Operator</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="w"><a href="rook-i-arrow/">Rook I (Arrow)</a></th><td>11,078</td><td class="l">Canada</td><td>2030</td><td>11,539</td><td class="l">Underground</td><td class="l w">NexGen Energy</td></tr>
+<tr><th scope="row" class="w"><a href="inkai-3/">Inkai block 3</a></th><td>4,000</td><td class="l">Kazakhstan</td><td>2027–2031</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Kazatomprom-SaUran LLP</td></tr>
+<tr><th scope="row" class="w"><a href="patterson-lake-south/">Patterson Lake South (Triple R)</a></th><td>3,462</td><td class="l">Canada</td><td>2031</td><td>–</td><td class="l">Underground</td><td class="l w">Paladin Energy</td></tr>
+<tr><th scope="row" class="w"><a href="mkuju-river/">Mkuju River (Nyota)</a></th><td>3,000</td><td class="l">Tanzania</td><td>2029</td><td>3,000</td><td class="l">Open pit</td><td class="l w">Mantra Tanzania</td></tr>
+<tr><th scope="row" class="w"><a href="zuuvch-ovoo/">Zuuvch-Ovoo</a></th><td>2,500</td><td class="l">Mongolia</td><td>2030</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Badrakh Energy LLC</td></tr>
+<tr><th scope="row" class="w"><a href="wheeler-river-phoenix/">Wheeler River Phoenix</a></th><td>2,180</td><td class="l">Canada</td><td>2028</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Denison Mines</td></tr>
+<tr><th scope="row" class="w"><a href="tumas/">Tumas</a></th><td>1,385</td><td class="l">Namibia</td><td>2029–2032</td><td>1,385</td><td class="l">Open pit</td><td class="l w">Deep Yellow</td></tr>
+<tr><th scope="row" class="w"><a href="etango/">Etango (Etango-8)</a></th><td>1,346</td><td class="l">Namibia</td><td>2028</td><td>1,346</td><td class="l">Heap leach</td><td class="l w">Bannerman Energy</td></tr>
+<tr><th scope="row" class="w"><a href="priargunsky-mine-6/">Priargunsky Mine No. 6</a></th><td>1,300</td><td class="l">Russia</td><td>2030</td><td>–</td><td class="l">Underground</td><td class="l w">PJSC Priargunsky Industrial Mining and Chemical Union</td></tr>
+<tr><th scope="row" class="w"><a href="dasa/">Dasa</a></th><td>1,103</td><td class="l">Niger</td><td>2028</td><td>–</td><td class="l">Underground</td><td class="l w">SOMIDA</td></tr>
+<tr><th scope="row" class="w"><a href="tiris/">Tiris</a></th><td>692</td><td class="l">Mauritania</td><td>2029–2032</td><td>–</td><td class="l">Open pit</td><td class="l w">Aura Energy</td></tr>
+<tr><th scope="row" class="w"><a href="south-djengeldi-nurlikum/">South Djengeldi</a></th><td>500</td><td class="l">Uzbekistan</td><td>2027–2028</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Navoiyuran</td></tr>
+<tr><th scope="row" class="w"><a href="shirondukuyskoye/">Shirondukuyskoye</a></th><td>400</td><td class="l">Russia</td><td>2028</td><td>–</td><td class="l">Underground</td><td class="l w">PJSC Priargunsky Industrial Mining and Chemical Union</td></tr>
+<tr><th scope="row" class="w">Sweetwater</th><td>385</td><td class="l">United States</td><td>2028–2031</td><td>1,577</td><td class="l">In-situ recovery</td><td class="l w">Uranium Energy Corp</td></tr>
+<tr><th scope="row" class="w">Dewey Burdock</th><td>300</td><td class="l">United States</td><td>2029–2032</td><td>385</td><td class="l">In-situ recovery</td><td class="l w">enCore Energy</td></tr>
+<tr><th scope="row" class="w">Ludeman</th><td>200</td><td class="l">United States</td><td>2027</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Uranium Energy Corp</td></tr>
+<tr><th scope="row" class="w">Arnasay (Arnasoy)</th><td>–</td><td class="l">Uzbekistan</td><td>2027–2030</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Navoiyuran</td></tr>
+<tr><th scope="row" class="w">Narigan</th><td>–</td><td class="l">Iran</td><td>2026–2030</td><td>–</td><td class="l">Open pit</td><td class="l w">Atomic Energy Organization of Iran</td></tr>
+<tr><th scope="row" class="w">Velvet-Wood</th><td>–</td><td class="l">United States</td><td>2027–2029</td><td>–</td><td class="l">Underground</td><td class="l w">Anfield Energy</td></tr>
+<tr><th scope="row" class="w">Whirlwind</th><td>–</td><td class="l">United States</td><td>2028</td><td>–</td><td class="l">Underground</td><td class="l w">Energy Fuels</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+<details class="fold">
+<summary>Proposed, 47</summary>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Proposed, 47 mines and projects">
+<table class="data">
+<caption>Proposed, 47 mines and projects</caption>
+<thead><tr><th scope="col" class="w">Mine</th><th scope="col">Plan, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th><th scope="col" class="l">Country</th><th scope="col">First output</th><th scope="col">Capacity, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th><th scope="col" class="l">Method</th><th scope="col" class="l w">Operator</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="w"><a href="yeelirrie/">Yeelirrie</a></th><td>5,280</td><td class="l">Australia</td><td>2036–2045</td><td>–</td><td class="l">Open pit</td><td class="l w">Cameco</td></tr>
+<tr><th scope="row" class="w"><a href="imouraren/">Imouraren</a></th><td>5,000</td><td class="l">Niger</td><td>2034–2040</td><td>–</td><td class="l">Open pit</td><td class="l w">–</td></tr>
+<tr><th scope="row" class="w"><a href="wings-leonardville/">Wings (Leonardville)</a></th><td>3,000</td><td class="l">Namibia</td><td>2029</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Headspring Investments</td></tr>
+<tr><th scope="row" class="w"><a href="wheeler-river-gryphon/">Wheeler River Gryphon</a></th><td>2,900</td><td class="l">Canada</td><td>2038–2040</td><td>–</td><td class="l">Underground</td><td class="l w">Denison Mines</td></tr>
+<tr><th scope="row" class="w"><a href="millennium/">Millennium</a></th><td>2,500</td><td class="l">Canada</td><td>2034–2042</td><td>–</td><td class="l">Underground</td><td class="l w">Cameco</td></tr>
+<tr><th scope="row" class="w"><a href="midwest/">Midwest (Main &amp; A)</a></th><td>2,346</td><td class="l">Canada</td><td>2031–2037</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Orano Canada</td></tr>
+<tr><th scope="row" class="w"><a href="macusani/">Macusani</a></th><td>2,300</td><td class="l">Peru</td><td>2033–2040</td><td>–</td><td class="l">Open pit</td><td class="l w">American Lithium</td></tr>
+<tr><th scope="row" class="w"><a href="kintyre/">Kintyre</a></th><td>2,290</td><td class="l">Australia</td><td>2036–2045</td><td>–</td><td class="l">Open pit</td><td class="l w">Cameco</td></tr>
+<tr><th scope="row" class="w"><a href="elkon/">Elkon</a></th><td>2,000</td><td class="l">Russia</td><td>2040</td><td>–</td><td class="l">Underground</td><td class="l w">JSC Elkon Mining and Metallurgical Combine</td></tr>
+<tr><th scope="row" class="w"><a href="norasa/">Norasa</a></th><td>2,000</td><td class="l">Namibia</td><td>2032–2038</td><td>–</td><td class="l">Open pit</td><td class="l w">Asarian Energy</td></tr>
+<tr><th scope="row" class="w"><a href="santa-quiteria/">Santa Quitéria (Itataia)</a></th><td>1,950</td><td class="l">Brazil</td><td>2031</td><td>–</td><td class="l">By-product</td><td class="l w">Consórcio Santa Quitéria</td></tr>
+<tr><th scope="row" class="w"><a href="westmoreland/">Westmoreland</a></th><td>1,885</td><td class="l">Australia</td><td>2034–2042</td><td>–</td><td class="l">Open pit</td><td class="l w">Laramide Resources</td></tr>
+<tr><th scope="row" class="w"><a href="salamanca-retortillo/">Salamanca</a></th><td>1,692</td><td class="l">Spain</td><td>2031–2040</td><td>–</td><td class="l">Open pit</td><td class="l w">Berkeley Energia</td></tr>
+<tr><th scope="row" class="w"><a href="mulga-rock/">Mulga Rock</a></th><td>1,346</td><td class="l">Australia</td><td>2031–2035</td><td>–</td><td class="l">Open pit</td><td class="l w">Deep Yellow</td></tr>
+<tr><th scope="row" class="w"><a href="viken/">Viken</a></th><td>1,269</td><td class="l">Sweden</td><td>2034–2040</td><td>–</td><td class="l">Open pit</td><td class="l w">District Metals</td></tr>
+<tr><th scope="row" class="w"><a href="letlhakane/">Letlhakane</a></th><td>1,115</td><td class="l">Botswana</td><td>2032–2037</td><td>–</td><td class="l">Heap leach</td><td class="l w">Lotus Resources</td></tr>
+<tr><th scope="row" class="w"><a href="madaouela/">Madaouela</a></th><td>1,027</td><td class="l">Niger</td><td>2031–2036</td><td>–</td><td class="l">Underground</td><td class="l w">MAMICO</td></tr>
+<tr><th scope="row" class="w"><a href="roca-honda/">Roca Honda</a></th><td>1,000</td><td class="l">United States</td><td>2031–2037</td><td>–</td><td class="l">Underground</td><td class="l w">Energy Fuels</td></tr>
+<tr><th scope="row" class="w">Muntanga</th><td>846</td><td class="l">Zambia</td><td>2030–2034</td><td>–</td><td class="l">Heap leach</td><td class="l w">Atomic Eagle</td></tr>
+<tr><th scope="row" class="w">Gurvanbulag</th><td>700</td><td class="l">Mongolia</td><td>2032–2038</td><td>–</td><td class="l">Underground</td><td class="l w">Emeelt Mines LLC</td></tr>
+<tr><th scope="row" class="w">Tthe Heldeth Tue</th><td>620</td><td class="l">Canada</td><td>2033–2040</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Denison Mines</td></tr>
+<tr><th scope="row" class="w">Ivana</th><td>577</td><td class="l">Argentina</td><td>2030–2034</td><td>–</td><td class="l">Open pit</td><td class="l w">Ivana Minerales S.A.</td></tr>
+<tr><th scope="row" class="w">Sheep Mountain</th><td>540</td><td class="l">United States</td><td>2031–2037</td><td>–</td><td class="l">Heap leach</td><td class="l w">Energy Fuels</td></tr>
+<tr><th scope="row" class="w">Reno Creek</th><td>500</td><td class="l">United States</td><td>2029–2033</td><td>769</td><td class="l">In-situ recovery</td><td class="l w">Uranium Energy Corp</td></tr>
+<tr><th scope="row" class="w">Wiluna / Lake Maitland</th><td>500</td><td class="l">Australia</td><td>2033–2040</td><td>–</td><td class="l">Open pit</td><td class="l w">IsoEnergy</td></tr>
+<tr><th scope="row" class="w">Samphire</th><td>462</td><td class="l">Australia</td><td>2030</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Alligator Energy</td></tr>
+<tr><th scope="row" class="w">Häggån</th><td>390</td><td class="l">Sweden</td><td>2036–2045</td><td>–</td><td class="l">Open pit</td><td class="l w">Aura Energy</td></tr>
+<tr><th scope="row" class="w">Crownpoint-Churchrock</th><td>385</td><td class="l">United States</td><td>2031–2038</td><td>1,154</td><td class="l">In-situ recovery</td><td class="l w">Laramide Resources</td></tr>
+<tr><th scope="row" class="w">Gas Hills (enCore)</th><td>385</td><td class="l">United States</td><td>2030–2035</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">enCore Energy</td></tr>
+<tr><th scope="row" class="w">Beisa</th><td>312</td><td class="l">South Africa</td><td>2029–2033</td><td>–</td><td class="l">Underground</td><td class="l w">Neo Energy Metals</td></tr>
+<tr><th scope="row" class="w">Bullfrog</th><td>300</td><td class="l">United States</td><td>2029–2034</td><td>–</td><td class="l">Underground</td><td class="l w">Energy Fuels</td></tr>
+<tr><th scope="row" class="w">Cerro Solo</th><td>250</td><td class="l">Argentina</td><td>2033–2040</td><td>–</td><td class="l">Open pit</td><td class="l w">CNEA</td></tr>
+<tr><th scope="row" class="w">Honeymoon satellites</th><td>231</td><td class="l">Australia</td><td>2029–2033</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Boss Energy</td></tr>
+<tr><th scope="row" class="w">Goliad</th><td>190</td><td class="l">United States</td><td>2028–2032</td><td>385</td><td class="l">In-situ recovery</td><td class="l w">Uranium Energy Corp</td></tr>
+<tr><th scope="row" class="w">Moore Ranch</th><td>150</td><td class="l">United States</td><td>2029–2034</td><td>1,154</td><td class="l">In-situ recovery</td><td class="l w">Uranium Energy Corp</td></tr>
+<tr><th scope="row" class="w">Safonivske</th><td>150</td><td class="l">Ukraine</td><td>2028–2033</td><td>150</td><td class="l">In-situ recovery</td><td class="l w">Nuclear Energy Systems of Ukraine LLC</td></tr>
+<tr><th scope="row" class="w">Sierra Pintada</th><td>150</td><td class="l">Argentina</td><td>2030–2037</td><td>–</td><td class="l">Open pit</td><td class="l w">CNEA</td></tr>
+<tr><th scope="row" class="w">Bigrlyi</th><td>–</td><td class="l">Australia</td><td>2034–2042</td><td>–</td><td class="l">Open pit</td><td class="l w">Energy Metals</td></tr>
+<tr><th scope="row" class="w">Cooke Uranium Project</th><td>–</td><td class="l">South Africa</td><td>2030–2035</td><td>–</td><td class="l">By-product</td><td class="l w">Sibanye-Stillwater</td></tr>
+<tr><th scope="row" class="w">Grants Precision</th><td>–</td><td class="l">United States</td><td>2032–2038</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Grants Energy</td></tr>
+<tr><th scope="row" class="w">Kvanefjeld</th><td>–</td><td class="l">Greenland</td><td>2036–2045</td><td>–</td><td class="l">By-product</td><td class="l w">Energy Transition Minerals</td></tr>
+<tr><th scope="row" class="w">Kyzyl-Ompol</th><td>–</td><td class="l">Kyrgyzstan</td><td>2028–2034</td><td>–</td><td class="l">By-product</td><td class="l w">Kyrgyzaltyn OJSC</td></tr>
+<tr><th scope="row" class="w">Laguna Salada</th><td>–</td><td class="l">Argentina</td><td>2034–2040</td><td>–</td><td class="l">Open pit</td><td class="l w">Jaguar Uranium</td></tr>
+<tr><th scope="row" class="w">Manyingee / Carley Bore</th><td>–</td><td class="l">Australia</td><td>2034–2042</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Paladin Energy</td></tr>
+<tr><th scope="row" class="w">Jorf Lasfar</th><td>–</td><td class="l">Morocco</td><td>2028</td><td>–</td><td class="l">By-product</td><td class="l w">Uranext</td></tr>
+<tr><th scope="row" class="w">Rohil</th><td>–</td><td class="l">India</td><td>2030</td><td>–</td><td class="l">Underground</td><td class="l w">Uranium Corporation of India Ltd</td></tr>
+<tr><th scope="row" class="w">Valhalla / Mount Isa</th><td>–</td><td class="l">Australia</td><td>2037–2045</td><td>–</td><td class="l">Open pit</td><td class="l w">Paladin Energy</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+<details class="fold">
+<summary>Closed, 5</summary>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Closed, 5 mines and projects">
+<table class="data">
+<caption>Closed, 5 mines and projects</caption>
+<thead><tr><th scope="col" class="w">Mine</th><th scope="col" class="l">Country</th><th scope="col">First output</th><th scope="col">Capacity, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th><th scope="col" class="l">Method</th><th scope="col" class="l w">Operator</th></tr></thead>
+<tbody>
+<tr><th scope="row" class="w">COMINAK (Akouta)</th><td class="l">Niger</td><td>1978</td><td>–</td><td class="l">Underground</td><td class="l w">COMINAK</td></tr>
+<tr><th scope="row" class="w">Gchine</th><td class="l">Iran</td><td>2006</td><td>21</td><td class="l">Open pit</td><td class="l w">Atomic Energy Organization of Iran</td></tr>
+<tr><th scope="row" class="w">Kara-Balta plant</th><td class="l">Kyrgyzstan</td><td>1951</td><td>–</td><td class="l">In-situ recovery</td><td class="l w">Kyrgyzaltyn OJSC</td></tr>
+<tr><th scope="row" class="w">Ranger</th><td class="l">Australia</td><td>1981</td><td>4,664</td><td class="l">Open pit</td><td class="l w">Energy Resources of Australia</td></tr>
+<tr><th scope="row" class="w">Smolinska mine</th><td class="l">Ukraine</td><td>1975</td><td>500</td><td class="l">Underground</td><td class="l w">SkhidGZK</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+    <p class="note">First output is the actual year for mines that have produced and the owner's planned year for the rest. A range is this site's working estimate. From company reports and regulatory filings. The full dataset is <a href="../data/mines.json" rel="noopener">mines.json</a>.</p>
   </section>
+  <p class="note doc__units"><a href="../words/">tU: tonnes of uranium. Mlb: million pounds of U₃O₈.</a></p>
 </article>
 </main>
 

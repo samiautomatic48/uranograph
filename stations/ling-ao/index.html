@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -98,8 +99,8 @@
   </div>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 273 193" role="img" aria-label="A person beside a cube 3.3 metres on a side"><g class="man"><circle cx="34" cy="108" r="6"/><path d="M27 117h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 175v-137.3h137.3v137.3z"/><path class="f2" d="M74 37.7l46.7 -33h137.3l-46.7 33z"/><path class="f3" d="M211.3 175l46.7 -33v-137.3l-46.7 33z"/></g><path class="gl" d="M0 175.5H273"/><text x="142.7" y="189">3.3 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 1.7<small>million lb U₃O₈</small></p><p class="st-mid">666 tonnes of uranium (tU)</p><ul><li>About 1.0% of what the world’s running reactors need.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 272 192" role="img" aria-label="A person beside a cube 3.3 metres on a side"><g class="man"><circle cx="34" cy="107" r="6"/><path d="M27 116h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 174v-136.9h136.9v136.9z"/><path class="f2" d="M74 37.1l46.6 -32.9h136.9l-46.6 32.9z"/><path class="f3" d="M210.9 174l46.6 -32.9v-136.9l-46.6 32.9z"/></g><path class="gl" d="M0 174.5H272"/><text x="142.5" y="188">3.3 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 1.7<small>million lb U₃O₈</small></p><p class="st-mid">660 tonnes of uranium (tU)</p><ul><li>About 1.0% of what the world’s running reactors need.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -111,12 +112,12 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Ling Ao">
 <table class="data">
 <caption>Reactors at Ling Ao</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Ling Ao 1</th><td class="l">Running</td><td class="l w">Pressurized water, M310</td><td>950</td><td>May 1997</td><td>Feb 2002</td><td>162</td></tr>
-<tr><th scope="row" class="w">Ling Ao 2</th><td class="l">Running</td><td class="l w">Pressurized water, M310</td><td>950</td><td>Nov 1997</td><td>Sep 2002</td><td>162</td></tr>
-<tr><th scope="row" class="w">Ling Ao 3</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,007</td><td>Dec 2005</td><td>Jul 2010</td><td>171</td></tr>
-<tr><th scope="row" class="w">Ling Ao 4</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,007</td><td>Jun 2006</td><td>May 2011</td><td>171</td></tr>
+<tr><th scope="row" class="w">Ling Ao 1</th><td class="l">Running</td><td class="l w">Pressurized water, M310</td><td>950</td><td>May 1997</td><td>Feb 2002</td><td>160</td></tr>
+<tr><th scope="row" class="w">Ling Ao 2</th><td class="l">Running</td><td class="l w">Pressurized water, M310</td><td>950</td><td>Nov 1997</td><td>Sep 2002</td><td>160</td></tr>
+<tr><th scope="row" class="w">Ling Ao 3</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,007</td><td>Dec 2005</td><td>Jul 2010</td><td>170</td></tr>
+<tr><th scope="row" class="w">Ling Ao 4</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,007</td><td>Jun 2006</td><td>May 2011</td><td>170</td></tr>
 </tbody>
 </table>
 </div>

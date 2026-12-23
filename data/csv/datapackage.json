@@ -22,7 +22,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 164359,
+   "bytes": 160637,
    "rows": 877,
    "as_of": "2026-12-22",
    "licenses": [
@@ -396,7 +396,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 33444,
+   "bytes": 34194,
    "rows": 669,
    "as_of": "2026-12-22",
    "licenses": [
@@ -684,7 +684,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 102867,
+   "bytes": 102891,
    "rows": 146,
    "as_of": "2026-12-22",
    "licenses": [
@@ -921,7 +921,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 31493,
+   "bytes": 29846,
    "rows": 381,
    "as_of": "2026-12-22",
    "licenses": [
@@ -988,7 +988,7 @@
      {
       "name": "is_expected",
       "type": "boolean",
-      "description": "true if the source gave an expected figure, not a final one"
+      "description": "true if the latest figure is an estimate or an expected figure, not a final one. Blank for earlier years"
      }
     ]
    }
@@ -1072,7 +1072,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 14918,
+   "bytes": 15044,
    "rows": 412,
    "as_of": "2026-12-22",
    "licenses": [
@@ -2147,7 +2147,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 12819,
+   "bytes": 12851,
    "rows": 26,
    "as_of": "2026-12-22",
    "licenses": [
@@ -2253,7 +2253,7 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 25723,
+   "bytes": 25896,
    "rows": 49,
    "as_of": "2026-12-22",
    "licenses": [
@@ -2332,13 +2332,13 @@
    "profile": "tabular-data-resource",
    "name": "sources",
    "title": "Sources",
-   "description": "121 places to find uranium data, what each offers and on what terms.",
+   "description": "119 places to find uranium data, what each offers and on what terms.",
    "path": "sources.csv",
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 34034,
-   "rows": 121,
+   "bytes": 33408,
+   "rows": 119,
    "as_of": "2026-12-22",
    "licenses": [
     {

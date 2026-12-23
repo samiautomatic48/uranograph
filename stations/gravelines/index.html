@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -102,8 +103,8 @@
   </ul>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 294 213" role="img" aria-label="A person beside a cube 3.7 metres on a side"><g class="man"><circle cx="34" cy="128" r="6"/><path d="M27 137h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 195v-153.4h153.4v153.4z"/><path class="f2" d="M74 41.6l52.2 -36.8h153.4l-52.2 36.8z"/><path class="f3" d="M227.4 195l52.2 -36.8v-153.4l-52.2 36.8z"/></g><path class="gl" d="M0 195.5H294"/><text x="150.7" y="209">3.7 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 2.4<small>million lb U₃O₈</small></p><p class="st-mid">929 tonnes of uranium (tU)</p><ul><li>About 1.5% of what the world’s running reactors need.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 278 198" role="img" aria-label="A person beside a cube 3.4 metres on a side"><g class="man"><circle cx="34" cy="113" r="6"/><path d="M27 122h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 180v-141.4h141.4v141.4z"/><path class="f2" d="M74 38.6l48.1 -33.9h141.4l-48.1 33.9z"/><path class="f3" d="M215.4 180l48.1 -33.9v-141.4l-48.1 33.9z"/></g><path class="gl" d="M0 180.5H278"/><text x="144.7" y="194">3.4 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 1.9<small>million lb U₃O₈</small></p><p class="st-mid">727 tonnes of uranium (tU)</p><ul><li>About 1.1% of what the world’s running reactors need.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -115,16 +116,16 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Gravelines">
 <table class="data">
 <caption>Reactors at Gravelines</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Gravelines 1</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>910</td><td>Feb 1975</td><td>Mar 1980</td><td>155</td></tr>
-<tr><th scope="row" class="w">Gravelines 2</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>910</td><td>Mar 1975</td><td>Aug 1980</td><td>155</td></tr>
-<tr><th scope="row" class="w">Gravelines 3</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>910</td><td>Dec 1975</td><td>Dec 1980</td><td>155</td></tr>
-<tr><th scope="row" class="w">Gravelines 4</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>910</td><td>Apr 1976</td><td>Jun 1981</td><td>155</td></tr>
-<tr><th scope="row" class="w">Gravelines 5</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>910</td><td>Oct 1979</td><td>Aug 1984</td><td>155</td></tr>
-<tr><th scope="row" class="w">Gravelines 6</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>910</td><td>Oct 1979</td><td>Aug 1985</td><td>155</td></tr>
-<tr><th scope="row" class="w">Gravelines 7</th><td class="l">Planned</td><td class="l w">Pressurized water, EPR2</td><td>~1,550</td><td>–</td><td>due about 2040</td><td>264</td></tr>
-<tr><th scope="row" class="w">Gravelines 8</th><td class="l">Planned</td><td class="l w">Pressurized water, EPR2</td><td>~1,550</td><td>–</td><td>due about 2041</td><td>264</td></tr>
+<tr><th scope="row" class="w">Gravelines 1</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>910</td><td>Feb 1975</td><td>Mar 1980</td><td>121</td></tr>
+<tr><th scope="row" class="w">Gravelines 2</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>910</td><td>Mar 1975</td><td>Aug 1980</td><td>121</td></tr>
+<tr><th scope="row" class="w">Gravelines 3</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>910</td><td>Dec 1975</td><td>Dec 1980</td><td>121</td></tr>
+<tr><th scope="row" class="w">Gravelines 4</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>910</td><td>Apr 1976</td><td>Jun 1981</td><td>121</td></tr>
+<tr><th scope="row" class="w">Gravelines 5</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>910</td><td>Oct 1979</td><td>Aug 1984</td><td>121</td></tr>
+<tr><th scope="row" class="w">Gravelines 6</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>910</td><td>Oct 1979</td><td>Aug 1985</td><td>121</td></tr>
+<tr><th scope="row" class="w">Gravelines 7</th><td class="l">Planned</td><td class="l w">Pressurized water, EPR2</td><td>~1,550</td><td>–</td><td>due about 2040</td><td>207</td></tr>
+<tr><th scope="row" class="w">Gravelines 8</th><td class="l">Planned</td><td class="l w">Pressurized water, EPR2</td><td>~1,550</td><td>–</td><td>due about 2041</td><td>207</td></tr>
 </tbody>
 </table>
 </div>

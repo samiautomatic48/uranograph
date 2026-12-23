@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -99,8 +100,8 @@
   </div>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 275 195" role="img" aria-label="A person beside a cube 3.3 metres on a side"><g class="man"><circle cx="34" cy="110" r="6"/><path d="M27 119h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 177v-139.2h139.2v139.2z"/><path class="f2" d="M74 37.8l47.3 -33.4h139.2l-47.3 33.4z"/><path class="f3" d="M213.2 177l47.3 -33.4v-139.2l-47.3 33.4z"/></g><path class="gl" d="M0 177.5H275"/><text x="143.6" y="191">3.3 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 1.8<small>million lb U₃O₈</small></p><p class="st-mid">693 tonnes of uranium (tU)</p><ul><li>About 1.1% of what the world’s running reactors need.</li><li>Once running, the two reactors being built will need about 380 tU a year more.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 274 195" role="img" aria-label="A person beside a cube 3.3 metres on a side"><g class="man"><circle cx="34" cy="110" r="6"/><path d="M27 119h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 177v-138.7h138.7v138.7z"/><path class="f2" d="M74 38.3l47.2 -33.3h138.7l-47.2 33.3z"/><path class="f3" d="M212.7 177l47.2 -33.3v-138.7l-47.2 33.3z"/></g><path class="gl" d="M0 177.5H274"/><text x="143.4" y="191">3.3 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 1.8<small>million lb U₃O₈</small></p><p class="st-mid">687 tonnes of uranium (tU)</p><ul><li>About 1.1% of what the world’s running reactors need.</li><li>Once running, the two reactors being built will need about 377 tU a year more.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -112,14 +113,14 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Ningde">
 <table class="data">
 <caption>Reactors at Ningde</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Ningde 1</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,018</td><td>Feb 2008</td><td>Dec 2012</td><td>173</td></tr>
-<tr><th scope="row" class="w">Ningde 2</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,018</td><td>Nov 2008</td><td>Jan 2014</td><td>173</td></tr>
-<tr><th scope="row" class="w">Ningde 3</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,018</td><td>Jan 2010</td><td>Mar 2015</td><td>173</td></tr>
-<tr><th scope="row" class="w">Ningde 4</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,018</td><td>Sep 2010</td><td>Mar 2016</td><td>173</td></tr>
-<tr><th scope="row" class="w">Ningde 5</th><td class="l">Being built</td><td class="l w">Pressurized water, Hualong One (HPR1000)</td><td>1,116</td><td>Jul 2024</td><td>due 2029</td><td>190</td></tr>
-<tr><th scope="row" class="w">Ningde 6</th><td class="l">Being built</td><td class="l w">Pressurized water, Hualong One (HPR1000)</td><td>1,117</td><td>Dec 2025</td><td>due 2030</td><td>190</td></tr>
+<tr><th scope="row" class="w">Ningde 1</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,018</td><td>Feb 2008</td><td>Dec 2012</td><td>172</td></tr>
+<tr><th scope="row" class="w">Ningde 2</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,018</td><td>Nov 2008</td><td>Jan 2014</td><td>172</td></tr>
+<tr><th scope="row" class="w">Ningde 3</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,018</td><td>Jan 2010</td><td>Mar 2015</td><td>172</td></tr>
+<tr><th scope="row" class="w">Ningde 4</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,018</td><td>Sep 2010</td><td>Mar 2016</td><td>172</td></tr>
+<tr><th scope="row" class="w">Ningde 5</th><td class="l">Being built</td><td class="l w">Pressurized water, Hualong One (HPR1000)</td><td>1,116</td><td>Jul 2024</td><td>due 2029</td><td>188</td></tr>
+<tr><th scope="row" class="w">Ningde 6</th><td class="l">Being built</td><td class="l w">Pressurized water, Hualong One (HPR1000)</td><td>1,117</td><td>Dec 2025</td><td>due 2030</td><td>188</td></tr>
 </tbody>
 </table>
 </div>

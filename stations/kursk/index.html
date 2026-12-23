@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -103,8 +104,8 @@
   </ul>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 262 183" role="img" aria-label="A person beside a cube 3.1 metres on a side"><g class="man"><circle cx="34" cy="98" r="6"/><path d="M27 107h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 165v-129.4h129.4v129.4z"/><path class="f2" d="M74 35.6l44 -31.1h129.4l-44 31.1z"/><path class="f3" d="M203.4 165l44 -31.1v-129.4l-44 31.1z"/></g><path class="gl" d="M0 165.5H262"/><text x="138.7" y="179">3.1 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 1.4<small>million lb U₃O₈</small></p><p class="st-mid">557 tonnes of uranium (tU)</p><ul><li>About 0.9% of what the world’s running reactors need.</li><li>Once running, the two reactors being built will need about 382 tU a year more.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 278 198" role="img" aria-label="A person beside a cube 3.4 metres on a side"><g class="man"><circle cx="34" cy="113" r="6"/><path d="M27 122h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 180v-141.6h141.6v141.6z"/><path class="f2" d="M74 38.4l48.1 -34h141.6l-48.1 34z"/><path class="f3" d="M215.6 180l48.1 -34v-141.6l-48.1 34z"/></g><path class="gl" d="M0 180.5H278"/><text x="144.8" y="194">3.4 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 1.9<small>million lb U₃O₈</small></p><p class="st-mid">730 tonnes of uranium (tU)</p><ul><li>About 1.1% of what the world’s running reactors need.</li><li>Once running, the two reactors being built will need about 500 tU a year more.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -116,16 +117,16 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Kursk">
 <table class="data">
 <caption>Reactors at Kursk</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
 <tr><th scope="row" class="w">Kursk 1</th><td class="l">Closed 2021</td><td class="l w">Graphite and water, RBMK-1000</td><td>925</td><td>Jun 1972</td><td>Dec 1976</td><td>–</td></tr>
 <tr><th scope="row" class="w">Kursk 2</th><td class="l">Closed 2024</td><td class="l w">Graphite and water, RBMK-1000</td><td>925</td><td>Jan 1973</td><td>Jan 1979</td><td>–</td></tr>
-<tr><th scope="row" class="w">Kursk 3</th><td class="l">Running</td><td class="l w">Graphite and water, RBMK-1000</td><td>925</td><td>Apr 1978</td><td>Oct 1983</td><td>177</td></tr>
-<tr><th scope="row" class="w">Kursk 4</th><td class="l">Running</td><td class="l w">Graphite and water, RBMK-1000</td><td>925</td><td>May 1981</td><td>Dec 1985</td><td>177</td></tr>
-<tr><th scope="row" class="w">Kursk 2-1</th><td class="l">Running</td><td class="l w">Pressurized water, VVER-TOI (V-510)</td><td>1,200</td><td>Apr 2018</td><td>Dec 2025</td><td>204</td></tr>
-<tr><th scope="row" class="w">Kursk 2-2</th><td class="l">Being built</td><td class="l w">Pressurized water, VVER-TOI (V-510)</td><td>1,123</td><td>Apr 2019</td><td>due 2028</td><td>191</td></tr>
-<tr><th scope="row" class="w">Kursk 2-3</th><td class="l">Being built</td><td class="l w">Pressurized water, VVER-TOI (V-510)</td><td>1,123</td><td>Dec 2025</td><td>due 2031</td><td>191</td></tr>
-<tr><th scope="row" class="w">Kursk 2-4</th><td class="l">Planned</td><td class="l w">Pressurized water, VVER-TOI (V-510)</td><td>1,123</td><td>–</td><td>due 2034</td><td>191</td></tr>
+<tr><th scope="row" class="w">Kursk 3</th><td class="l">Running</td><td class="l w">Graphite and water, RBMK-1000</td><td>925</td><td>Apr 1978</td><td>Oct 1983</td><td>231</td></tr>
+<tr><th scope="row" class="w">Kursk 4</th><td class="l">Running</td><td class="l w">Graphite and water, RBMK-1000</td><td>925</td><td>May 1981</td><td>Dec 1985</td><td>231</td></tr>
+<tr><th scope="row" class="w">Kursk 2-1</th><td class="l">Running</td><td class="l w">Pressurized water, VVER-TOI (V-510)</td><td>1,200</td><td>Apr 2018</td><td>Dec 2025</td><td>267</td></tr>
+<tr><th scope="row" class="w">Kursk 2-2</th><td class="l">Being built</td><td class="l w">Pressurized water, VVER-TOI (V-510)</td><td>1,123</td><td>Apr 2019</td><td>due 2028</td><td>250</td></tr>
+<tr><th scope="row" class="w">Kursk 2-3</th><td class="l">Being built</td><td class="l w">Pressurized water, VVER-TOI (V-510)</td><td>1,123</td><td>Dec 2025</td><td>due 2031</td><td>250</td></tr>
+<tr><th scope="row" class="w">Kursk 2-4</th><td class="l">Planned</td><td class="l w">Pressurized water, VVER-TOI (V-510)</td><td>1,123</td><td>–</td><td>due 2034</td><td>250</td></tr>
 </tbody>
 </table>
 </div>

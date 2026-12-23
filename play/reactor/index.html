@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,15 +70,15 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
+      <a href="../../play/" aria-current="page">Play</a>
       <a href="../../countries/">Countries</a>
       <a href="../../reactors/">Reactors</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
-      <a href="../../play/" aria-current="page">Play</a>
       <a href="../../calculator/">Calculator</a>
       <a href="../../">Atlas</a>
   </nav>
@@ -98,7 +99,7 @@
     <p class="rx__msg" id="rx-msg">Neutrons split atoms, and each split throws out more neutrons. Rods hold them in balance.<noscript> Playing needs JavaScript.</noscript></p>
     <div class="rx__pad rx__js" id="rx-pad"><canvas id="rx-w" aria-hidden="true"></canvas><input class="rx__range" id="rx-range" type="range" min="0" max="1000" value="600" aria-label="Control rods. Arrow up pulls them out."><span class="label" aria-hidden="true">In</span><span class="label" aria-hidden="true">Out</span></div>
     <div class="rx__acts rx__acts--free rx__js"><button class="btn rx__sw" type="button" role="switch" aria-checked="true" id="rx-late">Late neutrons<i aria-hidden="true"></i></button><button class="btn rx__sw" type="button" role="switch" aria-checked="true" id="rx-heat">Heat<i aria-hidden="true"></i></button><button class="btn" type="button" id="rx-cold">Cold water</button><button class="btn" type="button" id="rx-reset">Start over</button><button class="btn" type="button" id="rx-pause">Pause</button><button class="btn" type="button" id="rx-sound" aria-pressed="false">Sound</button></div>
-    <div class="rx__acts rx__acts--run rx__js"><p class="label rx__no" id="rx-no"></p><button class="btn rx__go" type="button" id="rx-go">Start</button><button class="btn rx__mid" type="button" id="rx-over">Start again</button><button class="btn rx__mid" type="button" id="rx-sound2" aria-pressed="false">Sound</button><button class="btn rx__go rx__done" type="button" id="rx-share">Share</button><button class="btn rx__done" type="button" id="rx-again">Try again</button><button class="btn rx__done" type="button" id="rx-new">New run</button><button class="btn rx__done" type="button" id="rx-save">Save picture</button></div>
+    <div class="rx__acts rx__acts--run rx__js"><p class="label rx__no" id="rx-no"></p><button class="btn rx__go" type="button" id="rx-go">Start</button><button class="btn rx__mid" type="button" id="rx-over">Start again</button><button class="btn rx__mid" type="button" id="rx-sound2" aria-pressed="false">Sound</button><button class="btn rx__go rx__done" type="button" id="rx-share">Share</button><a class="btn rx__next rx__done" href="../">Next: Where on Earth?</a><button class="btn rx__done" type="button" id="rx-again">Try again</button><button class="btn rx__done" type="button" id="rx-new">New run</button><button class="btn rx__done" type="button" id="rx-save">Save picture</button></div>
     <p class="vh" id="rx-say" role="status" aria-live="polite"></p>
   </section>
   <section class="doc__sec">
@@ -125,7 +126,7 @@
   </section>
 <details class="fold">
 <summary>The numbers inside</summary>
-<div class="tablewrap" tabindex="0" role="region" aria-label="Late neutrons from uranium-235">
+<div class="tablewrap tablewrap--slim" tabindex="0" role="region" aria-label="Late neutrons from uranium-235">
 <table class="data">
 <caption>Late neutrons from uranium-235</caption>
 <thead><tr><th scope="col">Group</th><th scope="col">Half arrive in</th><th scope="col">Share</th></tr></thead>
@@ -141,7 +142,7 @@
 </table>
 </div>
 <p class="note">Share of all neutrons. This table and the 2.42 neutrons from each split: <a href="https://www.osti.gov/biblio/10144945" rel="noopener">US Department of Energy handbook, volume 2</a>.</p>
-<div class="tablewrap" tabindex="0" role="region" aria-label="The other settings">
+<div class="tablewrap tablewrap--slim" tabindex="0" role="region" aria-label="The other settings">
 <table class="data">
 <caption>The other settings</caption>
 <thead><tr><th scope="col" class="w">Setting</th><th scope="col">Value</th></tr></thead>

@@ -43,6 +43,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -68,7 +69,7 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
       <a href="../countries/" aria-current="page">Countries</a>
@@ -86,52 +87,52 @@
     <p class="lede">16 countries mined uranium in 2025, and 32 run power reactors. 10 do both.</p>
     <p class="doc__go"><a class="btn" href="../#split">See it on the interactive atlas</a></p>
   </header>
-  <figure class="doc__fig"><a href="../#split"><img src="../img/charts/split.png" width="1800" height="999" loading="lazy" alt="Paired bars of uranium mined and uranium needed by region"></a></figure>
+  <figure class="doc__fig"><a href="../#split"><picture><source media="(max-width: 699px)" srcset="../img/charts/split-s.png" width="750" height="1690"><img src="../img/charts/split.png" width="1800" height="999" loading="lazy" alt="Paired bars of uranium mined and uranium needed by region"></picture></a></figure>
   <section class="doc__sec">
     <h2>Every country</h2>
 <div class="tablewrap" tabindex="0" role="region" aria-label="Uranium mined and needed by country">
 <table class="data">
 <caption>Uranium mined and needed by country</caption>
-<thead><tr><th scope="col">Country</th><th scope="col">Mined in 2025, tU</th><th scope="col">Reactors need, tU / yr</th><th scope="col">Reactors running</th><th scope="col">Under construction</th><th scope="col">Planned</th><th scope="col">Mines and projects</th></tr></thead>
+<thead><tr><th scope="col">Country</th><th scope="col">Reactors</th><th scope="col">Mined, <span class="u-case">tU</span></th><th scope="col">Reactors need, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th><th scope="col">Under construction</th><th scope="col">Planned</th><th scope="col">Mines and projects</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a href="kazakhstan/">Kazakhstan</a></th><td>25,839</td><td>–</td><td>–</td><td>–</td><td>2</td><td>16</td></tr>
-<tr><th scope="row"><a href="canada/">Canada</a></th><td>13,404</td><td>1,455</td><td>17</td><td>1</td><td>4</td><td>11</td></tr>
-<tr><th scope="row"><a href="namibia/">Namibia</a></th><td>8,860</td><td>–</td><td>–</td><td>–</td><td>–</td><td>8</td></tr>
-<tr><th scope="row"><a href="uzbekistan/">Uzbekistan</a></th><td>7,000</td><td>–</td><td>–</td><td>–</td><td>4</td><td>7</td></tr>
-<tr><th scope="row"><a href="australia/">Australia</a></th><td>5,337</td><td>–</td><td>–</td><td>–</td><td>–</td><td>14</td></tr>
-<tr><th scope="row"><a href="russia/">Russia</a></th><td>2,623</td><td>6,251</td><td>34</td><td>7</td><td>23</td><td>6</td></tr>
-<tr><th scope="row"><a href="china/">China</a></th><td>2,160</td><td>11,078</td><td>66</td><td>41</td><td>38</td><td>8</td></tr>
-<tr><th scope="row"><a href="united-states/">United States</a></th><td>833</td><td>19,011</td><td>94</td><td>–</td><td>9</td><td>33</td></tr>
-<tr><th scope="row"><a href="india/">India</a></th><td>485</td><td>1,258</td><td>23</td><td>8</td><td>14</td><td>3</td></tr>
-<tr><th scope="row"><a href="ukraine/">Ukraine</a></th><td>300</td><td>890</td><td>9</td><td>2</td><td>2</td><td>4</td></tr>
-<tr><th scope="row"><a href="niger/">Niger</a></th><td>300</td><td>–</td><td>–</td><td>–</td><td>–</td><td>6</td></tr>
-<tr><th scope="row"><a href="south-africa/">South Africa</a></th><td>190</td><td>281</td><td>2</td><td>–</td><td>–</td><td>3</td></tr>
-<tr><th scope="row"><a href="brazil/">Brazil</a></th><td>64</td><td>335</td><td>2</td><td>1</td><td>–</td><td>2</td></tr>
-<tr><th scope="row"><a href="pakistan/">Pakistan</a></th><td>50</td><td>521</td><td>6</td><td>1</td><td>–</td><td>2</td></tr>
-<tr><th scope="row">Malawi</th><td>38</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td></tr>
-<tr><th scope="row"><a href="iran/">Iran</a></th><td>21</td><td>149</td><td>1</td><td>2</td><td>1</td><td>3</td></tr>
-<tr><th scope="row"><a href="france/">France</a></th><td>–</td><td>8,389</td><td>57</td><td>–</td><td>6</td><td>–</td></tr>
-<tr><th scope="row"><a href="south-korea/">South Korea</a></th><td>–</td><td>4,169</td><td>21</td><td>4</td><td>–</td><td>–</td></tr>
-<tr><th scope="row"><a href="japan/">Japan</a></th><td>–</td><td>2,135</td><td>15</td><td>2</td><td>–</td><td>–</td></tr>
-<tr><th scope="row"><a href="spain/">Spain</a></th><td>–</td><td>1,218</td><td>7</td><td>–</td><td>–</td><td>1</td></tr>
-<tr><th scope="row"><a href="sweden/">Sweden</a></th><td>–</td><td>968</td><td>6</td><td>–</td><td>3</td><td>2</td></tr>
-<tr><th scope="row"><a href="united-arab-emirates/">United Arab Emirates</a></th><td>–</td><td>902</td><td>4</td><td>–</td><td>–</td><td>–</td></tr>
-<tr><th scope="row"><a href="united-kingdom/">United Kingdom</a></th><td>–</td><td>896</td><td>9</td><td>2</td><td>5</td><td>–</td></tr>
-<tr><th scope="row"><a href="czech-republic/">Czech Republic</a></th><td>–</td><td>707</td><td>6</td><td>–</td><td>3</td><td>–</td></tr>
-<tr><th scope="row"><a href="finland/">Finland</a></th><td>–</td><td>609</td><td>5</td><td>–</td><td>–</td><td>1</td></tr>
-<tr><th scope="row"><a href="slovakia/">Slovakia</a></th><td>–</td><td>443</td><td>6</td><td>–</td><td>–</td><td>–</td></tr>
-<tr><th scope="row"><a href="switzerland/">Switzerland</a></th><td>–</td><td>412</td><td>4</td><td>–</td><td>–</td><td>–</td></tr>
-<tr><th scope="row"><a href="belarus/">Belarus</a></th><td>–</td><td>348</td><td>2</td><td>–</td><td>1</td><td>–</td></tr>
-<tr><th scope="row"><a href="bulgaria/">Bulgaria</a></th><td>–</td><td>338</td><td>2</td><td>–</td><td>2</td><td>–</td></tr>
-<tr><th scope="row"><a href="hungary/">Hungary</a></th><td>–</td><td>320</td><td>4</td><td>1</td><td>1</td><td>–</td></tr>
-<tr><th scope="row"><a href="belgium/">Belgium</a></th><td>–</td><td>276</td><td>2</td><td>–</td><td>–</td><td>–</td></tr>
-<tr><th scope="row"><a href="mexico/">Mexico</a></th><td>–</td><td>237</td><td>2</td><td>–</td><td>–</td><td>–</td></tr>
-<tr><th scope="row"><a href="romania/">Romania</a></th><td>–</td><td>183</td><td>2</td><td>–</td><td>2</td><td>–</td></tr>
-<tr><th scope="row"><a href="argentina/">Argentina</a></th><td>–</td><td>132</td><td>3</td><td>1</td><td>–</td><td>4</td></tr>
-<tr><th scope="row">Slovenia</th><td>–</td><td>128</td><td>1</td><td>–</td><td>–</td><td>–</td></tr>
-<tr><th scope="row"><a href="bangladesh/">Bangladesh</a></th><td>–</td><td>83</td><td>1</td><td>1</td><td>–</td><td>–</td></tr>
-<tr><th scope="row"><a href="netherlands/">Netherlands</a></th><td>–</td><td>72</td><td>1</td><td>–</td><td>–</td><td>–</td></tr>
-<tr><th scope="row"><a href="armenia/">Armenia</a></th><td>–</td><td>56</td><td>1</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><th scope="row"><a href="kazakhstan/">Kazakhstan</a></th><td>–</td><td>25,839</td><td>–</td><td>–</td><td>2</td><td>16</td></tr>
+<tr><th scope="row"><a href="canada/">Canada</a></th><td>17</td><td>13,404</td><td>1,455</td><td>1</td><td>4</td><td>11</td></tr>
+<tr><th scope="row"><a href="namibia/">Namibia</a></th><td>–</td><td>8,860</td><td>–</td><td>–</td><td>–</td><td>8</td></tr>
+<tr><th scope="row"><a href="uzbekistan/">Uzbekistan</a></th><td>–</td><td>7,000</td><td>–</td><td>–</td><td>4</td><td>7</td></tr>
+<tr><th scope="row"><a href="australia/">Australia</a></th><td>–</td><td>5,337</td><td>–</td><td>–</td><td>–</td><td>14</td></tr>
+<tr><th scope="row"><a href="russia/">Russia</a></th><td>34</td><td>2,623</td><td>6,251</td><td>7</td><td>23</td><td>6</td></tr>
+<tr><th scope="row"><a href="china/">China</a></th><td>66</td><td>about 2,160</td><td>11,078</td><td>41</td><td>38</td><td>8</td></tr>
+<tr><th scope="row"><a href="united-states/">United States</a></th><td>94</td><td>833</td><td>19,011</td><td>–</td><td>9</td><td>33</td></tr>
+<tr><th scope="row"><a href="india/">India</a></th><td>23</td><td>about 485</td><td>1,258</td><td>8</td><td>14</td><td>3</td></tr>
+<tr><th scope="row"><a href="ukraine/">Ukraine</a></th><td>9</td><td>about 300</td><td>890</td><td>2</td><td>2</td><td>4</td></tr>
+<tr><th scope="row"><a href="niger/">Niger</a></th><td>–</td><td>about 300</td><td>–</td><td>–</td><td>–</td><td>6</td></tr>
+<tr><th scope="row"><a href="south-africa/">South Africa</a></th><td>2</td><td>about 190</td><td>281</td><td>–</td><td>–</td><td>3</td></tr>
+<tr><th scope="row"><a href="brazil/">Brazil</a></th><td>2</td><td>about 64</td><td>335</td><td>1</td><td>–</td><td>2</td></tr>
+<tr><th scope="row"><a href="pakistan/">Pakistan</a></th><td>6</td><td>about 50</td><td>521</td><td>1</td><td>–</td><td>2</td></tr>
+<tr><th scope="row">Malawi</th><td>–</td><td>38</td><td>–</td><td>–</td><td>–</td><td>1</td></tr>
+<tr><th scope="row"><a href="iran/">Iran</a></th><td>1</td><td>about 21</td><td>149</td><td>2</td><td>1</td><td>3</td></tr>
+<tr><th scope="row"><a href="france/">France</a></th><td>57</td><td>–</td><td>8,389</td><td>–</td><td>6</td><td>–</td></tr>
+<tr><th scope="row"><a href="south-korea/">South Korea</a></th><td>21</td><td>–</td><td>4,169</td><td>4</td><td>–</td><td>–</td></tr>
+<tr><th scope="row"><a href="japan/">Japan</a></th><td>15</td><td>–</td><td>2,135</td><td>2</td><td>–</td><td>–</td></tr>
+<tr><th scope="row"><a href="spain/">Spain</a></th><td>7</td><td>–</td><td>1,218</td><td>–</td><td>–</td><td>1</td></tr>
+<tr><th scope="row"><a href="sweden/">Sweden</a></th><td>6</td><td>–</td><td>968</td><td>–</td><td>3</td><td>2</td></tr>
+<tr><th scope="row"><a href="united-arab-emirates/">United Arab Emirates</a></th><td>4</td><td>–</td><td>902</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><th scope="row"><a href="united-kingdom/">United Kingdom</a></th><td>9</td><td>–</td><td>896</td><td>2</td><td>5</td><td>–</td></tr>
+<tr><th scope="row"><a href="czech-republic/">Czech Republic</a></th><td>6</td><td>–</td><td>707</td><td>–</td><td>3</td><td>–</td></tr>
+<tr><th scope="row"><a href="finland/">Finland</a></th><td>5</td><td>–</td><td>609</td><td>–</td><td>–</td><td>1</td></tr>
+<tr><th scope="row"><a href="slovakia/">Slovakia</a></th><td>6</td><td>–</td><td>443</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><th scope="row"><a href="switzerland/">Switzerland</a></th><td>4</td><td>–</td><td>412</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><th scope="row"><a href="belarus/">Belarus</a></th><td>2</td><td>–</td><td>348</td><td>–</td><td>1</td><td>–</td></tr>
+<tr><th scope="row"><a href="bulgaria/">Bulgaria</a></th><td>2</td><td>–</td><td>338</td><td>–</td><td>2</td><td>–</td></tr>
+<tr><th scope="row"><a href="hungary/">Hungary</a></th><td>4</td><td>–</td><td>320</td><td>1</td><td>1</td><td>–</td></tr>
+<tr><th scope="row"><a href="belgium/">Belgium</a></th><td>2</td><td>–</td><td>276</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><th scope="row"><a href="mexico/">Mexico</a></th><td>2</td><td>–</td><td>237</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><th scope="row"><a href="romania/">Romania</a></th><td>2</td><td>–</td><td>183</td><td>–</td><td>2</td><td>–</td></tr>
+<tr><th scope="row"><a href="argentina/">Argentina</a></th><td>3</td><td>–</td><td>132</td><td>1</td><td>–</td><td>4</td></tr>
+<tr><th scope="row">Slovenia</th><td>1</td><td>–</td><td>128</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><th scope="row"><a href="bangladesh/">Bangladesh</a></th><td>1</td><td>–</td><td>83</td><td>1</td><td>–</td><td>–</td></tr>
+<tr><th scope="row"><a href="netherlands/">Netherlands</a></th><td>1</td><td>–</td><td>72</td><td>–</td><td>–</td><td>–</td></tr>
+<tr><th scope="row"><a href="armenia/">Armenia</a></th><td>1</td><td>–</td><td>56</td><td>–</td><td>–</td><td>–</td></tr>
 <tr><th scope="row"><a href="egypt/">Egypt</a></th><td>–</td><td>–</td><td>–</td><td>4</td><td>–</td><td>–</td></tr>
 <tr><th scope="row"><a href="turkey/">Turkey</a></th><td>–</td><td>–</td><td>–</td><td>4</td><td>–</td><td>–</td></tr>
 <tr><th scope="row">Botswana</th><td>–</td><td>–</td><td>–</td><td>–</td><td>–</td><td>1</td></tr>
@@ -152,8 +153,9 @@
 </tbody>
 </table>
 </div>
-    <p class="note">OECD-NEA / IAEA, Uranium: Resources, Production and Demand (Red Book), CC BY 4.0; latest year: sum of the mines listed on this site. Need is for running units.</p>
+    <p class="note">Mined in 2025; reactors running now. OECD-NEA / IAEA, Uranium: Resources, Production and Demand (Red Book), CC BY 4.0; latest year: sum of the mines listed on this site.</p>
   </section>
+  <p class="note doc__units"><a href="../words/">tU: tonnes of uranium.</a></p>
 </article>
 </main>
 

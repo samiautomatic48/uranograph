@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -103,8 +104,8 @@
   </ul>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 150" role="img" aria-label="A person beside a cube 2.4 metres on a side"><g class="man"><circle cx="34" cy="65" r="6"/><path d="M27 74h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 132v-102.8h102.8v102.8z"/><path class="f2" d="M74 29.2l35 -24.7h102.8l-35 24.7z"/><path class="f3" d="M176.8 132l35 -24.7v-102.8l-35 24.7z"/></g><path class="gl" d="M0 132.5H260"/><text x="125.4" y="146">2.4 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 730,000<small>lb U₃O₈</small></p><p class="st-mid">280 tonnes of uranium (tU)</p><ul><li>About 0.4% of what the world’s running reactors need.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 162" role="img" aria-label="A person beside a cube 2.7 metres on a side"><g class="man"><circle cx="34" cy="77" r="6"/><path d="M27 86h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 144v-112.5h112.5v112.5z"/><path class="f2" d="M74 31.5l38.3 -27h112.5l-38.3 27z"/><path class="f3" d="M186.5 144l38.3 -27v-112.5l-38.3 27z"/></g><path class="gl" d="M0 144.5H260"/><text x="130.3" y="158">2.7 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 1.0<small>million lb U₃O₈</small></p><p class="st-mid">366 tonnes of uranium (tU)</p><ul><li>About 0.6% of what the world’s running reactors need.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -116,15 +117,15 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Kola">
 <table class="data">
 <caption>Reactors at Kola</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Kola 1</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-230</td><td>411</td><td>May 1969</td><td>Jun 1973</td><td>70</td></tr>
-<tr><th scope="row" class="w">Kola 2</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-230</td><td>411</td><td>May 1970</td><td>Dec 1974</td><td>70</td></tr>
-<tr><th scope="row" class="w">Kola 3</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-213</td><td>411</td><td>Jul 1975</td><td>Mar 1981</td><td>70</td></tr>
-<tr><th scope="row" class="w">Kola 4</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-213</td><td>411</td><td>Aug 1976</td><td>Oct 1984</td><td>70</td></tr>
-<tr><th scope="row" class="w">Kola II-1</th><td class="l">Planned</td><td class="l w">Pressurized water, VVER-S-600</td><td>~560</td><td>–</td><td>due 2035</td><td>96</td></tr>
-<tr><th scope="row" class="w">Kola II-2</th><td class="l">Planned</td><td class="l w">Pressurized water, VVER-S-600</td><td>~560</td><td>–</td><td>due 2037</td><td>96</td></tr>
-<tr><th scope="row" class="w">Kola II-3</th><td class="l">Planned</td><td class="l w">Pressurized water, VVER-S-600</td><td>~560</td><td>–</td><td>due 2040</td><td>96</td></tr>
+<tr><th scope="row" class="w">Kola 1</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-230</td><td>411</td><td>May 1969</td><td>Jun 1973</td><td>92</td></tr>
+<tr><th scope="row" class="w">Kola 2</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-230</td><td>411</td><td>May 1970</td><td>Dec 1974</td><td>92</td></tr>
+<tr><th scope="row" class="w">Kola 3</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-213</td><td>411</td><td>Jul 1975</td><td>Mar 1981</td><td>92</td></tr>
+<tr><th scope="row" class="w">Kola 4</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-213</td><td>411</td><td>Aug 1976</td><td>Oct 1984</td><td>92</td></tr>
+<tr><th scope="row" class="w">Kola II-1</th><td class="l">Planned</td><td class="l w">Pressurized water, VVER-S-600</td><td>~560</td><td>–</td><td>due 2035</td><td>126</td></tr>
+<tr><th scope="row" class="w">Kola II-2</th><td class="l">Planned</td><td class="l w">Pressurized water, VVER-S-600</td><td>~560</td><td>–</td><td>due 2037</td><td>126</td></tr>
+<tr><th scope="row" class="w">Kola II-3</th><td class="l">Planned</td><td class="l w">Pressurized water, VVER-S-600</td><td>~560</td><td>–</td><td>due 2040</td><td>126</td></tr>
 </tbody>
 </table>
 </div>

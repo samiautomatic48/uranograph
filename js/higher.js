@@ -127,7 +127,7 @@
   })();
 
   /* ---------- the game ---------- */
-  const side = [$('hl-a'), $('hl-b')], taps = [$('hl-ta'), $('hl-tb')], next = $('hl-next'), share = $('hl-share'), say = $('hl-say');
+  const side = [$('hl-a'), $('hl-b')], taps = [$('hl-ta'), $('hl-tb')], next = $('hl-next'), share = $('hl-share'), other = $('hl-more'), say = $('hl-say');
   const put = (n, cls, t) => { n.querySelector('.' + cls).textContent = t; };
   const state = (v) => { S.state = v; box.dataset.state = v; taps.forEach((b) => { b.hidden = v !== 'ask'; }); };
   function show(i, v, last) {
@@ -150,7 +150,7 @@
     $('hl-label').textContent = q.kind.label; $('hl-q').textContent = q.kind.q; $('hl-each').textContent = ''; box.dataset.hit = '0';
     [q.a, q.b].forEach((x, i) => { const n = side[i]; delete n.dataset.m; delete pans[i].dataset.m; n.style.setProperty('--c', COLOR[x.c]); put(n, 'hl__name', x.name); put(n, 'hl__place', [x.place, x.clue].filter(Boolean).join(' · ')); show(i, x.v, true); put(n, 'hl__fact', x.fact); taps[i].setAttribute('aria-label', [x.name, x.place, x.clue].filter(Boolean).join(', ')); }); // the answer is in place but out of sight, so nothing moves when it shows
     if (!calm.matches) [box.querySelector('.hl__ask'), box.querySelector('.hl__sides')].forEach((n) => { n.classList.remove('is-new'); void n.offsetWidth; n.classList.add('is-new'); });
-    next.hidden = share.hidden = true; say.textContent = S.streak ? '' : S.hello || '';
+    next.hidden = share.hidden = other.hidden = true; say.textContent = S.streak ? '' : S.hello || '';
     const up = box.querySelector('.hl__ask').getBoundingClientRect().top - head() - 8; if (up < 0 && S.log.length) glide(up); // small screens: the question must not start behind the header
     if (calm.matches) settle(); else wake();
   }
@@ -172,10 +172,10 @@
     if (S.streak > S.best) { S.best = S.streak; if (LS) keep.set(LS, 'best', S.best); }
     $('hl-n').textContent = S.streak; $('hl-best').textContent = S.best; side[S.pick].dataset.m = right ? 'ok' : 'no'; S.log.push({ q, right }); pans[S.pick].dataset.m = right ? 'ok' : 'no'; S.at = performance.now();
     [q.a, q.b].forEach((x, i) => { const at = side[i].querySelector(x.own || !x.place ? '.hl__name' : '.hl__place'), l = document.createElement('a'); l.href = x.href; l.textContent = x.own || !x.place ? x.name : x.place; at.textContent = ''; at.append(l); if (!x.own && x.place && x.clue) at.append(' · ' + x.clue); });
-    say.textContent = ''; const b = document.createElement('b'), over = right ? '' : S.vs != null ? (S.streak > S.vs ? ' You beat ' + S.vs + '.' : ' ' + S.vs + ' still stands.') : S.streak > S.old && S.streak > 1 ? ' New best.' : '';
+    say.textContent = ''; const b = document.createElement('b'), over = right ? '' : S.vs != null ? (S.streak > S.vs ? ' You beat ' + S.vs + '.' : S.vs ? ' ' + S.vs + ' still stands.' : '') : S.streak > S.old && S.streak > 1 ? ' New best.' : '';
     b.textContent = right ? 'Right.' : 'No.'; b.style.setProperty('--c', right ? 'var(--ok)' : 'var(--no)'); say.append(b, ' ' + (!big.place && /^(United|Czech|Netherlands)/.test(big.name) ? 'The ' : '') + big.name + ' ' + (q.kind.mix ? (big.c === 'supply' ? 'made' : 'needs') : q.kind.verb === 'is' && / and /.test(big.name) ? 'are' : q.kind.verb) + ' ' + q.says.join(' ') + '.' + over);
     $('hl-live').textContent = say.textContent + ' ' + q.a.name + ', ' + q.a.text + '. ' + q.b.name + ', ' + q.b.text + '. ' + (right ? S.streak + ' in a row.' : 'The run ends at ' + S.streak + '.');
-    state(right ? 'shown' : 'over'); next.textContent = right ? 'Next' : 'Play again'; next.hidden = false; share.hidden = right || !S.streak; share.textContent = 'Share'; log();
+    state(right ? 'shown' : 'over'); next.textContent = right ? 'Next' : 'Play again'; next.hidden = false; share.hidden = other.hidden = right; share.textContent = 'Share'; log();
     if (SS) keep.set(SS, 'run', right ? { issue: D.issue, seed: S.seed, n: S.streak, vs: S.vs } : null);
     if (S.keys) next.focus({ preventScroll: true }); reveal();
   }
@@ -207,7 +207,7 @@
   const link = () => 'https://uranograph.com/play/higher/#' + D.issue + '.' + S.seed.toString(36) + '.' + S.streak;
   const text = () => 'Which is more? ' + S.streak + ' in a row on the uranium scale.\n' + S.log.slice(-16).map((x) => (!x.right ? '⬛' : won(x.q) === 'supply' ? '🟨' : '🟦')).join('') + '\n' + link();
   share.addEventListener('click', () => {
-    const ok = (t) => { share.textContent = t; setTimeout(() => { share.textContent = 'Share'; }, 1600); };
+    const ok = (t) => { share.textContent = $('hl-live').textContent = t; setTimeout(() => { share.textContent = 'Share'; }, 1600); };
     if (navigator.share && window.matchMedia('(pointer: coarse)').matches) navigator.share({ text: text() }).catch(() => {}); else if (navigator.clipboard) navigator.clipboard.writeText(text()).then(() => ok('Copied'), () => ok('Could not copy'));
   });
   function open() {

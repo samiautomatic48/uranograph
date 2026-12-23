@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://uranograph.com/price/">
 <meta property="og:image" content="https://uranograph.com/img/charts/price.png">
 <meta property="og:image:width" content="1800">
-<meta property="og:image:height" content="1115">
+<meta property="og:image:height" content="1089">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Uranium price history and latest price">
 <meta name="twitter:description" content="Uranium spot price $89.78 per lb U3O8 and long-term price $98.50 for November 2026. IMF monthly history since 1992, US delivered prices, conversion and enrichment.">
@@ -43,6 +43,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -68,14 +69,14 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
+      <a href="../price/" aria-current="page">Price</a>
       <a href="../countries/">Countries</a>
       <a href="../reactors/">Reactors</a>
       <a href="../mines/">Mines</a>
       <a href="../balance/">Balance</a>
-      <a href="../price/" aria-current="page">Price</a>
       <a href="../play/">Play</a>
       <a href="../calculator/">Calculator</a>
       <a href="../">Atlas</a>
@@ -83,7 +84,7 @@
   <header class="doc__head">
     <p class="label">No. 02 · Dec 2026 · as of 22 December 2026</p>
     <h1>Uranium price</h1>
-    <p class="lede">The industry month-end spot price for November 2026 was $89.78 per lb U₃O₈, and the long-term price was $98.50. The IMF monthly average for November 2026 was $73.20.</p>
+    <p class="lede">The month-end spot price for November 2026 was $89.78 per lb U₃O₈. Spot is the price for delivery now.</p>
     <p class="doc__go"><a class="btn" href="../#price">Open the interactive figures</a></p>
   </header>
   <div class="stats">
@@ -92,13 +93,15 @@
     <div class="stat"><div class="stat__v">$73.20<small>/ lb</small></div><div class="stat__l">IMF monthly average, November 2026</div></div>
     <div class="stat"><div class="stat__v">$136.22<small>/ lb</small></div><div class="stat__l">highest IMF month on record</div><div class="stat__d">June 2007</div></div>
   </div>
-  <figure class="doc__fig"><a href="../#price"><img src="../img/charts/price.png" width="1800" height="1115" loading="lazy" alt="Line chart of the uranium price since 1992"></a></figure>
+  <figure class="doc__fig"><a href="../#price"><picture><source media="(max-width: 699px)" srcset="../img/charts/price-s.png" width="750" height="1300"><img src="../img/charts/price.png" width="1800" height="1089" loading="lazy" alt="Line chart of the uranium price since 1992"></picture></a></figure>
   <section class="doc__sec">
-    <h2>The last three years, month by month</h2>
-<div class="tablewrap" tabindex="0" role="region" aria-label="Uranium price, IMF monthly average, US dollars per lb U₃O₈">
+    <h2>Past prices</h2>
+<details class="fold">
+<summary>Month by month, the last three years</summary>
+<div class="tablewrap tablewrap--slim" tabindex="0" role="region" aria-label="Uranium price, IMF monthly average, US dollars per lb U₃O₈">
 <table class="data">
 <caption>Uranium price, IMF monthly average, US dollars per lb U₃O₈</caption>
-<thead><tr><th scope="col">Month</th><th scope="col">USD per lb U₃O₈</th></tr></thead>
+<thead><tr><th scope="col">Month</th><th scope="col">USD per <span class="u-case">lb</span>&nbsp;U₃O₈</th></tr></thead>
 <tbody>
 <tr><th scope="row">November 2026</th><td>$73.20</td></tr>
 <tr><th scope="row">October 2026</th><td>$72.89</td></tr>
@@ -139,10 +142,9 @@
 </tbody>
 </table>
 </div>
-    <p class="note">The IMF series is a monthly average. Since 2022 it has run about a fifth below the month-end spot price that brokers publish.</p>
-  </section>
-  <section class="doc__sec">
-    <h2>Every year since 1992</h2>
+</details>
+<details class="fold">
+<summary>Year by year since 1992</summary>
 <div class="tablewrap" tabindex="0" role="region" aria-label="Uranium price by year, IMF monthly average, US dollars per lb U₃O₈">
 <table class="data">
 <caption>Uranium price by year, IMF monthly average, US dollars per lb U₃O₈</caption>
@@ -186,14 +188,13 @@
 </tbody>
 </table>
 </div>
-    <p class="note">Nominal prices. Sources: <a href="https://www.imf.org/en/Research/commodity-prices" rel="noopener">IMF Primary Commodity Price System</a> and <a href="https://www.eia.gov/uranium/marketing/" rel="noopener">EIA Uranium Marketing Annual Report</a>. The complete monthly series is in <a href="../data/prices.json" rel="noopener">prices.json</a>.</p>
-  </section>
-  <section class="doc__sec">
-    <h2>What US utilities paid</h2>
-<div class="tablewrap" tabindex="0" role="region" aria-label="Average price of uranium delivered to US reactor operators, by year, US dollars per lb U₃O₈">
+</details>
+<details class="fold">
+<summary>What US utilities paid each year</summary>
+<div class="tablewrap tablewrap--slim" tabindex="0" role="region" aria-label="Average price of uranium delivered to US reactor operators, by year, US dollars per lb U₃O₈">
 <table class="data">
 <caption>Average price of uranium delivered to US reactor operators, by year, US dollars per lb U₃O₈</caption>
-<thead><tr><th scope="col">Delivery year</th><th scope="col">USD per lb U₃O₈</th></tr></thead>
+<thead><tr><th scope="col">Delivery year</th><th scope="col">USD per <span class="u-case">lb</span>&nbsp;U₃O₈</th></tr></thead>
 <tbody>
 <tr><th scope="row">2025</th><td>$58.46</td></tr>
 <tr><th scope="row">2024</th><td>$52.71</td></tr>
@@ -221,18 +222,19 @@
 </tbody>
 </table>
 </div>
-    <p class="note">Weighted average across all contracts, from the US Energy Information Administration.</p>
+</details>
+    <p class="note">Prices of the day, not adjusted for inflation. The IMF series is a monthly average. Since 2022 it has run about a fifth below the month-end spot price that brokers publish. Sources: <a href="https://www.imf.org/en/Research/commodity-prices" rel="noopener">IMF Primary Commodity Price System</a> and <a href="https://www.eia.gov/uranium/marketing/" rel="noopener">EIA Uranium Marketing Annual Report</a>. Every month is in <a href="../data/prices.json" rel="noopener">prices.json</a>.</p>
   </section>
   <section class="doc__sec">
     <h2>The rest of the fuel bill</h2>
-<div class="tablewrap" tabindex="0" role="region" aria-label="Uranium, conversion and enrichment prices then and now">
+<div class="tablewrap" tabindex="0" role="region" aria-label="Uranium, conversion and enrichment prices">
 <table class="data">
-<caption>Uranium, conversion and enrichment prices then and now</caption>
-<thead><tr><th scope="col">Step</th><th scope="col" class="l w">Measured as</th><th scope="col">Then</th><th scope="col">Now</th><th scope="col">Multiple</th><th scope="col" class="l w">Source</th></tr></thead>
+<caption>Uranium, conversion and enrichment prices</caption>
+<thead><tr><th scope="col">Step</th><th scope="col">Then</th><th scope="col">Now</th><th scope="col">Multiple</th><th scope="col" class="l w">Measured as</th><th scope="col" class="l w">Source</th></tr></thead>
 <tbody>
-<tr><th scope="row">Uranium</th><td class="l w">spot, quarter-end, per lb U₃O₈</td><td>$20.15 <small>June 2017</small></td><td>$89.63 <small>September 2026</small></td><td>×4.4</td><td class="l w"><a href="https://www.cameco.com/invest/financial-information/quarterly-reports" rel="noopener">Cameco MD&amp;A (average of TradeTech and UxC)</a></td></tr>
-<tr><th scope="row">Conversion</th><td class="l w">spot, North America, quarter-end, per kgU as UF₆</td><td>$4.55 <small>September 2017</small></td><td>$62.00 <small>September 2026</small></td><td>×13.6</td><td class="l w"><a href="https://www.cameco.com/invest/financial-information/quarterly-reports" rel="noopener">Cameco MD&amp;A (average of TradeTech and UxC)</a></td></tr>
-<tr><th scope="row">Enrichment</th><td class="l w">market price as cited by the World Nuclear Association, per SWU</td><td>$60.00 <small>March 2016</small></td><td>$200.00 <small>June 2026</small></td><td>×3.3</td><td class="l w"><a href="https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment" rel="noopener">World Nuclear Association</a></td></tr>
+<tr><th scope="row">Uranium</th><td>$20.15 <small>June 2017</small></td><td>$89.63 <small>September 2026</small></td><td>×4.4</td><td class="l w">spot, quarter-end, per lb U₃O₈</td><td class="l w"><a href="https://www.cameco.com/invest/financial-information/quarterly-reports" rel="noopener">Cameco MD&amp;A (average of TradeTech and UxC)</a></td></tr>
+<tr><th scope="row">Conversion</th><td>$4.55 <small>September 2017</small></td><td>$62.00 <small>September 2026</small></td><td>×13.6</td><td class="l w">spot, North America, quarter-end, per kgU as UF₆</td><td class="l w"><a href="https://www.cameco.com/invest/financial-information/quarterly-reports" rel="noopener">Cameco MD&amp;A (average of TradeTech and UxC)</a></td></tr>
+<tr><th scope="row">Enrichment</th><td>$60.00 <small>March 2016</small></td><td>$200.00 <small>June 2026</small></td><td>×3.3</td><td class="l w">market price as cited by the World Nuclear Association, per SWU</td><td class="l w"><a href="https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/uranium-enrichment" rel="noopener">World Nuclear Association</a></td></tr>
 </tbody>
 </table>
 </div>

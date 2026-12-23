@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -98,8 +99,8 @@
   </div>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 293 211" role="img" aria-label="A person beside a cube 3.6 metres on a side"><g class="man"><circle cx="34" cy="126" r="6"/><path d="M27 135h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 193v-152.4h152.4v152.4z"/><path class="f2" d="M74 40.6l51.8 -36.6h152.4l-51.8 36.6z"/><path class="f3" d="M226.4 193l51.8 -36.6v-152.4l-51.8 36.6z"/></g><path class="gl" d="M0 193.5H293"/><text x="150.2" y="207">3.6 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 2.4<small>million lb U₃O₈</small></p><p class="st-mid">910 tonnes of uranium (tU)</p><ul><li>About 1.4% of what the world’s running reactors need.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 292 211" role="img" aria-label="A person beside a cube 3.6 metres on a side"><g class="man"><circle cx="34" cy="126" r="6"/><path d="M27 135h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 193v-151.9h151.9v151.9z"/><path class="f2" d="M74 41.1l51.7 -36.5h151.9l-51.7 36.5z"/><path class="f3" d="M225.9 193l51.7 -36.5v-151.9l-51.7 36.5z"/></g><path class="gl" d="M0 193.5H292"/><text x="150" y="207">3.6 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 2.3<small>million lb U₃O₈</small></p><p class="st-mid">902 tonnes of uranium (tU)</p><ul><li>About 1.4% of what the world’s running reactors need.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -111,12 +112,12 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Barakah">
 <table class="data">
 <caption>Reactors at Barakah</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Barakah 1</th><td class="l">Running</td><td class="l w">Pressurized water, APR-1400</td><td>1,337</td><td>Jul 2012</td><td>Aug 2020</td><td>227</td></tr>
-<tr><th scope="row" class="w">Barakah 2</th><td class="l">Running</td><td class="l w">Pressurized water, APR-1400</td><td>1,337</td><td>Apr 2013</td><td>Sep 2021</td><td>227</td></tr>
-<tr><th scope="row" class="w">Barakah 3</th><td class="l">Running</td><td class="l w">Pressurized water, APR-1400</td><td>1,337</td><td>Sep 2014</td><td>Oct 2022</td><td>227</td></tr>
-<tr><th scope="row" class="w">Barakah 4</th><td class="l">Running</td><td class="l w">Pressurized water, APR-1400</td><td>1,337</td><td>Jul 2015</td><td>Mar 2024</td><td>227</td></tr>
+<tr><th scope="row" class="w">Barakah 1</th><td class="l">Running</td><td class="l w">Pressurized water, APR-1400</td><td>1,337</td><td>Jul 2012</td><td>Aug 2020</td><td>226</td></tr>
+<tr><th scope="row" class="w">Barakah 2</th><td class="l">Running</td><td class="l w">Pressurized water, APR-1400</td><td>1,337</td><td>Apr 2013</td><td>Sep 2021</td><td>226</td></tr>
+<tr><th scope="row" class="w">Barakah 3</th><td class="l">Running</td><td class="l w">Pressurized water, APR-1400</td><td>1,337</td><td>Sep 2014</td><td>Oct 2022</td><td>226</td></tr>
+<tr><th scope="row" class="w">Barakah 4</th><td class="l">Running</td><td class="l w">Pressurized water, APR-1400</td><td>1,337</td><td>Jul 2015</td><td>Mar 2024</td><td>226</td></tr>
 </tbody>
 </table>
 </div>

@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -98,8 +99,8 @@
   </div>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 301 219" role="img" aria-label="A person beside a cube 3.8 metres on a side"><g class="man"><circle cx="34" cy="134" r="6"/><path d="M27 143h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 201v-158.3h158.3v158.3z"/><path class="f2" d="M74 42.7l53.8 -38h158.3l-53.8 38z"/><path class="f3" d="M232.3 201l53.8 -38v-158.3l-53.8 38z"/></g><path class="gl" d="M0 201.5H301"/><text x="153.2" y="215">3.8 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 2.7<small>million lb U₃O₈</small></p><p class="st-mid">1,021 tonnes of uranium (tU)</p><ul><li>About 1.6% of what the world’s running reactors need.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 300 218" role="img" aria-label="A person beside a cube 3.8 metres on a side"><g class="man"><circle cx="34" cy="133" r="6"/><path d="M27 142h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 200v-157.9h157.9v157.9z"/><path class="f2" d="M74 42.1l53.7 -37.9h157.9l-53.7 37.9z"/><path class="f3" d="M231.9 200l53.7 -37.9v-157.9l-53.7 37.9z"/></g><path class="gl" d="M0 200.5H300"/><text x="152.9" y="214">3.8 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 2.6<small>million lb U₃O₈</small></p><p class="st-mid">1,012 tonnes of uranium (tU)</p><ul><li>About 1.6% of what the world’s running reactors need.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -111,14 +112,14 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Yangjiang">
 <table class="data">
 <caption>Reactors at Yangjiang</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Yangjiang 1</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,000</td><td>Dec 2008</td><td>Dec 2013</td><td>170</td></tr>
-<tr><th scope="row" class="w">Yangjiang 2</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,000</td><td>Jun 2009</td><td>Mar 2015</td><td>170</td></tr>
-<tr><th scope="row" class="w">Yangjiang 3</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,000</td><td>Nov 2010</td><td>Oct 2015</td><td>170</td></tr>
-<tr><th scope="row" class="w">Yangjiang 4</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,000</td><td>Nov 2012</td><td>Jan 2017</td><td>170</td></tr>
-<tr><th scope="row" class="w">Yangjiang 5</th><td class="l">Running</td><td class="l w">Pressurized water, ACPR-1000</td><td>1,000</td><td>Sep 2013</td><td>May 2018</td><td>170</td></tr>
-<tr><th scope="row" class="w">Yangjiang 6</th><td class="l">Running</td><td class="l w">Pressurized water, ACPR-1000</td><td>1,000</td><td>Dec 2013</td><td>Jun 2019</td><td>170</td></tr>
+<tr><th scope="row" class="w">Yangjiang 1</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,000</td><td>Dec 2008</td><td>Dec 2013</td><td>169</td></tr>
+<tr><th scope="row" class="w">Yangjiang 2</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,000</td><td>Jun 2009</td><td>Mar 2015</td><td>169</td></tr>
+<tr><th scope="row" class="w">Yangjiang 3</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,000</td><td>Nov 2010</td><td>Oct 2015</td><td>169</td></tr>
+<tr><th scope="row" class="w">Yangjiang 4</th><td class="l">Running</td><td class="l w">Pressurized water, CPR-1000</td><td>1,000</td><td>Nov 2012</td><td>Jan 2017</td><td>169</td></tr>
+<tr><th scope="row" class="w">Yangjiang 5</th><td class="l">Running</td><td class="l w">Pressurized water, ACPR-1000</td><td>1,000</td><td>Sep 2013</td><td>May 2018</td><td>169</td></tr>
+<tr><th scope="row" class="w">Yangjiang 6</th><td class="l">Running</td><td class="l w">Pressurized water, ACPR-1000</td><td>1,000</td><td>Dec 2013</td><td>Jun 2019</td><td>169</td></tr>
 </tbody>
 </table>
 </div>

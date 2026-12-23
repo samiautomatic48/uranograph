@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -98,8 +99,8 @@
   </div>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 299 217" role="img" aria-label="A person beside a cube 3.7 metres on a side"><g class="man"><circle cx="34" cy="132" r="6"/><path d="M27 141h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 199v-157.2h157.2v157.2z"/><path class="f2" d="M74 41.8l53.4 -37.7h157.2l-53.4 37.7z"/><path class="f3" d="M231.2 199l53.4 -37.7v-157.2l-53.4 37.7z"/></g><path class="gl" d="M0 199.5H299"/><text x="152.6" y="213">3.7 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 2.6<small>million lb U₃O₈</small></p><p class="st-mid">999 tonnes of uranium (tU)</p><ul><li>About 1.6% of what the world’s running reactors need.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 311 228" role="img" aria-label="A person beside a cube 3.9 metres on a side"><g class="man"><circle cx="34" cy="143" r="6"/><path d="M27 152h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 210v-165.8h165.8v165.8z"/><path class="f2" d="M74 44.2l56.4 -39.8h165.8l-56.4 39.8z"/><path class="f3" d="M239.8 210l56.4 -39.8v-165.8l-56.4 39.8z"/></g><path class="gl" d="M0 210.5H311"/><text x="156.9" y="224">3.9 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 3.0<small>million lb U₃O₈</small></p><p class="st-mid">1,171 tonnes of uranium (tU)</p><ul><li>About 1.8% of what the world’s running reactors need.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -111,14 +112,14 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Hanul">
 <table class="data">
 <caption>Reactors at Hanul</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Hanul 1</th><td class="l">Running</td><td class="l w">Pressurized water, France CPI</td><td>953</td><td>Jan 1983</td><td>Apr 1988</td><td>162</td></tr>
-<tr><th scope="row" class="w">Hanul 2</th><td class="l">Running</td><td class="l w">Pressurized water, France CPI</td><td>957</td><td>Jul 1983</td><td>Apr 1989</td><td>163</td></tr>
-<tr><th scope="row" class="w">Hanul 3</th><td class="l">Running</td><td class="l w">Pressurized water, OPR-1000</td><td>991</td><td>Jul 1993</td><td>Jan 1998</td><td>169</td></tr>
-<tr><th scope="row" class="w">Hanul 4</th><td class="l">Running</td><td class="l w">Pressurized water, OPR-1000</td><td>994</td><td>Nov 1993</td><td>Dec 1998</td><td>169</td></tr>
-<tr><th scope="row" class="w">Hanul 5</th><td class="l">Running</td><td class="l w">Pressurized water, OPR-1000</td><td>989</td><td>Oct 1999</td><td>Dec 2003</td><td>168</td></tr>
-<tr><th scope="row" class="w">Hanul 6</th><td class="l">Running</td><td class="l w">Pressurized water, OPR-1000</td><td>987</td><td>Sep 2000</td><td>Jan 2005</td><td>168</td></tr>
+<tr><th scope="row" class="w">Hanul 1</th><td class="l">Running</td><td class="l w">Pressurized water, France CPI</td><td>953</td><td>Jan 1983</td><td>Apr 1988</td><td>190</td></tr>
+<tr><th scope="row" class="w">Hanul 2</th><td class="l">Running</td><td class="l w">Pressurized water, France CPI</td><td>957</td><td>Jul 1983</td><td>Apr 1989</td><td>191</td></tr>
+<tr><th scope="row" class="w">Hanul 3</th><td class="l">Running</td><td class="l w">Pressurized water, OPR-1000</td><td>991</td><td>Jul 1993</td><td>Jan 1998</td><td>198</td></tr>
+<tr><th scope="row" class="w">Hanul 4</th><td class="l">Running</td><td class="l w">Pressurized water, OPR-1000</td><td>994</td><td>Nov 1993</td><td>Dec 1998</td><td>198</td></tr>
+<tr><th scope="row" class="w">Hanul 5</th><td class="l">Running</td><td class="l w">Pressurized water, OPR-1000</td><td>989</td><td>Oct 1999</td><td>Dec 2003</td><td>197</td></tr>
+<tr><th scope="row" class="w">Hanul 6</th><td class="l">Running</td><td class="l w">Pressurized water, OPR-1000</td><td>987</td><td>Sep 2000</td><td>Jan 2005</td><td>197</td></tr>
 </tbody>
 </table>
 </div>

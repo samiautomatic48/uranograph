@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -109,7 +110,7 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Kemmerer">
 <table class="data">
 <caption>Reactors at Kemmerer</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
 <tr><th scope="row" class="w">Kemmerer 1</th><td class="l">Planned</td><td class="l w">Small fast, Natrium</td><td>~320</td><td>–</td><td>due 2031</td><td>–</td></tr>
 </tbody>
@@ -130,6 +131,7 @@
     <p class="linklist st-links"><a href="../../countries/united-states/">Nuclear power in the United States</a> <a href="../">All stations</a></p>
   </section>
   <p class="note st-src">Sources: <a href="https://pris.iaea.org/" rel="noopener">IAEA PRIS</a> and <a href="https://world-nuclear.org/" rel="noopener">World Nuclear Association</a>. Positions: GeoNuclearData and Wikidata. Map: Natural Earth, lakes simplified.</p>
+  <p class="note doc__units"><a href="../../words/">tU: tonnes of uranium.</a></p>
 </article>
 </main>
 

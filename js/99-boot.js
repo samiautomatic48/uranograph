@@ -26,11 +26,12 @@
     });
 
     // scroll spy
-    const links = U.$$('.nav a');
-    const byId = {}; links.forEach((a) => { byId[a.getAttribute('href').slice(1)] = a; });
+    const links = U.$$('.nav a, .subnav--here a'), row = U.$('.subnav--here');
+    const byId = {}; links.forEach((a) => { const k = a.getAttribute('href').slice(1); (byId[k] = byId[k] || []).push(a); });
+    const mark = (a) => { a.setAttribute('aria-current', 'true'); if (row && row.contains(a)) row.scrollTo({ left: a.offsetLeft - (row.clientWidth - a.offsetWidth) / 2, behavior: U.reducedMotion() ? 'auto' : 'smooth' }); };
     if (window.IntersectionObserver) {
       const io = new IntersectionObserver((entries) => {
-        entries.forEach((en) => { if (en.isIntersecting && byId[en.target.id]) { links.forEach((a) => a.removeAttribute('aria-current')); byId[en.target.id].setAttribute('aria-current', 'true'); } });
+        entries.forEach((en) => { if (en.isIntersecting && byId[en.target.id]) { links.forEach((a) => a.removeAttribute('aria-current')); byId[en.target.id].forEach(mark); } });
       }, { rootMargin: '-35% 0px -60% 0px' });
       Object.keys(byId).forEach((id) => { const s = document.getElementById(id); if (s) io.observe(s); });
     }

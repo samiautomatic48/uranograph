@@ -74,7 +74,7 @@ body:has(.film) .mast :focus-visible, .doc:has(.film) > .doc__head :focus-visibl
 .film__t { font-size: 1.6em; line-height: 1.05; font-weight: 640; letter-spacing: -0.015em; font-variation-settings: "wdth" 106; }
 .film__x { font-family: var(--f-serif); font-size: 1.0625em; line-height: 1.35; color: var(--plate-ink-2); text-wrap: pretty; }
 .film__end { left: var(--gutter-l); bottom: calc(var(--up) + var(--yr) * 0.8 + 26px); display: grid; grid-template-columns: auto auto; gap: 0 var(--s4); }
-.film__end .film__more { grid-column: 1 / -1; justify-self: start; }
+.film__end .film__more { justify-self: start; }
 .film__cap:has(+ .film__end:not([hidden])) { bottom: calc(var(--up) + var(--yr) * 0.8 + 124px); }
 
 .film__bar { left: var(--gutter-l); right: var(--gutter-r); bottom: max(18px, env(safe-area-inset-bottom, 0px)); display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: var(--s4); align-items: center; }

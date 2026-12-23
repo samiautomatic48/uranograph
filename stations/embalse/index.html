@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -98,8 +99,8 @@
   </div>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 108" role="img" aria-label="A person beside a cube 1.6 metres on a side"><g class="man"><circle cx="34" cy="23" r="6"/><path d="M27 32h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 90v-68.7h68.7v68.7z"/><path class="f2" d="M74 21.3l23.3 -16.5h68.7l-23.3 16.5z"/><path class="f3" d="M142.7 90l23.3 -16.5v-68.7l-23.3 16.5z"/></g><path class="gl" d="M0 90.5H260"/><text x="108.3" y="104">1.6 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 220,000<small>lb U₃O₈</small></p><p class="st-mid">83 tonnes of uranium (tU)</p><ul><li>About 0.1% of what the world’s running reactors need.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 100" role="img" aria-label="A person beside a cube 1.4 metres on a side"><g class="man"><circle cx="34" cy="15" r="6"/><path d="M27 24h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 82v-57.6h57.6v57.6z"/><path class="f2" d="M74 24.4l19.6 -13.8h57.6l-19.6 13.8z"/><path class="f3" d="M131.6 82l19.6 -13.8v-57.6l-19.6 13.8z"/></g><path class="gl" d="M0 82.5H260"/><text x="102.8" y="96">1.4 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 130,000<small>lb U₃O₈</small></p><p class="st-mid">49 tonnes of uranium (tU)</p><ul><li>Under 0.1% of what the world’s running reactors need.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -111,9 +112,9 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Embalse">
 <table class="data">
 <caption>Reactors at Embalse</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Embalse</th><td class="l">Running</td><td class="l w">Heavy water, CANDU 6</td><td>608</td><td>Mar 1974</td><td>Apr 1983</td><td>83</td></tr>
+<tr><th scope="row" class="w">Embalse</th><td class="l">Running</td><td class="l w">Heavy water, CANDU 6</td><td>608</td><td>Mar 1974</td><td>Apr 1983</td><td>49</td></tr>
 </tbody>
 </table>
 </div>
@@ -122,7 +123,7 @@
     <h2>Nearest stations</h2>
     <ul class="st-near">
       <li><a href="../carem/"><b>CAREM</b><span>520 km</span><span class="cl" aria-hidden="true"><i class="cl--hold"></i></span></a></li>
-      <li><a href="../atucha/"><b>Atucha</b><span>520 km</span><span class="cl" aria-hidden="true"><i class="cl--idle"></i><i class="cl--operating"></i></span></a></li>
+      <li><a href="../atucha/"><b>Atucha</b><span>520 km</span><span class="cl" aria-hidden="true"><i class="cl--operating"></i><i class="cl--operating"></i></span></a></li>
       <li><a href="../angra/"><b>Angra</b><span>Brazil, 2,210 km</span><span class="cl" aria-hidden="true"><i class="cl--operating"></i><i class="cl--operating"></i><i class="cl--hold"></i></span></a></li>
       <li><a href="../turkey-point/"><b>Turkey Point</b><span>United States, 6,630 km</span><span class="cl" aria-hidden="true"><i class="cl--operating"></i><i class="cl--operating"></i></span></a></li>
       <li><a href="../laguna-verde/"><b>Laguna Verde</b><span>Mexico, 6,700 km</span><span class="cl" aria-hidden="true"><i class="cl--operating"></i><i class="cl--operating"></i></span></a></li>

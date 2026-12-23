@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -98,8 +99,8 @@
   </div>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 155" role="img" aria-label="A person beside a cube 2.5 metres on a side"><g class="man"><circle cx="34" cy="70" r="6"/><path d="M27 79h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 137v-107.1h107.1v107.1z"/><path class="f2" d="M74 29.9l36.4 -25.7h107.1l-36.4 25.7z"/><path class="f3" d="M181.1 137l36.4 -25.7v-107.1l-36.4 25.7z"/></g><path class="gl" d="M0 137.5H260"/><text x="127.5" y="151">2.5 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 820,000<small>lb U₃O₈</small></p><p class="st-mid">315 tonnes of uranium (tU)</p><ul><li>About 0.5% of what the world’s running reactors need.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 150" role="img" aria-label="A person beside a cube 2.5 metres on a side"><g class="man"><circle cx="34" cy="65" r="6"/><path d="M27 74h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 132v-103h103v103z"/><path class="f2" d="M74 29l35 -24.7h103l-35 24.7z"/><path class="f3" d="M177 132l35 -24.7v-103l-35 24.7z"/></g><path class="gl" d="M0 132.5H260"/><text x="125.5" y="146">2.5 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 730,000<small>lb U₃O₈</small></p><p class="st-mid">281 tonnes of uranium (tU)</p><ul><li>About 0.4% of what the world’s running reactors need.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -111,10 +112,10 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Koeberg">
 <table class="data">
 <caption>Reactors at Koeberg</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Koeberg 1</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>924</td><td>Jul 1976</td><td>Apr 1984</td><td>157</td></tr>
-<tr><th scope="row" class="w">Koeberg 2</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>930</td><td>Jul 1976</td><td>Jul 1985</td><td>158</td></tr>
+<tr><th scope="row" class="w">Koeberg 1</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>924</td><td>Jul 1976</td><td>Apr 1984</td><td>140</td></tr>
+<tr><th scope="row" class="w">Koeberg 2</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>930</td><td>Jul 1976</td><td>Jul 1985</td><td>141</td></tr>
 </tbody>
 </table>
 </div>
@@ -123,7 +124,7 @@
     <h2>Nearest stations</h2>
     <ul class="st-near">
       <li><a href="../angra/"><b>Angra</b><span>Brazil, 6,180 km</span><span class="cl" aria-hidden="true"><i class="cl--operating"></i><i class="cl--operating"></i><i class="cl--hold"></i></span></a></li>
-      <li><a href="../atucha/"><b>Atucha</b><span>Argentina, 6,980 km</span><span class="cl" aria-hidden="true"><i class="cl--idle"></i><i class="cl--operating"></i></span></a></li>
+      <li><a href="../atucha/"><b>Atucha</b><span>Argentina, 6,980 km</span><span class="cl" aria-hidden="true"><i class="cl--operating"></i><i class="cl--operating"></i></span></a></li>
       <li><a href="../carem/"><b>CAREM</b><span>Argentina, 6,980 km</span><span class="cl" aria-hidden="true"><i class="cl--hold"></i></span></a></li>
       <li><a href="../el-dabaa/"><b>El Dabaa</b><span>Egypt, 7,270 km</span><span class="cl" aria-hidden="true"><i class="cl--construction"></i><i class="cl--construction"></i><i class="cl--construction"></i><i class="cl--construction"></i></span></a></li>
       <li><a href="../barakah/"><b>Barakah</b><span>United Arab Emirates, 7,340 km</span><span class="cl" aria-hidden="true"><i class="cl--operating"></i><i class="cl--operating"></i><i class="cl--operating"></i><i class="cl--operating"></i></span></a></li>

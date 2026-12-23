@@ -16,13 +16,14 @@
     function stats() {
       const world = M.worldProd[LY] != null ? M.worldProd[LY] : d3.sum(mines, (m) => prodIn(m, LY));
       const ranked = mines.filter((m) => prodIn(m, LY) > 0).sort((a, b) => prodIn(b, LY) - prodIn(a, LY));
-      const top5 = d3.sum(ranked.slice(0, 5), (m) => prodIn(m, LY));
+      const totals = new Set(mines.map((m) => m.counted_in)), single = ranked.filter((m) => !m.many && !totals.has(m.id)); // a row that holds other rows is a group, not one mine
+      const top5 = d3.sum(single.slice(0, 5), (m) => prodIn(m, LY));
       const byC = d3.rollups(ranked, (v) => d3.sum(v, (m) => prodIn(m, LY)), (m) => m.country).sort((a, b) => b[1] - a[1]);
-      const need = (U.data.country_requirements && U.data.country_requirements.world && U.data.country_requirements.world.uranium_required_tu) || M.demand(LY, {}).tu;
+      const need = M.demand(LY, {}).tu;
       U.stats(U.$('#mines-stats'), [
-        { v: U.fmtU(world), u: U.unitShort(), l: 'World mine output, ' + LY, d: need ? 'Equal to ' + U.pct(world / need) + ' of the world reactor requirement' : '' },
-        { v: String(ranked.length), l: 'Mines that shipped uranium in ' + LY, d: 'Listed individually on this page' },
-        { v: U.pct(top5 / world), l: 'Share from the five largest mines', d: ranked.slice(0, 3).map((m) => m.short || m.name).join(', ') },
+        { v: U.fmtU(world), u: U.unitShort(), l: 'World mine output, ' + LY, d: need ? 'Equal to ' + U.pct(world / need) + ' of what reactors needed' : '' },
+        { v: String(ranked.length), l: 'Mines that shipped uranium in ' + LY },
+        { v: U.pct(top5 / world), l: 'Share from the five largest mines', d: single.slice(0, 3).map((m) => m.short || m.name).join(', ') },
         { v: byC.length ? U.pct(byC[0][1] / world) : '–', l: byC.length ? 'Share mined in ' + byC[0][0] : 'Largest country share', d: byC.length > 1 ? 'Then ' + byC.slice(1, 3).map((c) => c[0]).join(' and ') : '' },
       ]);
     }
@@ -61,9 +62,10 @@
     const mHost = U.$('#mines-chart');
     const ctl = U.$('#mines-controls');
     if (years.length > 1) ctl.appendChild(U.seg('Year', years.slice(-4).map((y) => ({ v: y, t: String(y) })), st.year, (v) => { st.year = v; askMines(); tables(); }));
+    const mRows = U.more(mHost, 'mines', () => askMines());
     function minesChart(w) {
-      const list = mines.filter((m) => prodIn(m, st.year) > 0 || (m.status === 'operating' && m.capacity_tu)).sort((a, b) => prodIn(b, st.year) - prodIn(a, st.year)).slice(0, 22);
-      const narrow = w < 640;
+      const all = mines.filter((m) => prodIn(m, st.year) > 0 || (m.status === 'operating' && m.capacity_tu)).sort((a, b) => prodIn(b, st.year) - prodIn(a, st.year)).slice(0, 22);
+      const narrow = w < 640, list = all.slice(0, mRows(all.length, narrow ? 10 : 99));
       const labelW = narrow ? 0 : Math.min(250, w * 0.3);
       const rowH = narrow ? 44 : 30;
       const m = { t: 22, r: 64, b: 8, l: labelW };
@@ -116,12 +118,13 @@
 
     /* ----- nameplate against actual ----- */
     const npHost = U.$('#nameplate-chart');
-    const npRows = mines.filter((m) => m.capacity_tu > 0 && M.bucketOf(m) === 'operating' && (prodIn(m, LY) > 0 || m.status === 'ramp-up'))
+    const npRows = mines.filter((m) => m.capacity_tu > 0 && M.bucketOf(m) === 'operating' && (prodIn(m, LY) > 0 || (m.status === 'ramp-up' && (m.production_tu || {})[LY] != null)))
       .map((m) => ({ m, v: prodIn(m, LY), cap: m.capacity_tu, pct: prodIn(m, LY) / m.capacity_tu, ramp: m.status === 'ramp-up' }))
       .sort((a, b) => b.cap - a.cap);
+    let askNp = () => {}; const npMore = npHost && U.more(npHost, 'mines', () => askNp());
     function nameplateChart(w) {
-      const list = npRows.slice(0, 26);
-      const narrow = w < 640, labelW = narrow ? 0 : Math.min(250, w * 0.3), rowH = narrow ? 42 : 28;
+      const narrow = w < 640, all = npRows.slice(0, 26), list = all.slice(0, npMore(all.length, narrow ? 8 : 99));
+      const labelW = narrow ? 0 : Math.min(250, w * 0.3), rowH = narrow ? 42 : 28;
       const mg = { t: 22, r: narrow ? 46 : 150, b: 8, l: labelW };
       const f = U.frame(npHost, w, list.length * rowH + mg.t + mg.b, mg);
       f.svg.setAttribute('aria-label', 'Mine output in ' + LY + ' as a share of nameplate capacity');
@@ -160,7 +163,7 @@
     function nameplateExtras() {
       const est = npRows.filter((d) => !d.ramp), all = npRows;
       const share = (rows) => d3.sum(rows, (d) => d.v) / (d3.sum(rows, (d) => d.cap) || 1);
-      U.$('#nameplate-note').textContent = 'Established mines together produced ' + U.fmtUu(d3.sum(est, (d) => d.v)) + ' of the ' + U.fmtUu(d3.sum(est, (d) => d.cap)) + ' they are built for, ' + U.pct(share(est)) + '. Counting mines still ramping up, ' + U.pct(share(all)) + '. A mine early in its ramp is not behind plan by that fact alone; the chart shows where output stands, not why.';
+      U.$('#nameplate-note').textContent = 'Established mines together produced ' + U.fmtUu(d3.sum(est, (d) => d.v)) + ' of the ' + U.fmtUu(d3.sum(est, (d) => d.cap)) + ' they are built for, ' + U.pct(share(est)) + '. Counting mines still ramping up, ' + U.pct(share(all)) + '.';
       U.table(U.$('#nameplate-table'), [
         { k: 'n', t: 'Mine', l: true, f: (v, r) => r.m.name }, { k: 'c', t: 'Country', l: true, f: (v, r) => r.m.country },
         { k: 'v', t: String(LY), f: (v) => U.fmtU(v) }, { k: 'cap', t: 'Nameplate', f: (v) => U.fmtU(v) }, { k: 'pct', t: 'Share', f: (v) => U.pct(v) },
@@ -169,7 +172,7 @@
     }
     if (npHost && npRows.length > 3) {
       U.legend(U.$('#nameplate-legend'), [{ t: 'Established mine', c: 'var(--supply)' }, { t: 'Still ramping up', c: 'var(--supply)', kind: 'ring' }, { t: 'Nameplate capacity', c: 'var(--ink)', kind: 'line' }]);
-      U.responsive(npHost, nameplateChart); nameplateExtras(); U.on('units', nameplateExtras);
+      askNp = U.responsive(npHost, nameplateChart); nameplateExtras(); U.on('units', nameplateExtras);
     }
 
     /* ----- projects ----- */
@@ -177,7 +180,7 @@
     const BK = { restart: { t: 'Restart of an idled mine', c: '--supply-2' }, development: { t: 'New mine in development', c: '--supply-3' }, proposed: { t: 'Proposed', c: '--supply-3', ring: true }, operating: { t: 'Ramping up now', c: '--supply' } };
     const projSt = { size: 'big', proposed: false };
     const allProjects = mines.map((m) => {
-      const b = M.bucketOf(m); if (!b) return null;
+      const b = M.bucketOf(m); if (!b || m.counted_in) return null;
       if (b === 'operating' && m.status !== 'ramp-up') return null;
       const out = m.planned_output_tu || {};
       const base = out.base != null ? out.base : m.capacity_tu;
@@ -193,14 +196,13 @@
       return { m, b, early: Math.max(now, early), late: Math.max(now, late), plan: m.planned_start_year != null ? Math.max(now, m.planned_start_year) : null, base, low: out.low != null ? out.low : base, high: out.high != null ? out.high : base };
     }).filter(Boolean).sort((a, b) => (a.ramping ? 0 : 1) - (b.ramping ? 0 : 1) || (a.plan || a.early) - (b.plan || b.early) || b.base - a.base);
     const BIG = 1e6 / U.LB_PER_TU; // one million pounds a year, in tU
+    let askProj = () => {};
     const projectList = () => allProjects.filter((d) => (projSt.proposed || d.b !== 'proposed') && (projSt.size === 'all' || d.base >= BIG));
     const projects = allProjects;
-    U.legend(U.$('#projects-legend'), [
-      { t: BK.operating.t, c: 'var(--supply)' }, { t: BK.restart.t, c: 'var(--supply-2)' }, { t: BK.development.t, c: 'var(--supply-3)' }, { t: BK.proposed.t, c: 'var(--supply-3)', kind: 'ring' },
-    ]);
+    const pRows = U.more(pHost, 'mines', () => askProj());
     function projectsChart(w) {
-      const list = projectList().slice(0, 60);
-      const narrow = w < 720;
+      const narrow = w < 720, all = projectList().slice(0, 60), list = all.slice(0, pRows(all.length, narrow ? 8 : 99));
+      U.legend(U.$('#projects-legend'), ['operating', 'restart', 'development', 'proposed'].filter((b) => list.some((d) => d.b === b)).map((b) => ({ t: BK[b].t, c: 'var(' + BK[b].c + ')', kind: BK[b].ring && 'ring' })));
       const labelW = narrow ? 0 : Math.min(240, w * 0.26);
       const outW = narrow ? 86 : 190;
       const rowH = narrow ? 42 : 28;
@@ -224,7 +226,7 @@
         const g = U.el('g', { tabindex: 0, 'aria-label': d.m.name + ', ' + d.m.country + ': first production ' + d.early + (d.late !== d.early ? ' to ' + d.late : '') + ', ' + U.fmtUu(d.base) + ' per year at full output' });
         if (narrow) g.appendChild(U.el('text', { class: 'direct', x: 0, y: y + 14, text: (d.m.short || d.m.name) + ' · ' + d.m.country }));
         else {
-          g.appendChild(U.el('text', { class: 'direct', x: -12, y: cy, dy: '0.32em', 'text-anchor': 'end', text: clip(d.m.short || d.m.name, 21) }));
+          g.appendChild(U.el('text', { class: 'direct', x: -12, y: cy, dy: '0.32em', 'text-anchor': 'end', text: clip(d.m.short || d.m.name, labelW < 230 ? 16 : 21) }));
           g.appendChild(U.el('text', { class: 'ax-label', x: -labelW, y: cy, dy: '0.32em', text: cShort(d.m.country) }));
         }
         const xa = x(d.early), xb = x(d.late);
@@ -284,11 +286,13 @@
       const h = w < 640 ? 320 : 420, mg = { t: 30, r: w < 640 ? 12 : 110, b: 40, l: 44 };
       const f = U.frame(cHost, w, h, mg);
       f.svg.setAttribute('aria-label', 'Uranium mine cost curve: cost per pound against cumulative annual output');
+      const has = (b) => rows.some((r) => r.b === b), KEY = [['operating', 'Producing', '--supply'], ['restart', 'Restart', '--supply-2'], ['development', 'New mine', '--supply-3'], ['proposed', 'Proposed', '--supply-3', 'ring']];
       const total = d3.sum(rows, (r) => r.out);
       const P = U.data.prices && U.data.prices.cited;
       const refs = [];
       if (P && P.spot) refs.push({ v: P.spot.v, t: 'Spot ' + U.usd(P.spot.v, 0) });
       if (P && P.term) refs.push({ v: P.term.v, t: 'Term ' + U.usd(P.term.v, 0) });
+      U.legend(U.$('#cost-legend'), KEY.filter((k) => has(k[0])).map((k) => ({ t: k[1], c: 'var(' + k[2] + ')', kind: k[3] })).concat(refs.length ? [{ t: w < 640 ? refs.map((r) => r.t).join(', ') : 'Price', c: 'var(--market)', kind: 'line' }] : []));
       const x = d3.scaleLinear().domain([0, U.toUnit(total)]).range([0, f.iw]);
       const ymax = Math.max(d3.max(rows, (r) => r.c.v) || 0, d3.max(refs, (r) => r.v) || 0) * 1.12;
       const y = d3.scaleLinear().domain([0, ymax]).nice(5).range([f.ih, 0]);
@@ -319,7 +323,7 @@
         if (w >= 640) f.g.appendChild(U.el('text', { class: 'direct', x: f.iw + 10, y: yy, dy: '0.32em', text: r.t }));
       });
       const withCost = rows.length, all = mines.filter((m) => M.bucketOf(m) === 'operating' && prodIn(m, LY) > 0).length;
-      U.$('#cost-note').textContent = 'Costs are as each owner reports them, on different bases and in different years, so read the shape and not the decimals. ' + (costSt.scope === 'operating' ? withCost + ' of ' + all + ' producing mines publish a cost; the rest are left out, so the curve is shorter than real supply.' : 'New mines use the figure in their latest study.') + (refs.length ? ' Price lines are the latest month-end industry averages.' : '');
+      U.$('#cost-note').textContent = 'Owners report costs on different bases and in different years. ' + (costSt.scope === 'operating' ? withCost + ' of ' + all + ' producing mines publish one.' : 'New mines use the figure in their latest study.');
     }
     function costTable() {
       U.table(U.$('#cost-table'), [
@@ -333,7 +337,6 @@
       U.$('#cost-block').hidden = false;
       const askCost = U.responsive(U.$('#cost-chart'), costChart);
       U.$('#cost-controls').appendChild(U.seg('Show', [{ v: 'operating', t: 'Producing mines' }, { v: 'all', t: 'With restarts and new mines' }], costSt.scope, (v) => { costSt.scope = v; askCost(); costTable(); }));
-      U.legend(U.$('#cost-legend'), [{ t: 'Producing', c: 'var(--supply)' }, { t: 'Restart', c: 'var(--supply-2)' }, { t: 'New mine', c: 'var(--supply-3)' }, { t: 'Price', c: 'var(--market)', kind: 'line' }]);
       costTable(); U.on('units', costTable);
     }
 
@@ -401,7 +404,9 @@
       U.table(U.$('#costs-table'), [{ k: 'year', t: 'Year', l: true }].concat(costSeries.map((sr) => ({ k: sr.id, t: sr.label, f: (v) => (v == null ? '–' : U.n(v, 2)) }))),
         yrsAll.map((yr) => { const r = { year: yr }; costSeries.forEach((sr) => { const p = sr.points.find((q) => q.year === yr); r[sr.id] = p ? p.v : null; }); return r; }));
       const conv = costSeries.filter((sr) => sr.converted).map((sr) => sr.company);
-      U.$('#costs-note').textContent = 'Each company defines cost its own way, so compare a line with its own past, not with the other company. ' + (conv.length ? Array.from(new Set(conv)).join(' and ') + ' reports in its home currency; figures are converted at the yearly average rate in its reports. ' : '') + 'Kazatomprom figures are the group average for its share of each joint venture and include mineral extraction tax; Cameco’s exclude royalties.' + costSeries.filter((sr) => sr.ytd).map((sr) => ' ' + sr.label + ' was ' + U.usd(sr.ytd.v) + ' in ' + String(sr.ytd.period || 'the year to date').replace(/^1H\s*/, 'the first half of ') + '.').join('');
+      const y1st = costSeries.find((sr) => sr.ytd), ytd = y1st ? costSeries.filter((sr) => sr.ytd && sr.company === y1st.company) : [];
+      U.$('#costs-note').textContent = 'Each company defines cost its own way. Kazatomprom’s includes mineral extraction tax; Cameco’s excludes royalties. ' + (conv.length ? Array.from(new Set(conv)).join(' and ') + '’s is converted at each year’s average rate. ' : '')
+        + (ytd.length ? 'In ' + String(y1st.ytd.period || 'the year to date').replace(/^1H\s*/, 'the first half of ') + ' ' + y1st.company + '’s ' + ytd.map((sr, i) => (i ? 'its ' : '') + sr.label.split(', ')[1].replace(/sustaining$/, 'sustaining cost') + (i ? ' ' : ' was ') + U.usd(sr.ytd.v)).join(' and ') + '.' : '');
     }
 
     stats(); countryBar(); tables();
@@ -409,7 +414,6 @@
     const pfig = pHost.closest('.fig');
     const pctl = U.el('div', { class: 'controls' });
     pfig.insertBefore(pctl, pfig.firstChild);
-    let askProj = () => {};
     pctl.appendChild(U.seg('Size', [{ v: 'big', t: 'Over 1 Mlb a year' }, { v: 'all', t: 'All' }], projSt.size, (v) => { projSt.size = v; askProj(); }));
     pctl.appendChild(U.seg('Proposed mines', [{ v: false, t: 'Leave out' }, { v: true, t: 'Show' }], projSt.proposed, (v) => { projSt.proposed = v; askProj(); }));
     if (projects.length) askProj = U.responsive(pHost, projectsChart); else pHost.appendChild(U.el('p', { class: 'empty', text: 'No dated projects in the data.' }));

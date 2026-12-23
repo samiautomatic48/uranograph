@@ -21,12 +21,16 @@
 <div class="embed__root" id="embed-root">
   <header class="embed__head"><h1 id="embed-title">Uranium market chart</h1></header>
   <div id="embed-stage"></div>
+  <noscript style="visibility:visible">This chart needs JavaScript.</noscript>
   <p class="embed__credit"><a href="https://uranograph.com/" target="_blank" rel="noopener"><span class="brand__mark">Uranograph</span> <span>uranograph.com</span></a></p>
 </div>
 
 
 
-<main>
+<main id="main">
+
+<!-- the row of pages, below 1080 px. Written by scripts/build-seo.mjs. -->
+
 
 <!-- FIG. 01 · the globe -->
 <section class="plate" id="atlas" aria-labelledby="atlas-h">
@@ -36,18 +40,18 @@
       <p class="lede" data-in style="--i:1">
         <i><span class="key" style="--c:var(--glow-demand)"></span>Blue</i> spikes are reactors, sized by the uranium they need.
         <i><span class="key" style="--c:var(--glow-supply)"></span>Amber</i> spikes are mines, sized by what they ship.
-        Drag the globe. Drag the year.
+        Drag the year.
       </p>
       <p class="plate__links" data-in style="--i:2"><a class="btn" href="play/">Today’s puzzle</a> <a class="btn" href="calculator/">Calculators</a></p>
     </div>
 
-    <div class="globe" id="globe" data-in style="--i:2" role="application" aria-label="Globe of reactors and uranium mines. Drag to rotate; use the table below for the same data.">
+    <div class="globe" id="globe" data-in style="--i:2" role="application" aria-label="Globe of reactors and uranium mines. Arrow keys turn it.">
       <canvas id="globe-canvas"></canvas>
       <span class="globe__hint label">Drag to turn</span>
       <div class="pin" id="globe-pin" hidden></div>
     </div>
 
-    <div class="readout" data-in style="--i:3" aria-live="polite">
+    <div class="readout" data-in style="--i:3">
       <div class="year"><span id="ro-year">2026</span><span class="year__tag label" id="ro-tag">Today</span></div>
       <div class="ro">
         <span class="ro__k"><span class="key" style="--c:var(--glow-demand)"></span>Reactors need</span>
@@ -82,7 +86,6 @@
         <span class="legend__item"><span class="sw sw--line" style="--c:var(--glow-demand)"></span>Operating reactor site</span>
         <span class="legend__item"><span class="sw sw--dash" style="--c:var(--glow-demand)"></span>Under construction or planned</span>
         <span class="legend__item"><span class="sw sw--line" style="--c:var(--glow-supply)"></span>Mine</span>
-        <span class="legend__item label" id="globe-scale-note">Spike height ∝ √ uranium per year</span>
       </div>
       <div class="control">
         <div class="seg" role="group" aria-label="Turn the globe to a region" id="globe-regions">
@@ -100,28 +103,12 @@
   </div>
 </section>
 
+<!-- the sections of this page, below 1080 px: stays under the masthead -->
+
 <!-- The month's numbers in words, for readers and crawlers without JavaScript. Written by scripts/build-seo.mjs. -->
 
 
-<!-- seo:explore:start -->
-<section class="sec explore" id="explore" aria-labelledby="explore-h">
-  <div class="wrap">
-    <h2 id="explore-h" class="sec__h">Play, watch, compare</h2>
-    <div class="explore__in">
-      <a class="explore__film" href="film/"><img src="img/film-still.png" alt="" loading="lazy" width="1000" height="1000"><span><b>Every reactor since 1954</b><i>A 90-second film</i></span></a>
-      <ul class="explore__list">
-        <li><a href="compare/"><b>Two countries, side by side</b><i>Mines below ground, reactors above</i></a></li>
-        <li><a href="owners/"><b>Who owns the uranium?</b><i>The world redrawn by owner</i></a></li>
-        <li><a href="pound/"><b>Follow a pound</b><i>From rock to light, in eight drawings</i></a></li>
-        <li><a href="you/"><b>Your lifetime in uranium</b><i>Enter your birth year</i></a></li>
-        <li><a href="play/"><b>Where on Earth?</b><i>Find today’s mine or reactor</i></a></li>
-        <li><a href="play/reactor/"><b>Hold it at critical</b><i>Run a reactor for 60 seconds</i></a></li>
-        <li><a href="play/higher/"><b>Which is more?</b><i>How long can you keep a streak?</i></a></li>
-      </ul>
-    </div>
-  </div>
-</section>
-<!-- seo:explore:end -->
+
 
 <!-- mined here, used there -->
 <section class="sec" id="split" aria-labelledby="split-h">
@@ -135,7 +122,7 @@
     <figure class="fig">
       <div class="legend" id="split-legend"></div>
       <div class="fig__body" id="split-chart"></div>
-      <div class="fig__tools"><button class="btn" type="button" data-table="split-table" aria-expanded="false">Show table</button></div>
+      <div class="fig__tools"><a class="btn" href="countries/">Full page</a><button class="btn" type="button" data-table="split-table" aria-expanded="false">Show table</button></div>
       <div class="tableview" id="split-table" hidden></div>
       <div class="titleblock" id="tb-split"></div>
     </figure>
@@ -147,14 +134,14 @@
   <div class="wrap">
     <div class="sec-head">
       <h2 id="balance-h">Do the mines cover the reactors?</h2>
-      <p class="lede">Columns are mine output, added up mine by mine. The line is what reactors need. Change an assumption and the gap moves.</p>
+      <p class="lede">Columns are mine output, added up mine by mine. The line is what reactors need.</p>
     </div>
     <div class="stats" id="balance-stats"></div>
-    <div class="controls" id="balance-controls"></div>
+    <details class="fold fold--ctl"><summary>Change an assumption</summary><div class="controls" id="balance-controls"></div></details>
     <figure class="fig">
       <div class="legend" id="balance-legend"></div>
       <div class="fig__body" id="balance-chart"></div>
-      <div class="fig__tools"><a class="btn" href="balance/">Open as a page</a><button class="btn" type="button" data-table="balance-table" aria-expanded="false">Show table</button></div>
+      <div class="fig__tools"><a class="btn" href="balance/">Full page</a><button class="btn" type="button" data-table="balance-table" aria-expanded="false">Show table</button></div>
       <div class="tableview" id="balance-table" hidden></div>
       <div class="titleblock" id="tb-balance"></div>
     </figure>
@@ -166,14 +153,14 @@
   <div class="wrap">
     <div class="sec-head">
       <h2 id="reactors-h">The fleet, one square per reactor.</h2>
-      <p class="lede">Solid squares are running. Hatched are being built. Outlines are planned at a named site. Each new unit needs a first core, then reloads for sixty years.</p>
+      <p class="lede">Each new reactor needs a first core, then reloads for sixty years.</p>
     </div>
     <div class="stats" id="fleet-stats"></div>
     <div class="controls" id="fleet-controls"></div>
     <figure class="fig">
       <div class="legend" id="fleet-legend"></div>
       <div class="fig__body lattice" id="fleet-lattice"></div>
-      <div class="fig__tools"><a class="btn" href="reactors/">Open as a page</a><button class="btn" type="button" data-table="fleet-table" aria-expanded="false">Show table</button></div>
+      <div class="fig__tools"><a class="btn" href="reactors/">Full page</a><button class="btn" type="button" data-table="fleet-table" aria-expanded="false">Show table</button></div>
       <div class="tableview" id="fleet-table" hidden></div>
       <div class="titleblock" id="tb-fleet"></div>
     </figure>
@@ -211,7 +198,7 @@
     </div>
     <figure class="fig">
       <div class="fig__body" id="mines-chart"></div>
-      <div class="fig__tools"><a class="btn" href="mines/">Open as a page</a><button class="btn" type="button" data-table="mines-table" aria-expanded="false">Show table</button></div>
+      <div class="fig__tools"><a class="btn" href="mines/">Full page</a><button class="btn" type="button" data-table="mines-table" aria-expanded="false">Show table</button></div>
       <div class="tableview" id="mines-table" hidden></div>
       <div class="titleblock" id="tb-mines"></div>
     </figure>
@@ -260,7 +247,7 @@
     <div id="costs-block" hidden>
       <div class="sub-head">
         <h3>The cost of a pound, year by year</h3>
-        <p>What the two largest listed producers say a pound costs them to mine, each in its own measure. The bracket is this year's guidance.</p>
+        <p>What the two largest listed producers say a pound costs them to mine. The bracket is this year's guidance.</p>
       </div>
       <figure class="fig">
         <div class="legend" id="costs-legend"></div>
@@ -279,21 +266,21 @@
   <div class="wrap">
     <div class="sec-head">
       <h2 id="price-h">The price of a pound.</h2>
-      <p class="lede">Spot is a pound of U₃O₈ for delivery now. Term is the base price utilities sign for deliveries years out. Marks along the bottom are the events that moved the market.</p>
+      <p class="lede">Spot is a pound of U₃O₈ for delivery now. Term is the base price utilities sign for deliveries years out.</p>
     </div>
     <div class="stats" id="price-stats"></div>
     <div class="controls" id="price-controls"></div>
     <figure class="fig">
       <div class="legend" id="price-legend"></div>
       <div class="fig__body" id="price-chart"></div>
-      <div class="fig__tools"><a class="btn" href="price/">Open as a page</a><button class="btn" type="button" data-table="price-table" aria-expanded="false">Show table</button></div>
+      <div class="fig__tools"><a class="btn" href="price/">Full page</a><button class="btn" type="button" data-table="price-table" aria-expanded="false">Show table</button></div>
       <div class="tableview" id="price-table" hidden></div>
       <div class="titleblock" id="tb-price"></div>
     </figure>
     <div id="services-block" hidden>
       <div class="sub-head">
         <h3>Converting and enriching it</h3>
-        <p>Uranium is the product. Turning it into gas and enriching it are services, priced separately. All three have repriced since their lows.</p>
+        <p>Turning uranium into gas and enriching it are services, priced separately.</p>
       </div>
       <figure class="fig">
         <div class="fig__body" id="services-chart"></div>
@@ -310,7 +297,7 @@
   <div class="wrap">
     <div class="sec-head">
       <h2 id="buyers-h">What utilities still have to buy.</h2>
-      <p class="lede">Reactor operators buy most of their uranium years ahead, under long contracts. The United States publishes what its operators have locked in, what is still open, what sits in inventory and where it was mined.</p>
+      <p class="lede">Reactor operators buy most of their uranium years ahead. The United States publishes what its operators have locked in and what is still open.</p>
     </div>
     <div id="buyers-extra"></div>
   </div>
@@ -321,7 +308,7 @@
   <div class="wrap">
     <div class="sec-head">
       <h2 id="scale-h">How big is nuclear power?</h2>
-      <p class="lede">From a battery that trickles microwatts to a station that lights a region, on one logarithmic ruler. Amber marks where the heat is made.</p>
+      <p class="lede">From a battery that trickles microwatts to a station that lights a region. Amber marks where the heat is made.</p>
     </div>
     <figure class="fig ladder" id="ladder">
       <div class="ladder__map" id="ladder-map" aria-hidden="true"></div>
@@ -334,7 +321,7 @@
         <button class="ladder__arrow ladder__arrow--l" id="ladder-prev" type="button" aria-label="Show smaller sources" disabled><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
         <button class="ladder__arrow ladder__arrow--r" id="ladder-next" type="button" aria-label="Show larger sources" disabled><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
       </div>
-      <div class="fig__tools"><a class="btn" href="facts/">Open as a page</a><button class="btn" type="button" data-table="scale-table" aria-expanded="false">Show table</button></div>
+      <div class="fig__tools"><a class="btn" href="facts/">Full page</a><button class="btn" type="button" data-table="scale-table" aria-expanded="false">Show table</button></div>
       <div class="tableview" id="scale-table" hidden></div>
       <div class="titleblock" id="tb-scale"></div>
     </figure>
@@ -346,7 +333,7 @@
   <div class="wrap">
     <div class="sec-head">
       <h2 id="facts-h">One reactor, one year.</h2>
-      <p class="lede">What it takes to run a large reactor for a year, from ore to grid. Below, the figures people quote, each checked against its source.</p>
+      <p class="lede">What it takes to run a large reactor for a year, from ore to grid.</p>
     </div>
     <figure class="fig" id="flow-fig" hidden>
       <div class="flow" id="flow-steps"></div>
@@ -365,7 +352,7 @@
   <div class="wrap">
     <div class="sec-head">
       <h2 id="wire-h">What changed this month.</h2>
-      <p class="lede">News that moved supply or demand, and what listed companies filed. Headlines link to the original. The one-line notes are ours.</p>
+      <p class="lede">News that moved supply or demand, and what listed companies filed.</p>
     </div>
     <div class="changes" id="changes-block" hidden>
       <ul class="changes__list" id="changes-list"></ul>
@@ -385,14 +372,11 @@
         <div class="more"><button class="btn" type="button" id="filings-more">Show more</button></div>
       </div>
     </div>
-    <div id="companies-block" hidden>
-      <div class="sub-head">
-        <h3>Who is listed</h3>
-        <p>Public companies along the chain, from mine to reactor, and where each one files.</p>
-      </div>
+    <details class="fold" id="companies-block" hidden>
+      <summary>Who is listed</summary>
       <div class="controls" id="companies-controls"></div>
       <div class="tableview" id="companies-table" style="max-height:520px;margin-top:0"></div>
-    </div>
+    </details>
   </div>
 </section>
 
@@ -401,15 +385,10 @@
   <div class="wrap">
     <div class="sec-head">
       <h2 id="sources-h">Sources and method.</h2>
-      <p class="lede">Every figure on this page comes from a public source. Where a number is modelled, the model is written down here.</p>
+      <p class="lede">Every figure on this page comes from a public source, or from a model written down here.</p>
     </div>
-    <div class="sources">
-      <div class="method" id="method"></div>
-      <div>
-        <div class="controls" id="sources-controls"></div>
-        <div class="tableview" id="sources-table" style="max-height:560px;margin-top:0"></div>
-      </div>
-    </div>
+    <p class="sources"><a class="btn" href="data/#sources">All sources</a> <a class="btn" href="data/">All data</a></p>
+    <details class="fold"><summary>How the numbers are made</summary><div class="method" id="method"></div></details>
   </div>
 </section>
 
@@ -421,9 +400,14 @@
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<script>
+// the chart library did not arrive: show the month's numbers in words instead of empty charts
+if (!window.d3 || !window.topojson) { var n = document.querySelector('main noscript'); document.documentElement.classList.add('nocharts'); if (n) n.insertAdjacentHTML('afterend', n.textContent); }
+</script>
 <script src="js/00-core.js"></script>
 <script src="js/05-art.js"></script>
 <script src="js/10-globe.js"></script>
+<script src="js/12-more.js"></script>
 <script src="js/15-split.js"></script>
 <script src="js/20-balance.js"></script>
 <script src="js/30-fleet.js"></script>

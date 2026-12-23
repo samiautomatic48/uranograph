@@ -21,7 +21,7 @@
       U.stats(U.$('#fleet-stats'), [
         { v: U.n(op.n), l: 'Reactors running', d: U.n(op.mw / 1000) + ' GWe net' },
         { v: U.n(con.n), l: 'Being built', d: U.n(con.mw / 1000, 1) + ' GWe · adds ' + U.fmtUu(con.req) + '/yr' },
-        { v: U.n(pl.n), l: 'Planned with a named site', d: U.n(pl.mw / 1000, 1) + ' GWe · adds ' + U.fmtUu(pl.req) + '/yr' },
+        { v: U.n(pl.n), l: 'Planned', d: U.n(pl.mw / 1000, 1) + ' GWe · adds ' + U.fmtUu(pl.req) + '/yr' },
         { v: U.fmtU(op.req), u: U.unitShort(), l: 'Uranium the running fleet needs each year', d: 'About ' + U.fmtUu(op.req / Math.max(1, op.n)) + ' per reactor' },
       ]);
     }
@@ -38,7 +38,8 @@
     // make the "being built" swatch hatched like its cells
     const sw = U.$$('#fleet-legend .sw')[2]; if (sw) { sw.style.background = 'repeating-linear-gradient(135deg, var(--demand) 0 2px, transparent 2px 4px)'; }
 
-    const index = new Map();
+    const index = new Map(), rows = U.more(host, 'countries', () => lattice());
+    U.onPhone(() => lattice());
     function lattice() {
       U.clear(host); index.clear();
       const groups = d3.groups(live.filter((r) => st.show === 'all' || r.status === st.show), (r) => r.country)
@@ -49,7 +50,7 @@
       const key = st.sort === 'new' ? 'newb' : st.sort === 'need' ? 'need' : 'n';
       groups.sort((a, b) => b[key] - a[key] || b.n - a.n || a.country.localeCompare(b.country));
       if (!groups.length) { host.appendChild(U.el('p', { class: 'empty', text: 'Nothing to show for this filter.' })); return; }
-      groups.forEach((g) => {
+      groups.slice(0, rows(groups.length, U.phone() ? 12 : 99)).forEach((g) => {
         g.units.sort((a, b) => ORDER[a.status] - ORDER[b.status] || (a.y0 || 9999) - (b.y0 || 9999) || (a.name < b.name ? -1 : 1));
         const cells = U.el('div', { class: 'cells' });
         g.units.forEach((u) => { const c = U.el('span', { class: 'cell', 'data-s': u.status, 'data-id': u.id }); index.set(u.id, u); cells.appendChild(c); });
@@ -98,7 +99,7 @@
       cols.forEach((c, i) => {
         const cx0 = i * step + step / 2;
         const lab = w < 700 ? "'" + String(c.y).slice(2) : String(c.y);
-        f.g.appendChild(U.el('text', { class: 'ax-label', x: cx0, y: ih + 18, 'text-anchor': 'middle', text: lab }));
+        if (step > 27 || i % 2 === 0) f.g.appendChild(U.el('text', { class: 'ax-label', x: cx0, y: ih + 18, 'text-anchor': 'middle', text: lab }));
         const rowW = Math.min(perRow, c.units.length) * pitch;
         c.units.forEach((u, j) => {
           const col = j % perRow, row = Math.floor(j / perRow);
@@ -157,8 +158,8 @@
     }
     stats(); lattice(); table(); countryTable();
     if (undated.length) {
-      const nc = undated.filter((u) => u.status === 'construction').length;
-      pHost.parentNode.insertBefore(U.el('p', { class: 'note', text: undated.length + ' more units have no published date and are left off the chart' + (nc ? ' (' + nc + ' of them under construction, several suspended)' : '') + '. They are in the table.' }), pHost.nextSibling);
+      const far = undated.filter((u) => due(u) != null).length, none = undated.length - far;
+      pHost.parentNode.insertBefore(U.el('p', { class: 'note', text: none + ' units have no date' + (far ? ' and ' + far + ' come after ' + M.horizon : '') + '. They are in the table.' }), pHost.nextSibling);
     }
     if (pipe.length) U.responsive(pHost, pipeline); else pHost.appendChild(U.el('p', { class: 'empty', text: 'No reactors under construction in the data.' }));
     U.on('units', () => { stats(); lattice(); table(); countryTable(); });

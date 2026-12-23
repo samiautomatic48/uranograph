@@ -279,7 +279,7 @@
   $('rx-late').onclick = () => { opt.late = !opt.late; sim.setLate(opt.late); sim.trips = 0; show(); kick(); }; $('rx-heat').onclick = () => { opt.heat = !opt.heat; sim.setHeat(opt.heat); show(); kick(); };
   $('rx-cold').onclick = () => { if (paused) pause(false); sim.splash(); hint(); }; $('rx-reset').onclick = () => free(false); $('rx-pause').onclick = () => pause(!paused);
   $('rx-go').onclick = () => { if (phase === 'ready') start(); else pause(!paused); }; $('rx-again').onclick = $('rx-over').onclick = start; $('rx-new').onclick = () => { ready(1000 + Math.floor(Math.random() * 8999)); start(); };
-  const flash = (b, t) => { const o = b.dataset.t || (b.dataset.t = b.textContent); b.textContent = t; setTimeout(() => { b.textContent = o; }, 1600); };
+  const flash = (b, t) => { const o = b.dataset.t || (b.dataset.t = b.textContent); b.textContent = t; say(t); setTimeout(() => { b.textContent = o; }, 1600); };
   $('rx-share').onclick = async (e) => {
     const b = e.currentTarget; if (navigator.share && matchMedia('(pointer: coarse)').matches) { const f = new File([await picture()], 'hold-it-at-critical.png', { type: 'image/png' }), d = { text: words() }; if (navigator.canShare && navigator.canShare({ files: [f] })) d.files = [f]; navigator.share(d).catch(() => {}); return; }
     try { await navigator.clipboard.writeText(words()); flash(b, 'Copied'); } catch (x) { flash(b, 'Copy failed'); }

@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../countries/">Countries</a>
       <a href="../reactors/" aria-current="page">Reactors</a>
+      <a href="../countries/">Countries</a>
       <a href="../mines/">Mines</a>
       <a href="../balance/">Balance</a>
       <a href="../price/">Price</a>
@@ -103,7 +104,7 @@
       <div class="film__count"><b id="film-n">415</b><span id="film-unit">reactors running</span><small id="film-new"></small></div>
     </div>
     <div class="film__cap" id="film-cap" role="status" aria-live="polite"></div>
-    <div class="film__end" id="film-end" hidden><button class="film__go" type="button" id="film-again">Play again</button> <a class="film__go film__go--b" href="../">Open the atlas</a> <a class="film__more" id="film-table" href="../film/#numbers">See it as a table</a></div>
+    <div class="film__end" id="film-end" hidden><button class="film__go" type="button" id="film-again">Play again</button> <button class="film__go film__go--b" type="button" id="film-share" aria-live="polite">Share</button> <a class="film__more" href="../">Open the atlas</a> <a class="film__more" id="film-table" href="../film/#numbers">See it as a table</a></div>
     <div class="film__bar">
       <button class="film__play" type="button" id="film-play" aria-label="Play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.500v11l9.500-5.500z"/></svg></button>
       <div class="film__track"><canvas id="film-years" aria-hidden="true"></canvas><input type="range" id="film-seek" min="0" max="875" step="1" value="875" aria-label="Date in the film"></div>
@@ -190,7 +191,7 @@
 <tr><th scope="row"><a href="../countries/south-korea/">South Korea</a></th><td class="l">Kori 1</td><td>26 June 1977</td><td>28</td><td>21</td></tr>
 <tr><th scope="row"><a href="../countries/ukraine/">Ukraine</a></th><td class="l">Chernobyl 1</td><td>26 September 1977</td><td>19</td><td>9</td></tr>
 <tr><th scope="row"><a href="../countries/taiwan/">Taiwan</a></th><td class="l">Chinshan 1</td><td>16 November 1977</td><td>6</td><td>0</td></tr>
-<tr><th scope="row">Slovenia</th><td class="l">Krsko</td><td>2 October 1981</td><td>1</td><td>1</td></tr>
+<tr><th scope="row">Slovenia</th><td class="l">Krško</td><td>2 October 1981</td><td>1</td><td>1</td></tr>
 <tr><th scope="row"><a href="../countries/brazil/">Brazil</a></th><td class="l">Angra 1</td><td>1 April 1982</td><td>2</td><td>2</td></tr>
 <tr><th scope="row"><a href="../countries/hungary/">Hungary</a></th><td class="l">Paks 1</td><td>28 December 1982</td><td>4</td><td>4</td></tr>
 <tr><th scope="row"><a href="../countries/lithuania/">Lithuania</a></th><td class="l">Ignalina 1</td><td>31 December 1983</td><td>2</td><td>0</td></tr>

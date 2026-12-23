@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -98,8 +99,8 @@
   </div>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 267 187" role="img" aria-label="A person beside a cube 3.2 metres on a side"><g class="man"><circle cx="34" cy="102" r="6"/><path d="M27 111h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 169v-133.1h133.1v133.1z"/><path class="f2" d="M74 35.9l45.2 -31.9h133.1l-45.2 31.9z"/><path class="f3" d="M207.1 169l45.2 -31.9v-133.1l-45.2 31.9z"/></g><path class="gl" d="M0 169.5H267"/><text x="140.5" y="183">3.2 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 1.6<small>million lb U₃O₈</small></p><p class="st-mid">606 tonnes of uranium (tU)</p><ul><li>About 1.0% of what the world’s running reactors need.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 175" role="img" aria-label="A person beside a cube 2.9 metres on a side"><g class="man"><circle cx="34" cy="90" r="6"/><path d="M27 99h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 157v-122.6h122.6v122.6z"/><path class="f2" d="M74 34.4l41.7 -29.4h122.6l-41.7 29.4z"/><path class="f3" d="M196.6 157l41.7 -29.4v-122.6l-41.7 29.4z"/></g><path class="gl" d="M0 157.5H260"/><text x="135.3" y="171">2.9 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 1.2<small>million lb U₃O₈</small></p><p class="st-mid">474 tonnes of uranium (tU)</p><ul><li>About 0.7% of what the world’s running reactors need.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -111,12 +112,12 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Dampierre">
 <table class="data">
 <caption>Reactors at Dampierre</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Dampierre 1</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>890</td><td>Feb 1975</td><td>Mar 1980</td><td>151</td></tr>
-<tr><th scope="row" class="w">Dampierre 2</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>890</td><td>Apr 1975</td><td>Dec 1980</td><td>151</td></tr>
-<tr><th scope="row" class="w">Dampierre 3</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>890</td><td>Sep 1975</td><td>Jan 1981</td><td>151</td></tr>
-<tr><th scope="row" class="w">Dampierre 4</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>890</td><td>Dec 1975</td><td>Aug 1981</td><td>151</td></tr>
+<tr><th scope="row" class="w">Dampierre 1</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>890</td><td>Feb 1975</td><td>Mar 1980</td><td>119</td></tr>
+<tr><th scope="row" class="w">Dampierre 2</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>890</td><td>Apr 1975</td><td>Dec 1980</td><td>119</td></tr>
+<tr><th scope="row" class="w">Dampierre 3</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>890</td><td>Sep 1975</td><td>Jan 1981</td><td>119</td></tr>
+<tr><th scope="row" class="w">Dampierre 4</th><td class="l">Running</td><td class="l w">Pressurized water, CP1</td><td>890</td><td>Dec 1975</td><td>Aug 1981</td><td>119</td></tr>
 </tbody>
 </table>
 </div>

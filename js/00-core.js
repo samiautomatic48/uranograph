@@ -219,7 +219,7 @@
   };
   U.frame = (host, w, h, m) => {
     U.clear(host);
-    const svg = U.el('svg', { viewBox: '0 0 ' + w + ' ' + h, width: w, height: h, role: 'img' });
+    const svg = U.el('svg', { viewBox: '0 0 ' + w + ' ' + h, width: w, height: h, role: 'group' });
     const g = U.el('g', { transform: 'translate(' + m.l + ',' + m.t + ')' });
     svg.appendChild(g); host.appendChild(svg);
     return { svg, g, w, h, iw: w - m.l - m.r, ih: h - m.t - m.b, m };
@@ -237,7 +237,7 @@
   U.axisNum = (v) => { const a = Math.abs(v); return a >= 10000 ? NF[0].format(v / 1000) + 'K' : NF[0].format(v); };
 
   /* ---------- data ---------- */
-  const FILES = ['meta', 'reactors', 'mines', 'country_requirements', 'production_by_country', 'secondary_supply', 'prices', 'events', 'outlook', 'funds', 'contracting', 'mining_costs', 'news', 'filings', 'changes', 'companies', 'scale', 'facts', 'sources', 'world'];
+  const FILES = ['meta', 'reactors', 'mines', 'country_requirements', 'production_by_country', 'secondary_supply', 'prices', 'events', 'outlook', 'funds', 'contracting', 'mining_costs', 'news', 'filings', 'changes', 'companies', 'scale', 'facts', 'world'];
   U.data = {};
   // meta.json is always revalidated; its build stamp then versions every other data file, so a monthly
   // rebuild reaches returning visitors without a hard refresh
@@ -271,7 +271,7 @@
       if (r.lat == null || r.lon == null) return;
       const key = r.iso2 + '|' + (r.site || r.name);
       let s = sites.get(key);
-      if (!s) { s = { kind: 'reactor', key, name: r.site || r.name, country: r.country, iso2: r.iso2, lat: 0, lon: 0, units: [] }; sites.set(key, s); }
+      if (!s) { s = { kind: 'reactor', key, name: r.place || r.site || r.name, country: r.country, iso2: r.iso2, lat: 0, lon: 0, units: [] }; sites.set(key, s); }
       s.units.push(r);
     });
     sites.forEach((s) => { s.lat = d3.mean(s.units, (u) => u.lat); s.lon = d3.mean(s.units, (u) => u.lon); });
@@ -295,7 +295,7 @@
       entIndex = [];
       const add = (name, ref) => { const base = String(name || '').replace(/\s*\(.*?\)\s*/g, ' ').trim(); if (base.length >= 5 && !STOP.has(base)) entIndex.push({ re: new RegExp('(^|[^A-Za-z])' + esc(base) + '([^A-Za-z]|$)'), ref, len: base.length }); };
       (U.data.mines || []).forEach((m) => add(m.name, m));
-      (M.sites || []).forEach((st) => add(st.name, st));
+      (M.sites || []).forEach((st) => { add(st.name, st); const plain = st.key.split('|')[1]; if (plain !== st.name) add(plain, st); }); // news may use either spelling
       entIndex.sort((a, b) => b.len - a.len);
     }
     const hit = entIndex.find((e) => e.re.test(text));
@@ -372,6 +372,7 @@
     opts = opts || {};
     const p = m.production_tu || {};
     if (p[y] != null) return { v: p[y], actual: true };
+    if (M.worldProd[y] != null) return { v: null }; // a year that has been reported is never modelled
     const last = m._last;
     const kase = opts.case || 'base';
     const deliver = opts.deliver != null ? opts.deliver : 1;
@@ -420,9 +421,9 @@
     opts = opts || {};
     const out = { operating: 0, restart: 0, development: 0, proposed: 0, other: 0, total: 0, mines: 0, actual: false };
     (U.data.mines || []).forEach((m) => {
-      if (m.counted_in) return; // already inside another row's figure
       const b = bucketOf(m); const r = M.mineOutput(m, y, opts);
-      if (r.v == null || !r.v || (M.worldProd[y] != null && !r.actual)) return; // a year with a reported world total takes reported figures only
+      if (m.counted_in && !r.actual) return; // already inside another row's figure
+      if (!r.v) return;
       const key = r.actual ? 'operating' : b;
       if (!key) return;
       if (key === 'proposed' && !opts.proposed) return; // proposed mines only count when asked for
@@ -433,11 +434,12 @@
       out.actual = true;
       const listed = out.operating + out.restart + out.development + out.proposed;
       out.other = Math.max(0, world - listed);
+      out.operating -= Math.max(0, listed - world); // mine and country sources differ a little, so the parts are trimmed to the reported total
     } else {
       out.actual = y <= M.lastActualYear;
       out.other = M.otherFlat();
     }
-    out.total = out.operating + out.restart + out.development + out.proposed + out.other;
+    out.total = world != null ? world : out.operating + out.restart + out.development + out.proposed + out.other;
     return out;
   };
   let _otherFlat = null;

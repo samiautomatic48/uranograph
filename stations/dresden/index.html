@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -98,8 +99,8 @@
   </div>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 153" role="img" aria-label="A person beside a cube 2.5 metres on a side"><g class="man"><circle cx="34" cy="68" r="6"/><path d="M27 77h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 135v-105.5h105.5v105.5z"/><path class="f2" d="M74 29.5l35.9 -25.3h105.5l-35.9 25.3z"/><path class="f3" d="M179.5 135l35.9 -25.3v-105.5l-35.9 25.3z"/></g><path class="gl" d="M0 135.5H260"/><text x="126.7" y="149">2.5 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 780,000<small>lb U₃O₈</small></p><p class="st-mid">302 tonnes of uranium (tU)</p><ul><li>About 0.5% of what the world’s running reactors need.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 160" role="img" aria-label="A person beside a cube 2.6 metres on a side"><g class="man"><circle cx="34" cy="75" r="6"/><path d="M27 84h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 142v-110.6h110.6v110.6z"/><path class="f2" d="M74 31.4l37.6 -26.5h110.6l-37.6 26.5z"/><path class="f3" d="M184.6 142l37.6 -26.5v-110.6l-37.6 26.5z"/></g><path class="gl" d="M0 142.5H260"/><text x="129.3" y="156">2.6 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 900,000<small>lb U₃O₈</small></p><p class="st-mid">348 tonnes of uranium (tU)</p><ul><li>About 0.5% of what the world’s running reactors need.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -111,11 +112,11 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Dresden">
 <table class="data">
 <caption>Reactors at Dresden</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
 <tr><th scope="row" class="w">Dresden 1</th><td class="l">Closed 1978</td><td class="l w">Boiling water</td><td>197</td><td>May 1956</td><td>Apr 1960</td><td>–</td></tr>
-<tr><th scope="row" class="w">Dresden 2</th><td class="l">Running</td><td class="l w">Boiling water</td><td>894</td><td>Jan 1966</td><td>Apr 1970</td><td>152</td></tr>
-<tr><th scope="row" class="w">Dresden 3</th><td class="l">Running</td><td class="l w">Boiling water</td><td>879</td><td>Oct 1966</td><td>Jul 1971</td><td>150</td></tr>
+<tr><th scope="row" class="w">Dresden 2</th><td class="l">Running</td><td class="l w">Boiling water</td><td>894</td><td>Jan 1966</td><td>Apr 1970</td><td>175</td></tr>
+<tr><th scope="row" class="w">Dresden 3</th><td class="l">Running</td><td class="l w">Boiling water</td><td>879</td><td>Oct 1966</td><td>Jul 1971</td><td>172</td></tr>
 </tbody>
 </table>
 </div>

@@ -115,6 +115,8 @@
       S.dpr = Math.min(2, window.devicePixelRatio || 1);
       S.w = Math.max(10, r.width); S.h = Math.max(10, r.height);
       canvas.width = Math.round(S.w * S.dpr); canvas.height = Math.round(S.h * S.dpr);
+      const pr = (host.closest('.plate') || host).getBoundingClientRect();
+      S.x0 = Math.max(0, pr.left - r.left) + 4; S.x1 = Math.min(S.w, pr.right - r.left) - 4; // the canvas is wider than the phone
       S.R = Math.min(hr.width, hr.height) * 0.43; S.cx = S.w / 2; S.cy = S.h / 2 + S.R * 0.05;
       S.dirty = true; kick();
       if (ready) { try { draw(); } catch (e) { /* first paint is best effort */ } }
@@ -197,7 +199,7 @@
         const tw = ctx.measureText(text).width, ly = tip[1] + ny * 7;
         // Keep the whole label inside the canvas: if it would run off the edge on the spike's own side, put
         // it on the other side, and leave it out if it fits on neither.
-        const at = (r) => tip[0] + nx * 7 + (r ? 2 : -2), fits = (r) => (r ? at(r) + tw <= S.w - 4 : at(r) - tw >= 4);
+        const at = (r) => tip[0] + nx * 7 + (r ? 2 : -2), fits = (r) => Math.min(at(r), r ? S.w : at(r) - tw) >= S.x0 && (r ? at(r) + tw : at(r)) <= S.x1;
         let right = nx >= 0;
         if (!fits(right)) { if (fits(!right)) right = !right; else if (it !== hlNow) continue; }
         if (ly < 9 || ly > S.h - 9) { if (it !== hlNow) continue; }
@@ -280,7 +282,7 @@
         if (Math.abs(S.vlon) > 0.002 || Math.abs(S.vlat) > 0.002) {
           S.lon += S.vlon * dt; S.lat = clampLat(S.lat + S.vlat * dt);
           const f = Math.pow(0.94, dt / 16); S.vlon *= f; S.vlat *= f; again = true; idleSince = t;
-        } else if (S.auto && !S.over && !S.hover && !S.pinned) {
+        } else if (S.auto && !S.over && !S.hover && !S.pinned && !host.matches(':focus-visible')) {
           // Nobody is on the globe: after a short pause, ease into a slow eastward turn. While waiting, the
           // loop sleeps on a timer instead of spinning frames.
           const since = t - Math.max(idleSince, holdUntil) - IDLE_MS;
@@ -346,6 +348,7 @@
       e.preventDefault(); touched(); S.dirty = true; kick();
     });
     host.tabIndex = 0;
+    host.addEventListener('blur', () => { idleSince = performance.now(); kick(); });
     function touched() { if (!S.touched) { S.touched = true; host.dataset.touched = '1'; } idleSince = performance.now(); }
 
     function pick(px, py) {
@@ -368,7 +371,7 @@
       if (it.kind === 'mine') {
         const m = it.ref, r = M.mineOutput(m, S.year);
         return U.tip.card(m.name, [m.country, m.operator].filter(Boolean).join(' · '), [
-          [r.actual ? 'Produced in ' + S.year : 'Modelled for ' + S.year, U.fmtUu(r.v || 0), U.css('--glow-supply')],
+          r.v == null ? null : [r.actual ? 'Produced in ' + S.year : 'Modelled for ' + S.year, U.fmtUu(r.v), U.css('--glow-supply')], // null: a reported year with no figure of its own
           m.capacity_tu ? ['Capacity', U.fmtUu(m.capacity_tu)] : null,
           ['Method', methodName(m.method)],
           ['Status', statusName(m.status)],
@@ -407,7 +410,7 @@
         const dl = U.el('dl');
         const row = (k, v) => { if (v == null || v === '') return; dl.appendChild(U.el('dt', { text: k })); dl.appendChild(U.el('dd', { text: v })); };
         row('Operator', m.operator);
-        row(r.actual ? 'Produced ' + S.year : 'Modelled ' + S.year, U.fmtUu(r.v || 0));
+        row(r.actual ? 'Produced ' + S.year : 'Modelled ' + S.year, r.v == null ? null : U.fmtUu(r.v));
         row('Capacity', m.capacity_tu ? U.fmtUu(m.capacity_tu) : null);
         row('Method', methodName(m.method));
         row('Status', statusName(m.status));

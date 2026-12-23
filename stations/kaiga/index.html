@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -103,8 +104,8 @@
   </ul>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 116" role="img" aria-label="A person beside a cube 1.8 metres on a side"><g class="man"><circle cx="34" cy="31" r="6"/><path d="M27 40h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 98v-75.5h75.5v75.5z"/><path class="f2" d="M74 22.5l25.7 -18.1h75.5l-25.7 18.1z"/><path class="f3" d="M149.5 98l25.7 -18.1v-75.5l-25.7 18.1z"/></g><path class="gl" d="M0 98.5H260"/><text x="111.7" y="112">1.8 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 290,000<small>lb U₃O₈</small></p><p class="st-mid">111 tonnes of uranium (tU)</p><ul><li>About 0.2% of what the world’s running reactors need.</li><li>Once running, the two reactors being built will need about 173 tU a year more.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 120" role="img" aria-label="A person beside a cube 1.9 metres on a side"><g class="man"><circle cx="34" cy="35" r="6"/><path d="M27 44h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 102v-78.3h78.3v78.3z"/><path class="f2" d="M74 23.7l26.6 -18.8h78.3l-26.6 18.8z"/><path class="f3" d="M152.3 102l26.6 -18.8v-78.3l-26.6 18.8z"/></g><path class="gl" d="M0 102.5H260"/><text x="113.1" y="116">1.9 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 320,000<small>lb U₃O₈</small></p><p class="st-mid">123 tonnes of uranium (tU)</p><ul><li>About 0.2% of what the world’s running reactors need.</li><li>Once running, the two reactors being built will need about 192 tU a year more.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -116,14 +117,14 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Kaiga">
 <table class="data">
 <caption>Reactors at Kaiga</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Kaiga 1</th><td class="l">Running</td><td class="l w">Heavy water</td><td>202</td><td>Sep 1989</td><td>Oct 2000</td><td>28</td></tr>
-<tr><th scope="row" class="w">Kaiga 2</th><td class="l">Running</td><td class="l w">Heavy water</td><td>202</td><td>Dec 1989</td><td>Dec 1999</td><td>28</td></tr>
-<tr><th scope="row" class="w">Kaiga 3</th><td class="l">Running</td><td class="l w">Heavy water</td><td>202</td><td>Mar 2002</td><td>Apr 2007</td><td>28</td></tr>
-<tr><th scope="row" class="w">Kaiga 4</th><td class="l">Running</td><td class="l w">Heavy water</td><td>202</td><td>May 2002</td><td>Jan 2011</td><td>28</td></tr>
-<tr><th scope="row" class="w">Kaiga 5</th><td class="l">Being built</td><td class="l w">Heavy water, PHWR-700</td><td>630</td><td>Mar 2026</td><td>due 2031</td><td>86</td></tr>
-<tr><th scope="row" class="w">Kaiga 6</th><td class="l">Being built</td><td class="l w">Heavy water, PHWR-700</td><td>630</td><td>Mar 2026</td><td>due 2032</td><td>86</td></tr>
+<tr><th scope="row" class="w">Kaiga 1</th><td class="l">Running</td><td class="l w">Heavy water</td><td>202</td><td>Sep 1989</td><td>Oct 2000</td><td>31</td></tr>
+<tr><th scope="row" class="w">Kaiga 2</th><td class="l">Running</td><td class="l w">Heavy water</td><td>202</td><td>Dec 1989</td><td>Dec 1999</td><td>31</td></tr>
+<tr><th scope="row" class="w">Kaiga 3</th><td class="l">Running</td><td class="l w">Heavy water</td><td>202</td><td>Mar 2002</td><td>Apr 2007</td><td>31</td></tr>
+<tr><th scope="row" class="w">Kaiga 4</th><td class="l">Running</td><td class="l w">Heavy water</td><td>202</td><td>May 2002</td><td>Jan 2011</td><td>31</td></tr>
+<tr><th scope="row" class="w">Kaiga 5</th><td class="l">Being built</td><td class="l w">Heavy water, PHWR-700</td><td>630</td><td>Mar 2026</td><td>due 2031</td><td>96</td></tr>
+<tr><th scope="row" class="w">Kaiga 6</th><td class="l">Being built</td><td class="l w">Heavy water, PHWR-700</td><td>630</td><td>Mar 2026</td><td>due 2032</td><td>96</td></tr>
 </tbody>
 </table>
 </div>

@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -101,8 +102,8 @@
   </ul>
   <section class="doc__sec">
     <h2>Uranium it would need each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 297 216" role="img" aria-label="A person beside a cube 3.7 metres on a side"><g class="man"><circle cx="34" cy="131" r="6"/><path d="M27 140h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube cube--later"><path class="f1" d="M74 198v-155.7h155.7v155.7z"/><path class="f2" d="M74 42.3l52.9 -37.4h155.7l-52.9 37.4z"/><path class="f3" d="M229.7 198l52.9 -37.4v-155.7l-52.9 37.4z"/></g><path class="gl" d="M0 198.5H297"/><text x="151.8" y="212">3.7 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 2.5<small>million lb U₃O₈</small></p><p class="st-mid">970 tonnes of uranium (tU)</p><p class="st-if">Once all six are running.</p><ul><li><a href="../../mines/cigar-lake/">Cigar Lake</a>, the largest mine, makes that much in about 48 days at its 2025 pace.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 274 194" role="img" aria-label="A person beside a cube 3.3 metres on a side"><g class="man"><circle cx="34" cy="109" r="6"/><path d="M27 118h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube cube--later"><path class="f1" d="M74 176v-138.6h138.6v138.6z"/><path class="f2" d="M74 37.4l47.1 -33.3h138.6l-47.1 33.3z"/><path class="f3" d="M212.6 176l47.1 -33.3v-138.6l-47.1 33.3z"/></g><path class="gl" d="M0 176.5H274"/><text x="143.3" y="190">3.3 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 1.8<small>million lb U₃O₈</small></p><p class="st-mid">685 tonnes of uranium (tU)</p><p class="st-if">Once all six are running.</p><ul><li><a href="../../mines/cigar-lake/">Cigar Lake</a>, the largest mine, makes that much in about 34 days at its 2025 pace.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -114,14 +115,14 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Zaporizhzhia">
 <table class="data">
 <caption>Reactors at Zaporizhzhia</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Zaporizhzhia 1</th><td class="l">Idle since 2022</td><td class="l w">Pressurized water, VVER V-320</td><td>950</td><td>Apr 1980</td><td>Dec 1984</td><td>162</td></tr>
-<tr><th scope="row" class="w">Zaporizhzhia 2</th><td class="l">Idle since 2022</td><td class="l w">Pressurized water, VVER V-320</td><td>950</td><td>Jan 1981</td><td>Jul 1985</td><td>162</td></tr>
-<tr><th scope="row" class="w">Zaporizhzhia 3</th><td class="l">Idle since 2022</td><td class="l w">Pressurized water, VVER V-320</td><td>950</td><td>Apr 1982</td><td>Dec 1986</td><td>162</td></tr>
-<tr><th scope="row" class="w">Zaporizhzhia 4</th><td class="l">Idle since 2022</td><td class="l w">Pressurized water, VVER V-320</td><td>950</td><td>Apr 1983</td><td>Dec 1987</td><td>162</td></tr>
-<tr><th scope="row" class="w">Zaporizhzhia 5</th><td class="l">Idle since 2022</td><td class="l w">Pressurized water, VVER V-320</td><td>950</td><td>Nov 1985</td><td>Aug 1989</td><td>162</td></tr>
-<tr><th scope="row" class="w">Zaporizhzhia 6</th><td class="l">Idle since 2022</td><td class="l w">Pressurized water, VVER V-320</td><td>950</td><td>Jun 1986</td><td>Oct 1995</td><td>162</td></tr>
+<tr><th scope="row" class="w">Zaporizhzhia 1</th><td class="l">Idle since 2022</td><td class="l w">Pressurized water, VVER V-320</td><td>950</td><td>Apr 1980</td><td>Dec 1984</td><td>114</td></tr>
+<tr><th scope="row" class="w">Zaporizhzhia 2</th><td class="l">Idle since 2022</td><td class="l w">Pressurized water, VVER V-320</td><td>950</td><td>Jan 1981</td><td>Jul 1985</td><td>114</td></tr>
+<tr><th scope="row" class="w">Zaporizhzhia 3</th><td class="l">Idle since 2022</td><td class="l w">Pressurized water, VVER V-320</td><td>950</td><td>Apr 1982</td><td>Dec 1986</td><td>114</td></tr>
+<tr><th scope="row" class="w">Zaporizhzhia 4</th><td class="l">Idle since 2022</td><td class="l w">Pressurized water, VVER V-320</td><td>950</td><td>Apr 1983</td><td>Dec 1987</td><td>114</td></tr>
+<tr><th scope="row" class="w">Zaporizhzhia 5</th><td class="l">Idle since 2022</td><td class="l w">Pressurized water, VVER V-320</td><td>950</td><td>Nov 1985</td><td>Aug 1989</td><td>114</td></tr>
+<tr><th scope="row" class="w">Zaporizhzhia 6</th><td class="l">Idle since 2022</td><td class="l w">Pressurized water, VVER V-320</td><td>950</td><td>Jun 1986</td><td>Oct 1995</td><td>114</td></tr>
 </tbody>
 </table>
 </div>

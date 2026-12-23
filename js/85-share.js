@@ -6,16 +6,16 @@
   const U = window.U;
   // k: name in addresses. tb: the figure's title block. h: a comfortable height for the embed, in pixels.
   const CHARTS = [
-    { k: 'globe', tb: 'tb-atlas', t: 'Reactors and uranium mines on the globe', h: 820 },
+    { k: 'globe', tb: 'tb-atlas', t: 'Reactors and uranium mines on the globe', h: 800 },
     { k: 'split', tb: 'tb-split', t: 'Uranium mined and uranium needed, by region', h: 720 },
-    { k: 'balance', tb: 'tb-balance', t: 'Uranium mine supply against reactor demand', h: 900 },
+    { k: 'balance', tb: 'tb-balance', t: 'Uranium mine supply against reactor demand', h: 880 },
     { k: 'reactors', tb: 'tb-fleet', t: 'Every power reactor, by country', h: 1500 },
     { k: 'pipeline', tb: 'tb-pipeline', t: 'New reactors by the year they are due', h: 520 },
     { k: 'countries', tb: 'tb-country', t: 'Uranium mine production by country', h: 380 },
     { k: 'mines', tb: 'tb-mines', t: 'The largest uranium mines', h: 960 },
-    { k: 'projects', tb: 'tb-projects', t: 'New uranium mines by first year of production', h: 1040 },
+    { k: 'projects', tb: 'tb-projects', t: 'New uranium mines by first year of production', h: 1020 },
     { k: 'price', tb: 'tb-price', t: 'Uranium price history', h: 800 },
-    { k: 'fuel', tb: 'tb-services', t: 'Uranium, conversion and enrichment prices', h: 580 },
+    { k: 'fuel', tb: 'tb-services', t: 'Uranium, conversion and enrichment prices', h: 540 },
     { k: 'scale', tb: 'tb-scale', t: 'Nuclear power from smallest to largest', h: 960 },
   ];
   const HOME = 'https://uranograph.com/';

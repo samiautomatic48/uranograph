@@ -43,6 +43,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body data-pellet-kwh="2199.17">
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -68,16 +69,16 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
+      <a href="../calculator/" aria-current="page">Calculator</a>
       <a href="../countries/">Countries</a>
       <a href="../reactors/">Reactors</a>
       <a href="../mines/">Mines</a>
       <a href="../balance/">Balance</a>
       <a href="../price/">Price</a>
       <a href="../play/">Play</a>
-      <a href="../calculator/" aria-current="page">Calculator</a>
       <a href="../">Atlas</a>
   </nav>
   <header class="doc__head">
@@ -86,11 +87,12 @@
     <p class="lede">Size a reactor’s fuel, trade uranium against enrichment, or convert pounds to tonnes. Every answer can be shared: the address keeps your numbers.</p>
     <p class="doc__go"><a class="btn" href="../#facts">See the drawing of one reactor, one year</a></p>
   </header>
+  <noscript><p class="note">Changing the numbers needs JavaScript.</p></noscript>
   <section class="doc__sec tool" id="reactor">
     <h2>Fuel a reactor</h2>
     <p class="doc__p">How much uranium a reactor needs in a year, from the mine to the fuel plant.</p>
     <div class="tool__grid">
-      <form class="tool__in" onsubmit="return false"><div class="presets" role="group" aria-label="Reactor size"><button class="btn" type="button" data-preset='{"mwe":5,"product":19.75,"burnup":60}'>Microreactor, 5 MW</button><button class="btn" type="button" data-preset='{"mwe":77,"product":4.95,"burnup":45}'>Small, 77 MW</button><button class="btn" type="button" data-preset='{"mwe":1117,"product":4.5,"burnup":45}'>Large, 1,117 MW</button></div><div class="inp"><label for="mwe">Net power</label><input type="range" id="mwe-r" min="1" max="1700" step="1" value="1000" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="mwe" min="1" max="1700" step="1" value="1000" inputmode="decimal"><span>MW</span></span></div><div class="inp"><label for="cf">Time at full power</label><input type="range" id="cf-r" min="40" max="100" step="1" value="90" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="cf" min="40" max="100" step="1" value="90" inputmode="decimal"><span>%</span></span></div><div class="inp"><label for="product">Enrichment</label><input type="range" id="product-r" min="2" max="19.75" step="0.05" value="4.5" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="product" min="2" max="19.75" step="0.05" value="4.5" inputmode="decimal"><span>% U-235</span></span></div><div class="inp"><label for="burnup">Burnup</label><input type="range" id="burnup-r" min="25" max="120" step="1" value="45" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="burnup" min="25" max="120" step="1" value="45" inputmode="decimal"><span>GWd/t</span></span></div><div class="inp"><label for="tails">Tails left behind</label><input type="range" id="tails-r" min="0.05" max="0.4" step="0.01" value="0.22" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="tails" min="0.05" max="0.4" step="0.01" value="0.22" inputmode="decimal"><span>% U-235</span></span></div></form>
+      <form class="tool__in" onsubmit="return false"><div class="presets" role="group" aria-label="Reactor size"><button class="btn" type="button" data-preset='{"mwe":5,"product":19.75,"burnup":60}'>Microreactor, 5 MW</button><button class="btn" type="button" data-preset='{"mwe":77,"product":4.95,"burnup":45}'>Small, 77 MW</button><button class="btn" type="button" data-preset='{"mwe":1117,"product":4.5,"burnup":45}'>Large, 1,117 MW</button></div><div class="inp"><label for="mwe">Net power</label><input type="range" id="mwe-r" min="1" max="1700" step="1" value="1000" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="mwe" min="1" max="1700" step="1" value="1000" inputmode="decimal"><span>MW</span></span></div><div class="inp"><label for="cf">Time at full power</label><input type="range" id="cf-r" min="40" max="100" step="1" value="90" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="cf" min="40" max="100" step="1" value="90" inputmode="decimal"><span>%</span></span></div><div class="inp"><label for="product">Enrichment</label><input type="range" id="product-r" min="2" max="19.75" step="0.05" value="4.5" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="product" min="2" max="19.75" step="0.05" value="4.5" inputmode="decimal"><span>% U-235</span></span></div><div class="inp"><label for="burnup">Burnup</label><input type="range" id="burnup-r" min="25" max="120" step="1" value="45" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="burnup" min="25" max="120" step="1" value="45" inputmode="decimal"><span>GWd/t</span></span></div><div class="inp"><label for="tails-in">Tails left behind</label><input type="range" id="tails-in-r" min="0.05" max="0.4" step="0.01" value="0.22" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="tails-in" min="0.05" max="0.4" step="0.01" value="0.22" inputmode="decimal"><span>% U-235</span></span></div></form>
       <div class="tool__out" aria-live="polite"><div class="stats stats--2"><div class="stat"><div class="stat__v"><span id="o-lb">0.50</span><small>Mlb U₃O₈</small></div><div class="stat__l">mined uranium a year</div></div><div class="stat"><div class="stat__v"><span id="o-tu">193</span><small>tU</small></div><div class="stat__l">the same, as uranium metal</div></div><div class="stat"><div class="stat__v"><span id="o-swu">162,389</span><small>SWU</small></div><div class="stat__l">enrichment work</div></div><div class="stat"><div class="stat__v"><span id="o-fuel">22.1</span><small>tU</small></div><div class="stat__l">fuel loaded</div></div></div>
 <p class="note" id="o-note">Makes 7.9 terawatt-hours. 89% of the uranium mined stays behind as tails.</p></div>
     </div>
@@ -122,10 +124,10 @@
       <form class="tool__in" onsubmit="return false"><div class="inp inp--wide"><label for="c-v">Amount</label><span class="inp__n"><input type="number" id="c-v" step="any" value="1" inputmode="decimal"><select id="c-u" aria-label="Unit"><option value="lbU3O8">lb U₃O₈</option><option value="kgU">kg U</option><option value="tU">t U</option><option value="MlbU3O8" selected>million lb U₃O₈</option><option value="kgU3O8">kg U₃O₈</option><option value="tU3O8">t U₃O₈</option><option value="stU3O8">short tons U₃O₈</option><option value="kgUF6">kg UF₆</option></select></span></div></form>
       <div class="tool__out" aria-live="polite"><dl class="pairs" id="c-out"><div><dt>lb U₃O₈</dt><dd>1,000,000</dd></div><div><dt>kg U</dt><dd>384,646</dd></div><div><dt>t U</dt><dd>384.646</dd></div><div><dt>kg U₃O₈</dt><dd>453,592</dd></div><div><dt>t U₃O₈</dt><dd>453.592</dd></div><div><dt>short tons U₃O₈</dt><dd>500</dd></div><div><dt>kg UF₆</dt><dd>569,003</dd></div></dl></div>
     </div>
-    <div class="tablewrap" tabindex="0" role="region" aria-label="Uranium unit conversions">
+    <div class="tablewrap tablewrap--slim" tabindex="0" role="region" aria-label="Uranium unit conversions">
 <table class="data">
 <caption>Uranium unit conversions</caption>
-<thead><tr><th scope="col">One of these</th><th scope="col">is this many kg of uranium</th><th scope="col">and this many lb U₃O₈</th></tr></thead>
+<thead><tr><th scope="col">One of these</th><th scope="col">is this many kg of uranium</th><th scope="col">and this many <span class="u-case">lb</span>&nbsp;U₃O₈</th></tr></thead>
 <tbody>
 <tr><th scope="row">lb U₃O₈</th><td>0.38465</td><td>1</td></tr>
 <tr><th scope="row">kg U</th><td>1</td><td>2.5998</td></tr>
@@ -149,6 +151,7 @@
       <li>A steady year of reloads. A first core needs more, and losses in the plants are left out.</li>
     </ul>
   </section>
+  <p class="note doc__units"><a href="../words/">tU: tonnes of uranium. Mlb: million pounds of U₃O₈.</a></p>
 </article>
 </main>
 

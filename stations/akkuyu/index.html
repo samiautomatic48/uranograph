@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -98,8 +99,8 @@
   </div>
   <section class="doc__sec">
     <h2>Uranium it would need each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 281 200" role="img" aria-label="A person beside a cube 3.4 metres on a side"><g class="man"><circle cx="34" cy="115" r="6"/><path d="M27 124h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube cube--later"><path class="f1" d="M74 182v-143.4h143.4v143.4z"/><path class="f2" d="M74 38.6l48.8 -34.4h143.4l-48.8 34.4z"/><path class="f3" d="M217.4 182l48.8 -34.4v-143.4l-48.8 34.4z"/></g><path class="gl" d="M0 182.5H281"/><text x="145.7" y="196">3.4 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 2.0<small>million lb U₃O₈</small></p><p class="st-mid">758 tonnes of uranium (tU)</p><p class="st-if">Once all four are running.</p><ul><li><a href="../../mines/cigar-lake/">Cigar Lake</a>, the largest mine, makes that much in about 38 days at its 2025 pace.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 268 189" role="img" aria-label="A person beside a cube 3.2 metres on a side"><g class="man"><circle cx="34" cy="104" r="6"/><path d="M27 113h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube cube--later"><path class="f1" d="M74 171v-134.1h134.1v134.1z"/><path class="f2" d="M74 36.9l45.6 -32.2h134.1l-45.6 32.2z"/><path class="f3" d="M208.1 171l45.6 -32.2v-134.1l-45.6 32.2z"/></g><path class="gl" d="M0 171.5H268"/><text x="141" y="185">3.2 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 1.6<small>million lb U₃O₈</small></p><p class="st-mid">620 tonnes of uranium (tU)</p><p class="st-if">Once all four are running.</p><ul><li><a href="../../mines/cigar-lake/">Cigar Lake</a>, the largest mine, makes that much in about 31 days at its 2025 pace.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years in construction</h2>
@@ -111,12 +112,12 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Akkuyu">
 <table class="data">
 <caption>Reactors at Akkuyu</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Akkuyu 1</th><td class="l">Being built</td><td class="l w">Pressurized water, VVER V-509</td><td>1,114</td><td>Apr 2018</td><td>due 2027</td><td>190</td></tr>
-<tr><th scope="row" class="w">Akkuyu 2</th><td class="l">Being built</td><td class="l w">Pressurized water, VVER V-509</td><td>1,114</td><td>Apr 2020</td><td>due 2027</td><td>190</td></tr>
-<tr><th scope="row" class="w">Akkuyu 3</th><td class="l">Being built</td><td class="l w">Pressurized water, VVER V-509</td><td>1,114</td><td>Mar 2021</td><td>due 2028</td><td>190</td></tr>
-<tr><th scope="row" class="w">Akkuyu 4</th><td class="l">Being built</td><td class="l w">Pressurized water, VVER V-509</td><td>1,114</td><td>Jul 2022</td><td>due 2028</td><td>190</td></tr>
+<tr><th scope="row" class="w">Akkuyu 1</th><td class="l">Being built</td><td class="l w">Pressurized water, VVER V-509</td><td>1,114</td><td>Apr 2018</td><td>due 2027</td><td>155</td></tr>
+<tr><th scope="row" class="w">Akkuyu 2</th><td class="l">Being built</td><td class="l w">Pressurized water, VVER V-509</td><td>1,114</td><td>Apr 2020</td><td>due 2027</td><td>155</td></tr>
+<tr><th scope="row" class="w">Akkuyu 3</th><td class="l">Being built</td><td class="l w">Pressurized water, VVER V-509</td><td>1,114</td><td>Mar 2021</td><td>due 2028</td><td>155</td></tr>
+<tr><th scope="row" class="w">Akkuyu 4</th><td class="l">Being built</td><td class="l w">Pressurized water, VVER V-509</td><td>1,114</td><td>Jul 2022</td><td>due 2028</td><td>155</td></tr>
 </tbody>
 </table>
 </div>

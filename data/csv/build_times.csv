@@ -1,670 +1,670 @@
 reactor,country,construction_year,grid_year,years,id
-APS-1 Obninsk,Russia,1951,1954,3.5,ru-aps-1-obninsk
-Calder Hall 1,United Kingdom,1953,1956,3.1,gb-calder-hall-1
+APS-1 Obninsk,Russia,1951,1954,3.48,ru-aps-1-obninsk
+Calder Hall 1,United Kingdom,1953,1956,3.07,gb-calder-hall-1
 Calder Hall 2,United Kingdom,1953,1957,3.5,gb-calder-hall-2
-Shippingport,United States,1954,1957,3.9,us-shippingport
+Shippingport,United States,1954,1957,3.92,us-shippingport
 Vallecitos,United States,1956,1957,1.8,us-vallecitos
-Calder Hall 3,United Kingdom,1955,1958,2.6,gb-calder-hall-3
-Calder Hall 4,United Kingdom,1955,1959,3.7,gb-calder-hall-4
-Chapelcross 1,United Kingdom,1955,1959,3.3,gb-chapelcross-1
-Chapelcross 2,United Kingdom,1955,1959,3.7,gb-chapelcross-2
-Chapelcross 3,United Kingdom,1955,1959,4.1,gb-chapelcross-3
-G-2 (Marcoule),France,1955,1959,4.1,fr-g-2-marcoule
-Chapelcross 4,United Kingdom,1955,1960,4.3,gb-chapelcross-4
-Dresden 1,United States,1956,1960,4,us-dresden-1
-G-3 (Marcoule),France,1956,1960,4.1,fr-g-3-marcoule
-Yankee NPS,United States,1957,1960,3,us-yankee-nps
-VAK Kahl,Germany,1958,1961,3,de-vak-kahl
-BR-3,Belgium,1957,1962,4.9,be-br-3
-Berkeley 1,United Kingdom,1957,1962,5.4,gb-berkeley-1
-Berkeley 2,United Kingdom,1957,1962,5.5,gb-berkeley-2
+Calder Hall 3,United Kingdom,1955,1958,2.58,gb-calder-hall-3
+Calder Hall 4,United Kingdom,1955,1959,3.67,gb-calder-hall-4
+Chapelcross 1,United Kingdom,1955,1959,3.34,gb-chapelcross-1
+Chapelcross 2,United Kingdom,1955,1959,3.75,gb-chapelcross-2
+Chapelcross 3,United Kingdom,1955,1959,4.08,gb-chapelcross-3
+G-2 (Marcoule),France,1955,1959,4.14,fr-g-2-marcoule
+Chapelcross 4,United Kingdom,1955,1960,4.25,gb-chapelcross-4
+Dresden 1,United States,1956,1960,3.96,us-dresden-1
+G-3 (Marcoule),France,1956,1960,4.09,fr-g-3-marcoule
+Yankee NPS,United States,1957,1960,3.03,us-yankee-nps
+VAK Kahl,Germany,1958,1961,2.96,de-vak-kahl
+BR-3,Belgium,1957,1962,4.94,be-br-3
+Berkeley 1,United Kingdom,1957,1962,5.44,gb-berkeley-1
+Berkeley 2,United Kingdom,1957,1962,5.48,gb-berkeley-2
 Big Rock Point,United States,1960,1962,2.6,us-big-rock-point
-Bradwell 1,United Kingdom,1957,1962,5.5,gb-bradwell-1
-Bradwell 2,United Kingdom,1957,1962,5.5,gb-bradwell-2
-Dounreay DFR,United Kingdom,1955,1962,7.6,gb-dounreay-dfr
-Indian Point 1,United States,1956,1962,6.4,us-indian-point-1
-Rolphton NPD,Canada,1958,1962,4.4,ca-rolphton-npd
-CVTR (Carolinas-Virginia Tube Reactor),United States,1960,1963,4,us-cvtr-carolinas-virginia-tube-reactor
-Chinon A 1,France,1957,1963,6.4,fr-chinon-a-1
-Elk River,United States,1959,1963,4.6,us-elk-river
-Hallam,United States,1959,1963,4.7,us-hallam
-Humboldt Bay,United States,1960,1963,2.5,us-humboldt-bay
+Bradwell 1,United Kingdom,1957,1962,5.49,gb-bradwell-1
+Bradwell 2,United Kingdom,1957,1962,5.51,gb-bradwell-2
+Dounreay DFR,United Kingdom,1955,1962,7.59,gb-dounreay-dfr
+Indian Point 1,United States,1956,1962,6.38,us-indian-point-1
+Rolphton NPD,Canada,1958,1962,4.42,ca-rolphton-npd
+CVTR (Carolinas-Virginia Tube Reactor),United States,1960,1963,3.96,us-cvtr-carolinas-virginia-tube-reactor
+Chinon A 1,France,1957,1963,6.36,fr-chinon-a-1
+Elk River,United States,1959,1963,4.64,us-elk-river
+Hallam,United States,1959,1963,4.67,us-hallam
+Humboldt Bay,United States,1960,1963,2.46,us-humboldt-bay
 Japan Power Demonstration Reactor (JPDR),Japan,1960,1963,2.9,jp-japan-power-demonstration-reactor-jpdr
-Latina,Italy,1958,1963,4.5,it-latina
+Latina,Italy,1958,1963,4.53,it-latina
 Piqua,United States,1960,1963,3.5,us-piqua
-Windscale AGR,United Kingdom,1958,1963,4.3,gb-windscale-agr
-Agesta,Sweden,1957,1964,6.4,se-agesta
-BONUS,United States,1960,1964,4.6,us-bonus
+Windscale AGR,United Kingdom,1958,1963,4.25,gb-windscale-agr
+Agesta,Sweden,1957,1964,6.41,se-agesta
+BONUS,United States,1960,1964,4.62,us-bonus
 Beloyarsk 1,Russia,1958,1964,5.9,ru-beloyarsk-1
-Enrico Fermi (Trino Vercellese),Italy,1961,1964,3.3,it-enrico-fermi-trino-vercellese
-Garigliano,Italy,1959,1964,4.2,it-garigliano
-Hunterston A 1,United Kingdom,1957,1964,6.3,gb-hunterston-a-1
-Hunterston A 2,United Kingdom,1957,1964,6.7,gb-hunterston-a-2
-Novovoronezh 1,Russia,1957,1964,7.2,ru-novovoronezh-1
-Chinon A 2,France,1959,1965,5.6,fr-chinon-a-2
-Dungeness A 1,United Kingdom,1960,1965,5.2,gb-dungeness-a-1
-Dungeness A 2,United Kingdom,1960,1965,5.3,gb-dungeness-a-2
-Hinkley Point A 1,United Kingdom,1957,1965,7.3,gb-hinkley-point-a-1
-Hinkley Point A 2,United Kingdom,1957,1965,7.4,gb-hinkley-point-a-2
+Enrico Fermi (Trino Vercellese),Italy,1961,1964,3.31,it-enrico-fermi-trino-vercellese
+Garigliano,Italy,1959,1964,4.17,it-garigliano
+Hunterston A 1,United Kingdom,1957,1964,6.35,gb-hunterston-a-1
+Hunterston A 2,United Kingdom,1957,1964,6.67,gb-hunterston-a-2
+Novovoronezh 1,Russia,1957,1964,7.25,ru-novovoronezh-1
+Chinon A 2,France,1959,1965,5.57,fr-chinon-a-2
+Dungeness A 1,United Kingdom,1960,1965,5.22,gb-dungeness-a-1
+Dungeness A 2,United Kingdom,1960,1965,5.34,gb-dungeness-a-2
+Hinkley Point A 1,United Kingdom,1957,1965,7.29,gb-hinkley-point-a-1
+Hinkley Point A 2,United Kingdom,1957,1965,7.38,gb-hinkley-point-a-2
 Tokai 1,Japan,1961,1965,4.7,jp-tokai-1
-Trawsfynydd 1,United Kingdom,1959,1965,5.5,gb-trawsfynydd-1
-Trawsfynydd 2,United Kingdom,1959,1965,5.6,gb-trawsfynydd-2
-Chinon A 3,France,1961,1966,5.4,fr-chinon-a-3
-Enrico Fermi 1,United States,1956,1966,10,us-enrico-fermi-1
-Gundremmingen A,Germany,1962,1966,4,de-gundremmingen-a
-MZFR,Germany,1961,1966,4.3,de-mzfr
-Pathfinder,United States,1959,1966,7.6,us-pathfinder
-Rheinsberg,Germany,1960,1966,6.3,de-rheinsberg
-Sizewell A 1,United Kingdom,1961,1966,4.8,gb-sizewell-a-1
-Sizewell A 2,United Kingdom,1961,1966,5,gb-sizewell-a-2
-AVR Juelich,Germany,1961,1967,6.4,de-avr-juelich
-Beloyarsk 2,Russia,1962,1967,6,ru-beloyarsk-2
-Chooz A (Ardennes),France,1962,1967,5.3,fr-chooz-a-ardennes
-Douglas Point,Canada,1960,1967,6.9,ca-douglas-point
-EL-4 (Monts d'Arree),France,1962,1967,5,fr-el-4-monts-d-arree
-Haddam Neck,United States,1964,1967,3.3,us-haddam-neck
-Oldbury A 1,United Kingdom,1962,1967,5.5,gb-oldbury-a-1
-Peach Bottom 1,United States,1962,1967,5,us-peach-bottom-1
-San Onofre 1,United States,1964,1967,3.2,us-san-onofre-1
-Saxton,United States,1960,1967,7.2,us-saxton
-Winfrith SGHWR,United Kingdom,1963,1967,4.6,gb-winfrith-sghwr
-Dodewaard,Netherlands,1965,1968,3.5,nl-dodewaard
-Jose Cabrera 1,Spain,1964,1968,4.1,es-jose-cabrera-1
-La Crosse,United States,1963,1968,5.2,us-la-crosse
-Lingen,Germany,1964,1968,3.7,de-lingen
-Lucens,Switzerland,1962,1968,5.8,ch-lucens
-Obrigheim,Germany,1965,1968,3.6,de-obrigheim
-Oldbury A 2,United Kingdom,1962,1968,5.9,gb-oldbury-a-2
-Beznau 1,Switzerland,1965,1969,3.9,ch-beznau-1
-Nine Mile Point 1,United States,1965,1969,4.6,us-nine-mile-point-1
-Novovoronezh 2,Russia,1964,1969,5.6,ru-novovoronezh-2
-Oyster Creek,United States,1964,1969,4.8,us-oyster-creek
-R.E. Ginna,United States,1966,1969,3.6,us-r-e-ginna
-St. Laurent A 1,France,1963,1969,5.5,fr-st-laurent-a-1
+Trawsfynydd 1,United Kingdom,1959,1965,5.54,gb-trawsfynydd-1
+Trawsfynydd 2,United Kingdom,1959,1965,5.59,gb-trawsfynydd-2
+Chinon A 3,France,1961,1966,5.43,fr-chinon-a-3
+Enrico Fermi 1,United States,1956,1966,9.99,us-enrico-fermi-1
+Gundremmingen A,Germany,1962,1966,3.97,de-gundremmingen-a
+MZFR,Germany,1961,1966,4.27,de-mzfr
+Pathfinder,United States,1959,1966,7.56,us-pathfinder
+Rheinsberg,Germany,1960,1966,6.34,de-rheinsberg
+Sizewell A 1,United Kingdom,1961,1966,4.81,gb-sizewell-a-1
+Sizewell A 2,United Kingdom,1961,1966,5.02,gb-sizewell-a-2
+AVR Juelich,Germany,1961,1967,6.38,de-avr-juelich
+Beloyarsk 2,Russia,1962,1967,5.99,ru-beloyarsk-2
+Chooz A (Ardennes),France,1962,1967,5.25,fr-chooz-a-ardennes
+Douglas Point,Canada,1960,1967,6.93,ca-douglas-point
+EL-4 (Monts d'Arree),France,1962,1967,5.02,fr-el-4-monts-d-arree
+Haddam Neck,United States,1964,1967,3.27,us-haddam-neck
+Oldbury A 1,United Kingdom,1962,1967,5.52,gb-oldbury-a-1
+Peach Bottom 1,United States,1962,1967,4.99,us-peach-bottom-1
+San Onofre 1,United States,1964,1967,3.21,us-san-onofre-1
+Saxton,United States,1960,1967,7.16,us-saxton
+Winfrith SGHWR,United Kingdom,1963,1967,4.59,gb-winfrith-sghwr
+Dodewaard,Netherlands,1965,1968,3.47,nl-dodewaard
+Jose Cabrera 1,Spain,1964,1968,4.05,es-jose-cabrera-1
+La Crosse,United States,1963,1968,5.16,us-la-crosse
+Lingen,Germany,1964,1968,3.75,de-lingen
+Lucens,Switzerland,1962,1968,5.83,ch-lucens
+Obrigheim,Germany,1965,1968,3.62,de-obrigheim
+Oldbury A 2,United Kingdom,1962,1968,5.93,gb-oldbury-a-2
+Beznau 1,Switzerland,1965,1969,3.87,ch-beznau-1
+Nine Mile Point 1,United States,1965,1969,4.58,us-nine-mile-point-1
+Novovoronezh 2,Russia,1964,1969,5.57,ru-novovoronezh-2
+Oyster Creek,United States,1964,1969,4.77,us-oyster-creek
+R.E. Ginna,United States,1966,1969,3.61,us-r-e-ginna
+St. Laurent A 1,France,1963,1969,5.45,fr-st-laurent-a-1
 Tarapur 1,India,1964,1969,4.5,in-tarapur-1
-Tarapur 2,India,1964,1969,4.6,in-tarapur-2
-Tsuruga 1,Japan,1966,1969,3.6,jp-tsuruga-1
-Dresden 2,United States,1966,1970,4.3,us-dresden-2
-Fukushima Daiichi 1,Japan,1967,1970,3.3,jp-fukushima-daiichi-1
-H. B. Robinson 2,United States,1967,1970,3.5,us-h-b-robinson-2
-HDR Grosswelzheim,Germany,1965,1970,5.6,de-hdr-grosswelzheim
-Mihama 1,Japan,1967,1970,3.5,jp-mihama-1
-Millstone 1,United States,1966,1970,4.6,us-millstone-1
+Tarapur 2,India,1964,1969,4.59,in-tarapur-2
+Tsuruga 1,Japan,1966,1969,3.57,jp-tsuruga-1
+Dresden 2,United States,1966,1970,4.25,us-dresden-2
+Fukushima Daiichi 1,Japan,1967,1970,3.32,jp-fukushima-daiichi-1
+H. B. Robinson 2,United States,1967,1970,3.46,us-h-b-robinson-2
+HDR Grosswelzheim,Germany,1965,1970,5.58,de-hdr-grosswelzheim
+Mihama 1,Japan,1967,1970,3.52,jp-mihama-1
+Millstone 1,United States,1966,1970,4.58,us-millstone-1
 Point Beach 1,United States,1967,1970,3.3,us-point-beach-1
-Beznau 2,Switzerland,1968,1971,3.8,ch-beznau-2
-Dresden 3,United States,1966,1971,4.8,us-dresden-3
-Gentilly 1,Canada,1966,1971,4.6,ca-gentilly-1
-Karachi 1,Pakistan,1966,1971,5.2,pk-karachi-1
-Monticello,United States,1967,1971,3.7,us-monticello
-Muehleberg,Switzerland,1967,1971,4.3,ch-muehleberg
-Novovoronezh 3,Russia,1967,1971,4.5,ru-novovoronezh-3
-Oskarshamn 1,Sweden,1966,1971,5,se-oskarshamn-1
+Beznau 2,Switzerland,1968,1971,3.81,ch-beznau-2
+Dresden 3,United States,1966,1971,4.77,us-dresden-3
+Gentilly 1,Canada,1966,1971,4.59,ca-gentilly-1
+Karachi 1,Pakistan,1966,1971,5.21,pk-karachi-1
+Monticello,United States,1967,1971,3.71,us-monticello
+Muehleberg,Switzerland,1967,1971,4.33,ch-muehleberg
+Novovoronezh 3,Russia,1967,1971,4.49,ru-novovoronezh-3
+Oskarshamn 1,Sweden,1966,1971,5.05,se-oskarshamn-1
 Palisades,United States,1967,1971,4.8,us-palisades
-Pickering 1,Canada,1966,1971,4.8,ca-pickering-1
+Pickering 1,Canada,1966,1971,4.84,ca-pickering-1
 Pickering 2,Canada,1966,1971,5.1,ca-pickering-2
 Santa Maria de Garona,Spain,1966,1971,4.5,es-santa-maria-de-garona
 St. Laurent A 2,France,1966,1971,5.6,fr-st-laurent-a-2
-Wuergassen,Germany,1968,1971,3.9,de-wuergassen
+Wuergassen,Germany,1968,1971,3.89,de-wuergassen
 Wylfa 1,United Kingdom,1963,1971,7.4,gb-wylfa-1
-Wylfa 2,United Kingdom,1963,1971,7.9,gb-wylfa-2
+Wylfa 2,United Kingdom,1963,1971,7.89,gb-wylfa-2
 Bohunice A1,Slovakia,1958,1972,14.4,sk-bohunice-a1
-Bugey 1,France,1965,1972,6.4,fr-bugey-1
+Bugey 1,France,1965,1972,6.37,fr-bugey-1
 Maine Yankee,United States,1968,1972,4.1,us-maine-yankee
 Mihama 2,Japan,1968,1972,3.9,jp-mihama-2
-Novovoronezh 4,Russia,1967,1972,5.5,ru-novovoronezh-4
-Pickering 3,Canada,1967,1972,4.4,ca-pickering-3
+Novovoronezh 4,Russia,1967,1972,5.49,ru-novovoronezh-4
+Pickering 3,Canada,1967,1972,4.42,ca-pickering-3
 Pilgrim 1,United States,1968,1972,3.9,us-pilgrim-1
-Point Beach 2,United States,1968,1972,4,us-point-beach-2
-Quad Cities 1,United States,1967,1972,5.2,us-quad-cities-1
-Quad Cities 2,United States,1967,1972,5.3,us-quad-cities-2
-Rajasthan 1,India,1965,1972,7.3,in-rajasthan-1
-Stade,Germany,1967,1972,4.2,de-stade
-Surry 1,United States,1968,1972,4,us-surry-1
-Turkey Point 3,United States,1967,1972,5.5,us-turkey-point-3
-Vandellos 1,Spain,1968,1972,3.9,es-vandellos-1
-Vermont Yankee,United States,1967,1972,4.8,us-vermont-yankee
-Aktau,Kazakhstan,1964,1973,8.8,kz-aktau
-Borssele,Netherlands,1969,1973,4,nl-borssele
-Browns Ferry 1,United States,1967,1973,6.5,us-browns-ferry-1
-Fort Calhoun 1,United States,1968,1973,5.2,us-fort-calhoun-1
-Fukushima Daiichi 2,Japan,1969,1973,4.5,jp-fukushima-daiichi-2
+Point Beach 2,United States,1968,1972,4.02,us-point-beach-2
+Quad Cities 1,United States,1967,1972,5.16,us-quad-cities-1
+Quad Cities 2,United States,1967,1972,5.27,us-quad-cities-2
+Rajasthan 1,India,1965,1972,7.33,in-rajasthan-1
+Stade,Germany,1967,1972,4.16,de-stade
+Surry 1,United States,1968,1972,4.02,us-surry-1
+Turkey Point 3,United States,1967,1972,5.52,us-turkey-point-3
+Vandellós 1,Spain,1968,1972,3.87,es-vandellos-1
+Vermont Yankee,United States,1967,1972,4.78,us-vermont-yankee
+Aktau,Kazakhstan,1964,1973,8.79,kz-aktau
+Borssele,Netherlands,1969,1973,4.01,nl-borssele
+Browns Ferry 1,United States,1967,1973,6.46,us-browns-ferry-1
+Fort Calhoun 1,United States,1968,1973,5.22,us-fort-calhoun-1
+Fukushima Daiichi 2,Japan,1969,1973,4.54,jp-fukushima-daiichi-2
 Greifswald 1,Germany,1970,1973,3.8,de-greifswald-1
 Indian Point 2,United States,1966,1973,6.7,us-indian-point-2
-Kola 1,Russia,1969,1973,4.1,ru-kola-1
-Leningrad 1,Russia,1970,1973,3.8,ru-leningrad-1
-Niederaichbach,Germany,1966,1973,6.6,de-niederaichbach
+Kola 1,Russia,1969,1973,4.11,ru-kola-1
+Leningrad 1,Russia,1970,1973,3.81,ru-leningrad-1
+Niederaichbach,Germany,1966,1973,6.59,de-niederaichbach
 Oconee 1,United States,1967,1973,5.5,us-oconee-1
-Oconee 2,United States,1967,1973,6.1,us-oconee-2
-Phenix,France,1968,1973,5.1,fr-phenix
-Pickering 4,Canada,1968,1973,5.1,ca-pickering-4
-Prairie Island 1,United States,1968,1973,5.4,us-prairie-island-1
-Shimane 1,Japan,1970,1973,3.4,jp-shimane-1
-Surry 2,United States,1968,1973,4.7,us-surry-2
-Turkey Point 4,United States,1967,1973,6.2,us-turkey-point-4
-Zion 1,United States,1968,1973,4.6,us-zion-1
-Zion 2,United States,1968,1973,5.1,us-zion-2
-Arkansas Nuclear One 1,United States,1968,1974,5.9,us-arkansas-nuclear-one-1
+Oconee 2,United States,1967,1973,6.08,us-oconee-2
+Phenix,France,1968,1973,5.11,fr-phenix
+Pickering 4,Canada,1968,1973,5.05,ca-pickering-4
+Prairie Island 1,United States,1968,1973,5.44,us-prairie-island-1
+Shimane 1,Japan,1970,1973,3.42,jp-shimane-1
+Surry 2,United States,1968,1973,4.71,us-surry-2
+Turkey Point 4,United States,1967,1973,6.15,us-turkey-point-4
+Zion 1,United States,1968,1973,4.57,us-zion-1
+Zion 2,United States,1968,1973,5.07,us-zion-2
+Arkansas Nuclear One 1,United States,1968,1974,5.88,us-arkansas-nuclear-one-1
 Atucha 1,Argentina,1968,1974,5.8,ar-atucha-1
-Biblis A,Germany,1970,1974,4.6,de-biblis-a
-Bilibino 1,Russia,1970,1974,4,ru-bilibino-1
-Bilibino 2,Russia,1970,1974,5,ru-bilibino-2
-Browns Ferry 2,United States,1967,1974,7.3,us-browns-ferry-2
-Cooper,United States,1968,1974,5.9,us-cooper
-Crane Clean Energy Center (Three Mile Island 1),United States,1968,1974,6.1,us-crane-clean-energy-center-three-mile-island-1
-Doel 1,Belgium,1969,1974,5.2,be-doel-1
-Duane Arnold 1,United States,1970,1974,3.9,us-duane-arnold-1
-Edwin I. Hatch 1,United States,1968,1974,6.1,us-edwin-i-hatch-1
-Fukushima Daiichi 3,Japan,1970,1974,3.8,jp-fukushima-daiichi-3
-Greifswald 2,Germany,1970,1974,4.8,de-greifswald-2
-Hamaoka 1,Japan,1971,1974,3.2,jp-hamaoka-1
-Kewaunee,United States,1968,1974,5.7,us-kewaunee
-Kola 2,Russia,1970,1974,4.6,ru-kola-2
-Kozloduy 1,Bulgaria,1970,1974,4.3,bg-kozloduy-1
-Oconee 3,United States,1967,1974,6.9,us-oconee-3
-Oskarshamn 2,Sweden,1969,1974,5.1,se-oskarshamn-2
-Peach Bottom 2,United States,1968,1974,6.1,us-peach-bottom-2
-Peach Bottom 3,United States,1968,1974,6.6,us-peach-bottom-3
-Prairie Island 2,United States,1969,1974,5.5,us-prairie-island-2
-Rancho Seco 1,United States,1969,1974,5.5,us-rancho-seco-1
+Biblis A,Germany,1970,1974,4.65,de-biblis-a
+Bilibino 1,Russia,1970,1974,4.03,ru-bilibino-1
+Bilibino 2,Russia,1970,1974,4.99,ru-bilibino-2
+Browns Ferry 2,United States,1967,1974,7.33,us-browns-ferry-2
+Cooper,United States,1968,1974,5.94,us-cooper
+Crane Clean Energy Center (Three Mile Island 1),United States,1968,1974,6.09,us-crane-clean-energy-center-three-mile-island-1
+Doel 1,Belgium,1969,1974,5.16,be-doel-1
+Duane Arnold 1,United States,1970,1974,3.91,us-duane-arnold-1
+Edwin I. Hatch 1,United States,1968,1974,6.11,us-edwin-i-hatch-1
+Fukushima Daiichi 3,Japan,1970,1974,3.83,jp-fukushima-daiichi-3
+Greifswald 2,Germany,1970,1974,4.81,de-greifswald-2
+Hamaoka 1,Japan,1971,1974,3.18,jp-hamaoka-1
+Kewaunee,United States,1968,1974,5.67,us-kewaunee
+Kola 2,Russia,1970,1974,4.61,ru-kola-2
+Kozloduy 1,Bulgaria,1970,1974,4.31,bg-kozloduy-1
+Oconee 3,United States,1967,1974,6.87,us-oconee-3
+Oskarshamn 2,Sweden,1969,1974,5.08,se-oskarshamn-2
+Peach Bottom 2,United States,1968,1974,6.05,us-peach-bottom-2
+Peach Bottom 3,United States,1968,1974,6.58,us-peach-bottom-3
+Prairie Island 2,United States,1969,1974,5.49,us-prairie-island-2
+Rancho Seco 1,United States,1969,1974,5.53,us-rancho-seco-1
 Ringhals 1,Sweden,1969,1974,5.7,se-ringhals-1
-Ringhals 2,Sweden,1970,1974,3.9,se-ringhals-2
-Takahama 1,Japan,1970,1974,3.9,jp-takahama-1
-Barseback 1,Sweden,1971,1975,4.3,se-barseback-1
-Bilibino 3,Russia,1970,1975,6,ru-bilibino-3
-Brunswick 2,United States,1970,1975,5.2,us-brunswick-2
-Calvert Cliffs 1,United States,1968,1975,6.6,us-calvert-cliffs-1
-Doel 2,Belgium,1971,1975,4,be-doel-2
-Donald C. Cook 1,United States,1969,1975,5.9,us-donald-c-cook-1
-Dounreay PFR,United Kingdom,1966,1975,9,gb-dounreay-pfr
-Fitzpatrick,United States,1968,1975,6.4,us-fitzpatrick
-Genkai 1,Japan,1971,1975,3.4,jp-genkai-1
+Ringhals 2,Sweden,1970,1974,3.88,se-ringhals-2
+Takahama 1,Japan,1970,1974,3.92,jp-takahama-1
+Barseback 1,Sweden,1971,1975,4.28,se-barseback-1
+Bilibino 3,Russia,1970,1975,5.97,ru-bilibino-3
+Brunswick 2,United States,1970,1975,5.22,us-brunswick-2
+Calvert Cliffs 1,United States,1968,1975,6.59,us-calvert-cliffs-1
+Doel 2,Belgium,1971,1975,3.97,be-doel-2
+Donald C. Cook 1,United States,1969,1975,5.88,us-donald-c-cook-1
+Dounreay PFR,United Kingdom,1966,1975,9.02,gb-dounreay-pfr
+FitzPatrick,United States,1968,1975,6.42,us-fitzpatrick
+Genkai 1,Japan,1971,1975,3.42,jp-genkai-1
 Kozloduy 2,Bulgaria,1970,1975,5.4,bg-kozloduy-2
-Leningrad 2,Russia,1970,1975,5.1,ru-leningrad-2
-Millstone 2,United States,1969,1975,6,us-millstone-2
-Takahama 2,Japan,1971,1975,3.9,jp-takahama-2
-Tihange 1,Belgium,1970,1975,4.8,be-tihange-1
-Trojan,United States,1970,1975,5.9,us-trojan
-Armenian 1,Armenia,1969,1976,7.5,am-armenian-1
-Beaver Valley 1,United States,1970,1976,6,us-beaver-valley-1
-Biblis B,Germany,1972,1976,4.2,de-biblis-b
-Bilibino 4,Russia,1970,1976,7,ru-bilibino-4
+Leningrad 2,Russia,1970,1975,5.11,ru-leningrad-2
+Millstone 2,United States,1969,1975,6.02,us-millstone-2
+Takahama 2,Japan,1971,1975,3.86,jp-takahama-2
+Tihange 1,Belgium,1970,1975,4.76,be-tihange-1
+Trojan,United States,1970,1975,5.89,us-trojan
+Armenian 1,Armenia,1969,1976,7.48,am-armenian-1
+Beaver Valley 1,United States,1970,1976,5.97,us-beaver-valley-1
+Biblis B,Germany,1972,1976,4.23,de-biblis-b
+Bilibino 4,Russia,1970,1976,6.99,ru-bilibino-4
 Browns Ferry 3,United States,1968,1976,8.2,us-browns-ferry-3
-Bruce 2,Canada,1970,1976,5.8,ca-bruce-2
-Brunsbuettel,Germany,1970,1976,6.2,de-brunsbuettel
-Brunswick 1,United States,1970,1976,6.8,us-brunswick-1
-Calvert Cliffs 2,United States,1968,1976,8.5,us-calvert-cliffs-2
-Fort St. Vrain,United States,1968,1976,8.3,us-fort-st-vrain
-Hinkley Point B 1,United Kingdom,1967,1976,9.2,gb-hinkley-point-b-1
-Hinkley Point B 2,United Kingdom,1967,1976,8.4,gb-hinkley-point-b-2
-Hunterston B 1,United Kingdom,1967,1976,8.3,gb-hunterston-b-1
-Indian Point 3,United States,1968,1976,7.5,us-indian-point-3
-Kursk 1,Russia,1972,1976,4.6,ru-kursk-1
-Mihama 3,Japan,1972,1976,3.5,jp-mihama-3
-Neckarwestheim 1,Germany,1972,1976,4.3,de-neckarwestheim-1
-Salem 1,United States,1968,1976,8.2,us-salem-1
-St. Lucie 1,United States,1970,1976,5.9,us-st-lucie-1
-Barseback 2,Sweden,1973,1977,4.2,se-barseback-2
-Bruce 1,Canada,1971,1977,5.6,ca-bruce-1
-Bruce 3,Canada,1972,1977,5.4,ca-bruce-3
-Chernobyl 1,Ukraine,1970,1977,7.6,ua-chernobyl-1
-Chinshan 1,Taiwan,1972,1977,5.5,tw-chinshan-1
-Crystal River 3,United States,1968,1977,8.3,us-crystal-river-3
-Davis Besse 1,United States,1970,1977,7,us-davis-besse-1
+Bruce 2,Canada,1970,1976,5.76,ca-bruce-2
+Brunsbuettel,Germany,1970,1976,6.25,de-brunsbuettel
+Brunswick 1,United States,1970,1976,6.82,us-brunswick-1
+Calvert Cliffs 2,United States,1968,1976,8.52,us-calvert-cliffs-2
+Fort St. Vrain,United States,1968,1976,8.28,us-fort-st-vrain
+Hinkley Point B 1,United Kingdom,1967,1976,9.16,gb-hinkley-point-b-1
+Hinkley Point B 2,United Kingdom,1967,1976,8.43,gb-hinkley-point-b-2
+Hunterston B 1,United Kingdom,1967,1976,8.27,gb-hunterston-b-1
+Indian Point 3,United States,1968,1976,7.49,us-indian-point-3
+Kursk 1,Russia,1972,1976,4.55,ru-kursk-1
+Mihama 3,Japan,1972,1976,3.53,jp-mihama-3
+Neckarwestheim 1,Germany,1972,1976,4.34,de-neckarwestheim-1
+Salem 1,United States,1968,1976,8.25,us-salem-1
+St. Lucie 1,United States,1970,1976,5.85,us-st-lucie-1
+Barseback 2,Sweden,1973,1977,4.22,se-barseback-2
+Bruce 1,Canada,1971,1977,5.62,ca-bruce-1
+Bruce 3,Canada,1972,1977,5.45,ca-bruce-3
+Chernobyl 1,Ukraine,1970,1977,7.57,ua-chernobyl-1
+Chinshan 1,Taiwan,1972,1977,5.46,tw-chinshan-1
+Crystal River 3,United States,1968,1977,8.35,us-crystal-river-3
+Davis-Besse 1,United States,1970,1977,6.99,us-davis-besse-1
 Fessenheim 1,France,1971,1977,5.6,fr-fessenheim-1
-Fessenheim 2,France,1972,1977,5.7,fr-fessenheim-2
-Fukushima Daiichi 5,Japan,1972,1977,5.3,jp-fukushima-daiichi-5
-Greifswald 3,Germany,1972,1977,5.6,de-greifswald-3
-Hunterston B 2,United Kingdom,1967,1977,9.4,gb-hunterston-b-2
-Ikata 1,Japan,1973,1977,3.5,jp-ikata-1
-Isar 1,Germany,1972,1977,5.6,de-isar-1
-Joseph M. Farley 1,United States,1970,1977,6.9,us-joseph-m-farley-1
+Fessenheim 2,France,1972,1977,5.68,fr-fessenheim-2
+Fukushima Daiichi 5,Japan,1972,1977,5.34,jp-fukushima-daiichi-5
+Greifswald 3,Germany,1972,1977,5.56,de-greifswald-3
+Hunterston B 2,United Kingdom,1967,1977,9.41,gb-hunterston-b-2
+Ikata 1,Japan,1973,1977,3.46,jp-ikata-1
+Isar 1,Germany,1972,1977,5.59,de-isar-1
+Joseph M. Farley 1,United States,1970,1977,6.88,us-joseph-m-farley-1
 Kori 1,South Korea,1972,1977,4.9,kr-kori-1
-Loviisa 1,Finland,1971,1977,5.8,fi-loviisa-1
-Ohi 1,Japan,1972,1977,5.2,jp-ohi-1
-Arkansas Nuclear One 2,United States,1968,1978,10.1,us-arkansas-nuclear-one-2
-Bohunice 1,Slovakia,1972,1978,6.6,sk-bohunice-1
+Loviisa 1,Finland,1971,1977,5.78,fi-loviisa-1
+Ohi 1,Japan,1972,1977,5.16,jp-ohi-1
+Arkansas Nuclear One 2,United States,1968,1978,10.05,us-arkansas-nuclear-one-2
+Bohunice 1,Slovakia,1972,1978,6.65,sk-bohunice-1
 Bruce 4,Canada,1972,1978,6.3,ca-bruce-4
-Bugey 2,France,1972,1978,5.5,fr-bugey-2
-Bugey 3,France,1973,1978,5.1,fr-bugey-3
-Caorso,Italy,1970,1978,8.4,it-caorso
-Chernobyl 2,Ukraine,1973,1978,5.9,ua-chernobyl-2
-Chinshan 2,Taiwan,1973,1978,5,tw-chinshan-2
-Donald C. Cook 2,United States,1969,1978,9,us-donald-c-cook-2
-Edwin I. Hatch 2,United States,1972,1978,6.6,us-edwin-i-hatch-2
-Fugen ATR,Japan,1972,1978,6.2,jp-fugen-atr
-Fukushima Daiichi 4,Japan,1973,1978,5,jp-fukushima-daiichi-4
-Hamaoka 2,Japan,1974,1978,3.9,jp-hamaoka-2
+Bugey 2,France,1972,1978,5.52,fr-bugey-2
+Bugey 3,France,1973,1978,5.05,fr-bugey-3
+Caorso,Italy,1970,1978,8.39,it-caorso
+Chernobyl 2,Ukraine,1973,1978,5.88,ua-chernobyl-2
+Chinshan 2,Taiwan,1973,1978,5.03,tw-chinshan-2
+Donald C. Cook 2,United States,1969,1978,8.99,us-donald-c-cook-2
+Edwin I. Hatch 2,United States,1972,1978,6.64,us-edwin-i-hatch-2
+Fugen ATR,Japan,1972,1978,6.22,jp-fugen-atr
+Fukushima Daiichi 4,Japan,1973,1978,5.03,jp-fukushima-daiichi-4
+Hamaoka 2,Japan,1974,1978,3.89,jp-hamaoka-2
 KNK II,Germany,1974,1978,3.6,de-knk-ii
-North Anna 1,United States,1971,1978,7.2,us-north-anna-1
-Ohi 2,Japan,1972,1978,5.8,jp-ohi-2
-Olkiluoto 1,Finland,1974,1978,4.6,fi-olkiluoto-1
-Three Mile Island 2,United States,1969,1978,8.5,us-three-mile-island-2
-Tokai 2,Japan,1973,1978,4.4,jp-tokai-2
-Unterweser,Germany,1972,1978,6.2,de-unterweser
-Bugey 4,France,1974,1979,4.8,fr-bugey-4
-Bugey 5,France,1974,1979,5.1,fr-bugey-5
-Fukushima Daiichi 6,Japan,1973,1979,5.5,jp-fukushima-daiichi-6
-Goesgen,Switzerland,1973,1979,5.2,ch-goesgen
-Greifswald 4,Germany,1972,1979,7.4,de-greifswald-4
-Kursk 2,Russia,1973,1979,6.1,ru-kursk-2
-Leningrad 3,Russia,1973,1979,6,ru-leningrad-3
-Philippsburg 1,Germany,1970,1979,8.6,de-philippsburg-1
-Armenian 2,Armenia,1975,1980,4.5,am-armenian-2
-Beloyarsk 3,Russia,1969,1980,11.3,ru-beloyarsk-3
-Bohunice 2,Slovakia,1972,1980,7.9,sk-bohunice-2
-Dampierre 1,France,1975,1980,5.1,fr-dampierre-1
-Dampierre 2,France,1975,1980,5.7,fr-dampierre-2
-Forsmark 1,Sweden,1973,1980,7,se-forsmark-1
-Genkai 2,Japan,1977,1980,3.3,jp-genkai-2
-Gravelines 1,France,1975,1980,5.1,fr-gravelines-1
-Gravelines 2,France,1975,1980,5.5,fr-gravelines-2
-Gravelines 3,France,1975,1980,5,fr-gravelines-3
-Kozloduy 3,Bulgaria,1973,1980,7.2,bg-kozloduy-3
-Loviisa 2,Finland,1972,1980,8.3,fi-loviisa-2
-North Anna 2,United States,1971,1980,9.5,us-north-anna-2
-Novovoronezh 5,Russia,1974,1980,6.3,ru-novovoronezh-5
+North Anna 1,United States,1971,1978,7.16,us-north-anna-1
+Ohi 2,Japan,1972,1978,5.84,jp-ohi-2
+Olkiluoto 1,Finland,1974,1978,4.58,fi-olkiluoto-1
+Three Mile Island 2,United States,1969,1978,8.47,us-three-mile-island-2
+Tokai 2,Japan,1973,1978,4.44,jp-tokai-2
+Unterweser,Germany,1972,1978,6.25,de-unterweser
+Bugey 4,France,1974,1979,4.77,fr-bugey-4
+Bugey 5,France,1974,1979,5.08,fr-bugey-5
+Fukushima Daiichi 6,Japan,1973,1979,5.52,jp-fukushima-daiichi-6
+Greifswald 4,Germany,1972,1979,7.42,de-greifswald-4
+Gösgen,Switzerland,1973,1979,5.17,ch-goesgen
+Kursk 2,Russia,1973,1979,6.07,ru-kursk-2
+Leningrad 3,Russia,1973,1979,6.02,ru-leningrad-3
+Philippsburg 1,Germany,1970,1979,8.59,de-philippsburg-1
+Armenian 2,Armenia,1975,1980,4.51,am-armenian-2
+Beloyarsk 3,Russia,1969,1980,11.27,ru-beloyarsk-3
+Bohunice 2,Slovakia,1972,1980,7.92,sk-bohunice-2
+Dampierre 1,France,1975,1980,5.14,fr-dampierre-1
+Dampierre 2,France,1975,1980,5.69,fr-dampierre-2
+Forsmark 1,Sweden,1973,1980,7.01,se-forsmark-1
+Genkai 2,Japan,1977,1980,3.33,jp-genkai-2
+Gravelines 1,France,1975,1980,5.11,fr-gravelines-1
+Gravelines 2,France,1975,1980,5.49,fr-gravelines-2
+Gravelines 3,France,1975,1980,5.03,fr-gravelines-3
+Kozloduy 3,Bulgaria,1973,1980,7.21,bg-kozloduy-3
+Loviisa 2,Finland,1972,1980,8.26,fi-loviisa-2
+North Anna 2,United States,1971,1980,9.51,us-north-anna-2
+Novovoronezh 5,Russia,1974,1980,6.25,ru-novovoronezh-5
 Olkiluoto 2,Finland,1975,1980,4.3,fi-olkiluoto-2
-Rajasthan 2,India,1968,1980,12.6,in-rajasthan-2
-Ringhals 3,Sweden,1972,1980,8,se-ringhals-3
-Rivne 1,Ukraine,1973,1980,7.4,ua-rivne-1
-Sequoyah 1,United States,1970,1980,10.2,us-sequoyah-1
-Tricastin 1,France,1974,1980,5.6,fr-tricastin-1
-Tricastin 2,France,1974,1980,5.7,fr-tricastin-2
-Almaraz 1,Spain,1973,1981,7.8,es-almaraz-1
-Blayais 1,France,1977,1981,4.4,fr-blayais-1
-Chernobyl 3,Ukraine,1976,1981,5.8,ua-chernobyl-3
-Dampierre 3,France,1975,1981,5.4,fr-dampierre-3
-Dampierre 4,France,1975,1981,5.7,fr-dampierre-4
-Forsmark 2,Sweden,1975,1981,6.1,se-forsmark-2
-Fukushima Daini 1,Japan,1976,1981,5.4,jp-fukushima-daini-1
+Rajasthan 2,India,1968,1980,12.59,in-rajasthan-2
+Ringhals 3,Sweden,1972,1980,8.02,se-ringhals-3
+Rivne 1,Ukraine,1973,1980,7.39,ua-rivne-1
+Sequoyah 1,United States,1970,1980,10.15,us-sequoyah-1
+Tricastin 1,France,1974,1980,5.58,fr-tricastin-1
+Tricastin 2,France,1974,1980,5.68,fr-tricastin-2
+Almaraz 1,Spain,1973,1981,7.83,es-almaraz-1
+Blayais 1,France,1977,1981,4.44,fr-blayais-1
+Chernobyl 3,Ukraine,1976,1981,5.76,ua-chernobyl-3
+Dampierre 3,France,1975,1981,5.42,fr-dampierre-3
+Dampierre 4,France,1975,1981,5.71,fr-dampierre-4
+Forsmark 2,Sweden,1975,1981,6.07,se-forsmark-2
+Fukushima Daini 1,Japan,1976,1981,5.37,jp-fukushima-daini-1
 Grafenrheinfeld,Germany,1975,1981,7,de-grafenrheinfeld
 Gravelines 4,France,1976,1981,5.2,fr-gravelines-4
-Ikata 2,Japan,1978,1981,3,jp-ikata-2
-Joseph M. Farley 2,United States,1970,1981,10.6,us-joseph-m-farley-2
-Kola 3,Russia,1975,1981,5.7,ru-kola-3
-Krsko,Slovenia,1975,1981,6.5,si-krsko
+Ikata 2,Japan,1978,1981,3.05,jp-ikata-2
+Joseph M. Farley 2,United States,1970,1981,10.65,us-joseph-m-farley-2
+Kola 3,Russia,1975,1981,5.72,ru-kola-3
+Krško,Slovenia,1975,1981,6.51,si-krsko
 Kuosheng 1,Taiwan,1975,1981,5.5,tw-kuosheng-1
-Leningrad 4,Russia,1975,1981,6,ru-leningrad-4
-McGuire 1,United States,1971,1981,10.5,us-mcguire-1
-Rivne 2,Ukraine,1973,1981,8.2,ua-rivne-2
-Salem 2,United States,1968,1981,12.7,us-salem-2
-Sequoyah 2,United States,1970,1981,11.6,us-sequoyah-2
-St. Laurent B 1,France,1976,1981,4.7,fr-st-laurent-b-1
-St. Laurent B 2,France,1976,1981,4.9,fr-st-laurent-b-2
-Tricastin 3,France,1975,1981,5.9,fr-tricastin-3
-Tricastin 4,France,1975,1981,6.1,fr-tricastin-4
-Angra 1,Brazil,1971,1982,10.9,br-angra-1
-Blayais 2,France,1977,1982,5.5,fr-blayais-2
-Chinon B 1,France,1977,1982,5.7,fr-chinon-b-1
-Doel 3,Belgium,1975,1982,7.5,be-doel-3
-Gentilly 2,Canada,1974,1982,8.7,ca-gentilly-2
-Kozloduy 4,Bulgaria,1973,1982,8.6,bg-kozloduy-4
-Kuosheng 2,Taiwan,1976,1982,6.3,tw-kuosheng-2
-LaSalle 1,United States,1973,1982,9,us-lasalle-1
-Paks 1,Hungary,1974,1982,8.4,hu-paks-1
-Pickering 5,Canada,1974,1982,8.1,ca-pickering-5
-Point Lepreau,Canada,1975,1982,7.4,ca-point-lepreau
-Ringhals 4,Sweden,1973,1982,8.6,se-ringhals-4
-San Onofre 2,United States,1974,1982,8.6,us-san-onofre-2
-Smolensk 1,Russia,1975,1982,7.2,ru-smolensk-1
-South Ukraine 1,Ukraine,1976,1982,6.4,ua-south-ukraine-1
-Susquehanna 1,United States,1973,1982,9,us-susquehanna-1
-Tihange 2,Belgium,1976,1982,6.5,be-tihange-2
-Virgil C. Summer 1,United States,1973,1982,9.7,us-virgil-c-summer-1
-Wolsong 1,South Korea,1977,1982,5.2,kr-wolsong-1
-Almaraz 2,Spain,1973,1983,10.3,es-almaraz-2
-Asco 1,Spain,1974,1983,9.2,es-asco-1
-Blayais 3,France,1978,1983,5.4,fr-blayais-3
-Blayais 4,France,1978,1983,5.1,fr-blayais-4
-Chernobyl 4,Ukraine,1979,1983,4.7,ua-chernobyl-4
-Chinon B 2,France,1977,1983,6.7,fr-chinon-b-2
-Cruas 1,France,1978,1983,4.7,fr-cruas-1
+Leningrad 4,Russia,1975,1981,6.02,ru-leningrad-4
+McGuire 1,United States,1971,1981,10.45,us-mcguire-1
+Rivne 2,Ukraine,1973,1981,8.22,ua-rivne-2
+Salem 2,United States,1968,1981,12.69,us-salem-2
+Sequoyah 2,United States,1970,1981,11.58,us-sequoyah-2
+St. Laurent B 1,France,1976,1981,4.73,fr-st-laurent-b-1
+St. Laurent B 2,France,1976,1981,4.92,fr-st-laurent-b-2
+Tricastin 3,France,1975,1981,5.86,fr-tricastin-3
+Tricastin 4,France,1975,1981,6.12,fr-tricastin-4
+Angra 1,Brazil,1971,1982,10.92,br-angra-1
+Blayais 2,France,1977,1982,5.54,fr-blayais-2
+Chinon B 1,France,1977,1982,5.75,fr-chinon-b-1
+Doel 3,Belgium,1975,1982,7.47,be-doel-3
+Gentilly 2,Canada,1974,1982,8.68,ca-gentilly-2
+Kozloduy 4,Bulgaria,1973,1982,8.62,bg-kozloduy-4
+Kuosheng 2,Taiwan,1976,1982,6.29,tw-kuosheng-2
+LaSalle 1,United States,1973,1982,8.98,us-lasalle-1
+Paks 1,Hungary,1974,1982,8.41,hu-paks-1
+Pickering 5,Canada,1974,1982,8.13,ca-pickering-5
+Point Lepreau,Canada,1975,1982,7.36,ca-point-lepreau
+Ringhals 4,Sweden,1973,1982,8.64,se-ringhals-4
+San Onofre 2,United States,1974,1982,8.56,us-san-onofre-2
+Smolensk 1,Russia,1975,1982,7.19,ru-smolensk-1
+South Ukraine 1,Ukraine,1976,1982,6.41,ua-south-ukraine-1
+Susquehanna 1,United States,1973,1982,9.04,us-susquehanna-1
+Tihange 2,Belgium,1976,1982,6.53,be-tihange-2
+Virgil C. Summer 1,United States,1973,1982,9.66,us-virgil-c-summer-1
+Wolsong 1,South Korea,1977,1982,5.17,kr-wolsong-1
+Almaraz 2,Spain,1973,1983,10.26,es-almaraz-2
+Ascó 1,Spain,1974,1983,9.24,es-asco-1
+Blayais 3,France,1978,1983,5.38,fr-blayais-3
+Blayais 4,France,1978,1983,5.12,fr-blayais-4
+Chernobyl 4,Ukraine,1979,1983,4.73,ua-chernobyl-4
+Chinon B 2,France,1977,1983,6.75,fr-chinon-b-2
+Cruas 1,France,1978,1983,4.74,fr-cruas-1
 Dungeness B 1,United Kingdom,1965,1983,17.5,gb-dungeness-b-1
-Embalse,Argentina,1974,1983,9.1,ar-embalse
-Fukushima Daini 2,Japan,1979,1983,4.1,jp-fukushima-daini-2
-Hartlepool A 1,United Kingdom,1968,1983,14.8,gb-hartlepool-a-1
+Embalse,Argentina,1974,1983,9.07,ar-embalse
+Fukushima Daini 2,Japan,1979,1983,4.08,jp-fukushima-daini-2
+Hartlepool A 1,United Kingdom,1968,1983,14.83,gb-hartlepool-a-1
 Heysham A 1,United Kingdom,1970,1983,12.6,gb-heysham-a-1
-Ignalina 1,Lithuania,1977,1983,6.7,lt-ignalina-1
-Kori 2,South Korea,1977,1983,5.3,kr-kori-2
-Kruemmel,Germany,1974,1983,9.5,de-kruemmel
-Kursk 3,Russia,1978,1983,5.5,ru-kursk-3
-Madras 1,India,1971,1983,12.6,in-madras-1
-McGuire 2,United States,1971,1983,12.1,us-mcguire-2
-Onagawa 1,Japan,1980,1983,3.4,jp-onagawa-1
+Ignalina 1,Lithuania,1977,1983,6.67,lt-ignalina-1
+Kori 2,South Korea,1977,1983,5.33,kr-kori-2
+Kruemmel,Germany,1974,1983,9.48,de-kruemmel
+Kursk 3,Russia,1978,1983,5.54,ru-kursk-3
+Madras 1,India,1971,1983,12.56,in-madras-1
+McGuire 2,United States,1971,1983,12.14,us-mcguire-2
+Onagawa 1,Japan,1980,1983,3.36,jp-onagawa-1
 Pickering 6,Canada,1975,1983,8.1,ca-pickering-6
-San Onofre 3,United States,1974,1983,9.6,us-san-onofre-3
-Sendai 1,Japan,1979,1983,3.8,jp-sendai-1
-St. Lucie 2,United States,1977,1983,6,us-st-lucie-2
-Bohunice 3,Slovakia,1976,1984,7.7,sk-bohunice-3
-Bruce 5,Canada,1978,1984,6.5,ca-bruce-5
-Bruce 6,Canada,1978,1984,6.5,ca-bruce-6
-Callaway 1,United States,1975,1984,9.1,us-callaway-1
+San Onofre 3,United States,1974,1983,9.57,us-san-onofre-3
+Sendai 1,Japan,1979,1983,3.75,jp-sendai-1
+St. Lucie 2,United States,1977,1983,6.03,us-st-lucie-2
+Bohunice 3,Slovakia,1976,1984,7.72,sk-bohunice-3
+Bruce 5,Canada,1978,1984,6.51,ca-bruce-5
+Bruce 6,Canada,1978,1984,6.48,ca-bruce-6
+Callaway 1,United States,1975,1984,9.15,us-callaway-1
 Cofrentes,Spain,1975,1984,9.1,es-cofrentes
-Columbia,United States,1972,1984,11.8,us-columbia
-Cruas 2,France,1978,1984,5.8,fr-cruas-2
-Cruas 3,France,1979,1984,5.1,fr-cruas-3
-Cruas 4,France,1979,1984,5.1,fr-cruas-4
-Diablo Canyon 1,United States,1968,1984,16.6,us-diablo-canyon-1
-Fukushima Daini 3,Japan,1981,1984,3.7,jp-fukushima-daini-3
-Grand Gulf 1,United States,1974,1984,10.5,us-grand-gulf-1
-Gravelines 5,France,1979,1984,4.9,fr-gravelines-5
-Grohnde,Germany,1976,1984,8.3,de-grohnde
-Gundremmingen B,Germany,1976,1984,7.7,de-gundremmingen-b
-Gundremmingen C,Germany,1976,1984,8.3,de-gundremmingen-c
-Hartlepool A 2,United Kingdom,1968,1984,16.1,gb-hartlepool-a-2
-Heysham A 2,United Kingdom,1970,1984,13.9,gb-heysham-a-2
-Kalinin 1,Russia,1977,1984,7.3,ru-kalinin-1
-Koeberg 1,South Africa,1976,1984,7.8,za-koeberg-1
-Kola 4,Russia,1976,1984,8.2,ru-kola-4
-LaSalle 2,United States,1973,1984,10.6,us-lasalle-2
-Leibstadt,Switzerland,1974,1984,10.4,ch-leibstadt
-Maanshan 1,Taiwan,1978,1984,5.7,tw-maanshan-1
+Columbia,United States,1972,1984,11.82,us-columbia
+Cruas 2,France,1978,1984,5.81,fr-cruas-2
+Cruas 3,France,1979,1984,5.08,fr-cruas-3
+Cruas 4,France,1979,1984,5.07,fr-cruas-4
+Diablo Canyon 1,United States,1968,1984,16.55,us-diablo-canyon-1
+Fukushima Daini 3,Japan,1981,1984,3.73,jp-fukushima-daini-3
+Grand Gulf 1,United States,1974,1984,10.46,us-grand-gulf-1
+Gravelines 5,France,1979,1984,4.91,fr-gravelines-5
+Grohnde,Germany,1976,1984,8.26,de-grohnde
+Gundremmingen B,Germany,1976,1984,7.66,de-gundremmingen-b
+Gundremmingen C,Germany,1976,1984,8.29,de-gundremmingen-c
+Hartlepool A 2,United Kingdom,1968,1984,16.08,gb-hartlepool-a-2
+Heysham A 2,United Kingdom,1970,1984,13.86,gb-heysham-a-2
+Kalinin 1,Russia,1977,1984,7.27,ru-kalinin-1
+Koeberg 1,South Africa,1976,1984,7.76,za-koeberg-1
+Kola 4,Russia,1976,1984,8.19,ru-kola-4
+LaSalle 2,United States,1973,1984,10.61,us-lasalle-2
+Leibstadt,Switzerland,1974,1984,10.39,ch-leibstadt
+Maanshan 1,Taiwan,1978,1984,5.72,tw-maanshan-1
 Paks 2,Hungary,1974,1984,10.1,hu-paks-2
-Paluel 1,France,1977,1984,6.9,fr-paluel-1
+Paluel 1,France,1977,1984,6.85,fr-paluel-1
 Paluel 2,France,1978,1984,6.7,fr-paluel-2
-Philippsburg 2,Germany,1977,1984,7.4,de-philippsburg-2
-Pickering 7,Canada,1976,1984,8.7,ca-pickering-7
-Susquehanna 2,United States,1973,1984,10.7,us-susquehanna-2
-Takahama 3,Japan,1980,1984,3.4,jp-takahama-3
-Takahama 4,Japan,1981,1984,3.6,jp-takahama-4
-Zaporizhzhia 1,Ukraine,1980,1984,4.7,ua-zaporizhzhia-1
-Asco 2,Spain,1975,1985,10.6,es-asco-2
-Balakovo 1,Russia,1980,1985,5.1,ru-balakovo-1
-Bohunice 4,Slovakia,1976,1985,8.7,sk-bohunice-4
-Byron 1,United States,1975,1985,9.9,us-byron-1
-Catawba 1,United States,1974,1985,10.7,us-catawba-1
-Diablo Canyon 2,United States,1970,1985,14.9,us-diablo-canyon-2
-Doel 4,Belgium,1978,1985,6.4,be-doel-4
-Dukovany 1,Czech Republic,1979,1985,6.1,cz-dukovany-1
-Dungeness B 2,United Kingdom,1965,1985,20.2,gb-dungeness-b-2
-Flamanville 1,France,1979,1985,6,fr-flamanville-1
-Forsmark 3,Sweden,1979,1985,6.2,se-forsmark-3
-Gravelines 6,France,1979,1985,5.8,fr-gravelines-6
-Kashiwazaki Kariwa 1,Japan,1980,1985,4.7,jp-kashiwazaki-kariwa-1
-Koeberg 2,South Africa,1976,1985,9.1,za-koeberg-2
-Kori 3,South Korea,1979,1985,5.3,kr-kori-3
-Kori 4,South Korea,1980,1985,5.7,kr-kori-4
-Kursk 4,Russia,1981,1985,4.6,ru-kursk-4
-Limerick 1,United States,1974,1985,10.8,us-limerick-1
-Maanshan 2,Taiwan,1979,1985,6,tw-maanshan-2
-Madras 2,India,1972,1985,13,in-madras-2
-Oskarshamn 3,Sweden,1980,1985,4.8,se-oskarshamn-3
-Palo Verde 1,United States,1976,1985,9,us-palo-verde-1
-Paluel 3,France,1979,1985,6.7,fr-paluel-3
-River Bend 1,United States,1977,1985,8.7,us-river-bend-1
-Sendai 2,Japan,1981,1985,3.5,jp-sendai-2
-Smolensk 2,Russia,1976,1985,8.9,ru-smolensk-2
-South Ukraine 2,Ukraine,1981,1985,3.5,ua-south-ukraine-2
-St. Alban 1,France,1979,1985,6.6,fr-st-alban-1
-THTR-300,Germany,1971,1985,14.5,de-thtr-300
-Tihange 3,Belgium,1978,1985,6.6,be-tihange-3
-Waterford 3,United States,1974,1985,10.3,us-waterford-3
-Wolf Creek,United States,1977,1985,8,us-wolf-creek
-Zaporizhzhia 2,Ukraine,1981,1985,4.6,ua-zaporizhzhia-2
-Brokdorf,Germany,1976,1986,10.8,de-brokdorf
-Bruce 7,Canada,1979,1986,6.8,ca-bruce-7
-Catawba 2,United States,1974,1986,12,us-catawba-2
-Cattenom 1,France,1979,1986,7,fr-cattenom-1
-Chinon B 3,France,1980,1986,6.1,fr-chinon-b-3
-Dukovany 2,Czech Republic,1979,1986,7.1,cz-dukovany-2
-Dukovany 3,Czech Republic,1979,1986,7.7,cz-dukovany-3
-Enrico Fermi 2,United States,1972,1986,14,us-enrico-fermi-2
-Flamanville 2,France,1980,1986,6.2,fr-flamanville-2
-Fukushima Daini 4,Japan,1981,1986,5.6,jp-fukushima-daini-4
-Hanbit 1,South Korea,1981,1986,4.8,kr-hanbit-1
-Hanbit 2,South Korea,1981,1986,4.9,kr-hanbit-2
-Hope Creek 1,United States,1976,1986,10.4,us-hope-creek-1
-Kalinin 2,Russia,1982,1986,4.9,ru-kalinin-2
-Millstone 3,United States,1974,1986,11.5,us-millstone-3
-Muelheim Kaerlich,Germany,1975,1986,11.2,de-muelheim-kaerlich
-Paks 3,Hungary,1979,1986,7,hu-paks-3
-Palo Verde 2,United States,1976,1986,10,us-palo-verde-2
-Paluel 4,France,1980,1986,6.2,fr-paluel-4
-Perry 1,United States,1974,1986,12.2,us-perry-1
-Pickering 8,Canada,1976,1986,9.4,ca-pickering-8
-Rivne 3,Ukraine,1980,1986,6.9,ua-rivne-3
-Shoreham,United States,1972,1986,13.7,us-shoreham
-St. Alban 2,France,1979,1986,6.9,fr-st-alban-2
-Superphenix,France,1976,1986,9.1,fr-superphenix
-Tsuruga 2,Japan,1982,1986,3.6,jp-tsuruga-2
-Zaporizhzhia 3,Ukraine,1982,1986,4.7,ua-zaporizhzhia-3
-Balakovo 2,Russia,1981,1987,6.2,ru-balakovo-2
-Beaver Valley 2,United States,1974,1987,13.3,us-beaver-valley-2
-Belleville 1,France,1980,1987,7.5,fr-belleville-1
-Braidwood 1,United States,1975,1987,11.9,us-braidwood-1
+Philippsburg 2,Germany,1977,1984,7.45,de-philippsburg-2
+Pickering 7,Canada,1976,1984,8.71,ca-pickering-7
+Susquehanna 2,United States,1973,1984,10.67,us-susquehanna-2
+Takahama 3,Japan,1980,1984,3.41,jp-takahama-3
+Takahama 4,Japan,1981,1984,3.62,jp-takahama-4
+Zaporizhzhia 1,Ukraine,1980,1984,4.69,ua-zaporizhzhia-1
+Ascó 2,Spain,1975,1985,10.63,es-asco-2
+Balakovo 1,Russia,1980,1985,5.06,ru-balakovo-1
+Bohunice 4,Slovakia,1976,1985,8.69,sk-bohunice-4
+Byron 1,United States,1975,1985,9.92,us-byron-1
+Catawba 1,United States,1974,1985,10.73,us-catawba-1
+Diablo Canyon 2,United States,1970,1985,14.86,us-diablo-canyon-2
+Doel 4,Belgium,1978,1985,6.35,be-doel-4
+Dukovany 1,Czech Republic,1979,1985,6.15,cz-dukovany-1
+Dungeness B 2,United Kingdom,1965,1985,20.24,gb-dungeness-b-2
+Flamanville 1,France,1979,1985,6.01,fr-flamanville-1
+Forsmark 3,Sweden,1979,1985,6.17,se-forsmark-3
+Gravelines 6,France,1979,1985,5.83,fr-gravelines-6
+Kashiwazaki-Kariwa 1,Japan,1980,1985,4.69,jp-kashiwazaki-kariwa-1
+Koeberg 2,South Africa,1976,1985,9.07,za-koeberg-2
+Kori 3,South Korea,1979,1985,5.31,kr-kori-3
+Kori 4,South Korea,1980,1985,5.75,kr-kori-4
+Kursk 4,Russia,1981,1985,4.59,ru-kursk-4
+Limerick 1,United States,1974,1985,10.82,us-limerick-1
+Maanshan 2,Taiwan,1979,1985,6.01,tw-maanshan-2
+Madras 2,India,1972,1985,12.97,in-madras-2
+Oskarshamn 3,Sweden,1980,1985,4.84,se-oskarshamn-3
+Palo Verde 1,United States,1976,1985,9.04,us-palo-verde-1
+Paluel 3,France,1979,1985,6.66,fr-paluel-3
+River Bend 1,United States,1977,1985,8.69,us-river-bend-1
+Sendai 2,Japan,1981,1985,3.48,jp-sendai-2
+Smolensk 2,Russia,1976,1985,8.92,ru-smolensk-2
+South Ukraine 2,Ukraine,1981,1985,3.52,ua-south-ukraine-2
+St. Alban 1,France,1979,1985,6.58,fr-st-alban-1
+THTR-300,Germany,1971,1985,14.54,de-thtr-300
+Tihange 3,Belgium,1978,1985,6.62,be-tihange-3
+Waterford 3,United States,1974,1985,10.34,us-waterford-3
+Wolf Creek,United States,1977,1985,8.03,us-wolf-creek
+Zaporizhzhia 2,Ukraine,1981,1985,4.55,ua-zaporizhzhia-2
+Brokdorf,Germany,1976,1986,10.78,de-brokdorf
+Bruce 7,Canada,1979,1986,6.81,ca-bruce-7
+Catawba 2,United States,1974,1986,12.05,us-catawba-2
+Cattenom 1,France,1979,1986,7.04,fr-cattenom-1
+Chinon B 3,France,1980,1986,6.05,fr-chinon-b-3
+Dukovany 2,Czech Republic,1979,1986,7.08,cz-dukovany-2
+Dukovany 3,Czech Republic,1979,1986,7.71,cz-dukovany-3
+Enrico Fermi 2,United States,1972,1986,13.98,us-enrico-fermi-2
+Flamanville 2,France,1980,1986,6.21,fr-flamanville-2
+Fukushima Daini 4,Japan,1981,1986,5.56,jp-fukushima-daini-4
+Hanbit 1,South Korea,1981,1986,4.75,kr-hanbit-1
+Hanbit 2,South Korea,1981,1986,4.94,kr-hanbit-2
+Hope Creek 1,United States,1976,1986,10.42,us-hope-creek-1
+Kalinin 2,Russia,1982,1986,4.86,ru-kalinin-2
+Millstone 3,United States,1974,1986,11.51,us-millstone-3
+Muelheim Kaerlich,Germany,1975,1986,11.16,de-muelheim-kaerlich
+Paks 3,Hungary,1979,1986,6.99,hu-paks-3
+Palo Verde 2,United States,1976,1986,9.97,us-palo-verde-2
+Paluel 4,France,1980,1986,6.19,fr-paluel-4
+Perry 1,United States,1974,1986,12.22,us-perry-1
+Pickering 8,Canada,1976,1986,9.39,ca-pickering-8
+Rivne 3,Ukraine,1980,1986,6.89,ua-rivne-3
+Shoreham,United States,1972,1986,13.75,us-shoreham
+St. Alban 2,France,1979,1986,6.92,fr-st-alban-2
+Superphenix,France,1976,1986,9.09,fr-superphenix
+Tsuruga 2,Japan,1982,1986,3.62,jp-tsuruga-2
+Zaporizhzhia 3,Ukraine,1982,1986,4.69,ua-zaporizhzhia-3
+Balakovo 2,Russia,1981,1987,6.18,ru-balakovo-2
+Beaver Valley 2,United States,1974,1987,13.29,us-beaver-valley-2
+Belleville 1,France,1980,1987,7.45,fr-belleville-1
+Braidwood 1,United States,1975,1987,11.95,us-braidwood-1
 Bruce 8,Canada,1979,1987,7.6,ca-bruce-8
-Byron 2,United States,1975,1987,11.9,us-byron-2
-Cattenom 2,France,1980,1987,7.1,fr-cattenom-2
-Chinon B 4,France,1981,1987,6.8,fr-chinon-b-4
-Clinton 1,United States,1975,1987,11.6,us-clinton-1
-Dukovany 4,Czech Republic,1979,1987,8.3,cz-dukovany-4
-Hamaoka 3,Japan,1983,1987,3.8,jp-hamaoka-3
-Harris 1,United States,1978,1987,9,us-harris-1
-Ignalina 2,Lithuania,1978,1987,9.6,lt-ignalina-2
-Khmelnitski 1,Ukraine,1981,1987,6.2,ua-khmelnitski-1
-Kozloduy 5,Bulgaria,1980,1987,7.4,bg-kozloduy-5
-Nine Mile Point 2,United States,1975,1987,12,us-nine-mile-point-2
+Byron 2,United States,1975,1987,11.85,us-byron-2
+Cattenom 2,France,1980,1987,7.14,fr-cattenom-2
+Chinon B 4,France,1981,1987,6.78,fr-chinon-b-4
+Clinton 1,United States,1975,1987,11.56,us-clinton-1
+Dukovany 4,Czech Republic,1979,1987,8.28,cz-dukovany-4
+Hamaoka 3,Japan,1983,1987,3.76,jp-hamaoka-3
+Harris 1,United States,1978,1987,8.97,us-harris-1
+Ignalina 2,Lithuania,1978,1987,9.63,lt-ignalina-2
+Khmelnytskyi 1,Ukraine,1981,1987,6.16,ua-khmelnitski-1
+Kozloduy 5,Bulgaria,1980,1987,7.39,bg-kozloduy-5
+Nine Mile Point 2,United States,1975,1987,12.02,us-nine-mile-point-2
 Nogent 1,France,1981,1987,6.4,fr-nogent-1
-Paks 4,Hungary,1979,1987,7.9,hu-paks-4
-Palo Verde 3,United States,1976,1987,11.5,us-palo-verde-3
-Vandellos 2,Spain,1980,1987,7,es-vandellos-2
-Vogtle 1,United States,1976,1987,10.7,us-vogtle-1
-Zaporizhzhia 4,Ukraine,1983,1987,4.7,ua-zaporizhzhia-4
-Balakovo 3,Russia,1982,1988,6.1,ru-balakovo-3
-Belleville 2,France,1980,1988,7.9,fr-belleville-2
-Braidwood 2,United States,1975,1988,12.8,us-braidwood-2
-Emsland,Germany,1982,1988,5.7,de-emsland
+Paks 4,Hungary,1979,1987,7.87,hu-paks-4
+Palo Verde 3,United States,1976,1987,11.49,us-palo-verde-3
+Vandellós 2,Spain,1980,1987,6.95,es-vandellos-2
+Vogtle 1,United States,1976,1987,10.65,us-vogtle-1
+Zaporizhzhia 4,Ukraine,1983,1987,4.71,ua-zaporizhzhia-4
+Balakovo 3,Russia,1982,1988,6.15,ru-balakovo-3
+Belleville 2,France,1980,1988,7.93,fr-belleville-2
+Braidwood 2,United States,1975,1988,12.82,us-braidwood-2
+Emsland,Germany,1982,1988,5.69,de-emsland
 Hanul 1,South Korea,1983,1988,5.2,kr-hanul-1
-Heysham B 1,United Kingdom,1980,1988,7.9,gb-heysham-b-1
-Heysham B 2,United Kingdom,1980,1988,8.3,gb-heysham-b-2
-Isar 2,Germany,1982,1988,5.4,de-isar-2
-Nogent 2,France,1982,1988,7,fr-nogent-2
-Shimane 2,Japan,1985,1988,3.4,jp-shimane-2
-South Texas Project 1,United States,1975,1988,12.3,us-south-texas-project-1
-Tomari 1,Japan,1985,1988,3.6,jp-tomari-1
-Torness 1,United Kingdom,1980,1988,7.8,gb-torness-1
-Trillo 1,Spain,1979,1988,8.8,es-trillo-1
-Greifswald 5,Germany,1976,1989,12.4,de-greifswald-5
-Hanul 2,South Korea,1983,1989,5.8,kr-hanul-2
-Kashiwazaki Kariwa 5,Japan,1985,1989,4.2,jp-kashiwazaki-kariwa-5
-Laguna Verde 1,Mexico,1976,1989,12.5,mx-laguna-verde-1
+Heysham B 1,United Kingdom,1980,1988,7.95,gb-heysham-b-1
+Heysham B 2,United Kingdom,1980,1988,8.28,gb-heysham-b-2
+Isar 2,Germany,1982,1988,5.35,de-isar-2
+Nogent 2,France,1982,1988,6.95,fr-nogent-2
+Shimane 2,Japan,1985,1988,3.44,jp-shimane-2
+South Texas Project 1,United States,1975,1988,12.27,us-south-texas-project-1
+Tomari 1,Japan,1985,1988,3.64,jp-tomari-1
+Torness 1,United Kingdom,1980,1988,7.81,gb-torness-1
+Trillo 1,Spain,1979,1988,8.77,es-trillo-1
+Greifswald 5,Germany,1976,1989,12.39,de-greifswald-5
+Hanul 2,South Korea,1983,1989,5.78,kr-hanul-2
+Kashiwazaki-Kariwa 5,Japan,1985,1989,4.23,jp-kashiwazaki-kariwa-5
+Laguna Verde 1,Mexico,1976,1989,12.53,mx-laguna-verde-1
 Limerick 2,United States,1974,1989,15.2,us-limerick-2
-Narora 1,India,1976,1989,12.7,in-narora-1
-Neckarwestheim 2,Germany,1982,1989,6.2,de-neckarwestheim-2
+Narora 1,India,1976,1989,12.66,in-narora-1
+Neckarwestheim 2,Germany,1982,1989,6.15,de-neckarwestheim-2
 South Texas Project 2,United States,1975,1989,13.3,us-south-texas-project-2
-South Ukraine 3,Ukraine,1984,1989,4.9,ua-south-ukraine-3
-Torness 2,United Kingdom,1980,1989,8.5,gb-torness-2
-Vogtle 2,United States,1976,1989,12.7,us-vogtle-2
-Zaporizhzhia 5,Ukraine,1985,1989,3.8,ua-zaporizhzhia-5
-Cattenom 3,France,1982,1990,8.1,fr-cattenom-3
-Comanche Peak 1,United States,1974,1990,15.3,us-comanche-peak-1
-Darlington 1,Canada,1982,1990,8.7,ca-darlington-1
-Darlington 2,Canada,1981,1990,8.4,ca-darlington-2
-Golfech 1,France,1982,1990,7.6,fr-golfech-1
-Kashiwazaki Kariwa 2,Japan,1985,1990,4.2,jp-kashiwazaki-kariwa-2
-Penly 1,France,1982,1990,7.7,fr-penly-1
-Seabrook 1,United States,1976,1990,13.9,us-seabrook-1
-Smolensk 3,Russia,1984,1990,5.7,ru-smolensk-3
+South Ukraine 3,Ukraine,1984,1989,4.88,ua-south-ukraine-3
+Torness 2,United Kingdom,1980,1989,8.51,gb-torness-2
+Vogtle 2,United States,1976,1989,12.69,us-vogtle-2
+Zaporizhzhia 5,Ukraine,1985,1989,3.78,ua-zaporizhzhia-5
+Cattenom 3,France,1982,1990,8.06,fr-cattenom-3
+Comanche Peak 1,United States,1974,1990,15.35,us-comanche-peak-1
+Darlington 1,Canada,1982,1990,8.72,ca-darlington-1
+Darlington 2,Canada,1981,1990,8.37,ca-darlington-2
+Golfech 1,France,1982,1990,7.55,fr-golfech-1
+Kashiwazaki-Kariwa 2,Japan,1985,1990,4.22,jp-kashiwazaki-kariwa-2
+Penly 1,France,1982,1990,7.67,fr-penly-1
+Seabrook 1,United States,1976,1990,13.89,us-seabrook-1
+Smolensk 3,Russia,1984,1990,5.71,ru-smolensk-3
 Tomari 2,Japan,1985,1990,5.2,jp-tomari-2
-Cattenom 4,France,1983,1991,7.7,fr-cattenom-4
-Kozloduy 6,Bulgaria,1982,1991,9.3,bg-kozloduy-6
-Ohi 3,Japan,1987,1991,3.7,jp-ohi-3
-Qinshan 1,China,1985,1991,6.7,cn-qinshan-1
-Darlington 3,Canada,1984,1992,8.3,ca-darlington-3
-Kakrapar 1,India,1984,1992,8,in-kakrapar-1
-Kashiwazaki Kariwa 3,Japan,1989,1992,3.8,jp-kashiwazaki-kariwa-3
-Narora 2,India,1977,1992,14.2,in-narora-2
-Ohi 4,Japan,1988,1992,4,jp-ohi-4
-Penly 2,France,1984,1992,7.5,fr-penly-2
-Balakovo 4,Russia,1984,1993,9,ru-balakovo-4
-Comanche Peak 2,United States,1974,1993,18.3,us-comanche-peak-2
-Darlington 4,Canada,1985,1993,7.8,ca-darlington-4
-Daya Bay 1,China,1987,1993,6.1,cn-daya-bay-1
-Genkai 3,Japan,1988,1993,5,jp-genkai-3
-Golfech 2,France,1984,1993,8.7,fr-golfech-2
-Hamaoka 4,Japan,1989,1993,3.3,jp-hamaoka-4
-Kashiwazaki Kariwa 4,Japan,1990,1993,3.8,jp-kashiwazaki-kariwa-4
-Shika 1,Japan,1989,1993,3.5,jp-shika-1
-Daya Bay 2,China,1988,1994,5.8,cn-daya-bay-2
-Hanbit 3,South Korea,1989,1994,4.9,kr-hanbit-3
-Ikata 3,Japan,1990,1994,3.5,jp-ikata-3
-Laguna Verde 2,Mexico,1977,1994,17.4,mx-laguna-verde-2
+Cattenom 4,France,1983,1991,7.66,fr-cattenom-4
+Kozloduy 6,Bulgaria,1982,1991,9.34,bg-kozloduy-6
+Ohi 3,Japan,1987,1991,3.68,jp-ohi-3
+Qinshan 1,China,1985,1991,6.74,cn-qinshan-1
+Darlington 3,Canada,1984,1992,8.27,ca-darlington-3
+Kakrapar 1,India,1984,1992,7.98,in-kakrapar-1
+Kashiwazaki-Kariwa 3,Japan,1989,1992,3.76,jp-kashiwazaki-kariwa-3
+Narora 2,India,1977,1992,14.18,in-narora-2
+Ohi 4,Japan,1988,1992,4.02,jp-ohi-4
+Penly 2,France,1984,1992,7.51,fr-penly-2
+Balakovo 4,Russia,1984,1993,9.03,ru-balakovo-4
+Comanche Peak 2,United States,1974,1993,18.31,us-comanche-peak-2
+Darlington 4,Canada,1985,1993,7.79,ca-darlington-4
+Daya Bay 1,China,1987,1993,6.07,cn-daya-bay-1
+Genkai 3,Japan,1988,1993,5.04,jp-genkai-3
+Golfech 2,France,1984,1993,8.71,fr-golfech-2
+Hamaoka 4,Japan,1989,1993,3.29,jp-hamaoka-4
+Kashiwazaki-Kariwa 4,Japan,1990,1993,3.8,jp-kashiwazaki-kariwa-4
+Shika 1,Japan,1989,1993,3.53,jp-shika-1
+Daya Bay 2,China,1988,1994,5.84,cn-daya-bay-2
+Hanbit 3,South Korea,1989,1994,4.85,kr-hanbit-3
+Ikata 3,Japan,1990,1994,3.49,jp-ikata-3
+Laguna Verde 2,Mexico,1977,1994,17.45,mx-laguna-verde-2
 Onagawa 2,Japan,1991,1994,3.7,jp-onagawa-2
-Hanbit 4,South Korea,1990,1995,5.1,kr-hanbit-4
-Kakrapar 2,India,1985,1995,9.9,in-kakrapar-2
+Hanbit 4,South Korea,1990,1995,5.14,kr-hanbit-4
+Kakrapar 2,India,1985,1995,9.92,in-kakrapar-2
 Monju,Japan,1986,1995,9.3,jp-monju
-Sizewell B,United Kingdom,1988,1995,6.6,gb-sizewell-b
-Zaporizhzhia 6,Ukraine,1986,1995,9.4,ua-zaporizhzhia-6
-Cernavoda 1,Romania,1983,1996,13.3,ro-cernavoda-1
-Chooz B 1,France,1984,1996,12.7,fr-chooz-b-1
-Genkai 4,Japan,1992,1996,4.3,jp-genkai-4
-Kashiwazaki Kariwa 6,Japan,1992,1996,3.2,jp-kashiwazaki-kariwa-6
-Kashiwazaki Kariwa 7,Japan,1993,1996,3.5,jp-kashiwazaki-kariwa-7
-Watts Bar 1,United States,1973,1996,22.5,us-watts-bar-1
-Chooz B 2,France,1985,1997,11.3,fr-chooz-b-2
-Civaux 1,France,1988,1997,9.2,fr-civaux-1
-Wolsong 2,South Korea,1992,1997,4.5,kr-wolsong-2
-Hanul 3,South Korea,1993,1998,4.5,kr-hanul-3
-Hanul 4,South Korea,1993,1998,5.2,kr-hanul-4
-Mochovce 1,Slovakia,1983,1998,14.7,sk-mochovce-1
-Wolsong 3,South Korea,1994,1998,4,kr-wolsong-3
-Civaux 2,France,1991,1999,8.7,fr-civaux-2
+Sizewell B,United Kingdom,1988,1995,6.58,gb-sizewell-b
+Zaporizhzhia 6,Ukraine,1986,1995,9.38,ua-zaporizhzhia-6
+Cernavoda 1,Romania,1983,1996,13.28,ro-cernavoda-1
+Chooz B 1,France,1984,1996,12.66,fr-chooz-b-1
+Genkai 4,Japan,1992,1996,4.33,jp-genkai-4
+Kashiwazaki-Kariwa 6,Japan,1992,1996,3.24,jp-kashiwazaki-kariwa-6
+Kashiwazaki-Kariwa 7,Japan,1993,1996,3.46,jp-kashiwazaki-kariwa-7
+Watts Bar 1,United States,1973,1996,22.55,us-watts-bar-1
+Chooz B 2,France,1985,1997,11.27,fr-chooz-b-2
+Civaux 1,France,1988,1997,9.19,fr-civaux-1
+Wolsong 2,South Korea,1992,1997,4.51,kr-wolsong-2
+Hanul 3,South Korea,1993,1998,4.46,kr-hanul-3
+Hanul 4,South Korea,1993,1998,5.16,kr-hanul-4
+Mochovce 1,Slovakia,1983,1998,14.72,sk-mochovce-1
+Wolsong 3,South Korea,1994,1998,4.02,kr-wolsong-3
+Civaux 2,France,1991,1999,8.73,fr-civaux-2
 Kaiga 2,India,1989,1999,10,in-kaiga-2
-Mochovce 2,Slovakia,1983,1999,16.2,sk-mochovce-2
-Wolsong 4,South Korea,1994,1999,4.8,kr-wolsong-4
-Angra 2,Brazil,1976,2000,24.6,br-angra-2
-Chashma 1,Pakistan,1993,2000,6.9,pk-chashma-1
-Kaiga 1,India,1989,2000,11.1,in-kaiga-1
+Mochovce 2,Slovakia,1983,1999,16.19,sk-mochovce-2
+Wolsong 4,South Korea,1994,1999,4.83,kr-wolsong-4
+Angra 2,Brazil,1976,2000,24.55,br-angra-2
+Chashma 1,Pakistan,1993,2000,6.87,pk-chashma-1
+Kaiga 1,India,1989,2000,11.11,in-kaiga-1
 Rajasthan 3,India,1990,2000,10.1,in-rajasthan-3
-Rajasthan 4,India,1990,2000,10.1,in-rajasthan-4
-Temelin 1,Czech Republic,1987,2000,13.9,cz-temelin-1
-Hanbit 5,South Korea,1997,2001,4.5,kr-hanbit-5
-Onagawa 3,Japan,1998,2001,3.3,jp-onagawa-3
-Rostov 1,Russia,1981,2001,19.6,ru-rostov-1
-Hanbit 6,South Korea,1997,2002,4.8,kr-hanbit-6
-Ling Ao 1,China,1997,2002,4.8,cn-ling-ao-1
-Ling Ao 2,China,1997,2002,4.8,cn-ling-ao-2
-Qinshan 2-1,China,1996,2002,5.7,cn-qinshan-2-1
-Qinshan 3-1,China,1998,2002,4.4,cn-qinshan-3-1
-Temelin 2,Czech Republic,1987,2002,15.9,cz-temelin-2
-Hanul 5,South Korea,1999,2003,4.2,kr-hanul-5
-Qinshan 3-2,China,1998,2003,4.7,cn-qinshan-3-2
+Rajasthan 4,India,1990,2000,10.13,in-rajasthan-4
+Temelín 1,Czech Republic,1987,2000,13.89,cz-temelin-1
+Hanbit 5,South Korea,1997,2001,4.47,kr-hanbit-5
+Onagawa 3,Japan,1998,2001,3.35,jp-onagawa-3
+Rostov 1,Russia,1981,2001,19.58,ru-rostov-1
+Hanbit 6,South Korea,1997,2002,4.82,kr-hanbit-6
+Ling Ao 1,China,1997,2002,4.79,cn-ling-ao-1
+Ling Ao 2,China,1997,2002,4.79,cn-ling-ao-2
+Qinshan 2-1,China,1996,2002,5.68,cn-qinshan-2-1
+Qinshan 3-1,China,1998,2002,4.45,cn-qinshan-3-1
+Temelín 2,Czech Republic,1987,2002,15.91,cz-temelin-2
+Hanul 5,South Korea,1999,2003,4.21,kr-hanul-5
+Qinshan 3-2,China,1998,2003,4.71,cn-qinshan-3-2
 Hamaoka 5,Japan,2000,2004,3.8,jp-hamaoka-5
-Kalinin 3,Russia,1985,2004,19.2,ru-kalinin-3
-Khmelnitski 2,Ukraine,1985,2004,19.5,ua-khmelnitski-2
-Qinshan 2-2,China,1997,2004,6.9,cn-qinshan-2-2
-Rivne 4,Ukraine,1986,2004,18.2,ua-rivne-4
-Hanul 6,South Korea,2000,2005,4.3,kr-hanul-6
-Higashi Dori 1 (Tohoku),Japan,2000,2005,4.3,jp-higashi-dori-1-tohoku
-Shika 2,Japan,2001,2005,3.9,jp-shika-2
-Tarapur 4,India,2000,2005,5.2,in-tarapur-4
-Tarapur 3,India,2000,2006,6.1,in-tarapur-3
-Tianwan 1,China,1999,2006,6.6,cn-tianwan-1
+Kalinin 3,Russia,1985,2004,19.21,ru-kalinin-3
+Khmelnytskyi 2,Ukraine,1985,2004,19.51,ua-khmelnitski-2
+Qinshan 2-2,China,1997,2004,6.94,cn-qinshan-2-2
+Rivne 4,Ukraine,1986,2004,18.19,ua-rivne-4
+Hanul 6,South Korea,2000,2005,4.27,kr-hanul-6
+Higashidori 1 (Tohoku),Japan,2000,2005,4.33,jp-higashi-dori-1-tohoku
+Shika 2,Japan,2001,2005,3.87,jp-shika-2
+Tarapur 4,India,2000,2005,5.24,in-tarapur-4
+Tarapur 3,India,2000,2006,6.09,in-tarapur-3
+Tianwan 1,China,1999,2006,6.56,cn-tianwan-1
 Cernavoda 2,Romania,1983,2007,24.1,ro-cernavoda-2
-Kaiga 3,India,2002,2007,5,in-kaiga-3
-Tianwan 2,China,2000,2007,6.6,cn-tianwan-2
-Rajasthan 5,India,2002,2009,7.3,in-rajasthan-5
-Tomari 3,Japan,2004,2009,4.3,jp-tomari-3
-Ling Ao 3,China,2005,2010,4.6,cn-ling-ao-3
-Qinshan 2-3,China,2006,2010,4.3,cn-qinshan-2-3
-Rajasthan 6,India,2003,2010,7.2,in-rajasthan-6
-Rostov 2,Russia,1983,2010,26.9,ru-rostov-2
-Shin Kori 1,South Korea,2006,2010,4.1,kr-shin-kori-1
-Bushehr 1,Iran,1975,2011,36.3,ir-bushehr-1
-Chashma 2,Pakistan,2005,2011,5.2,pk-chashma-2
+Kaiga 3,India,2002,2007,5.03,in-kaiga-3
+Tianwan 2,China,2000,2007,6.64,cn-tianwan-2
+Rajasthan 5,India,2002,2009,7.26,in-rajasthan-5
+Tomari 3,Japan,2004,2009,4.33,jp-tomari-3
+Ling Ao 3,China,2005,2010,4.58,cn-ling-ao-3
+Qinshan 2-3,China,2006,2010,4.26,cn-qinshan-2-3
+Rajasthan 6,India,2003,2010,7.18,in-rajasthan-6
+Rostov 2,Russia,1983,2010,26.88,ru-rostov-2
+Shin Kori 1,South Korea,2006,2010,4.13,kr-shin-kori-1
+Bushehr 1,Iran,1975,2011,36.34,ir-bushehr-1
+Chashma 2,Pakistan,2005,2011,5.21,pk-chashma-2
 Kaiga 4,India,2002,2011,8.7,in-kaiga-4
-Kalinin 4,Russia,1986,2011,25.3,ru-kalinin-4
-Ling Ao 4,China,2006,2011,4.9,cn-ling-ao-4
-Qinshan 2-4,China,2007,2011,4.8,cn-qinshan-2-4
-Ningde 1,China,2008,2012,4.9,cn-ningde-1
-Shin Kori 2,South Korea,2007,2012,4.6,kr-shin-kori-2
-Shin Wolsong 1,South Korea,2007,2012,4.2,kr-shin-wolsong-1
+Kalinin 4,Russia,1986,2011,25.31,ru-kalinin-4
+Ling Ao 4,China,2006,2011,4.88,cn-ling-ao-4
+Qinshan 2-4,China,2007,2011,4.82,cn-qinshan-2-4
+Ningde 1,China,2008,2012,4.86,cn-ningde-1
+Shin Kori 2,South Korea,2007,2012,4.65,kr-shin-kori-2
+Shin Wolsong 1,South Korea,2007,2012,4.19,kr-shin-wolsong-1
 Hongyanhe 1,China,2007,2013,5.5,cn-hongyanhe-1
-Hongyanhe 2,China,2008,2013,5.7,cn-hongyanhe-2
-Kudankulam 1,India,2002,2013,11.6,in-kudankulam-1
-Yangjiang 1,China,2008,2013,5,cn-yangjiang-1
-Atucha 2,Argentina,1981,2014,33,ar-atucha-2
-Fangjiashan 1,China,2008,2014,5.9,cn-fangjiashan-1
-Fuqing 1,China,2008,2014,5.7,cn-fuqing-1
-Ningde 2,China,2008,2014,5.1,cn-ningde-2
-Rostov 3,Russia,2009,2014,5.3,ru-rostov-3
+Hongyanhe 2,China,2008,2013,5.66,cn-hongyanhe-2
+Kudankulam 1,India,2002,2013,11.56,in-kudankulam-1
+Yangjiang 1,China,2008,2013,5.04,cn-yangjiang-1
+Atucha 2,Argentina,1981,2014,32.96,ar-atucha-2
+Fangjiashan 1,China,2008,2014,5.86,cn-fangjiashan-1
+Fuqing 1,China,2008,2014,5.74,cn-fuqing-1
+Ningde 2,China,2008,2014,5.14,cn-ningde-2
+Rostov 3,Russia,2009,2014,5.28,ru-rostov-3
 Beloyarsk 4,Russia,2006,2015,9.4,ru-beloyarsk-4
-Changjiang 1,China,2010,2015,5.5,cn-changjiang-1
-Fangchenggang 1,China,2010,2015,5.2,cn-fangchenggang-1
-Fangjiashan 2,China,2009,2015,5.5,cn-fangjiashan-2
-Fuqing 2,China,2009,2015,6.1,cn-fuqing-2
-Hongyanhe 3,China,2009,2015,6,cn-hongyanhe-3
+Changjiang 1,China,2010,2015,5.54,cn-changjiang-1
+Fangchenggang 1,China,2010,2015,5.24,cn-fangchenggang-1
+Fangjiashan 2,China,2009,2015,5.49,cn-fangjiashan-2
+Fuqing 2,China,2009,2015,6.14,cn-fuqing-2
+Hongyanhe 3,China,2009,2015,6.04,cn-hongyanhe-3
 Ningde 3,China,2010,2015,5.2,cn-ningde-3
-Shin Wolsong 2,South Korea,2008,2015,6.4,kr-shin-wolsong-2
-Yangjiang 2,China,2009,2015,5.8,cn-yangjiang-2
-Yangjiang 3,China,2010,2015,4.9,cn-yangjiang-3
-Changjiang 2,China,2010,2016,5.6,cn-changjiang-2
-Chashma 3,Pakistan,2011,2016,5.4,pk-chashma-3
-Fangchenggang 2,China,2010,2016,5.6,cn-fangchenggang-2
-Fuqing 3,China,2010,2016,5.7,cn-fuqing-3
-Hongyanhe 4,China,2009,2016,6.6,cn-hongyanhe-4
-Kudankulam 2,India,2002,2016,14.2,in-kudankulam-2
+Shin Wolsong 2,South Korea,2008,2015,6.43,kr-shin-wolsong-2
+Yangjiang 2,China,2009,2015,5.76,cn-yangjiang-2
+Yangjiang 3,China,2010,2015,4.92,cn-yangjiang-3
+Changjiang 2,China,2010,2016,5.58,cn-changjiang-2
+Chashma 3,Pakistan,2011,2016,5.39,pk-chashma-3
+Fangchenggang 2,China,2010,2016,5.56,cn-fangchenggang-2
+Fuqing 3,China,2010,2016,5.69,cn-fuqing-3
+Hongyanhe 4,China,2009,2016,6.63,cn-hongyanhe-4
+Kudankulam 2,India,2002,2016,14.15,in-kudankulam-2
 Ningde 4,China,2010,2016,5.5,cn-ningde-4
-Novovoronezh 2-1,Russia,2008,2016,8.1,ru-novovoronezh-2-1
-Saeul 1,South Korea,2008,2016,7.2,kr-saeul-1
-Watts Bar 2,United States,1973,2016,42.8,us-watts-bar-2
-Chashma 4,Pakistan,2011,2017,5.5,pk-chashma-4
+Novovoronezh 2-1,Russia,2008,2016,8.11,ru-novovoronezh-2-1
+Saeul 1,South Korea,2008,2016,7.25,kr-saeul-1
+Watts Bar 2,United States,1973,2016,42.75,us-watts-bar-2
+Chashma 4,Pakistan,2011,2017,5.52,pk-chashma-4
 Fuqing 4,China,2012,2017,4.7,cn-fuqing-4
-Tianwan 3,China,2012,2017,5,cn-tianwan-3
-Yangjiang 4,China,2012,2017,4.1,cn-yangjiang-4
+Tianwan 3,China,2012,2017,5.01,cn-tianwan-3
+Yangjiang 4,China,2012,2017,4.14,cn-yangjiang-4
 Haiyang 1,China,2009,2018,8.9,cn-haiyang-1
-Haiyang 2,China,2010,2018,8.3,cn-haiyang-2
-Leningrad 2-1,Russia,2008,2018,9.4,ru-leningrad-2-1
-Rostov 4,Russia,2010,2018,7.6,ru-rostov-4
+Haiyang 2,China,2010,2018,8.31,cn-haiyang-2
+Leningrad 2-1,Russia,2008,2018,9.37,ru-leningrad-2-1
+Rostov 4,Russia,2010,2018,7.63,ru-rostov-4
 Sanmen 1,China,2009,2018,9.2,cn-sanmen-1
-Sanmen 2,China,2009,2018,8.7,cn-sanmen-2
-Taishan 1,China,2009,2018,8.6,cn-taishan-1
-Tianwan 4,China,2013,2018,5.1,cn-tianwan-4
-Yangjiang 5,China,2013,2018,4.7,cn-yangjiang-5
-Akademik Lomonosov 1,Russia,2007,2019,12.7,ru-akademik-lomonosov-1
-Akademik Lomonosov 2,Russia,2007,2019,12.7,ru-akademik-lomonosov-2
+Sanmen 2,China,2009,2018,8.69,cn-sanmen-2
+Taishan 1,China,2009,2018,8.61,cn-taishan-1
+Tianwan 4,China,2013,2018,5.08,cn-tianwan-4
+Yangjiang 5,China,2013,2018,4.68,cn-yangjiang-5
+Akademik Lomonosov 1,Russia,2007,2019,12.68,ru-akademik-lomonosov-1
+Akademik Lomonosov 2,Russia,2007,2019,12.68,ru-akademik-lomonosov-2
 Novovoronezh 2-2,Russia,2009,2019,9.8,ru-novovoronezh-2-2
-Saeul 2,South Korea,2009,2019,9.7,kr-saeul-2
-Taishan 2,China,2010,2019,9.2,cn-taishan-2
-Yangjiang 6,China,2013,2019,5.5,cn-yangjiang-6
-Barakah 1,United Arab Emirates,2012,2020,8.1,ae-barakah-1
-Fuqing 5,China,2015,2020,5.6,cn-fuqing-5
-Leningrad 2-2,Russia,2010,2020,10.5,ru-leningrad-2-2
-Ostrovets 1,Belarus,2013,2020,7,by-ostrovets-1
-Tianwan 5,China,2015,2020,4.6,cn-tianwan-5
-Barakah 2,United Arab Emirates,2013,2021,8.4,ae-barakah-2
-Hongyanhe 5,China,2015,2021,6.2,cn-hongyanhe-5
-Kakrapar 3,India,2010,2021,10.1,in-kakrapar-3
-Karachi 2,Pakistan,2015,2021,5.6,pk-karachi-2
-Shidaowan HTR-PM,China,2012,2021,9,cn-shidaowan-htr-pm
-Tianwan 6,China,2016,2021,4.7,cn-tianwan-6
-Barakah 3,United Arab Emirates,2014,2022,8,ae-barakah-3
-Fuqing 6,China,2015,2022,6,cn-fuqing-6
-Hongyanhe 6,China,2015,2022,6.8,cn-hongyanhe-6
-Karachi 3,Pakistan,2016,2022,5.8,pk-karachi-3
-Olkiluoto 3,Finland,2005,2022,16.6,fi-olkiluoto-3
-Shin Hanul 1,South Korea,2012,2022,9.9,kr-shin-hanul-1
-Fangchenggang 3,China,2015,2023,7,cn-fangchenggang-3
-Mochovce 3,Slovakia,1987,2023,36,sk-mochovce-3
-Ostrovets 2,Belarus,2014,2023,9,by-ostrovets-2
-Shin Hanul 2,South Korea,2013,2023,10.5,kr-shin-hanul-2
-Vogtle 3,United States,2013,2023,10.1,us-vogtle-3
-Barakah 4,United Arab Emirates,2015,2024,8.6,ae-barakah-4
-Fangchenggang 4,China,2016,2024,7.3,cn-fangchenggang-4
-Flamanville 3,France,2007,2024,17.1,fr-flamanville-3
-Kakrapar 4,India,2010,2024,13.2,in-kakrapar-4
-Shidaowan Guohe One 1,China,2019,2024,5.4,cn-shidaowan-guohe-one-1
-Vogtle 4,United States,2013,2024,10.3,us-vogtle-4
-Zhangzhou 1,China,2019,2024,5.1,cn-zhangzhou-1
-Kursk 2-1,Russia,2018,2025,7.7,ru-kursk-2-1
-Rajasthan 7,India,2011,2025,13.7,in-rajasthan-7
-Shidaowan Guohe One 2,China,2020,2025,5.4,cn-shidaowan-guohe-one-2
-Zhangzhou 2,China,2020,2025,5.2,cn-zhangzhou-2
-Changjiang 3,China,2021,2026,5.3,cn-changjiang-3
-Mochovce 4,Slovakia,1987,2026,39.7,sk-mochovce-4
-Rooppur 1,Bangladesh,2017,2026,9,bd-rooppur-1
-San'ao 1,China,2020,2026,5.2,cn-san-ao-1
-San'ao 2,China,2021,2026,5,cn-san-ao-2
-Taipingling 1,China,2019,2026,6.1,cn-taipingling-1
-Taipingling 2,China,2020,2026,5.7,cn-taipingling-2
-Tianwan 7,China,2021,2026,5.4,cn-tianwan-7
+Saeul 2,South Korea,2009,2019,9.67,kr-saeul-2
+Taishan 2,China,2010,2019,9.19,cn-taishan-2
+Yangjiang 6,China,2013,2019,5.51,cn-yangjiang-6
+Barakah 1,United Arab Emirates,2012,2020,8.08,ae-barakah-1
+Fuqing 5,China,2015,2020,5.56,cn-fuqing-5
+Leningrad 2-2,Russia,2010,2020,10.52,ru-leningrad-2-2
+Ostrovets 1,Belarus,2013,2020,6.99,by-ostrovets-1
+Tianwan 5,China,2015,2020,4.62,cn-tianwan-5
+Barakah 2,United Arab Emirates,2013,2021,8.42,ae-barakah-2
+Hongyanhe 5,China,2015,2021,6.24,cn-hongyanhe-5
+Kakrapar 3,India,2010,2021,10.14,in-kakrapar-3
+Karachi 2,Pakistan,2015,2021,5.58,pk-karachi-2
+Shidaowan HTR-PM,China,2012,2021,9.01,cn-shidaowan-htr-pm
+Tianwan 6,China,2016,2021,4.67,cn-tianwan-6
+Barakah 3,United Arab Emirates,2014,2022,8.04,ae-barakah-3
+Fuqing 6,China,2015,2022,6.03,cn-fuqing-6
+Hongyanhe 6,China,2015,2022,6.77,cn-hongyanhe-6
+Karachi 3,Pakistan,2016,2022,5.76,pk-karachi-3
+Olkiluoto 3,Finland,2005,2022,16.58,fi-olkiluoto-3
+Shin Hanul 1,South Korea,2012,2022,9.91,kr-shin-hanul-1
+Fangchenggang 3,China,2015,2023,7.05,cn-fangchenggang-3
+Mochovce 3,Slovakia,1987,2023,36.01,sk-mochovce-3
+Ostrovets 2,Belarus,2014,2023,9.04,by-ostrovets-2
+Shin Hanul 2,South Korea,2013,2023,10.51,kr-shin-hanul-2
+Vogtle 3,United States,2013,2023,10.08,us-vogtle-3
+Barakah 4,United Arab Emirates,2015,2024,8.65,ae-barakah-4
+Fangchenggang 4,China,2016,2024,7.29,cn-fangchenggang-4
+Flamanville 3,France,2007,2024,17.05,fr-flamanville-3
+Kakrapar 4,India,2010,2024,13.25,in-kakrapar-4
+Shidaowan Guohe One 1,China,2019,2024,5.37,cn-shidaowan-guohe-one-1
+Vogtle 4,United States,2013,2024,10.29,us-vogtle-4
+Zhangzhou 1,China,2019,2024,5.12,cn-zhangzhou-1
+Kursk 2-1,Russia,2018,2025,7.68,ru-kursk-2-1
+Rajasthan 7,India,2011,2025,13.66,in-rajasthan-7
+Shidaowan Guohe One 2,China,2020,2025,5.36,cn-shidaowan-guohe-one-2
+Zhangzhou 2,China,2020,2025,5.22,cn-zhangzhou-2
+Changjiang 3,China,2021,2026,5.34,cn-changjiang-3
+Mochovce 4,Slovakia,1987,2026,39.72,sk-mochovce-4
+Rooppur 1,Bangladesh,2017,2026,8.96,bd-rooppur-1
+San'ao 1,China,2020,2026,5.19,cn-san-ao-1
+San'ao 2,China,2021,2026,4.95,cn-san-ao-2
+Taipingling 1,China,2019,2026,6.14,cn-taipingling-1
+Taipingling 2,China,2020,2026,5.72,cn-taipingling-2
+Tianwan 7,China,2021,2026,5.39,cn-tianwan-7

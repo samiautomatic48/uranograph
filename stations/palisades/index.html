@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -102,8 +103,8 @@
   </ul>
   <section class="doc__sec">
     <h2>Uranium it would need each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 123" role="img" aria-label="A person beside a cube 1.9 metres on a side"><g class="man"><circle cx="34" cy="38" r="6"/><path d="M27 47h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube cube--later"><path class="f1" d="M74 105v-81.1h81.1v81.1z"/><path class="f2" d="M74 23.9l27.6 -19.5h81.1l-27.6 19.5z"/><path class="f3" d="M155.1 105l27.6 -19.5v-81.1l-27.6 19.5z"/></g><path class="gl" d="M0 105.5H260"/><text x="114.5" y="119">1.9 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 360,000<small>lb U₃O₈</small></p><p class="st-mid">137 tonnes of uranium (tU)</p><p class="st-if">Once it is running.</p><ul><li><a href="../../mines/cigar-lake/">Cigar Lake</a>, the largest mine, makes that much in about 7 days at its 2025 pace.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 128" role="img" aria-label="A person beside a cube 2.0 metres on a side"><g class="man"><circle cx="34" cy="43" r="6"/><path d="M27 52h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube cube--later"><path class="f1" d="M74 110v-85h85v85z"/><path class="f2" d="M74 25l28.9 -20.4h85l-28.9 20.4z"/><path class="f3" d="M159 110l28.9 -20.4v-85l-28.9 20.4z"/></g><path class="gl" d="M0 110.5H260"/><text x="116.5" y="124">2.0 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 410,000<small>lb U₃O₈</small></p><p class="st-mid">158 tonnes of uranium (tU)</p><p class="st-if">Once it is running.</p><ul><li><a href="../../mines/cigar-lake/">Cigar Lake</a>, the largest mine, makes that much in about 8 days at its 2025 pace.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -115,9 +116,9 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Palisades">
 <table class="data">
 <caption>Reactors at Palisades</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Palisades</th><td class="l">Closed 2022, restart planned</td><td class="l w">Pressurized water, Combustion Engineering, 2 loops</td><td>805</td><td>Mar 1967</td><td>Dec 1971, again about 2027</td><td>137</td></tr>
+<tr><th scope="row" class="w">Palisades</th><td class="l">Closed 2022, restart planned</td><td class="l w">Pressurized water, Combustion Engineering, 2 loops</td><td>805</td><td>Mar 1967</td><td>Dec 1971, again about 2027</td><td>158</td></tr>
 </tbody>
 </table>
 </div>

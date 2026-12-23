@@ -43,6 +43,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -68,15 +69,15 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
+      <a href="../play/" aria-current="page">Play</a>
       <a href="../countries/">Countries</a>
       <a href="../reactors/">Reactors</a>
       <a href="../mines/">Mines</a>
       <a href="../balance/">Balance</a>
       <a href="../price/">Price</a>
-      <a href="../play/" aria-current="page">Play</a>
       <a href="../calculator/">Calculator</a>
       <a href="../">Atlas</a>
   </nav>
@@ -87,17 +88,17 @@
     <p class="doc__go"><a class="btn" href="../#atlas">Explore the full atlas</a></p>
   </header>
   <section class="plate play" aria-label="The puzzle">
-    <div class="play__globe"><canvas id="pg" tabindex="0" role="application" aria-label="Globe. Tap to place your pin. With a keyboard, use the arrow keys to move the pin and Enter to guess."></canvas>
+    <div class="play__globe"><canvas id="pg" tabindex="0" role="application" aria-label="Globe. Arrow keys move your pin, Shift moves it faster, Enter guesses."></canvas>
       <div class="play__zoom"><button class="btn" type="button" id="zin" aria-label="Zoom in">+</button><button class="btn" type="button" id="zout" aria-label="Zoom out">−</button></div></div>
     <div class="play__side">
       <p class="label"><span id="p-no">Today</span> <span id="left"></span></p>
-      <ol class="play__clues" id="clues"><li>A new place every day. One clue to start, another after each miss.</li></ol>
+      <ol class="play__clues" id="clues"><li>A new place every day. One clue to start, another after each miss.<noscript> This page needs JavaScript.</noscript></li></ol>
       <ol class="play__tries" id="tries"></ol>
       <button class="btn play__go" type="button" id="go" disabled>Tap the globe</button>
       <p class="vh" id="say" role="status" aria-live="polite"></p>
-      <div class="play__result" id="result" hidden>
+      <div class="play__result" id="result" tabindex="-1" role="group" aria-labelledby="r-head r-name" hidden>
         <p class="play__head" id="r-head"></p><p class="play__name" id="r-name"></p><p id="r-fact"></p>
-        <p class="play__acts"><button class="btn" type="button" id="share">Share</button> <button class="btn" type="button" id="again">Play another</button> <a class="btn" id="r-link" href="../">More</a></p>
+        <p class="play__acts"><button class="btn play__share" type="button" id="share">Share</button> <a class="btn play__next" href="higher/">Next: Which is more?</a> <button class="btn" type="button" id="again">Play another</button></p>
         <p class="label" id="r-stats"></p>
       </div>
     </div>

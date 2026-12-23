@@ -12,7 +12,7 @@
   function changes() {
     const c = U.data.changes, block = U.$('#changes-block'), host = U.$('#changes-list');
     if (!c || !c.items || !c.items.length || !block) return;
-    c.items.slice(0, 8).forEach((x) => {
+    c.items.slice(0, U.phone() ? 5 : 8).forEach((x) => {
       const line = U.el('span', { text: x.text });
       if (x.url) line.append(' ', U.el('a', Object.assign({ href: x.url, text: x.source || 'Details' }, /^https?:/i.test(x.url) ? { target: '_blank', rel: 'noopener' } : {})));
       host.appendChild(U.el('li', null, U.el('span', { class: 'changes__k', 'data-side': x.side, text: x.k }), line));
@@ -48,9 +48,9 @@
     if (!list) return;
     if (!all.length) { list.appendChild(U.el('p', { class: 'empty', text: 'No news items in this issue yet.' })); U.$('#news-more').hidden = true; return; }
     const hasTop = all.filter((n) => n.importance >= 4).length >= 4;
-    const st = { cat: hasTop ? 'top' : 'all', n: 12 };
+    const first = U.phone() ? 5 : 8, st = { cat: hasTop ? 'top' : 'all', n: first };
     const cats = (hasTop ? ['top'] : []).concat(['all'], Object.keys(CAT).filter((k) => all.some((n) => n.category === k)));
-    U.$('#news-controls').appendChild(U.seg('Show', cats.map((k) => ({ v: k, t: k === 'all' ? 'All ' + all.length : k === 'top' ? 'Biggest' : CAT[k].t })), st.cat, (v) => { st.cat = v; st.n = 12; draw(); }));
+    U.$('#news-controls').appendChild(U.seg('Show', cats.map((k) => ({ v: k, t: k === 'all' ? 'All ' + all.length : k === 'top' ? 'Biggest' : CAT[k].t })), st.cat, (v) => { st.cat = v; st.n = first; draw(); }));
     const more = U.$('#news-more');
     more.addEventListener('click', () => { st.n += 12; draw(); });
     const entCache = new Map();
@@ -85,20 +85,28 @@
     draw();
   }
 
+  // What a filing says, in a line: our summary, else its title without the form code. Null when that only names the form.
+  function says(f) {
+    if (f.summary) return f.summary;
+    const t = String(f.title || '').replace(/^[A-Z0-9-]+(\/A)?:\s*/, '');
+    if (!t || /^((annual|quarterly) report|report of foreign|(amended |automatic shelf |shelf )?registration statement|10-[KQ]|notice of)/i.test(t) || String(f.items || '').includes(t.split(';')[0])) return null;
+    return t.charAt(0).toUpperCase() + t.slice(1);
+  }
+
   function filings() {
-    const list = U.$('#filings-list'), all = (U.data.filings || []).slice().sort((a, b) => (a.date < b.date ? 1 : -1));
+    const list = U.$('#filings-list'), all = (U.data.filings || []).filter(says).sort((a, b) => (a.date < b.date ? 1 : -1));
     if (!list) return;
     if (!all.length) { list.appendChild(U.el('p', { class: 'empty', text: 'No filings in this issue yet.' })); U.$('#filings-more').hidden = true; return; }
-    const st = { co: 'all', form: 'all', n: 14 };
+    const first = U.phone() ? 4 : 10, st = { co: 'all', form: 'all', n: first };
     const cos = Array.from(new Set(all.map((f) => f.company))).sort();
     const sel = U.el('select', { class: 'select', id: 'filings-company', 'aria-label': 'Company' }, U.el('option', { value: 'all', text: 'All companies' }), cos.map((c) => U.el('option', { value: c, text: c })));
-    sel.addEventListener('change', () => { st.co = sel.value; st.n = 14; draw(); });
+    sel.addEventListener('change', () => { st.co = sel.value; st.n = first; draw(); });
     const group = (f) => { const k = String(f.form || '').toUpperCase(); return /^10-K|^40-F|^20-F/.test(k) ? 'annual' : /^10-Q/.test(k) ? 'quarterly' : /^8-K|^6-K/.test(k) ? 'current' : 'other'; };
     const present = new Set(all.map(group));
     const formOpts = [{ v: 'all', t: 'All' }, { v: 'annual', t: 'Annual' }, { v: 'quarterly', t: 'Quarterly' }, { v: 'current', t: 'Current' }, { v: 'other', t: 'Other' }].filter((o) => o.v === 'all' || present.has(o.v));
     const ctl = U.$('#filings-controls');
     ctl.appendChild(U.el('div', { class: 'control' }, sel));
-    ctl.appendChild(U.seg('Form', formOpts, st.form, (v) => { st.form = v; st.n = 14; draw(); }));
+    ctl.appendChild(U.seg('Form', formOpts, st.form, (v) => { st.form = v; st.n = first; draw(); }));
     const chip = (f) => { const k = String(f.form || ''); if (k && k.length <= 8) return k; const v = String(f.venue || ''); return /ASX/i.test(v) ? 'ASX' : /LSE|RNS/i.test(v) ? 'RNS' : /SEDAR/i.test(v) ? 'SEDAR+' : /HKEX/i.test(v) ? 'HKEX' : /AIX|KASE/i.test(v) ? 'AIX' : 'Update'; };
     const more = U.$('#filings-more');
     more.addEventListener('click', () => { st.n += 14; draw(); });
@@ -112,7 +120,7 @@
           U.el('time', { class: 'news__date', datetime: f.date, text: U.day(f.date), style: { paddingTop: '0' } }),
           U.el('span', { class: 'filing__form', title: f.form || null, text: chip(f) }),
           url ? U.el('a', { href: url, target: '_blank', rel: 'noopener noreferrer', text: name }) : U.el('span', { text: name }),
-          U.el('div', { class: 'filing__d', text: [f.title && f.summary ? f.title.replace(/^[A-Z0-9-]+(\/A)?:\s*/, '') + '.' : null, f.summary || f.title || f.items || ''].filter(Boolean).join(' ') })));
+          U.el('div', { class: 'filing__d', text: says(f) })));
       });
       more.hidden = rows.length <= st.n;
       if (!rows.length) list.appendChild(U.el('p', { class: 'empty', text: 'No filings match.' }));

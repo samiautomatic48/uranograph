@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -98,8 +99,8 @@
   </div>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 272 192" role="img" aria-label="A person beside a cube 3.3 metres on a side"><g class="man"><circle cx="34" cy="107" r="6"/><path d="M27 116h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 174v-136.8h136.8v136.8z"/><path class="f2" d="M74 37.2l46.5 -32.8h136.8l-46.5 32.8z"/><path class="f3" d="M210.8 174l46.5 -32.8v-136.8l-46.5 32.8z"/></g><path class="gl" d="M0 174.5H272"/><text x="142.4" y="188">3.3 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 1.7<small>million lb U₃O₈</small></p><p class="st-mid">658 tonnes of uranium (tU)</p><ul><li>About 1.0% of what the world’s running reactors need.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 289 208" role="img" aria-label="A person beside a cube 3.6 metres on a side"><g class="man"><circle cx="34" cy="123" r="6"/><path d="M27 132h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 190v-149.6h149.6v149.6z"/><path class="f2" d="M74 40.4l50.9 -35.9h149.6l-50.9 35.9z"/><path class="f3" d="M223.6 190l50.9 -35.9v-149.6l-50.9 35.9z"/></g><path class="gl" d="M0 190.5H289"/><text x="148.8" y="204">3.6 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 2.2<small>million lb U₃O₈</small></p><p class="st-mid">862 tonnes of uranium (tU)</p><ul><li>About 1.3% of what the world’s running reactors need.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -111,12 +112,12 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Rostov">
 <table class="data">
 <caption>Reactors at Rostov</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Rostov 1</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-320</td><td>989</td><td>Sep 1981</td><td>Mar 2001</td><td>168</td></tr>
-<tr><th scope="row" class="w">Rostov 2</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-320</td><td>950</td><td>May 1983</td><td>Mar 2010</td><td>162</td></tr>
-<tr><th scope="row" class="w">Rostov 3</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-320</td><td>950</td><td>Sep 2009</td><td>Dec 2014</td><td>162</td></tr>
-<tr><th scope="row" class="w">Rostov 4</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-320</td><td>979</td><td>Jun 2010</td><td>Feb 2018</td><td>167</td></tr>
+<tr><th scope="row" class="w">Rostov 1</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-320</td><td>989</td><td>Sep 1981</td><td>Mar 2001</td><td>220</td></tr>
+<tr><th scope="row" class="w">Rostov 2</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-320</td><td>950</td><td>May 1983</td><td>Mar 2010</td><td>212</td></tr>
+<tr><th scope="row" class="w">Rostov 3</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-320</td><td>950</td><td>Sep 2009</td><td>Dec 2014</td><td>212</td></tr>
+<tr><th scope="row" class="w">Rostov 4</th><td class="l">Running</td><td class="l w">Pressurized water, VVER V-320</td><td>979</td><td>Jun 2010</td><td>Feb 2018</td><td>218</td></tr>
 </tbody>
 </table>
 </div>

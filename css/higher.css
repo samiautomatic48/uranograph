@@ -59,11 +59,12 @@
 /* above the two tap areas, so a tap where the button was, or will be, is never taken as an answer */
 .hl__foot { position: relative; z-index: 3; display: grid; gap: var(--s2); justify-items: center; align-content: start; text-align: center; padding-top: 6px; }
 .hl .hl__say { font-size: 1.0625rem; line-height: 1.25; min-height: 2.5em; font-weight: 560; text-wrap: balance; color: var(--plate-ink-2); } .hl__say b { font-weight: 640; color: var(--c); }
-.hl__acts { display: flex; gap: var(--s2); width: 100%; max-width: 460px; min-height: 52px; }
+.hl__acts { display: flex; flex-wrap: wrap; gap: var(--s2); width: 100%; max-width: 460px; min-height: 52px; }
 .hl .hl__acts .btn { min-height: 52px; font-size: 13px; padding-inline: 18px; background: transparent; border-color: var(--plate-ink-3); color: var(--plate-ink); } .hl .btn[hidden] { display: none; }
 .hl .hl__acts .hl__next { flex: 1; background: var(--plate-ink); border-color: var(--plate-ink); color: var(--plate); }
+.hl .hl__acts #hl-share { background: var(--glow-supply); border-color: var(--glow-supply); color: #121610; } .hl .hl__acts .hl__more { flex: 1 1 100%; padding-inline: 8px; }
 .hl .btn:focus-visible { outline-color: var(--glow-supply); }
-.hl__opts { display: flex; justify-content: flex-end; margin-top: var(--s2); } .hl__opts .btn { min-height: 44px; } .hl__opts .btn[hidden] { display: none; }
+.hl__opts { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s2); } .hl__opts .btn { min-height: 44px; } .hl__opts .btn[hidden] { display: none; } #hl-sound { margin-left: auto; }
 
 /* line art, on the plate in both themes */
 .hl svg .l1, .hl svg .l2, .hl svg .l3 { fill: none; stroke: var(--plate-ink); stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.6; } .hl svg .l2 { stroke-width: 1; } .hl svg .l3 { stroke-width: 0.7; stroke: var(--plate-ink-3); }

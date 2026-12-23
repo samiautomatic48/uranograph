@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -104,8 +105,8 @@
   </ul>
   <section class="doc__sec">
     <h2>Uranium it needs each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 100" role="img" aria-label="A person beside a cube 1.1 metres on a side"><g class="man"><circle cx="34" cy="15" r="6"/><path d="M27 24h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 82v-47.8h47.8v47.8z"/><path class="f2" d="M74 34.2l16.3 -11.5h47.8l-16.3 11.5z"/><path class="f3" d="M121.8 82l16.3 -11.5v-47.8l-16.3 11.5z"/></g><path class="gl" d="M0 82.5H260"/><text x="97.9" y="96">1.1 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 73,000<small>lb U₃O₈</small></p><p class="st-mid">28 tonnes of uranium (tU)</p><ul><li>Under 0.1% of what the world’s running reactors need.</li><li>PFBR is a fast reactor. It will run mainly on recycled plutonium and leftover uranium, so it will need little newly mined uranium.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ. Fast reactor fuel: <a href="https://world-nuclear.org/information-library/current-and-future-generation/fast-neutron-reactors" rel="noopener">World Nuclear Association</a>.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 260 100" role="img" aria-label="A person beside a cube 1.2 metres on a side"><g class="man"><circle cx="34" cy="15" r="6"/><path d="M27 24h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube"><path class="f1" d="M74 82v-49.5h49.5v49.5z"/><path class="f2" d="M74 32.5l16.8 -11.9h49.5l-16.8 11.9z"/><path class="f3" d="M123.5 82l16.8 -11.9v-49.5l-16.8 11.9z"/></g><path class="gl" d="M0 82.5H260"/><text x="98.8" y="96">1.2 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 81,000<small>lb U₃O₈</small></p><p class="st-mid">31 tonnes of uranium (tU)</p><ul><li>Under 0.1% of what the world’s running reactors need.</li><li>PFBR is a fast reactor. It will run mainly on recycled plutonium and leftover uranium, so it will need little newly mined uranium.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need. Fast reactor fuel: <a href="https://world-nuclear.org/information-library/current-and-future-generation/fast-neutron-reactors" rel="noopener">World Nuclear Association</a>.</p>
   </section>
   <section class="doc__sec">
     <h2>Years to build</h2>
@@ -117,10 +118,10 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Kalpakkam">
 <table class="data">
 <caption>Reactors at Kalpakkam</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
-<tr><th scope="row" class="w">Madras 1</th><td class="l">Idle since 2018</td><td class="l w">Heavy water</td><td>205</td><td>Jan 1971</td><td>Jul 1983</td><td>28</td></tr>
-<tr><th scope="row" class="w">Madras 2</th><td class="l">Running</td><td class="l w">Heavy water</td><td>205</td><td>Oct 1972</td><td>Sep 1985</td><td>28</td></tr>
+<tr><th scope="row" class="w">Madras 1</th><td class="l">Idle since 2018</td><td class="l w">Heavy water</td><td>205</td><td>Jan 1971</td><td>Jul 1983</td><td>31</td></tr>
+<tr><th scope="row" class="w">Madras 2</th><td class="l">Running</td><td class="l w">Heavy water</td><td>205</td><td>Oct 1972</td><td>Sep 1985</td><td>31</td></tr>
 <tr><th scope="row" class="w">PFBR</th><td class="l">Being built</td><td class="l w">Fast</td><td>470</td><td>Oct 2004</td><td>due 2027</td><td>–</td></tr>
 <tr><th scope="row" class="w">Kalpakkam FBR 1</th><td class="l">Planned</td><td class="l w">Fast</td><td>~470</td><td>–</td><td>–</td><td>–</td></tr>
 <tr><th scope="row" class="w">Kalpakkam FBR 2</th><td class="l">Planned</td><td class="l w">Fast</td><td>~470</td><td>–</td><td>–</td><td>–</td></tr>

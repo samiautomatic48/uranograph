@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -103,8 +104,8 @@
   </ul>
   <section class="doc__sec">
     <h2>Uranium it would need each year</h2>
-    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 288 207" role="img" aria-label="A person beside a cube 3.5 metres on a side"><g class="man"><circle cx="34" cy="122" r="6"/><path d="M27 131h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube cube--later"><path class="f1" d="M74 189v-148.9h148.9v148.9z"/><path class="f2" d="M74 40.1l50.6 -35.7h148.9l-50.6 35.7z"/><path class="f3" d="M222.9 189l50.6 -35.7v-148.9l-50.6 35.7z"/></g><path class="gl" d="M0 189.5H288"/><text x="148.5" y="203">3.5 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 2.2<small>million lb U₃O₈</small></p><p class="st-mid">849 tonnes of uranium (tU)</p><p class="st-if">For the five that are not fast reactors, once running.</p><ul><li><a href="../../mines/cigar-lake/">Cigar Lake</a>, the largest mine, makes that much in about 42 days at its 2025 pace.</li><li>Xiapu 1 and 2 are fast reactors. Their fuel is unlike that of other types, so they are left out of this estimate.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ. Fast reactor fuel: <a href="https://world-nuclear.org/information-library/current-and-future-generation/fast-neutron-reactors" rel="noopener">World Nuclear Association</a>.</p>
+    <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 287 207" role="img" aria-label="A person beside a cube 3.5 metres on a side"><g class="man"><circle cx="34" cy="122" r="6"/><path d="M27 131h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube cube--later"><path class="f1" d="M74 189v-148.5h148.5v148.5z"/><path class="f2" d="M74 40.5l50.5 -35.6h148.5l-50.5 35.6z"/><path class="f3" d="M222.5 189l50.5 -35.6v-148.5l-50.5 35.6z"/></g><path class="gl" d="M0 189.5H287"/><text x="148.2" y="203">3.5 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 2.2<small>million lb U₃O₈</small></p><p class="st-mid">842 tonnes of uranium (tU)</p><p class="st-if">For the five that are not fast reactors, once running.</p><ul><li><a href="../../mines/cigar-lake/">Cigar Lake</a>, the largest mine, makes that much in about 42 days at its 2025 pace.</li><li>Xiapu 1 and 2 are fast reactors. Their fuel is unlike that of other types, so they are left out of this estimate.</li></ul></div></div>
+    <p class="note">The cube is one year of it as solid metal. An estimate, scaled to the country’s published need. Fast reactor fuel: <a href="https://world-nuclear.org/information-library/current-and-future-generation/fast-neutron-reactors" rel="noopener">World Nuclear Association</a>.</p>
   </section>
   <section class="doc__sec">
     <h2>Years in construction</h2>
@@ -116,15 +117,15 @@
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Xiapu">
 <table class="data">
 <caption>Reactors at Xiapu</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
 <tr><th scope="row" class="w">Xiapu 1</th><td class="l">Being built</td><td class="l w">Fast, CFR600</td><td>642</td><td>Dec 2017</td><td>due 2026</td><td>–</td></tr>
 <tr><th scope="row" class="w">Xiapu 2</th><td class="l">Being built</td><td class="l w">Fast, CFR600</td><td>642</td><td>Dec 2020</td><td>due 2027</td><td>–</td></tr>
-<tr><th scope="row" class="w">Huaneng Xiapu 3</th><td class="l">Planned</td><td class="l w">Pressurized water, Hualong One (HPR1000)</td><td>1,116</td><td>–</td><td>due about 2032</td><td>190</td></tr>
-<tr><th scope="row" class="w">Huaneng Xiapu 4</th><td class="l">Planned</td><td class="l w">Pressurized water, Hualong One (HPR1000)</td><td>1,116</td><td>–</td><td>due about 2032</td><td>190</td></tr>
-<tr><th scope="row" class="w">Huaneng Xiapu 5</th><td class="l">Planned</td><td class="l w">Pressurized water, Hualong One (HPR1000)</td><td>1,116</td><td>–</td><td>–</td><td>190</td></tr>
-<tr><th scope="row" class="w">Huaneng Xiapu 6</th><td class="l">Planned</td><td class="l w">Pressurized water, Hualong One (HPR1000)</td><td>1,116</td><td>–</td><td>–</td><td>190</td></tr>
-<tr><th scope="row" class="w">Xiapu HTR</th><td class="l">Planned</td><td class="l w">High-temperature gas, HTR-PM600</td><td>600</td><td>–</td><td>–</td><td>90</td></tr>
+<tr><th scope="row" class="w">Huaneng Xiapu 3</th><td class="l">Planned</td><td class="l w">Pressurized water, Hualong One (HPR1000)</td><td>1,116</td><td>–</td><td>due about 2032</td><td>188</td></tr>
+<tr><th scope="row" class="w">Huaneng Xiapu 4</th><td class="l">Planned</td><td class="l w">Pressurized water, Hualong One (HPR1000)</td><td>1,116</td><td>–</td><td>due about 2032</td><td>188</td></tr>
+<tr><th scope="row" class="w">Huaneng Xiapu 5</th><td class="l">Planned</td><td class="l w">Pressurized water, Hualong One (HPR1000)</td><td>1,116</td><td>–</td><td>–</td><td>188</td></tr>
+<tr><th scope="row" class="w">Huaneng Xiapu 6</th><td class="l">Planned</td><td class="l w">Pressurized water, Hualong One (HPR1000)</td><td>1,116</td><td>–</td><td>–</td><td>188</td></tr>
+<tr><th scope="row" class="w">Xiapu HTR</th><td class="l">Planned</td><td class="l w">High-temperature gas, HTR-PM600</td><td>600</td><td>–</td><td>–</td><td>89</td></tr>
 </tbody>
 </table>
 </div>

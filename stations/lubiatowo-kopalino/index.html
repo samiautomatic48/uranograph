@@ -44,6 +44,7 @@
 <script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header class="mast">
   <div class="wrap mast__row">
@@ -69,11 +70,11 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <article class="wrap doc">
   <nav class="subnav" aria-label="Data pages">
-      <a href="../../countries/">Countries</a>
       <a href="../../reactors/" aria-current="page">Reactors</a>
+      <a href="../../countries/">Countries</a>
       <a href="../../mines/">Mines</a>
       <a href="../../balance/">Balance</a>
       <a href="../../price/">Price</a>
@@ -102,14 +103,14 @@
   <section class="doc__sec">
     <h2>Uranium it would need each year</h2>
     <div class="st-u"><div class="st-u__pic"><svg class="st-cube" viewBox="0 0 263 184" role="img" aria-label="A person beside a cube 3.1 metres on a side"><g class="man"><circle cx="34" cy="99" r="6"/><path d="M27 108h14l3 27h-5l-1 31h-3l-1-27l-1 27h-3l-1-31h-5z"/></g><g class="cube cube--later"><path class="f1" d="M74 166v-130.4h130.4v130.4z"/><path class="f2" d="M74 35.6l44.3 -31.3h130.4l-44.3 31.3z"/><path class="f3" d="M204.4 166l44.3 -31.3v-130.4l-44.3 31.3z"/></g><path class="gl" d="M0 166.5H263"/><text x="139.2" y="180">3.1 m</text></svg></div><div class="st-u__say"><p class="st-big"><span>About</span> 1.5<small>million lb U₃O₈</small></p><p class="st-mid">570 tonnes of uranium (tU)</p><p class="st-if">Once all three are running.</p><ul><li><a href="../../mines/cigar-lake/">Cigar Lake</a>, the largest mine, makes that much in about 28 days at its 2025 pace.</li></ul></div></div>
-    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type; country pages are scaled to published national need, so they can differ.</p>
+    <p class="note">The cube is one year of it as solid metal. An estimate from each reactor’s size and type.</p>
   </section>
   <section class="doc__sec">
     <h2>Every reactor</h2>
 <div class="tablewrap" tabindex="0" role="region" aria-label="Reactors at Lubiatowo-Kopalino">
 <table class="data">
 <caption>Reactors at Lubiatowo-Kopalino</caption>
-<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net MW</th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, tU / yr</th></tr></thead>
+<thead><tr><th scope="col" class="w">Unit</th><th scope="col" class="l">Status</th><th scope="col" class="l w">Type</th><th scope="col">Net <span class="u-case">MW</span></th><th scope="col">Construction start</th><th scope="col">On the grid</th><th scope="col">Uranium, <span class="u-case">tU</span>&nbsp;/&nbsp;yr</th></tr></thead>
 <tbody>
 <tr><th scope="row" class="w">Lubiatowo-Kopalino 1</th><td class="l">Planned</td><td class="l w">Pressurized water, AP1000</td><td>1,117</td><td>–</td><td>due 2036</td><td>190</td></tr>
 <tr><th scope="row" class="w">Lubiatowo-Kopalino 2</th><td class="l">Planned</td><td class="l w">Pressurized water, AP1000</td><td>1,117</td><td>–</td><td>due 2037</td><td>190</td></tr>
