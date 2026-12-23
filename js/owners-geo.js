@@ -110,7 +110,7 @@
     return safe;
   }
   function wrap(name, k) {
-    const w = name.split(/ |(?<=-)/); if (k > w.length) return null; if (k === 1) return [name];
+    const w = name.replace(/-(?=[^ ])/g, '- ').split(' '); if (k > w.length) return null; if (k === 1) return [name];
     let best = null; const go = (from, left, acc) => { if (left === 1) { const l = acc.concat([w.slice(from).join(' ').replace(/- /g, '-')]), m = Math.max(...l.map((x) => width(x))); if (!best || m < best.m) best = { l, m }; return; } for (let i = from + 1; i <= w.length - left + 1; i++) go(i, left - 1, acc.concat([w.slice(from, i).join(' ').replace(/- /g, '-')])); };
     go(0, k, []); return best.l;
   }
