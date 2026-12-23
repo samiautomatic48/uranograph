@@ -46,9 +46,12 @@
   U.load().then(() => {
     safe('model', () => U.model.prepare());
     safe('masthead', masthead);
-    ['globe', 'split', 'balance', 'fleet', 'mines', 'price', 'market', 'scale', 'wire', 'sources'].forEach((k) => {
+    ['globe', 'split', 'balance', 'fleet', 'mines', 'price', 'market', 'scale', 'wire', 'sources', 'share'].forEach((k) => {
       if (U[k] && U[k].init) safe(k, () => U[k].init());
     });
+    // links such as /#at-cigar-lake turn the globe to that mine and open its card
+    const at = /^#at-([a-z0-9-]+)$/.exec(location.hash);
+    if (at) { const m = (U.data.mines || []).find((x) => x.id === at[1]); if (m && U.globe && U.globe.focus) safe('focus', () => { window.scrollTo(0, 0); U.globe.focus(m); }); }
     document.documentElement.setAttribute('data-ready', '1');
   });
 })();

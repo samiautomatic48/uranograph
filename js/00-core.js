@@ -237,7 +237,7 @@
   U.axisNum = (v) => { const a = Math.abs(v); return a >= 10000 ? NF[0].format(v / 1000) + 'K' : NF[0].format(v); };
 
   /* ---------- data ---------- */
-  const FILES = ['meta', 'reactors', 'mines', 'country_requirements', 'production_by_country', 'secondary_supply', 'prices', 'events', 'outlook', 'funds', 'contracting', 'mining_costs', 'news', 'filings', 'companies', 'scale', 'facts', 'sources', 'world'];
+  const FILES = ['meta', 'reactors', 'mines', 'country_requirements', 'production_by_country', 'secondary_supply', 'prices', 'events', 'outlook', 'funds', 'contracting', 'mining_costs', 'news', 'filings', 'changes', 'companies', 'scale', 'facts', 'sources', 'world'];
   U.data = {};
   // meta.json is always revalidated; its build stamp then versions every other data file, so a monthly
   // rebuild reaches returning visitors without a hard refresh

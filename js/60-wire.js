@@ -6,7 +6,19 @@
   const CAT = { supply: { t: 'Supply', c: '--supply' }, demand: { t: 'Demand', c: '--demand' }, policy: { t: 'Policy', c: '--ink-3' }, 'fuel-cycle': { t: 'Fuel cycle', c: '--market' }, price: { t: 'Price', c: '--market' }, corporate: { t: 'Corporate', c: '--ink-3' } };
   const safeUrl = (u) => (/^https?:\/\//i.test(String(u || '')) ? u : null);
 
-  function init() { news(); filings(); companies(); }
+  function init() { changes(); news(); filings(); companies(); }
+
+  /* What moved in the data since the last issue (written by scripts/build-changes.mjs). The news is listed below it. */
+  function changes() {
+    const c = U.data.changes, block = U.$('#changes-block'), host = U.$('#changes-list');
+    if (!c || !c.items || !c.items.length || !block) return;
+    c.items.slice(0, 8).forEach((x) => {
+      const line = U.el('span', { text: x.text });
+      if (x.url) line.append(' ', U.el('a', Object.assign({ href: x.url, text: x.source || 'Details' }, /^https?:/i.test(x.url) ? { target: '_blank', rel: 'noopener' } : {})));
+      host.appendChild(U.el('li', null, U.el('span', { class: 'changes__k', 'data-side': x.side, text: x.k }), line));
+    });
+    block.hidden = false;
+  }
 
   function companies() {
     const all = U.data.companies, block = U.$('#companies-block'), host = U.$('#companies-table');

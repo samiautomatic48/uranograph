@@ -14,7 +14,8 @@ This site reports public data. Each file under `data/` carries its sources in th
 - `data/mines.json`, `data/companies.json`, `data/filings.json`: compiled from company reports and regulatory filings.
 - `data/news.json`: headlines belong to their publishers and link to the original. The one-line summaries are this
   site's own.
-- `data/world.json`: Natural Earth land outlines.
+- `data/world.json` and `data/borders.json`: Natural Earth outlines, public domain (borders packaged by world-atlas).
+- `data/puzzle.json`: the daily puzzle, written from the reactor and mine files, so the ODbL applies to its reactor part.
 - Drawings in `js/05-art.js` and `img/art/`: original work made for this site.
 
 Nothing here is investment advice.

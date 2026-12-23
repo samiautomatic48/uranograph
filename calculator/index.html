@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Uranium calculator: reactor fuel, enrichment and units · Uranograph</title>
+<meta name="description" content="How much uranium a reactor needs, the cheapest enrichment tails, uranium for a home or a data center, and lb U3O8 to kgU conversion.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://uranograph.com/calculator/">
+<meta property="og:site_name" content="Uranograph">
+<meta property="og:title" content="Uranium calculator: reactor fuel, enrichment and units">
+<meta property="og:description" content="How much uranium a reactor needs, the cheapest enrichment tails, uranium for a home or a data center, and lb U3O8 to kgU conversion.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://uranograph.com/calculator/">
+<meta property="og:image" content="https://uranograph.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Uranium calculator: reactor fuel, enrichment and units">
+<meta name="twitter:description" content="How much uranium a reactor needs, the cheapest enrichment tails, uranium for a home or a data center, and lb U3O8 to kgU conversion.">
+<meta name="twitter:image" content="https://uranograph.com/og.jpg">
+<meta name="theme-color" content="#0B0E0A">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Dataset","name":"Uranium calculator: reactor fuel, enrichment and units, December 2026","description":"How much uranium a reactor needs, the cheapest enrichment tails, uranium for a home or a data center, and lb U3O8 to kgU conversion.","url":"https://uranograph.com/calculator/","isAccessibleForFree":true,"dateModified":"2026-12-22","creator":{"@type":"Organization","name":"Uranograph","url":"https://uranograph.com/"},"license":"https://uranograph.com/DATA-LICENSES.md","keywords":["uranium calculator","SWU calculator","enrichment calculator","U3O8 to U conversion","lb U3O8 to kgU","reactor fuel requirement"],"distribution":[{"@type":"DataDownload","name":"prices","description":"Uranium price series: IMF monthly average and EIA annual delivered price (USD per lb U3O8), the latest cited spot and long-term prices, and conversion and enrichment prices.","encodingFormat":"application/json","contentUrl":"https://uranograph.com/data/prices.json"},{"@type":"DataDownload","name":"facts","description":"Sourced facts about uranium and the fuel cycle.","encodingFormat":"application/json","contentUrl":"https://uranograph.com/data/facts.json"}],"isPartOf":{"@type":"WebSite","name":"Uranograph","url":"https://uranograph.com/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Uranograph","item":"https://uranograph.com/"},{"@type":"ListItem","position":2,"name":"Uranium calculators","item":"https://uranograph.com/calculator/"}]}]</script>
+<script>
+(function () {
+  var id = 'G-72NVJNHCDB', h = location.hostname;
+  if (h !== 'uranograph.com' && h !== 'www.uranograph.com') return;
+  if (navigator.globalPrivacyControl || navigator.doNotTrack === '1' || window.doNotTrack === '1') return;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag('js', new Date());
+  window.gtag('config', id);
+  var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+  document.head.appendChild(s);
+})();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230B0E0A'/%3E%3Cpath d='M9 7v11a7 7 0 0 0 14 0V7' fill='none' stroke='%23FFC21A' stroke-width='3.5' stroke-linecap='square'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Doto:wght@100..900&family=Martian+Mono:wdth,wght@75..112.5,100..800&family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap">
+<link rel="alternate" type="application/rss+xml" title="Uranograph, monthly changes" href="../feed.xml">
+<link rel="stylesheet" href="../css/app.css">
+<script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+</head>
+<body data-pellet-kwh="2199.17">
+
+<header class="mast">
+  <div class="wrap mast__row">
+    <a class="brand" href="../">
+      <span class="brand__mark">Uranograph</span>
+      <span class="brand__issue label">No. 02 · Dec 2026</span>
+    </a>
+    <nav class="nav" aria-label="Data pages">
+      <a href="../countries/">Countries</a>
+      <a href="../reactors/">Reactors</a>
+      <a href="../mines/">Mines</a>
+      <a href="../balance/">Balance</a>
+      <a href="../price/">Price</a>
+      <a href="../calculator/" aria-current="page">Calculator</a>
+      <a href="../play/">Play</a>
+      <a href="../">Atlas</a>
+    </nav>
+    <div class="mast__tools">
+      <button class="btn" type="button" id="theme-toggle" aria-label="Switch between light and dark">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+<article class="wrap doc">
+  <nav class="subnav" aria-label="Data pages">
+      <a href="../countries/">Countries</a>
+      <a href="../reactors/">Reactors</a>
+      <a href="../mines/">Mines</a>
+      <a href="../balance/">Balance</a>
+      <a href="../price/">Price</a>
+      <a href="../calculator/" aria-current="page">Calculator</a>
+      <a href="../play/">Play</a>
+      <a href="../">Atlas</a>
+  </nav>
+  <header class="doc__head">
+    <p class="label">No. 02 · Dec 2026 · as of 22 December 2026</p>
+    <h1>Uranium calculators</h1>
+    <p class="lede">Size a reactor’s fuel, trade uranium against enrichment, or convert pounds to tonnes. Every answer can be shared: the address keeps your numbers.</p>
+    <p class="doc__go"><a class="btn" href="../#facts">See the drawing of one reactor, one year</a></p>
+  </header>
+  <section class="doc__sec tool" id="reactor">
+    <h2>Fuel a reactor</h2>
+    <p class="doc__p">How much uranium a reactor needs in a year, from the mine to the fuel plant.</p>
+    <div class="tool__grid">
+      <form class="tool__in" onsubmit="return false"><div class="presets" role="group" aria-label="Reactor size"><button class="btn" type="button" data-preset='{"mwe":5,"product":19.75,"burnup":60}'>Microreactor, 5 MW</button><button class="btn" type="button" data-preset='{"mwe":77,"product":4.95,"burnup":45}'>Small, 77 MW</button><button class="btn" type="button" data-preset='{"mwe":1117,"product":4.5,"burnup":45}'>Large, 1,117 MW</button></div><div class="inp"><label for="mwe">Net power</label><input type="range" id="mwe-r" min="1" max="1700" step="1" value="1000" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="mwe" min="1" max="1700" step="1" value="1000" inputmode="decimal"><span>MW</span></span></div><div class="inp"><label for="cf">Time at full power</label><input type="range" id="cf-r" min="40" max="100" step="1" value="90" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="cf" min="40" max="100" step="1" value="90" inputmode="decimal"><span>%</span></span></div><div class="inp"><label for="product">Enrichment</label><input type="range" id="product-r" min="2" max="19.75" step="0.05" value="4.5" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="product" min="2" max="19.75" step="0.05" value="4.5" inputmode="decimal"><span>% U-235</span></span></div><div class="inp"><label for="burnup">Burnup</label><input type="range" id="burnup-r" min="25" max="120" step="1" value="45" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="burnup" min="25" max="120" step="1" value="45" inputmode="decimal"><span>GWd/t</span></span></div><div class="inp"><label for="tails">Tails left behind</label><input type="range" id="tails-r" min="0.05" max="0.4" step="0.01" value="0.22" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="tails" min="0.05" max="0.4" step="0.01" value="0.22" inputmode="decimal"><span>% U-235</span></span></div></form>
+      <div class="tool__out" aria-live="polite"><div class="stats stats--2"><div class="stat"><div class="stat__v"><span id="o-lb">0.50</span><small>Mlb U₃O₈</small></div><div class="stat__l">mined uranium a year</div></div><div class="stat"><div class="stat__v"><span id="o-tu">193</span><small>tU</small></div><div class="stat__l">the same, as uranium metal</div></div><div class="stat"><div class="stat__v"><span id="o-swu">162,389</span><small>SWU</small></div><div class="stat__l">enrichment work</div></div><div class="stat"><div class="stat__v"><span id="o-fuel">22.1</span><small>tU</small></div><div class="stat__l">fuel loaded</div></div></div>
+<p class="note" id="o-note">Makes 7.9 terawatt-hours. 89% of the uranium mined stays behind as tails.</p></div>
+    </div>
+
+  </section>
+  <section class="doc__sec tool" id="tails">
+    <h2>Pick the tails</h2>
+    <p class="doc__p">Enrichers can squeeze more from each pound of uranium by doing more work. When uranium is dear and enrichment is cheap, the best tails fall. Set your own prices.</p>
+    <div class="tool__grid">
+      <form class="tool__in" onsubmit="return false"><div class="inp"><label for="p-u">Uranium</label><input type="range" id="p-u-r" min="10" max="250" step="0.01" value="89.78" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="p-u" min="10" max="250" step="0.01" value="89.78" inputmode="decimal"><span>$/lb U₃O₈</span></span></div><div class="inp"><label for="p-c">Conversion</label><input type="range" id="p-c-r" min="1" max="120" step="0.5" value="62" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="p-c" min="1" max="120" step="0.5" value="62" inputmode="decimal"><span>$/kgU</span></span></div><div class="inp"><label for="p-s">Enrichment</label><input type="range" id="p-s-r" min="20" max="400" step="1" value="200" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="p-s" min="20" max="400" step="1" value="200" inputmode="decimal"><span>$/SWU</span></span></div><div class="inp"><label for="t-product">Enrichment level</label><input type="range" id="t-product-r" min="2" max="19.75" step="0.05" value="4.5" aria-hidden="true" tabindex="-1"><span class="inp__n"><input type="number" id="t-product" min="2" max="19.75" step="0.05" value="4.5" inputmode="decimal"><span>% U-235</span></span></div></form>
+      <div class="tool__out" aria-live="polite"><div class="stats stats--2"><div class="stat"><div class="stat__v"><span id="t-best">0.19</span><small>% U-235</small></div><div class="stat__l">cheapest tails</div></div><div class="stat"><div class="stat__v"><span id="t-cost">$4,020</span><small>/ kg</small></div><div class="stat__l">enriched uranium, before fabrication</div></div><div class="stat"><div class="stat__v"><span id="t-feed">8.2</span><small>kgU</small></div><div class="stat__l">natural uranium in each kilogram</div></div><div class="stat"><div class="stat__v"><span id="t-swu">7.9</span><small>SWU</small></div><div class="stat__l">work in each kilogram</div></div></div>
+<div id="t-chart" class="tool__chart"></div></div>
+    </div>
+    <p class="note">Starting prices are the latest the site cites: uranium spot for November 2026, conversion for September 2026 and enrichment for June 2026 (<a href="../price/">sources</a>). Change them to anything. This is arithmetic, not a price view.</p>
+  </section>
+  <section class="doc__sec tool" id="power">
+    <h2>What would it take?</h2>
+    <p class="doc__p">Uranium for any amount of electricity, through a typical large reactor.</p>
+    <div class="tool__grid">
+      <form class="tool__in" onsubmit="return false"><div class="presets" role="group" aria-label="Examples"><button class="btn" type="button" data-preset='{"kwh":10791}'>A US home for a year</button><button class="btn" type="button" data-preset='{"kwh":876000000}'>A 100 MW data center for a year</button><button class="btn" type="button" data-preset='{"kwh":8760000000}'>A 1 GW data center for a year</button></div><div class="inp inp--wide"><label for="kwh">Electricity</label><span class="inp__n"><input type="number" id="kwh" min="0" step="any" value="10791" inputmode="decimal"><span>kWh</span></span></div></form>
+      <div class="tool__out" aria-live="polite"><div class="stats stats--2"><div class="stat"><div class="stat__v"><span id="e-u">264</span><small>g</small></div><div class="stat__l">natural uranium</div></div><div class="stat"><div class="stat__v"><span id="e-lb">0.69</span><small>lb U₃O₈</small></div><div class="stat__l">as the market counts it</div></div><div class="stat"><div class="stat__v"><span id="e-f">30.3</span><small>g</small></div><div class="stat__l">enriched fuel</div></div><div class="stat"><div class="stat__v"><span id="e-p">4.9</span><small></small></div><div class="stat__l">fuel pellets, 7 grams each</div></div></div></div>
+    </div>
+    <p class="note">The average US home bought 10,791 kWh in 2022 (<a href="https://www.eia.gov/tools/faqs/faq.php?id=97&amp;t=3" rel="noopener">EIA</a>). Data center figures assume full power all year.</p>
+  </section>
+  <section class="doc__sec tool" id="convert">
+    <h2>Convert</h2>
+    <p class="doc__p">Uranium is counted in half a dozen ways. All of these are the same amount.</p>
+    <div class="tool__grid">
+      <form class="tool__in" onsubmit="return false"><div class="inp inp--wide"><label for="c-v">Amount</label><span class="inp__n"><input type="number" id="c-v" step="any" value="1" inputmode="decimal"><select id="c-u" aria-label="Unit"><option value="lbU3O8">lb U₃O₈</option><option value="kgU">kg U</option><option value="tU">t U</option><option value="MlbU3O8" selected>million lb U₃O₈</option><option value="kgU3O8">kg U₃O₈</option><option value="tU3O8">t U₃O₈</option><option value="stU3O8">short tons U₃O₈</option><option value="kgUF6">kg UF₆</option></select></span></div></form>
+      <div class="tool__out" aria-live="polite"><dl class="pairs" id="c-out"><div><dt>lb U₃O₈</dt><dd>1,000,000</dd></div><div><dt>kg U</dt><dd>384,646</dd></div><div><dt>t U</dt><dd>384.646</dd></div><div><dt>kg U₃O₈</dt><dd>453,592</dd></div><div><dt>t U₃O₈</dt><dd>453.592</dd></div><div><dt>short tons U₃O₈</dt><dd>500</dd></div><div><dt>kg UF₆</dt><dd>569,003</dd></div></dl></div>
+    </div>
+    <div class="tablewrap" tabindex="0" role="region" aria-label="Uranium unit conversions">
+<table class="data">
+<caption>Uranium unit conversions</caption>
+<thead><tr><th scope="col">One of these</th><th scope="col">is this many kg of uranium</th><th scope="col">and this many lb U₃O₈</th></tr></thead>
+<tbody>
+<tr><th scope="row">lb U₃O₈</th><td>0.38465</td><td>1</td></tr>
+<tr><th scope="row">kg U</th><td>1</td><td>2.5998</td></tr>
+<tr><th scope="row">t U</th><td>1,000</td><td>2,599.8</td></tr>
+<tr><th scope="row">million lb U₃O₈</th><td>384,650</td><td>1,000,000</td></tr>
+<tr><th scope="row">kg U₃O₈</th><td>0.848</td><td>2.2046</td></tr>
+<tr><th scope="row">t U₃O₈</th><td>848</td><td>2,204.6</td></tr>
+<tr><th scope="row">short tons U₃O₈</th><td>769.29</td><td>2,000</td></tr>
+<tr><th scope="row">kg UF₆</th><td>0.676</td><td>1.7575</td></tr>
+</tbody>
+</table>
+</div>
+    <p class="note">Prices convert too: $1 per lb U₃O₈ is $2.60 per kilogram of uranium.</p>
+  </section>
+  <section class="doc__sec">
+    <h2>How it is worked out</h2>
+    <ul class="doc__list">
+      <li>Fuel: heat made in the year, divided by the burnup. Heat is electricity divided by 33% efficiency.</li>
+      <li>Uranium: feed per kilogram of fuel is (enrichment − tails) ÷ (0.711% − tails).</li>
+      <li>Enrichment work uses the standard value function, V(x) = (2x − 1) ln(x ÷ (1 − x)).</li>
+      <li>A steady year of reloads. A first core needs more, and losses in the plants are left out.</li>
+    </ul>
+  </section>
+</article>
+</main>
+
+<footer class="wrap foot">
+  <div>
+    <span class="brand__mark">Uranograph</span>
+    <p class="label" style="margin-top:8px">No. 02 · Dec 2026 · as of 22 December 2026</p>
+  </div>
+  <div>
+    <p>A free, independent atlas of the uranium market, redrawn every month. It reports data and shows its sources. It is not investment advice and makes no price forecast.</p>
+    <p class="foot__contact" id="contact"><span>Corrections or ideas?</span> <a class="btn" href="https://www.linkedin.com/in/samir-almokhamad/" target="_blank" rel="me noopener">Contact me on LinkedIn</a></p>
+    <p class="note">Visits are counted with Google Analytics, unless your browser sends a Do Not Track or Global Privacy Control signal. <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses this data</a>.</p>
+  </div>
+  <nav class="foot__pages" aria-label="Data pages">
+    <span class="label">Data pages</span>
+    <a href="../countries/">Countries</a> <a href="../reactors/">Reactors</a> <a href="../mines/">Mines</a> <a href="../balance/">Balance</a> <a href="../price/">Price</a> <a href="../facts/">Facts</a> <a href="../calculator/">Calculator</a> <a href="../play/">Play</a> <a href="../changes/">Changes</a>
+    <a href="../">Interactive atlas</a> <a href="../feed.xml">RSS</a> <a href="../llms.txt">llms.txt</a> <a href="../DATA-LICENSES.md">Licences</a>
+  </nav>
+</footer>
+<script>(function(){var b=document.getElementById('theme-toggle');if(!b)return;b.addEventListener('click',function(){var r=document.documentElement,c=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),n=c==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('u.theme',n)}catch(e){}})})()</script>
+<script src="../js/fuel-math.js"></script>
+<script src="../js/calc.js"></script>
+</body>
+</html>

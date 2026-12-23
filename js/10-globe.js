@@ -413,6 +413,7 @@
         row('Status', statusName(m.status));
         pinEl.appendChild(dl);
         if (m.note) pinEl.appendChild(U.el('p', { style: { marginTop: '8px', color: 'var(--plate-ink-2)', fontSize: '12px' }, text: m.note }));
+        if (m.page) pinEl.appendChild(U.el('a', { class: 'pin__go', href: 'mines/' + m.id + '/', text: 'More on this mine' }));
       } else {
         const s = it.ref;
         pinEl.appendChild(U.el('h4', { text: s.name }));
