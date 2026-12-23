@@ -12,6 +12,7 @@
 ["Countries","countries/","Page",["map"]],
 ["Compare","compare/","Countries",["Two countries, side by side"]],
 ["Daily puzzle","play/","Play",["Where on Earth?","games","daily","puzzle"]],
+["Yellowcake","play/yellowcake/","Play",["Yellowcake","game","app","upgrade","idle"]],
 ["Split","play/split/","Play",["Split","game","puzzle","app"]],
 ["Keep the lights on","play/fuel/","Play",["Keep the lights on","game"]],
 ["Hold it at critical","play/reactor/","Play",["Hold it at critical","game"]],

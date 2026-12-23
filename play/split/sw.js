@@ -1,4 +1,4 @@
-// Keeps Split on the device, so it opens without a network. Written by scripts/build-split.mjs: change it there.
+// Keeps Split on the device, so it opens without a network. Written by scripts/build-split.mjs, from scripts/lib/offline.mjs: change it there.
 // The page and its data come from the network when there is one. Scripts, styles and icons come from the copy, which is
 // renewed when any of them changes. Nothing else is touched: not the rest of the site, not analytics.
 'use strict';
