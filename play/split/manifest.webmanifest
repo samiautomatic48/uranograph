@@ -1,0 +1,37 @@
+{
+ "id": "/play/split/",
+ "name": "Split",
+ "short_name": "Split",
+ "description": "Light every reactor on Earth.",
+ "lang": "en",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0B0E0A",
+ "theme_color": "#0B0E0A",
+ "categories": [
+  "games",
+  "education"
+ ],
+ "icons": [
+  {
+   "src": "../../img/split-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../../img/split-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "../../img/split-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

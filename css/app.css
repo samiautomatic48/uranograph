@@ -207,7 +207,7 @@ img, svg, canvas { display: block; max-width: 100%; }
 @media (min-width: 900px) { .sec { padding-block: var(--s9) var(--s8); } }
 @media (max-width: 699px) { .sec { padding-block: var(--s7) var(--s6); } .sec-head { margin-bottom: var(--s5); } }
 
-.sec-head { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s4) var(--s6); margin-bottom: var(--s6); }
+.sec-head { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s4) var(--s6); margin-bottom: var(--s6); } .sec-head__t { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3) var(--s4); }
 .sec-head h2 {
   font-size: var(--t-h2); line-height: 1.02; font-weight: 640; letter-spacing: -0.02em;
   font-variation-settings: "wdth" 108; text-wrap: balance; max-width: 16ch;
@@ -625,11 +625,11 @@ a.btn { text-decoration: none; }
 .idx .label { display: flex; align-items: center; gap: 7px; } .idx .label::before { content: ""; width: 8px; height: 8px; background: var(--c, var(--ink-3)); }
 .idx[data-g="reactors"] { --c: var(--demand); } .idx[data-g="mines"] { --c: var(--supply); } .idx[data-g="market"] { --c: var(--market); }
 .menu__hits { padding-block: var(--s2) var(--s4); } .menu__hits a { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s4); padding: 12px 0; border-bottom: 1px solid var(--rule-2); text-decoration: none; }
-.menu__hits b { font-weight: 560; } .menu__hits span { flex: none; font-size: var(--t-small); color: var(--ink-3); } .menu__none { padding-block: var(--s4); color: var(--ink-3); }
+.menu__hits b { font-weight: 560; } .menu__hits span { flex: none; font-size: var(--t-small); color: var(--ink-3); } .menu__none { padding-block: var(--s4); color: var(--ink-3); } .menu__more { margin-top: var(--s4); }
 .menu__end { display: flex; gap: var(--s2); padding-block: var(--s3) calc(var(--s4) + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--rule); }
 @media (hover: hover) and (pointer: fine) { .menu .idx a:hover, .menu__hits a:hover b { text-decoration: underline; text-underline-offset: 0.3em; text-decoration-thickness: 1px; } }
 @media (min-width: 900px) { .menu__groups { columns: auto; display: grid; grid-template-columns: repeat(7, auto); justify-content: space-between; gap: var(--s5); padding-block: var(--s6) var(--s5); } .menu .idx a { min-height: 34px; font-size: 1rem; } }
-@media (pointer: coarse) { .btn { min-height: 44px; min-width: 44px; } .seg button, .subnav a { min-height: 44px; } .foot__pages .idx a, .foot__files a { padding-block: 10px; } a.fact__src { padding-block: 15px; margin-block: -8px; } .linklist a { padding-block: 9px; } p.linklist { row-gap: 0; } }
+@media (pointer: coarse) { .btn { min-height: 44px; min-width: 44px; } .seg button, .subnav a { min-height: 44px; } a.fact__src { padding-block: 15px; margin-block: -8px; } .linklist a { padding-block: 9px; } p.linklist { row-gap: 0; } }
 .doc { padding-bottom: var(--s8); }
 .doc__head { display: grid; gap: var(--s4); padding-block: var(--s7) var(--s6); }
 .doc__head h1 { font-size: var(--t-h2); line-height: 1.02; font-weight: 640; letter-spacing: -0.02em; font-variation-settings: "wdth" 108; text-wrap: balance; max-width: 18ch; }
@@ -745,7 +745,7 @@ table.data td small { color: var(--ink-3); margin-left: 4px; }
 .explore__list a { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 var(--s4); padding: 11px 0; min-height: 44px; color: var(--ink); text-decoration: none; } .explore__list i { color: var(--ink-2); }
 .explore a:hover b, .explore a:focus-visible b { text-decoration: underline; text-underline-offset: 3px; }
 .play__more { display: flex; flex-wrap: wrap; gap: var(--s3); margin-top: var(--s5); } .play__more .btn { min-height: 44px; }
-.foot__pages .idx { flex: 1 1 130px; } .foot__pages .idx a { display: inline-block; padding-block: 5px; text-decoration: none; } .foot__files { flex-basis: 100%; display: flex; gap: var(--s4); } @media (hover: hover) and (pointer: fine) { .foot__pages a:hover { text-decoration: underline; } }
+.foot__pages .idx { flex: 1 1 130px; } .foot__pages .idx a { display: inline-block; padding-block: 5px; text-decoration: none; } .foot__files { flex-basis: 100%; display: flex; gap: var(--s4); } @media (pointer: coarse) { .foot__pages .idx a, .foot__files a { display: flex; align-items: center; min-height: 44px; padding-block: 0; } .menu .idx a { min-height: 44px; } .mast .brand { min-height: 44px; align-items: center; } .facts td a, .doc__sec td a { display: inline-block; padding-block: 12px; margin-block: -12px; } } @media (hover: hover) and (pointer: fine) { .foot__pages a:hover { text-decoration: underline; } }
 
 /* share: the code to embed a chart */
 .fig__tools { flex-wrap: wrap; } @media (max-width: 699px) { .fig__tools { gap: 6px; } .fig__tools .btn { min-height: 44px; } }

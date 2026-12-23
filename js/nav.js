@@ -8,7 +8,7 @@
   seen(); if (document.fonts && document.fonts.ready) document.fonts.ready.then(seen); // the letters change width when their font arrives
   if (!button || !foot || !window.HTMLDialogElement) return;
 
-  var root = button.getAttribute('data-root'), box = null, input, results, groups, count, theme, list = null, asked = false;
+  var root = button.getAttribute('data-root'), box = null, input, results, groups, count, theme, list = null, asked = false, lost = false, most = 12, back = null;
   var el = function (tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
   var plain = function (s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); };
   var dark = function () { var t = html.getAttribute('data-theme'); return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; };
@@ -30,26 +30,35 @@
     theme = el('button', 'btn'); theme.type = 'button'; theme.addEventListener('click', function () { var t = dark() ? 'light' : 'dark'; html.setAttribute('data-theme', t); try { localStorage.setItem('u.theme', t); } catch (e) { /* private window */ } name(); });
     end.append(home, theme); box.append(top, count, results, groups, end); document.body.append(box);
 
-    input.addEventListener('input', find);
-    box.addEventListener('keydown', keys);
+    input.addEventListener('input', function () { most = 12; find(); });
+    box.addEventListener('keydown', function (e) { keys(e); e.stopPropagation(); }); // the film and the games listen for keys too
     box.addEventListener('click', function (e) { if (e.target === box) box.close(); else if (e.target.closest('a')) setTimeout(function () { box.close(); }, 0); }); // a link to a place on this same page must also shut the menu
-    box.addEventListener('close', function () { html.classList.remove('is-menu'); button.focus({ preventScroll: true }); });
+    box.addEventListener('close', function () { html.classList.remove('is-menu'); (back && back.isConnected ? back : button).focus({ preventScroll: true }); back = null; });
   }
   function name() { theme.textContent = dark() ? 'Light page' : 'Dark page'; }
   function show(typing) {
     if (!box) build();
-    if (!asked) { asked = true; fetch(root + 'data/find.json').then(function (r) { return r.json(); }).then(function (d) { list = d.map(function (x) { return { t: x[0], href: x[1], say: x[2] || '', k: plain(x[0]), more: plain((x[2] || '') + ' ' + (x[3] || '')) }; }); find(); }).catch(function () { asked = false; }); }
-    input.value = ''; find(); name(); html.classList.add('is-menu'); if (!box.open) box.showModal(); box.scrollTop = 0;
+    if (!asked) { asked = true; lost = false; fetch(root + 'data/find.json').then(function (r) { return r.json(); }).then(function (d) { list = d.map(function (x) { return { t: x[0], href: x[1], say: x[2] || '', k: plain(x[0]), also: (x[3] || []).map(plain), more: plain((x[2] || '') + ' ' + (x[3] || []).join(' ')), kind: KIND[(x[2] || '').split(',')[0]] || '' }; }); find(); }).catch(function () { asked = false; lost = true; find(); }); }
+    if (!box.open) { var on = document.activeElement; back = typing && on && on !== document.body ? on : null; }
+    input.value = ''; most = 12; find(); name(); html.classList.add('is-menu'); if (!box.open) box.showModal(); box.scrollTop = 0;
     if (typing || !touch) input.focus(); else box.querySelector('.menu__shut').focus(); // on a phone the keyboard stays down until it is wanted
   }
 
-  // whole names first, then the start of a name, the start of any word in it, and last the country or kind beside it
-  function score(x, q) { return x.k === q ? 0 : x.k.indexOf(q) === 0 ? 1 : (' ' + x.k).indexOf(' ' + q) >= 0 ? 2 : (' ' + x.more).indexOf(' ' + q) >= 0 ? 3 : q.length > 2 && x.k.indexOf(q) >= 0 ? 4 : 9; }
+  // whole names first (USA is one), then the start of a name, the start of any word in it, the country or kind beside it,
+  // a piece of a name, and last every word on its own, so "japan reactors" works
+  var KIND = { Country: 'reactors uranium mines nuclear power', Station: 'reactors nuclear power plant', Mine: 'uranium mines', 'Mine owner': 'company uranium mines' };
+  function starts(text, q) { return (' ' + text).indexOf(' ' + q) >= 0; }
+  function score(x, q) {
+    if (x.k === q) return 0; if (x.also.indexOf(q) >= 0) return 1; if (x.k.indexOf(q) === 0) return 2; if (starts(x.k, q)) return 3; if (starts(x.more, q)) return 4; if (q.length > 2 && x.k.indexOf(q) >= 0) return 5;
+    var all = x.k + ' ' + x.more + ' ' + x.kind, w = q.split(' '); return w.length > 1 && w.every(function (one) { return starts(all, one); }) ? 6 : 9;
+  }
   function find() {
     var q = plain(input.value), hits = [];
-    results.hidden = !q; groups.hidden = !!q; results.textContent = ''; count.textContent = ''; if (!q || !list) return;
-    hits = list.map(function (x, i) { return [score(x, q), i, x]; }).filter(function (x) { return x[0] < 9; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; }).slice(0, 12);
-    hits.forEach(function (h) { var li = el('li'), a = el('a'); a.href = root + h[2].href; a.append(el('b', '', h[2].t), el('span', '', h[2].say)); li.append(a); results.append(li); });
+    results.hidden = !q; groups.hidden = !!q; results.textContent = ''; count.textContent = ''; if (!q) return;
+    if (!list) { var wait = lost ? 'Search did not load. Try again.' : 'Loading'; results.append(el('li', 'menu__none', wait)); count.textContent = wait; return; }
+    hits = list.map(function (x, i) { return [score(x, q), i, x]; }).filter(function (x) { return x[0] < 9; }).sort(function (a, b) { return a[0] - b[0] || a[1] - b[1]; });
+    hits.slice(0, most).forEach(function (h) { var li = el('li'), a = el('a'); a.href = root + h[2].href; a.append(el('b', '', h[2].t), el('span', '', h[2].say)); li.append(a); results.append(li); });
+    if (hits.length > most) { var li = el('li'), more = el('button', 'btn menu__more', 'Show all ' + hits.length); more.type = 'button'; more.addEventListener('click', function () { var n = most; most = 999; find(); results.querySelectorAll('a')[n].focus(); }); li.append(more); results.append(li); }
     if (!hits.length) results.append(el('li', 'menu__none', 'Nothing by that name.'));
     count.textContent = hits.length ? hits.length + ' found' : 'Nothing by that name';
   }
@@ -62,6 +71,7 @@
 
   button.setAttribute('role', 'button'); button.setAttribute('aria-haspopup', 'dialog');
   button.addEventListener('click', function (e) { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); show(false); });
+  document.querySelectorAll('[data-menu]').forEach(function (a) { a.addEventListener('click', function (e) { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); show(false); back = a; }); });
   button.addEventListener('keydown', function (e) { if (e.key === ' ') { e.preventDefault(); show(false); } });
   document.addEventListener('keydown', function (e) {
     if (e.key !== '/' || e.metaKey || e.ctrlKey || e.altKey || e.defaultPrevented || (box && box.open) || /^(input|textarea|select)$/i.test(e.target.tagName) || e.target.isContentEditable) return;

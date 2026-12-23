@@ -46,7 +46,7 @@ licence: https://creativecommons.org/licenses/by/4.0/
 - `wna_2040` in `data/outlook.json`: three figures quoted from the World Nuclear Association.
 - `data/country_requirements.json`: world totals quoted from the World Nuclear Association.
 - `data/secondary_supply.json`: OECD-NEA and IAEA, as above, CC BY 4.0.
-- `data/build_times.json`, `data/film.json`: worked out from the reactor file, so the ODbL applies.
+- `data/build_times.json`, `data/film.json`, `data/split.json`: worked out from the reactor file, so the ODbL applies.
 - `data/atlas.json`: a compact copy of the reactor, mine and country files, so the ODbL applies to its reactor part and
   CC BY 4.0 to the mines (credit Uranograph) and to national mine output (credit OECD-NEA and IAEA).
 - `data/owners.json`: CC BY 4.0, as above. Worked out from `data/mines.json`.

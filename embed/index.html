@@ -40,7 +40,7 @@
         <i><span class="key" style="--c:var(--glow-supply)"></span>Amber</i> spikes are mines, sized by what they ship.
         Drag the year.
       </p>
-      <p class="plate__links" data-in style="--i:2"><a class="btn" href="play/">Today’s puzzle</a> <a class="btn" href="calculator/">Calculators</a></p>
+      <p class="plate__links" data-in style="--i:2"><a class="btn" href="play/split/">Play Split</a> <a class="btn" href="play/">Today’s puzzle</a> <a class="btn" href="#pages" data-menu>All pages</a></p>
     </div>
 
     <div class="globe" id="globe" data-in style="--i:2" role="application" aria-label="Globe of reactors and uranium mines. Arrow keys turn it.">
@@ -112,7 +112,7 @@
 <section class="sec" id="split" aria-labelledby="split-h">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="split-h">Mined here, used there.</h2>
+      <div class="sec-head__t"><h2 id="split-h">Mined here, used there.</h2> <a class="btn" href="countries/">Full page</a></div>
       <p class="lede">Most uranium is mined in countries that use little of it. Switch the view to count each mine by where its owners are from.</p>
     </div>
     <div class="stats" id="split-stats"></div>
@@ -120,7 +120,7 @@
     <figure class="fig">
       <div class="legend" id="split-legend"></div>
       <div class="fig__body" id="split-chart"></div>
-      <div class="fig__tools"><a class="btn" href="countries/">Full page</a><button class="btn" type="button" data-table="split-table" aria-expanded="false">Show table</button></div>
+      <div class="fig__tools"><button class="btn" type="button" data-table="split-table" aria-expanded="false">Show table</button></div>
       <div class="tableview" id="split-table" hidden></div>
       <div class="titleblock" id="tb-split"></div>
     </figure>
@@ -131,7 +131,7 @@
 <section class="sec" id="balance" aria-labelledby="balance-h">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="balance-h">Do the mines cover the reactors?</h2>
+      <div class="sec-head__t"><h2 id="balance-h">Do the mines cover the reactors?</h2> <a class="btn" href="balance/">Full page</a></div>
       <p class="lede">Columns are mine output, added up mine by mine. The line is what reactors need.</p>
     </div>
     <div class="stats" id="balance-stats"></div>
@@ -139,7 +139,7 @@
     <figure class="fig">
       <div class="legend" id="balance-legend"></div>
       <div class="fig__body" id="balance-chart"></div>
-      <div class="fig__tools"><a class="btn" href="balance/">Full page</a><button class="btn" type="button" data-table="balance-table" aria-expanded="false">Show table</button></div>
+      <div class="fig__tools"><button class="btn" type="button" data-table="balance-table" aria-expanded="false">Show table</button></div>
       <div class="tableview" id="balance-table" hidden></div>
       <div class="titleblock" id="tb-balance"></div>
     </figure>
@@ -150,7 +150,7 @@
 <section class="sec" id="reactors" aria-labelledby="reactors-h">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="reactors-h">The fleet, one square per reactor.</h2>
+      <div class="sec-head__t"><h2 id="reactors-h">The fleet, one square per reactor.</h2> <a class="btn" href="reactors/">Full page</a></div>
       <p class="lede">Each new reactor needs a first core, then reloads for sixty years.</p>
     </div>
     <div class="stats" id="fleet-stats"></div>
@@ -158,7 +158,7 @@
     <figure class="fig">
       <div class="legend" id="fleet-legend"></div>
       <div class="fig__body lattice" id="fleet-lattice"></div>
-      <div class="fig__tools"><a class="btn" href="reactors/">Full page</a><button class="btn" type="button" data-table="fleet-table" aria-expanded="false">Show table</button></div>
+      <div class="fig__tools"><button class="btn" type="button" data-table="fleet-table" aria-expanded="false">Show table</button></div>
       <div class="tableview" id="fleet-table" hidden></div>
       <div class="titleblock" id="tb-fleet"></div>
     </figure>
@@ -181,7 +181,7 @@
 <section class="sec" id="mines" aria-labelledby="mines-h">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="mines-h">A handful of mines carry the market.</h2>
+      <div class="sec-head__t"><h2 id="mines-h">A handful of mines carry the market.</h2> <a class="btn" href="mines/">Full page</a></div>
       <p class="lede">Bars show what each mine produced. The tick marks its capacity.</p>
     </div>
     <div class="stats" id="mines-stats"></div>
@@ -196,7 +196,7 @@
     </div>
     <figure class="fig">
       <div class="fig__body" id="mines-chart"></div>
-      <div class="fig__tools"><a class="btn" href="mines/">Full page</a><button class="btn" type="button" data-table="mines-table" aria-expanded="false">Show table</button></div>
+      <div class="fig__tools"><button class="btn" type="button" data-table="mines-table" aria-expanded="false">Show table</button></div>
       <div class="tableview" id="mines-table" hidden></div>
       <div class="titleblock" id="tb-mines"></div>
     </figure>
@@ -263,7 +263,7 @@
 <section class="sec" id="price" aria-labelledby="price-h">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="price-h">The price of a pound.</h2>
+      <div class="sec-head__t"><h2 id="price-h">The price of a pound.</h2> <a class="btn" href="price/">Full page</a></div>
       <p class="lede">Spot is a pound of U₃O₈ for delivery now. Term is the base price utilities sign for deliveries years out.</p>
     </div>
     <div class="stats" id="price-stats"></div>
@@ -271,7 +271,7 @@
     <figure class="fig">
       <div class="legend" id="price-legend"></div>
       <div class="fig__body" id="price-chart"></div>
-      <div class="fig__tools"><a class="btn" href="price/">Full page</a><button class="btn" type="button" data-table="price-table" aria-expanded="false">Show table</button></div>
+      <div class="fig__tools"><button class="btn" type="button" data-table="price-table" aria-expanded="false">Show table</button></div>
       <div class="tableview" id="price-table" hidden></div>
       <div class="titleblock" id="tb-price"></div>
     </figure>
@@ -305,7 +305,7 @@
 <section class="sec" id="scale" aria-labelledby="scale-h">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="scale-h">How big is nuclear power?</h2>
+      <div class="sec-head__t"><h2 id="scale-h">How big is nuclear power?</h2> <a class="btn" href="facts/">Full page</a></div>
       <p class="lede">From a battery that trickles microwatts to a station that lights a region. Amber marks where the heat is made.</p>
     </div>
     <figure class="fig ladder" id="ladder">
@@ -319,7 +319,7 @@
         <button class="ladder__arrow ladder__arrow--l" id="ladder-prev" type="button" aria-label="Show smaller sources" disabled><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
         <button class="ladder__arrow ladder__arrow--r" id="ladder-next" type="button" aria-label="Show larger sources" disabled><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
       </div>
-      <div class="fig__tools"><a class="btn" href="facts/">Full page</a><button class="btn" type="button" data-table="scale-table" aria-expanded="false">Show table</button></div>
+      <div class="fig__tools"><button class="btn" type="button" data-table="scale-table" aria-expanded="false">Show table</button></div>
       <div class="tableview" id="scale-table" hidden></div>
       <div class="titleblock" id="tb-scale"></div>
     </figure>
