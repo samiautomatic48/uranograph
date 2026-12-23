@@ -42,6 +42,7 @@
 .bands { grid-column: 1 / -1; min-width: 0; }
 .map { --m: min(132px, 33vw); display: flex; align-items: center; padding-inline: 4px; margin-bottom: var(--s4); } .map svg { flex: none; width: calc(var(--m) * var(--f)); height: auto; min-width: 3px; overflow: visible; }
 .map--l { justify-content: flex-end; padding-right: calc(var(--shaft) / 2 + 8px); } .map--r { padding-left: calc(var(--shaft) / 2 + 8px); }
+.land--open.land--open { fill: none; stroke-dasharray: 1 3; stroke-linecap: round; stroke-width: 1.5; } .map:has(.map__note) { flex-wrap: wrap; align-content: center; row-gap: var(--s2); } .map__note { flex: 0 0 100%; font-size: var(--t-small); line-height: 1.2; color: var(--ink-3); text-align: right; } .map--r .map__note { text-align: left; }
 .land { fill: var(--paper-3); stroke: var(--ink-3); stroke-width: 1; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 .pt { fill: none; stroke-width: 5px; stroke-linecap: round; vector-effect: non-scaling-stroke; } .pt--r { stroke: var(--demand); } .pt--m { stroke: var(--supply); } .pt--hole { stroke: var(--paper-3); stroke-width: 2px; }
 @media (min-width: 1000px) { .pt { stroke-width: 6px; } .pt--hole { stroke-width: 3px; } }
@@ -112,5 +113,5 @@
 /* wide screens: the maps move out beside the reactors */
 @media (min-width: 1000px) {
   .cmp__sky { grid-template-columns: 25% minmax(0, 1fr) 25%; gap: 0 var(--s3); }
-  .bands { grid-column: 2; grid-row: 1; align-self: end; } .map { --m: 100%; grid-row: 1; aspect-ratio: 1; padding: 0; align-self: center; justify-content: center; margin: 0 0 var(--s5); } .map--l { grid-column: 1; } .map--r { grid-column: 3; }
+  .map .map__note.map__note { text-align: center; } .bands { grid-column: 2; grid-row: 1; align-self: end; } .map { --m: 100%; grid-row: 1; aspect-ratio: 1; padding: 0; align-self: center; justify-content: center; margin: 0 0 var(--s5); } .map--l { grid-column: 1; } .map--r { grid-column: 3; }
 }

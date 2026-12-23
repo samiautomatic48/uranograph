@@ -90,7 +90,7 @@
     if (!a.map || !b.map) return '';
     const km = Math.max(a.map.km, b.map.km, data.km); // data.km: no outline is drawn larger than its detail allows
     const dot = (l, k) => ['', 0, 1].map((live) => { if (live === '') return ''; const d = l.filter((p) => (live ? p[2] : !p[2])).map((p) => 'M' + p[0] + ' ' + p[1] + 'h0').join(''); return d ? '<path class="pt pt--' + k + '" d="' + d + '"/>' + (live ? '' : '<path class="pt pt--hole" d="' + d + '"/>') : ''; }).join('');
-    return two((c, s) => { const m = c.map, wide = ((m.km / km) * (m.w / Math.max(m.w, m.h))).toFixed(4); return '<div class="map map--' + s + '" aria-hidden="true"><svg viewBox="0 0 ' + m.w + ' ' + m.h + '" style="--f:' + wide + '"><path class="land" d="' + m.d + '"/>' + dot(m.r, 'r') + dot(m.m, 'm') + '</svg></div>'; }, a, b);
+    return two((c, s) => { const m = c.map, wide = ((m.km / km) * (m.w / Math.max(m.w, m.h))).toFixed(4); return '<div class="map map--' + s + '" aria-hidden="true"><svg viewBox="0 0 ' + m.w + ' ' + m.h + '" style="--f:' + wide + '"><path class="land" d="' + m.d + '"/>' + (m.x ? '<path class="land land--open" d="' + m.x + '"/>' : '') + dot(m.r, 'r') + dot(m.m, 'm') + '</svg>' + (m.x ? '<span class="map__note">Dotted: disputed</span>' : '') + '</div>'; }, a, b);
   }
 
   const FRAME = '<svg class="rig" viewBox="0 0 64 92" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="32" cy="15" r="11.5"/><circle cx="32" cy="15" r="2"/><path d="M32 3.5v23M20.5 15h23M23.9 6.9l16.2 16.2M40.1 6.9 23.9 23.1M24 18 14 91M40 18l10 73M21.6 36h20.8M19 55h26M16.5 74h31M21.6 36 45 55M42.4 36 19 55M19 55l28.5 19M45 55 16.5 74M43.5 15v76"/></g></svg>';

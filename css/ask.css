@@ -8,7 +8,7 @@
 .g-rim { stroke: var(--plate-ink-3); stroke-width: 1.2; }
 .g-spokes { stroke: var(--plate-rule); stroke-width: 1; }
 .g-land { stroke: var(--plate-land); stroke-width: 1.7; } .g-lit { stroke: var(--glow-supply); stroke-width: 3; } .g-shape { stroke: var(--glow-supply); stroke-width: 1.4; }
-.g-inland { stroke: var(--plate); stroke-width: 1.4; } .g-coast { stroke: var(--plate-ink-3); stroke-width: 1; }
+.g-inland { stroke: var(--plate); stroke-width: 1.4; } .g-open { stroke-dasharray: 0.1 3; } .g-coast { stroke: var(--plate-ink-3); stroke-width: 1; }
 .g-mines { stroke: var(--glow-supply); stroke-width: 4; } .g-reactors { stroke: var(--glow-demand); stroke-width: 5.5; }
 
 /* the lines */

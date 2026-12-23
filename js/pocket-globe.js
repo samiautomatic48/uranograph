@@ -5,7 +5,7 @@
   const css = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
   window.PocketGlobe = function (canvas, borders, opts) {
     const o = Object.assign({ lon: 20, lat: 18, onPick: null, draw: null }, opts), ctx = canvas.getContext('2d');
-    const land = topojson.feature(borders, borders.objects.land || borders.objects.countries), lines = topojson.mesh(borders, borders.objects.countries, (a, b) => a !== b);
+    const land = topojson.feature(borders, borders.objects.land || borders.objects.countries), dis = (a, b) => a.properties.disputed || b.properties.disputed, lines = topojson.mesh(borders, borders.objects.countries, (a, b) => a !== b && !dis(a, b)), dotted = topojson.mesh(borders, borders.objects.countries, (a, b) => a !== b && dis(a, b));
     const proj = d3.geoOrthographic().clipAngle(90).precision(0.4), path = d3.geoPath(proj, ctx), grat = d3.geoGraticule10();
     const S = { lon: o.lon, lat: o.lat, zoom: 1, w: 0, h: 0, r: 0 }; let raf = 0, tween = null;
     const reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -26,6 +26,7 @@
       ctx.beginPath(); path(grat); ctx.strokeStyle = C.grat; ctx.lineWidth = 1; ctx.stroke();
       ctx.beginPath(); path(land); ctx.fillStyle = C.land; ctx.fill();
       ctx.beginPath(); path(lines); ctx.strokeStyle = C.line; ctx.lineWidth = 0.7; ctx.stroke();
+      ctx.beginPath(); path(dotted); ctx.setLineDash([1.5, 2.5]); ctx.lineWidth = 1; ctx.stroke(); ctx.setLineDash([]); // borders in dispute
       ctx.beginPath(); path({ type: 'Sphere' }); ctx.strokeStyle = C.rim; ctx.lineWidth = 1.2; ctx.stroke();
       if (o.draw) o.draw(ctx, api);
     }
