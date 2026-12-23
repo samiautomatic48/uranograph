@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Keep the lights on: a uranium supply game · Uranograph</title>
+<meta name="description" content="A free strategy game. Approve real uranium mines from 2027 to 2040 and keep every reactor fueled through floods, coups and delays drawn from history.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://uranograph.com/play/fuel/">
+<meta property="og:site_name" content="Uranograph">
+<meta property="og:title" content="Keep the lights on: a uranium supply game">
+<meta property="og:description" content="A free strategy game. Approve real uranium mines from 2027 to 2040 and keep every reactor fueled through floods, coups and delays drawn from history.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://uranograph.com/play/fuel/">
+<meta property="og:image" content="https://uranograph.com/img/fuel.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Keep the lights on: a uranium supply game">
+<meta name="twitter:description" content="A free strategy game. Approve real uranium mines from 2027 to 2040 and keep every reactor fueled through floods, coups and delays drawn from history.">
+<meta name="twitter:image" content="https://uranograph.com/img/fuel.png">
+<meta name="theme-color" content="#0B0E0A">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"Dataset","name":"Keep the lights on: a uranium supply game, December 2026","description":"A free strategy game. Approve real uranium mines from 2027 to 2040 and keep every reactor fueled through floods, coups and delays drawn from history.","url":"https://uranograph.com/play/fuel/","isAccessibleForFree":true,"dateModified":"2026-12-22","creator":{"@type":"Organization","name":"Uranograph","url":"https://uranograph.com/"},"license":"https://opendatacommons.org/licenses/odbl/1-0/","keywords":["strategy game","nuclear energy game","uranium supply","simulation game"],"distribution":[{"@type":"DataDownload","name":"mines","description":"Uranium mines and projects, working, idle, planned and some closed: owners, method, status, coordinates, production by year (tU), capacity, planned start, ramp and planned output.","encodingFormat":"application/json","contentUrl":"https://uranograph.com/data/mines.json"},{"@type":"DataDownload","name":"reactors","description":"Every power reactor unit: name, country, coordinates, status, type, net MWe, grid-connection and shutdown years, and modelled annual uranium need (req, tU).","encodingFormat":"application/json","contentUrl":"https://uranograph.com/data/reactors.json","license":"https://opendatacommons.org/licenses/odbl/1-0/"},{"@type":"DataDownload","name":"events","description":"Dated market events shown on the price chart.","encodingFormat":"application/json","contentUrl":"https://uranograph.com/data/events.json"}],"isPartOf":{"@type":"WebSite","name":"Uranograph","url":"https://uranograph.com/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Uranograph","item":"https://uranograph.com/"},{"@type":"ListItem","position":2,"name":"Play","item":"https://uranograph.com/play/"},{"@type":"ListItem","position":3,"name":"Keep the lights on","item":"https://uranograph.com/play/fuel/"}]}]</script>
+<script>
+(function () {
+  var id = 'G-72NVJNHCDB', h = location.hostname;
+  if (h !== 'uranograph.com' && h !== 'www.uranograph.com') return;
+  if (navigator.globalPrivacyControl || navigator.doNotTrack === '1' || window.doNotTrack === '1') return;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag('js', new Date());
+  window.gtag('config', id);
+  var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+  document.head.appendChild(s);
+})();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230B0E0A'/%3E%3Cpath d='M9 7v11a7 7 0 0 0 14 0V7' fill='none' stroke='%23FFC21A' stroke-width='3.5' stroke-linecap='square'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Doto:wght@100..900&family=Martian+Mono:wdth,wght@75..112.5,100..800&family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap">
+<link rel="alternate" type="application/rss+xml" title="Uranograph, monthly changes" href="../../feed.xml">
+<link rel="stylesheet" href="../../css/app.css">
+<link rel="stylesheet" href="../../css/fuel-game.css">
+<script>(function(){try{var t=localStorage.getItem('u.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}})()</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="mast">
+  <div class="wrap mast__row">
+    <a class="brand" href="../../">
+      <span class="brand__mark">Uranograph</span>
+      <span class="brand__issue label">No. 02 · Dec 2026</span>
+    </a>
+    <nav class="nav" aria-label="All pages">
+      <a href="../../countries/">Countries</a>
+      <a href="../../reactors/">Reactors</a>
+      <a href="../../mines/">Mines</a>
+      <a href="../../balance/">Balance</a>
+      <a href="../../price/">Price</a>
+      <a href="../../play/" aria-current="page">Play</a>
+      <a href="../../calculator/">Calculator</a>
+      <a href="../../">Atlas</a>
+    </nav>
+    <div class="mast__tools">
+      <button class="btn" type="button" id="theme-toggle" aria-label="Switch between light and dark">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<article class="wrap doc">
+  <nav class="subnav" aria-label="Data pages">
+      <a href="../../play/" aria-current="page">Play</a>
+      <a href="../../countries/">Countries</a>
+      <a href="../../reactors/">Reactors</a>
+      <a href="../../mines/">Mines</a>
+      <a href="../../balance/">Balance</a>
+      <a href="../../price/">Price</a>
+      <a href="../../calculator/">Calculator</a>
+      <a href="../../">Atlas</a>
+  </nav>
+  <header class="doc__head">
+    <p class="label">No. 02 · Dec 2026 · as of 22 December 2026</p>
+    <h1>Keep the lights on</h1>
+    <p class="lede">Fuel every reactor to 2040. New mines take years, and some never open.</p>
+    <p class="doc__go"><a class="btn" href="../../#balance">See the real balance</a></p>
+  </header>
+  <noscript><style>.fg { min-height: 0 !important; padding-block: 20px !important; } .fg > :not(.fg__col1), .fg__map, .fg__plot, .fg__key { display: none !important; }</style></noscript>
+  <section class="plate fg" id="game" aria-label="The game" data-state="still">
+    <div class="fg__top">
+      <p class="fg__year"><span class="vh">Year </span><b id="g-year">2027</b></p>
+      <div class="fg__store" id="g-store"><p class="label"><b id="g-stock">–</b> <span id="g-stockw">in store</span></p><div class="fg__rack" id="g-rack" aria-hidden="true"></div></div>
+      <div class="fg__go"><p class="label"><b id="g-go">–</b> <span id="g-gow">go-aheads</span></p><div class="fg__pips" id="g-pips" aria-hidden="true"></div></div>
+    </div>
+    <div class="fg__col1">
+    <div class="fg__map"><canvas id="g-map" aria-hidden="true"></canvas><p class="label" id="g-lit"></p></div>
+    <div class="fg__chart">
+      <h2 id="g-ask"><noscript>The game needs JavaScript. Its mines are listed below.</noscript></h2>
+      <div class="fg__plot" id="g-chart" role="img" aria-labelledby="g-ask"></div>
+      <p class="fg__key" aria-hidden="true"><span class="is-need">Need<span class="fg__unit">, million pounds a year</span></span><span class="is-base">Today’s mines</span><span class="is-mine">Yours</span><span class="is-draw">From store</span><span class="is-short">Dark</span></p>
+    </div>
+    </div>
+    <div class="fg__col2">
+    <div class="fg__news" id="g-news"></div>
+    <div class="fg__pick" id="g-play">
+      <div class="fg__kept" id="g-kept" role="group" aria-label="Approved this year" hidden></div>
+      <div class="fg__cards" id="g-cards" role="group" aria-label="Mines you can approve"></div>
+    </div>
+    <div class="fg__bar"><button class="btn" type="button" id="g-stretch" aria-pressed="false"></button><button class="btn" type="button" id="g-swap">Other mines</button><button class="btn fg__next" type="button" id="g-next">Close 2027</button></div>
+    <div class="fg__end" id="g-end" role="group" aria-labelledby="g-score g-title" tabindex="-1" hidden></div>
+    </div>
+    <p class="vh" id="g-live" role="status" aria-live="polite"></p>
+  </section>
+  <dialog class="plate fg__fact" id="g-fact" aria-labelledby="g-when"><p class="label" id="g-when"></p><p id="g-what"></p><p class="fg__acts"><a class="btn" id="g-src" target="_blank" rel="noopener">Source</a> <button class="btn" type="button" id="g-shut" autofocus>Back to the game</button></p></dialog>
+  <section class="doc__sec">
+    <h2>What is real</h2>
+    <ul class="doc__list">
+      <li>What reactors need and what today’s mines supply come from <a href="../../balance/">this site’s model</a>. The projects are real, at their owners’ planned size.</li>
+      <li>Whether a mine is built, and how late, is drawn from what became of 191 real projects since 2000. <a href="../../delays/">See the record</a>.</li>
+      <li>Every shock has happened before. Tap one to read about it.</li>
+      <li>The store you start with, the go-aheads and the size of each shock are the game’s own. There are no prices, and nothing here is a forecast.</li>
+    </ul>
+  </section>
+  <details class="fold">
+<summary>All 51 projects</summary>
+<div class="tablewrap" tabindex="0" role="region" aria-label="The projects in the game, largest first">
+<table class="data">
+<caption>The projects in the game, largest first</caption>
+<thead><tr><th scope="col">Project</th><th scope="col" class="l">Country</th><th scope="col" class="l">Stage</th><th scope="col"><span class="u-case">Mlb</span>&nbsp;U₃O₈&nbsp;/&nbsp;yr</th><th scope="col">Years to open</th><th scope="col" class="l">In the game</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="../../mines/rook-i-arrow/">Rook I (Arrow)</a></th><td class="l">Canada</td><td class="l">In development</td><td>28.8</td><td>4</td><td class="l">Gets built</td></tr>
+<tr><th scope="row"><a href="../../mines/yeelirrie/">Yeelirrie</a></th><td class="l">Australia</td><td class="l">Proposed</td><td>13.7</td><td>9</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/imouraren/">Imouraren</a></th><td class="l">Niger</td><td class="l">Proposed</td><td>13.0</td><td>9</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/inkai-3/">Inkai block 3</a></th><td class="l">Kazakhstan</td><td class="l">In development</td><td>10.4</td><td>3</td><td class="l">Gets built</td></tr>
+<tr><th scope="row"><a href="../../mines/patterson-lake-south/">Patterson Lake South (Triple R)</a></th><td class="l">Canada</td><td class="l">In development</td><td>9.0</td><td>5</td><td class="l">Gets built</td></tr>
+<tr><th scope="row"><a href="../../mines/wings-leonardville/">Wings (Leonardville)</a></th><td class="l">Namibia</td><td class="l">Proposed</td><td>7.8</td><td>3</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/mkuju-river/">Mkuju River (Nyota)</a></th><td class="l">Tanzania</td><td class="l">In development</td><td>7.8</td><td>3</td><td class="l">Gets built</td></tr>
+<tr><th scope="row"><a href="../../mines/wheeler-river-gryphon/">Wheeler River Gryphon</a></th><td class="l">Canada</td><td class="l">Proposed</td><td>7.5</td><td>9</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/millennium/">Millennium</a></th><td class="l">Canada</td><td class="l">Proposed</td><td>6.5</td><td>9</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/zuuvch-ovoo/">Zuuvch-Ovoo</a></th><td class="l">Mongolia</td><td class="l">In development</td><td>6.5</td><td>4</td><td class="l">Gets built</td></tr>
+<tr><th scope="row"><a href="../../mines/midwest/">Midwest (Main &amp; A)</a></th><td class="l">Canada</td><td class="l">Proposed</td><td>6.1</td><td>8</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/macusani/">Macusani</a></th><td class="l">Peru</td><td class="l">Proposed</td><td>6.0</td><td>9</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/kintyre/">Kintyre</a></th><td class="l">Australia</td><td class="l">Proposed</td><td>6.0</td><td>9</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/wheeler-river-phoenix/">Wheeler River Phoenix</a></th><td class="l">Canada</td><td class="l">In development</td><td>5.7</td><td>2</td><td class="l">Gets built</td></tr>
+<tr><th scope="row"><a href="../../mines/norasa/">Norasa</a></th><td class="l">Namibia</td><td class="l">Proposed</td><td>5.2</td><td>9</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/elkon/">Elkon</a></th><td class="l">Russia</td><td class="l">Proposed</td><td>5.2</td><td>9</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/santa-quiteria/">Santa Quitéria (Itataia)</a></th><td class="l">Brazil</td><td class="l">Proposed</td><td>5.1</td><td>5</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/westmoreland/">Westmoreland</a></th><td class="l">Australia</td><td class="l">Proposed</td><td>4.9</td><td>9</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/salamanca-retortillo/">Salamanca</a></th><td class="l">Spain</td><td class="l">Proposed</td><td>4.4</td><td>9</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/rabbit-lake/">Rabbit Lake</a></th><td class="l">Canada</td><td class="l">Restart</td><td>4.0</td><td>8</td><td class="l">Gets built</td></tr>
+<tr><th scope="row"><a href="../../mines/tumas/">Tumas</a></th><td class="l">Namibia</td><td class="l">In development</td><td>3.6</td><td>5</td><td class="l">Gets built</td></tr>
+<tr><th scope="row"><a href="../../mines/mulga-rock/">Mulga Rock</a></th><td class="l">Australia</td><td class="l">Proposed</td><td>3.5</td><td>7</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/etango/">Etango (Etango-8)</a></th><td class="l">Namibia</td><td class="l">In development</td><td>3.5</td><td>2</td><td class="l">Gets built</td></tr>
+<tr><th scope="row"><a href="../../mines/priargunsky-mine-6/">Priargunsky Mine No. 6</a></th><td class="l">Russia</td><td class="l">In development</td><td>3.4</td><td>4</td><td class="l">Gets built</td></tr>
+<tr><th scope="row"><a href="../../mines/viken/">Viken</a></th><td class="l">Sweden</td><td class="l">Proposed</td><td>3.3</td><td>9</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/letlhakane/">Letlhakane</a></th><td class="l">Botswana</td><td class="l">Proposed</td><td>2.9</td><td>9</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/dasa/">Dasa</a></th><td class="l">Niger</td><td class="l">In development</td><td>2.9</td><td>2</td><td class="l">Gets built</td></tr>
+<tr><th scope="row"><a href="../../mines/madaouela/">Madaouela</a></th><td class="l">Niger</td><td class="l">Proposed</td><td>2.7</td><td>8</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/trekkopje/">Trekkopje</a></th><td class="l">Namibia</td><td class="l">Restart</td><td>2.6</td><td>8</td><td class="l">Gets built</td></tr>
+<tr><th scope="row"><a href="../../mines/roca-honda/">Roca Honda</a></th><td class="l">United States</td><td class="l">Proposed</td><td>2.6</td><td>8</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row">Muntanga</th><td class="l">Zambia</td><td class="l">Proposed</td><td>2.2</td><td>6</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row">Gurvanbulag</th><td class="l">Mongolia</td><td class="l">Proposed</td><td>1.8</td><td>9</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/azelik/">Azelik (SOMINA)</a></th><td class="l">Niger</td><td class="l">Restart</td><td>1.8</td><td>6</td><td class="l">Gets built</td></tr>
+<tr><th scope="row"><a href="../../mines/tiris/">Tiris</a></th><td class="l">Mauritania</td><td class="l">In development</td><td>1.8</td><td>5</td><td class="l">Gets built</td></tr>
+<tr><th scope="row">Tthe Heldeth Tue</th><td class="l">Canada</td><td class="l">Proposed</td><td>1.6</td><td>9</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/smith-ranch-highland/">Smith Ranch-Highland</a></th><td class="l">United States</td><td class="l">Restart</td><td>1.6</td><td>6</td><td class="l">Gets built</td></tr>
+<tr><th scope="row">Ivana</th><td class="l">Argentina</td><td class="l">Proposed</td><td>1.5</td><td>6</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row">Sheep Mountain</th><td class="l">United States</td><td class="l">Proposed</td><td>1.4</td><td>8</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row">Wiluna / Lake Maitland</th><td class="l">Australia</td><td class="l">Proposed</td><td>1.3</td><td>9</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row">Reno Creek</th><td class="l">United States</td><td class="l">Proposed</td><td>1.3</td><td>5</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/shootaring-canyon-mill/">Shootaring Canyon Mill</a></th><td class="l">United States</td><td class="l">Restart</td><td>1.3</td><td>2</td><td class="l">Gets built</td></tr>
+<tr><th scope="row"><a href="../../mines/south-djengeldi-nurlikum/">South Djengeldi</a></th><td class="l">Uzbekistan</td><td class="l">In development</td><td>1.3</td><td>2</td><td class="l">Gets built</td></tr>
+<tr><th scope="row">Samphire</th><td class="l">Australia</td><td class="l">Proposed</td><td>1.2</td><td>4</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row"><a href="../../mines/shirondukuyskoye/">Shirondukuyskoye</a></th><td class="l">Russia</td><td class="l">In development</td><td>1.0</td><td>2</td><td class="l">Gets built</td></tr>
+<tr><th scope="row">Häggån</th><td class="l">Sweden</td><td class="l">Proposed</td><td>1.0</td><td>9</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row">Crownpoint-Churchrock</th><td class="l">United States</td><td class="l">Proposed</td><td>1.0</td><td>9</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row">Gas Hills (enCore)</th><td class="l">United States</td><td class="l">Proposed</td><td>1.0</td><td>7</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row">Sweetwater</th><td class="l">United States</td><td class="l">In development</td><td>1.0</td><td>4</td><td class="l">Gets built</td></tr>
+<tr><th scope="row">Beisa</th><td class="l">South Africa</td><td class="l">Proposed</td><td>0.8</td><td>5</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row">Bullfrog</th><td class="l">United States</td><td class="l">Proposed</td><td>0.8</td><td>6</td><td class="l">4 in 10</td></tr>
+<tr><th scope="row">Dewey Burdock</th><td class="l">United States</td><td class="l">In development</td><td>0.8</td><td>5</td><td class="l">Gets built</td></tr>
+</tbody>
+</table>
+</div>
+</details>
+  <p class="note doc__units"><a href="../../words/">Mlb: million pounds of U₃O₈.</a></p>
+</article>
+</main>
+
+<footer class="wrap foot">
+  <div>
+    <span class="brand__mark">Uranograph</span>
+    <p class="label" style="margin-top:8px">No. 02 · Dec 2026 · as of 22 December 2026</p>
+  </div>
+  <div>
+    <p>A free, independent atlas of the uranium market, redrawn every month. It reports data and shows its sources. It is not investment advice and makes no price forecast.</p>
+    <p class="foot__contact" id="contact"><span>Corrections or ideas?</span> <a class="btn" href="https://www.linkedin.com/in/samir-almokhamad/" target="_blank" rel="me noopener">Contact me on LinkedIn</a></p>
+    <p class="note">Visits are counted with Google Analytics, unless your browser sends a Do Not Track or Global Privacy Control signal. <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses this data</a>.</p>
+  </div>
+  <nav class="foot__pages" aria-label="Data pages">
+    <p><span class="label">Look up</span> <a href="../../countries/">Countries</a> <a href="../../compare/">Compare</a> <a href="../../reactors/">Reactors</a> <a href="../../stations/">Stations</a> <a href="../../build-times/">Build times</a> <a href="../../mines/">Mines</a> <a href="../../delays/">Mine delays</a> <a href="../../owners/">Owners</a> <a href="../../plants/">Fuel plants</a> <a href="../../balance/">Balance</a> <a href="../../price/">Price</a></p>
+    <p><span class="label">Play and watch</span> <a href="../../film/">Film</a> <a href="../../pound/">Follow a pound</a> <a href="../../you/">Your lifetime</a> <a href="../../play/">Daily puzzle</a> <a href="../../play/fuel/">Keep the lights on</a> <a href="../../play/reactor/">Hold it at critical</a> <a href="../../play/higher/">Which is more?</a></p>
+    <p><span class="label">Use</span> <a href="../../calculator/">Calculator</a> <a href="../../facts/">Facts</a> <a href="../../words/">Words</a> <a href="../../data/">Data</a> <a href="../../changes/">Changes</a> <a href="../../feed.xml">RSS</a> <a href="../../llms.txt">llms.txt</a> <a href="../../DATA-LICENSES.md">Licences</a></p>
+    <p><a href="../../">Interactive atlas</a></p>
+  </nav>
+</footer>
+<script>(function(){var b=document.getElementById('theme-toggle');if(!b)return;b.addEventListener('click',function(){var r=document.documentElement,c=r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'),n=c==='dark'?'light':'dark';r.setAttribute('data-theme',n);try{localStorage.setItem('u.theme',n)}catch(e){}})})()</script>
+<script src="../../js/fuel-game-core.js"></script>
+<script src="../../js/crowd.js"></script>
+<script src="../../js/fuel-game.js"></script>
+</body>
+</html>

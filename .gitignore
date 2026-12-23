@@ -1,8 +1,2 @@
 .DS_Store
 img/art/_contact.html
-
-# the supply game, until it is ready: remove these lines to publish it
-play/fuel/
-data/game.json
-js/fuel-game.js
-js/fuel-game-core.js

@@ -698,23 +698,6 @@ table.data td small { color: var(--ink-3); margin-left: 4px; }
 .play__side .play__head { font-size: 1.9rem; line-height: 1; font-weight: 640; letter-spacing: -0.02em; color: var(--plate-ink); } .play__side .play__name { font-weight: 600; color: var(--plate-ink); }
 .play__acts { display: flex; flex-wrap: wrap; gap: var(--s2); } .play__acts .btn { flex: 1 1 auto; min-height: 44px; } .play__acts .play__share { flex-basis: 100%; } .play .btn.play__next { background: var(--plate-ink); color: var(--plate); border-color: var(--plate-ink); } .play .btn[hidden] { display: none; }
 
-/* the supply game */
-.game { display: grid; gap: var(--s5); }
-.game__bar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid var(--ink); position: sticky; top: 57px; z-index: 5; background: var(--paper); }
-.game__bar > div { padding: 10px var(--s3) 10px 0; display: grid; gap: 2px; min-width: 0; } .game__bar b { font-size: clamp(1.05rem, 2.4vw, 1.6rem); font-weight: 620; font-variant-numeric: tabular-nums; white-space: nowrap; } .game__bar b[data-low="1"] { color: var(--crit); }
-.game__chart svg { display: block; width: 100%; height: auto; } .game__chart text { font-family: var(--f-mono); font-size: 12px; fill: var(--ink-3); } .game__chart text.now { fill: var(--ink); font-weight: 700; } .game__chart text.dark { fill: var(--crit); font-weight: 700; }
-@media (max-width: 699px) { .game__chart text { font-size: 19px; } }
-.game__news { display: grid; gap: var(--s2); min-height: 3.2em; align-content: start; }
-.gnews { padding: 10px 14px; border-left: 3px solid var(--rule); background: var(--paper-2); line-height: 1.4; } .gnews[data-kind="bad"] { border-color: var(--crit); } .gnews[data-kind="good"] { border-color: var(--good); } .gnews[data-kind="go"] { border-color: var(--supply); }
-.gnews summary { cursor: pointer; font-size: var(--t-small); color: var(--ink-3); margin-top: 4px; } .gnews details p { font-size: var(--t-small); color: var(--ink-2); margin-top: 4px; max-width: 80ch; }
-.game__play { display: grid; gap: var(--s4); } .game__play[hidden], .game__end[hidden] { display: none; } .game h2 { font-size: clamp(1.3rem, 1vw + 1rem, 1.75rem); font-weight: 620; letter-spacing: -0.01em; }
-.game__cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: var(--s3); }
-.gcard { display: grid; gap: 8px; align-content: space-between; text-align: left; padding: 14px; min-height: 172px; border: 1px solid var(--rule); border-radius: 4px; background: var(--paper-2); color: var(--ink); font: inherit; cursor: pointer; transition: transform 140ms var(--ease-out), border-color 140ms ease; }
-.gcard:disabled { opacity: 0.45; cursor: not-allowed; } @media (hover: hover) { .gcard:not(:disabled):hover { border-color: var(--ink); transform: translateY(-2px); } } .gcard:not(:disabled):active { transform: scale(0.98); }
-.gcard__h { display: grid; gap: 2px; line-height: 1.2; } .gcard__h b { font-weight: 640; } .gcard__c, .gcard__d { font-size: 12px; color: var(--ink-3); line-height: 1.35; } .gcard__n b { font-size: 1.5rem; font-weight: 620; letter-spacing: -0.01em; } .gcard__n { font-size: 12px; color: var(--ink-3); } .gcard__k { color: var(--supply); letter-spacing: 3px; font-size: 13px; }
-.game__acts { display: flex; flex-wrap: wrap; gap: var(--s3); justify-content: space-between; } .game__end .game__acts { justify-content: flex-start; } .btn.game__next { background: var(--ink); color: var(--paper); border-color: var(--ink); min-height: 46px; padding-inline: 22px; font-size: 13px; } .game__acts .btn { min-height: 46px; }
-.game__end { display: grid; gap: var(--s3); border-top: 1px solid var(--ink); padding-top: var(--s5); } .game__score { font-size: clamp(3rem, 9vw, 5.4rem); line-height: 0.95; font-weight: 640; letter-spacing: -0.03em; } .game__sq { font-size: 1.4rem; letter-spacing: 2px; overflow-wrap: anywhere; }
-.game__built { columns: 2; column-gap: var(--s6); padding: 0; margin: 0; list-style: none; font-size: var(--t-small); color: var(--ink-2); line-height: 1.7; } .game__end h3 { font-size: 1rem; margin-top: var(--s3); }
 
 /* rows of dots on one scale */
 .strips { border-top: 1px solid var(--ink); }

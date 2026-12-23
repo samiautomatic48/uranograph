@@ -32,6 +32,7 @@ Units: tU is tonnes of uranium metal. One tU is 2599.8 lb of U3O8, so 1 million 
 - [Follow a pound](https://uranograph.com/pound/): One pound of U3O8 followed gram by gram from rock to fuel, electricity and storage, in eight drawings.
 - [Your lifetime](https://uranograph.com/you/): Give a birth year and a country: reactors started and shut down since, uranium mined, and the uranium a home would have used.
 - [Daily puzzle](https://uranograph.com/play/): A daily puzzle: find the uranium mine or power station on the globe in five tries.
+- [Keep the lights on](https://uranograph.com/play/fuel/): A strategy game with real mine projects: approve mines year by year and keep every reactor fueled while mines run late, fall through or flood at the rates real ones have.
 - [Hold it at critical](https://uranograph.com/play/reactor/): A toy about how a nuclear reactor stays steady: slide the control rods and hold the power on the band for 60 seconds.
 - [Which is more?](https://uranograph.com/play/higher/): A streak game with real numbers: pick the bigger of two mines, countries, power stations or reactors.
 - [Calculator](https://uranograph.com/calculator/): Uranium for a reactor, the cheapest enrichment tails, uranium for a home or data center, and unit conversion.
