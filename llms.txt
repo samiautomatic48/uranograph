@@ -24,6 +24,7 @@ Units: tU is tonnes of uranium metal. One tU is 2599.8 lb of U3O8, so 1 million 
 - [Price](https://uranograph.com/price/): The latest cited spot and long-term price, the IMF monthly series, US delivered prices, and conversion and enrichment.
 - [Facts](https://uranograph.com/facts/): Sourced facts about uranium and the fuel cycle, and nuclear power sources from smallest to largest.
 - [Calculator](https://uranograph.com/calculator/): Uranium for a reactor, the cheapest enrichment tails, uranium for a home or data center, and unit conversion.
+- [Build times](https://uranograph.com/build-times/): How long reactors take from first concrete to the grid, by decade and by country.
 - [Play](https://uranograph.com/play/): A daily puzzle: find the uranium mine or power station on the globe in five tries.
 - [Changes](https://uranograph.com/changes/): What changed in each monthly issue: prices, reactors, mines and the main news.
 - One page per country, for example https://uranograph.com/countries/kazakhstan/, and one per major mine, for example https://uranograph.com/mines/cigar-lake/. All of them are in https://uranograph.com/sitemap.xml.

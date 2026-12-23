@@ -306,7 +306,7 @@
   M.unitState = (r, y) => {
     const now = M.nowYear;
     if (r.r0 != null) { // a unit that shut and is coming back: second life from r0
-      if (y >= r.r0) return 'operating';
+      if (y >= (r.status === 'operating' ? r.r0 : Math.max(r.r0, now + 1))) return 'operating'; // not before it really is
       if (r.y1 != null && y >= r.y1) return y >= now ? (r.status === 'planned' ? 'planned' : 'construction') : null;
     }
     // units still being built or planned today are never 'running' in the past or present, whatever their due date says

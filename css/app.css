@@ -645,6 +645,36 @@ table.data td small { color: var(--ink-3); margin-left: 4px; }
 .play__side .play__head { font-size: 1.9rem; line-height: 1; font-weight: 640; letter-spacing: -0.02em; color: var(--plate-ink); } .play__side .play__name { font-weight: 600; color: var(--plate-ink); }
 .play__acts { display: flex; flex-wrap: wrap; gap: var(--s2); } .play .btn[hidden] { display: none; }
 
+/* the supply game */
+.game { display: grid; gap: var(--s5); }
+.game__bar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid var(--ink); position: sticky; top: 57px; z-index: 5; background: var(--paper); }
+.game__bar > div { padding: 10px var(--s3) 10px 0; display: grid; gap: 2px; min-width: 0; } .game__bar b { font-size: clamp(1.05rem, 2.4vw, 1.6rem); font-weight: 620; font-variant-numeric: tabular-nums; white-space: nowrap; } .game__bar b[data-low="1"] { color: var(--crit); }
+.game__chart svg { display: block; width: 100%; height: auto; } .game__chart text { font-family: var(--f-mono); font-size: 12px; fill: var(--ink-3); } .game__chart text.now { fill: var(--ink); font-weight: 700; } .game__chart text.dark { fill: var(--crit); font-weight: 700; }
+@media (max-width: 699px) { .game__chart text { font-size: 19px; } }
+.game__news { display: grid; gap: var(--s2); min-height: 3.2em; align-content: start; }
+.gnews { padding: 10px 14px; border-left: 3px solid var(--rule); background: var(--paper-2); line-height: 1.4; } .gnews[data-kind="bad"] { border-color: var(--crit); } .gnews[data-kind="good"] { border-color: var(--good); } .gnews[data-kind="go"] { border-color: var(--supply); }
+.gnews summary { cursor: pointer; font-size: var(--t-small); color: var(--ink-3); margin-top: 4px; } .gnews details p { font-size: var(--t-small); color: var(--ink-2); margin-top: 4px; max-width: 80ch; }
+.game__play { display: grid; gap: var(--s4); } .game__play[hidden], .game__end[hidden] { display: none; } .game h2 { font-size: clamp(1.3rem, 1vw + 1rem, 1.75rem); font-weight: 620; letter-spacing: -0.01em; }
+.game__cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: var(--s3); }
+.gcard { display: grid; gap: 8px; align-content: space-between; text-align: left; padding: 14px; min-height: 172px; border: 1px solid var(--rule); border-radius: 4px; background: var(--paper-2); color: var(--ink); font: inherit; cursor: pointer; transition: transform 140ms var(--ease-out), border-color 140ms ease; }
+.gcard:disabled { opacity: 0.45; cursor: not-allowed; } @media (hover: hover) { .gcard:not(:disabled):hover { border-color: var(--ink); transform: translateY(-2px); } } .gcard:not(:disabled):active { transform: scale(0.98); }
+.gcard__h { display: grid; gap: 2px; line-height: 1.2; } .gcard__h b { font-weight: 640; } .gcard__c, .gcard__d { font-size: 12px; color: var(--ink-3); line-height: 1.35; } .gcard__n b { font-size: 1.5rem; font-weight: 620; letter-spacing: -0.01em; } .gcard__n { font-size: 12px; color: var(--ink-3); } .gcard__k { color: var(--supply); letter-spacing: 3px; font-size: 13px; }
+.game__acts { display: flex; flex-wrap: wrap; gap: var(--s3); justify-content: space-between; } .game__end .game__acts { justify-content: flex-start; } .btn.game__next { background: var(--ink); color: var(--paper); border-color: var(--ink); min-height: 46px; padding-inline: 22px; font-size: 13px; } .game__acts .btn { min-height: 46px; }
+.game__end { display: grid; gap: var(--s3); border-top: 1px solid var(--ink); padding-top: var(--s5); } .game__score { font-size: clamp(3rem, 9vw, 5.4rem); line-height: 0.95; font-weight: 640; letter-spacing: -0.03em; } .game__sq { font-size: 1.4rem; letter-spacing: 2px; overflow-wrap: anywhere; }
+.game__built { columns: 2; column-gap: var(--s6); padding: 0; margin: 0; list-style: none; font-size: var(--t-small); color: var(--ink-2); line-height: 1.7; } .game__end h3 { font-size: 1rem; margin-top: var(--s3); }
+
+/* rows of dots on one scale */
+.strips { border-top: 1px solid var(--ink); }
+.strip { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) 3.4rem; gap: var(--s3); align-items: center; border-bottom: 1px solid var(--rule-2); }
+.strip__l { display: flex; justify-content: space-between; gap: 8px; font-size: var(--t-small); padding: 6px 0; } .strip__l b { font-weight: 560; } .strip__l span { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.strip__p { position: relative; height: 40px; } .strip__p > span { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--rule-2); } .strip__p > span.zero { background: var(--ink-3); }
+.strip__p > i { position: absolute; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%; background: var(--c); opacity: 0.5; } .strip__p > i:hover { opacity: 1; outline: 2px solid var(--ink); } .strip__p > i.off { background: none; border: 1.5px solid var(--c); box-sizing: border-box; opacity: 0.9; }
+.strip__p > em { position: absolute; top: 5px; bottom: 5px; width: 3px; margin-left: -1.5px; border-radius: 2px; background: var(--ink); box-shadow: 0 0 0 2px var(--paper); }
+.strip__m { text-align: right; font-weight: 640; font-variant-numeric: tabular-nums; }
+.strip--x { border-bottom: 0; } .strip--x .strip__p { height: 24px; } .strip--x .strip__p > span { background: none; width: auto; transform: translateX(-50%); top: 5px; font-family: var(--f-mono); font-size: 11px; color: var(--ink-3); } .strip--x .strip__m { font-weight: 400; font-size: 11px; color: var(--ink-3); font-family: var(--f-mono); }
+@media (max-width: 699px) { .strip { grid-template-columns: minmax(0, 1fr) 3rem; gap: 0 var(--s3); padding-top: 6px; } .strip__l { grid-column: 1 / -1; padding: 0; justify-content: flex-start; } .strip--x .strip__l { display: none; } }
+.twocol { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s5); } @media (min-width: 900px) { .twocol { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
 /* share: the code to embed a chart */
 .fig__tools { flex-wrap: wrap; }
 .embedbox { margin-top: var(--s3); display: grid; gap: var(--s2); justify-items: start; padding: var(--s4); border: 1px solid var(--rule); background: var(--paper-2); }
