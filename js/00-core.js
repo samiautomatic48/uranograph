@@ -348,9 +348,26 @@
   }
   const bucketOf = (m) => (m.status === 'operating' || m.status === 'ramp-up' ? 'operating' : m.status === 'care-maintenance' ? 'restart' : m.status === 'development' ? 'development' : m.status === 'proposed' ? 'proposed' : null);
   M.bucketOf = bucketOf;
+  // An operating or ramping mine whose owner publishes output by year (plan_tu) follows that plan, scaled to start from
+  // what the mine really makes: this year's guidance, or the last reported output against the plan for the same year.
+  // After the plan's last year output runs down in a straight line to the expected end. Null before the plan starts.
+  function planOutput(m, y, kase, deliver) {
+    const P = m.plan_tu, ys = Object.keys(P).map(Number).sort((a, b) => a - b), end = ys[ys.length - 1], last = m._last;
+    const g = last && m.guidance_tu && m.guidance_tu[last.y + 1];
+    const from = g ? { y: last.y + 1, v: (g.low + g.high) / 2 } : last && last.v > 0 ? last : null;
+    const first = ys.find((q) => !from || q > from.y);
+    if (first == null || y < first) return null;
+    const ref = from && (P[from.y] != null ? P[from.y] : P[first]);
+    let v = P[ys.filter((q) => q <= y).pop()] * (ref ? from.v / ref : 1);
+    if (y > end) { const stop = Math.max(m.expected_end_year || end, end) + 1; v *= Math.max(0, stop - y) / (stop - end); }
+    const out = m.planned_output_tu || {};
+    v *= m.status === 'ramp-up' && out.base && out[kase] ? out[kase] / out.base : kase === 'low' ? 0.93 : kase === 'high' ? 1.05 : 1;
+    const today = from ? from.v : 0; // planned growth is new output, so it takes the "deliver" setting; a run-down does not
+    return { v: v > today ? today + (v - today) * deliver : v, est: true, plan: true };
+  }
   // production of one mine in a year (tU, 100% basis). opts: {slip: years, case: 'low'|'base'|'high',
   // deliver: share of planned new output that actually arrives (1 = all of plan); applies to restarts, new mines
-  // and the part of a ramp-up that has not been produced yet}
+  // and the part of a ramp-up or of an owner's plan that has not been produced yet}
   M.mineOutput = (m, y, opts) => {
     opts = opts || {};
     const p = m.production_tu || {};
@@ -362,7 +379,9 @@
     if (!bucket) return { v: 0 };
     if (m.expected_end_year && y > m.expected_end_year) return { v: 0 };
     if (bucket === 'operating') {
+      const plan = m.plan_tu && (m.plan_approved !== false || kase === 'high') ? planOutput(m, y, kase, deliver) : null; // a plan the owner has not approved counts only in the high case
       if (!last) {
+        if (plan) return plan;
         // newly producing, no actual yet
         const tgt0 = (m.planned_output_tu && m.planned_output_tu[kase]) || m.capacity_tu || 0;
         const s0 = m.first_production_year || m.planned_start_year || M.nowYear;
@@ -371,6 +390,7 @@
       if (y < last.y) return { v: null };
       const g = m.guidance_tu && m.guidance_tu[y];
       if (g) return { v: kase === 'low' ? g.low : kase === 'high' ? g.high : (g.low + g.high) / 2, est: true, guided: true };
+      if (plan && m.status !== 'ramp-up') return plan;
       let steady = last.v;
       const gNext = m.guidance_tu && m.guidance_tu[last.y + 1];
       if (gNext) steady = (gNext.low + gNext.high) / 2;
@@ -378,7 +398,8 @@
         const tgt = (m.planned_output_tu && m.planned_output_tu[kase]) || m.capacity_tu || steady;
         const n = m.ramp_years || 3;
         const k = Math.min(1, (y - last.y) / n);
-        return { v: steady + Math.max(0, tgt - steady) * k * deliver + Math.min(0, tgt - steady) * k, est: true };
+        const v = steady + Math.max(0, tgt - steady) * k * deliver + Math.min(0, tgt - steady) * k;
+        return { v: plan ? Math.min(v, plan.v) : v, est: true }; // climbs at the usual pace, never above the owner's plan
       }
       if (m.steady_tu != null) steady = m.steady_tu;
       return { v: steady * (kase === 'low' ? 0.93 : kase === 'high' ? 1.05 : 1), est: true };
